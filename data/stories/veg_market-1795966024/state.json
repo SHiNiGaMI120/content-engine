@@ -1,0 +1,53 @@
+{
+ "id": "veg_market-1795966024",
+ "niche": "veg_market",
+ "style": "3D animated Pixar-style, vertical 9:16, warm cinematic lighting, cute vegetable/fruit-headed characters on small human bodies",
+ "voice": "ar-SA-HamedNeural",
+ "rate": "+4%",
+ "title": "سر البذور المتوهجة",
+ "total_parts": 3,
+ "characters": [
+  {
+   "id": "tomato",
+   "name": "طماطم",
+   "look": "small round red tomato-headed girl with big expressive eyes, green leaf hat on the tomato head, small human body in a green cloak and green dress with brown boots, carries a tiny glowing lantern; brave night guard",
+   "voice": "female2"
+  },
+  {
+   "id": "cucumber",
+   "name": "خيار",
+   "look": "tall calm green cucumber-headed man with round glasses, brown vest and white shirt, dark trousers, human body; wise market clerk and her only friend",
+   "voice": "male1"
+  },
+  {
+   "id": "onionking",
+   "name": "ملك البصل",
+   "look": "large purple onion-headed king with sad eyes, patched dark cloak, layers on his body, human body; hidden under the market",
+   "voice": "deep"
+  }
+ ],
+ "parts": [
+  {
+   "n": 1,
+   "summary": "تلاحظ طماطم أثناء حراستها الليلية أن بذور السوق تبدأ بالتووهج بلون أزرق غريب، مما يسبب ذبول الخضروات فوراً.",
+   "ending": "هل ستتمكن طماطم من اكتشاف مصدر هذا الضوء قبل أن يختفي السوق بأكمله؟"
+  },
+  {
+   "n": 2,
+   "summary": "تطلب طماطم مساعدة خيار، فيكتشفان نفقاً سرياً يقودهما إلى قبو مخفي أسفل السوق حيث يختبئ ملك البصل وهو يبكي بذوراً متوهجة.",
+   "ending": "لماذا يقوم ملك البصل بتدمير السوق بدموعه، وهل هو حليف أم عدو؟"
+  },
+  {
+   "n": 3,
+   "summary": "يكشف ملك البصل أن السوق يعاني من لعنة الجفاف، وأن دموعه هي المحاولة الوحيدة لإنقاذ أرضهم من العدم.",
+   "ending": "تدرك طماطم وخيار أن عليهما زرع البذور المتوهجة في قلب السوق لكسر اللعنة وإعادة الحياة للمكان، فهل تنجح خطتهم؟"
+  }
+ ],
+ "final_resolution": "تنجح طماطم وخيار في زرع البذور تحت ضوء الفانوس، فتزدهر الأرض وتعود الخضروات للحياة، ويعود ملك البصل إلى رعيته كحامٍ شرعي للسوق.",
+ "done": [
+  1
+ ],
+ "recaps": [
+  "Part 2"
+ ]
+}

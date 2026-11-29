@@ -28,7 +28,7 @@ def plan(niche,idea=None,cast=None):
             try: used+= [c["name"]+" ("+c["look"][:60]+")" for c in load(_i)["characters"]]
             except Exception: pass
         lib=n["variety"] if isinstance(n["variety"],list) else []
-        variety=("\nCAST VARIETY RULE: invent a FRESH cast for this story. Do NOT reuse any previous character or the same fruit/vegetable heads: "+"; ".join(used[-24:])+". Choose 2-4 NEW characters whose heads are different vegetables or fruits"+((" (ideas: "+", ".join(lib)+")") if lib else "")+", each with a distinct personality, outfit and colour palette, and give the villain a menacing look.") if True else ""
+        variety=("\nCAST VARIETY RULE: invent a FRESH cast for this story. Do NOT reuse any previous character or the same fruit/vegetable heads: "+"; ".join(used[-24:])+". Choose 2-4 NEW characters whose heads are different vegetables or fruits"+((" (starter ideas only, NOT a limit: "+", ".join(lib)+"; invent any other fruit, vegetable, herb, spice, grain or food head you like, endlessly, and never repeat an earlier story title, plot or character)") if lib else "")+", each with a distinct personality, outfit and colour palette, and give the villain a menacing look.") if True else ""
     prev=[]
     for _i in list_stories():
         try:

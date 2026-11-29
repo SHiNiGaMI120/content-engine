@@ -6,7 +6,7 @@ def cfg(): return json.load(open(CFG))
 def pick(c):
     ids=story.list_stories();st=[story.load(i) for i in ids]
     if c["continue_series_first"]:
-        open_=[s for s in st if len(s["done"])<s["total_parts"]]
+        open_=[s for s in st if not s.get("abandoned") and len(s["done"])<s["total_parts"]]
         if open_: return open_[0]
     used=sum(1 for s in st);niche=c["niche_rotation"][used%len(c["niche_rotation"])]
     return _plan(niche)
@@ -21,7 +21,7 @@ def pick_niche(niche):
     """open series of this niche first, else a new one (seeded cast if data/seeds/<niche>.json exists)."""
     for i in story.list_stories():
         s=story.load(i)
-        if s["niche"]==niche and len(s["done"])<s["total_parts"]: return s
+        if s["niche"]==niche and not s.get("abandoned") and len(s["done"])<s["total_parts"]: return s
     return _plan(niche)
 def run_batch(progress=print):
     """One video per niche per day, but only as many as the free neuron budget affords. Surplus niches are skipped, never paid for."""
