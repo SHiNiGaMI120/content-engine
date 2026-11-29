@@ -7,7 +7,11 @@ def _key():
     if not k: raise RuntimeError("GEMINI_API_KEY missing")
     return k
 def _post(model,body):
-    r=requests.post(f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",headers={"x-goog-api-key":_key()},json=body,timeout=180)
+    import time
+    for _t in range(5):
+        r=requests.post(f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",headers={"x-goog-api-key":_key()},json=body,timeout=180)
+        if r.status_code not in (429,500,502,503,504): break
+        time.sleep(4*(_t+1))
     r.raise_for_status();return r.json()
 def llm_json(prompt,schema_hint=""):
     if os.getenv("PROVIDER")=="mock" or os.getenv("TEXT_MOCK"): return json.load(open(os.path.join(os.environ["MOCK_DIR"],"script.json" if "Write part" in prompt else "plan.json")))

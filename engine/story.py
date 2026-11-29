@@ -15,7 +15,7 @@ VOICES={"narrator":("ar-SA-HamedNeural","+4%","+0Hz"),"male1":("ar-AE-HamdanNeur
 def voice_for(s,cid):
     c=next((x for x in s["characters"] if x["id"]==cid),None)
     return VOICES.get((c or {}).get("voice","narrator"),VOICES["narrator"]) if cid and cid!="narrator" else VOICES["narrator"]
-RULES_EG="Language: Egyptian colloquial Arabic (Masri) in dialogue, simple and natural, narrator in light Egyptian-flavored simple Arabic. Family friendly. Funny and warm, strong hook in the first sentence, rising tension, end on the stated ending."
+RULES_EG="Language: Egyptian colloquial Arabic (Masri) in dialogue, simple and natural, Family friendly. Funny and warm, strong hook in the first sentence, rising tension, end on the stated ending."
 RULES="Language: simplified Modern Standard Arabic (Fusha), short clear sentences, no dialect. Family friendly. Gripping: strong hook in the first sentence, rising tension, end on the stated ending."
 
 def plan(niche,idea=None,cast=None):
@@ -57,10 +57,15 @@ Full plan:
 {outline}
 {prev}
 {'This is the FINAL part: resolve everything: '+s['final_resolution'] if last else 'End on the cliffhanger: '+s['parts'][n-1]['ending']+' and say the next part number.'}
-{'Start with ONE sentence recalling the previous part, then continue exactly from its ending.' if n>1 else 'Start with a strong hook.'}
+{'Open with a character line that recalls the previous part, then continue exactly from its ending.' if n>1 else 'Start with a strong hook.'}
 Target 80 seconds spoken: 170-210 Arabic words in total. {RULES_EG if s['niche']=='egypt_daily' else RULES}
-Split into 8-11 scenes. Return JSON: {{"recap_line":str(one Arabic sentence for the next part),"caption":str(Arabic, platform-ready, engaging, no spoilers of the final twist),"hashtags":[5-8 hashtags],"thumbnail_concept":str(english: one vertical frame + 3-word Arabic cover text),"call_to_action":str(Arabic comment prompt),"best_post_time":str(e.g. 19:00-21:00 Cairo time, with a short reason),"alt_hooks":[2 Arabic opening lines],"scenes":[{{"narration":str,"speaker":str(character id who speaks this narration/line, or "narrator"),"characters":[ids in the scene],"image_prompt":str(english: what is happening, camera, light; do NOT redescribe characters)}}]}}"""
-    return providers.llm_json(p)
+DIALOGUE ONLY (the "narration" field IS the exact words the character says aloud, direct speech in first person, addressing another character by name, e.g. {{"speaker":"tomato","narration":"خيار! تعال بسرعة، انظر إلى البذور، إنها تتوهج!"}} then {{"speaker":"cucumber","narration":"ماذا؟ هذا مستحيل، يجب أن نعرف من أين جاء هذا الضوء!"}}; NEVER write third-person description such as 'تلاحظ طماطم' or 'يقترح خيار'; the final line is a character asking the cliffhanger question aloud): there is NO narrator or storyteller. Every scene is one character speaking one line in the first person, and the characters answer and react to each other in turn (a line replies to the previous line). Alternate speakers so at least two characters talk in every part; each line must be a spoken sentence, never a description of what happens. Split into 10-13 scenes. Return JSON: {{"recap_line":str(one Arabic sentence for the next part),"caption":str(Arabic, platform-ready, engaging, no spoilers of the final twist),"hashtags":[5-8 hashtags],"thumbnail_concept":str(english: one vertical frame + 3-word Arabic cover text),"call_to_action":str(Arabic comment prompt),"best_post_time":str(e.g. 19:00-21:00 Cairo time, with a short reason),"alt_hooks":[2 Arabic opening lines],"scenes":[{{"narration":str,"speaker":str(id of the character who speaks this line; never "narrator"),"characters":[ids in the scene],"image_prompt":str(english: what is happening, camera, light; do NOT redescribe characters)}}]}}"""
+    def bad(r):
+        sc=r.get("scenes") or [];names={c["id"]:c["name"] for c in s["characters"]}
+        return sum(1 for x in sc if x.get("speaker") in names and names[x["speaker"]] in x.get("narration","")) > max(2,len(sc)//4) or any(x.get("speaker")=="narrator" for x in sc)
+    r=providers.llm_json(p)
+    if bad(r): r=providers.llm_json(p+"\nYour last answer used third-person narration. Rewrite every scene as DIRECT SPEECH by the speaking character, no narration at all.")
+    return r
 
 _DIA=re.compile('[\u0610-\u061A\u064B-\u065F\u0670\u06D6-\u06ED\u0640]')
 def strip_dia(t): return _DIA.sub('',t)

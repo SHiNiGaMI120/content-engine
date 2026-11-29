@@ -16,11 +16,11 @@ def image(prompt,refs,out):
     for i,r in enumerate(refs[:4]): files[f"input_image_{i}"]=(os.path.basename(r),open(r,"rb"),"image/png")
     def post(f): return requests.post(f"https://api.cloudflare.com/client/v4/accounts/{acc}/ai/run/{MODEL}",headers={"Authorization":"Bearer "+tok},files=f,timeout=180)
     r=post(files)
-    for k in (1,2):
+    for k in (1,2,3):
         if r.status_code!=400: break
         print("CF 400:",r.text[:300].replace(tok,"***"),flush=True)
         for i,x in enumerate(refs[:4]): files[f"input_image_{i}"]=(os.path.basename(x),open(x,"rb"),"image/png")
-        files["prompt"]=(None,prompt[:700] if k==1 else prompt[:350])
+        files["prompt"]=(None,prompt[:700] if k==1 else prompt[:350] if k==2 else prompt.split(". ")[0][:200]+". Calm friendly mood, soft warm light, no danger, vertical 9:16.")
         r=post(files)
     if r.status_code==429 or r.status_code==402: raise OverBudget("Cloudflare says free quota is used")
     r.raise_for_status();j=r.json();img=(j.get("result") or {}).get("image")
