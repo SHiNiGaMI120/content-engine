@@ -1,0 +1,53 @@
+{
+ "id": "egypt_daily-1795989350",
+ "niche": "egypt_daily",
+ "style": "3D animated Pixar-style cartoon humans, vertical 9:16, warm realistic Cairo alley (hara), tea shop, microbus, balconies with laundry, golden evening light",
+ "voice": "ar-EG-ShakirNeural",
+ "rate": "+2%",
+ "title": "لغز القطة المتكلمة في حارة السعادة",
+ "total_parts": 3,
+ "characters": [
+  {
+   "id": "owner",
+   "name": "عم سيد",
+   "look": "Egyptian tea-shop owner man with a moustache and striped galabeya",
+   "voice": "egy_m",
+   "role": "hero"
+  },
+  {
+   "id": "grandma",
+   "name": "تيتة نعمة",
+   "look": "kind grandmother in headscarf and floral dress",
+   "voice": "egy_f",
+   "role": "ally"
+  },
+  {
+   "id": "driver",
+   "name": "سواق الميكروباص",
+   "look": "young microbus driver with cap and bright flowered shirt",
+   "voice": "egy_child",
+   "role": "ally"
+  }
+ ],
+ "parts": [
+  {
+   "n": 1,
+   "summary": "يسمع عم سيد صوتاً غريباً يأتي من خلف المقهى، صوت يقلد صوت تيتة نعمة تماماً، مما يجعله يظن أن هناك ساحراً في الحارة.",
+   "ending": "هل الحارة مسكونة أم أن هناك من يتلاعب بالأصوات؟"
+  },
+  {
+   "n": 2,
+   "summary": "يقرر سواق الميكروباص نصب فخ باستخدام الميكروفون الخاص بالميكروباص، ويختبئ الثلاثة خلف صناديق الشاي بانتظار ظهور 'صاحب الصوت'.",
+   "ending": "يظهر ظل غامض ويهجم على الميكروفون، فهل سينجحون في الإمساك به؟"
+  },
+  {
+   "n": 3,
+   "summary": "يكتشفون أن ببغاءً ملوناً هرب من قفص أحد الجيران وكان يقلد تيتة نعمة ليطلب 'كوب شاي بالسكر'. يضحك الجميع ويقررون إعادة الببغاء لصاحبه.",
+   "ending": "تتعلم الحارة أن الكلمات قد تكون مجرد صدى، وأن الصدق في المشاعر هو الأهم."
+  }
+ ],
+ "final_resolution": "الحياة في الحارة أجمل حين نضحك على مخاوفنا، والدرس هو أن الحقيقة دائماً أبسط مما نتخيل إذا نظرنا بعيون طيبة.",
+ "done": [],
+ "recaps": [],
+ "idea": "proposed"
+}

@@ -1,0 +1,53 @@
+{
+ "id": "night_mystery-1795989315",
+ "niche": "night_mystery",
+ "style": "dark moody cinematic illustration, vertical 9:16, deep blue and amber light, painterly, mild suspense, never gore",
+ "voice": "ar-SA-HamedNeural",
+ "rate": "0%",
+ "title": "سر الباب المفقود في قرية الرمال",
+ "total_parts": 3,
+ "characters": [
+  {
+   "id": "girl",
+   "name": "ليلى",
+   "look": "brave girl in yellow raincoat holding a flashlight",
+   "voice": "female2",
+   "role": "hero"
+  },
+  {
+   "id": "boy",
+   "name": "عمر",
+   "look": "nervous boy with big round glasses and scarf",
+   "voice": "child",
+   "role": "ally"
+  },
+  {
+   "id": "caretaker",
+   "name": "العم حسّان",
+   "look": "old caretaker with long grey beard holding a lantern",
+   "voice": "deep",
+   "role": "ally"
+  }
+ ],
+ "parts": [
+  {
+   "n": 1,
+   "summary": "دخلت ليلى وعمر إلى قرية مهجورة وسط الصحراء، حيث اختفت الأصوات فجأة عند الغروب. وجدا منزلاً قديماً بباب حديدي لا يظهر إلا بضوء كشاف ليلى.",
+   "ending": "لماذا يختفي الباب تماماً عندما يبتعد ضوء الكشاف عنه؟"
+  },
+  {
+   "n": 2,
+   "summary": "ظهر العم حسّان فجأة من خلف جدار متهالك وحذر الصغيرين من لمس مقبض الباب. أخبرهما أن الباب ليس للمرور، بل هو سجن لذكريات القرية المنسية.",
+   "ending": "هل كان العم حسّان يحمي القرية أم أنه جزء من تلك الذكريات المحبوسة؟"
+  },
+  {
+   "n": 3,
+   "summary": "اقتربت ليلى من الباب ووجهت ضوء كشافها إلى ثقب المفتاح، فانكشف ممر سري يؤدي إلى واحة مخفية تحت رمال القرية. أدرك الجميع أن الباب كان بوابة لإنقاذ كنوز القرية التاريخية التي ظن الناس أنها ضاعت للأبد.",
+   "ending": "هل ستعود الحياة إلى القرية بعد أن فتحت ليلى الباب الذي ظل مغلقاً لمئة عام؟"
+  }
+ ],
+ "final_resolution": "اكتشفت ليلى وعمر أن الباب كان يحفظ خرائط ومخطوطات تاريخية كانت مخبأة بعناية لحمايتها من الغزاة قديماً، وعاد العم حسّان ليصبح حارساً رسمياً للموقع بعد اكتشافه.",
+ "done": [],
+ "recaps": [],
+ "idea": "proposed"
+}

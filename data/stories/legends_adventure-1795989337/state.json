@@ -1,0 +1,60 @@
+{
+ "id": "legends_adventure-1795989337",
+ "niche": "legends_adventure",
+ "style": "epic fantasy concept art, vertical 9:16, golden desert, ancient Egyptian and Arabian Nights settings, dramatic lighting",
+ "voice": "ar-SA-HamedNeural",
+ "rate": "+2%",
+ "title": "سر مرآة النجوم في واحة الصمت",
+ "total_parts": 3,
+ "characters": [
+  {
+   "id": "hero",
+   "name": "سالم",
+   "look": "young hero with a turban and a curved sword",
+   "voice": "male1",
+   "role": "hero"
+  },
+  {
+   "id": "girl",
+   "name": "ياسمين",
+   "look": "clever girl with purple veil holding a magic lamp",
+   "voice": "female1",
+   "role": "ally"
+  },
+  {
+   "id": "genie",
+   "name": "المارد صغير",
+   "look": "small friendly blue genie with a big smile",
+   "voice": "child",
+   "role": "ally"
+  },
+  {
+   "id": "villain",
+   "name": "الساحر قاسم",
+   "look": "old man with a long grey beard, wearing dark robes, menacing expression and sharp angry features",
+   "role": "villain",
+   "voice": "deep"
+  }
+ ],
+ "parts": [
+  {
+   "n": 1,
+   "summary": "يصل سالم وياسمين إلى واحة الصمت للبحث عن مرآة النجوم التي تعيد الزمن، لكن الساحر قاسم يسبقهم ويحاصرهم داخل دائرة من النار الزرقاء.",
+   "ending": "يضع الساحر قاسم لغزاً على البوابة السحرية: أنا أملك مدناً بلا بيوت، وجبالاً بلا أشجار، وبحاراً بلا ماء، فمن أنا؟"
+  },
+  {
+   "n": 2,
+   "summary": "بينما يشتد وهج النار، يدرك سالم أن الإجابة هي الخريطة، فيرسمها على الرمال لتفتح البوابة فوراً، مما يغضب قاسم ويدفعه لاستدعاء جنوده من الظلال.",
+   "ending": "تتعثر ياسمين ويسقط المصباح من يدها نحو هاوية لا قاع لها، فهل يتمكن سالم من إنقاذ المصباح قبل أن يختفي المارد للأبد؟"
+  },
+  {
+   "n": 3,
+   "summary": "يقفز سالم ببراعة ويمسك المصباح في اللحظة الأخيرة، ويطلب من المارد أن يعكس ضوء المرآة نحو الساحر قاسم، مما يحوله إلى تمثال حجري لا يقوى على الحركة.",
+   "ending": "تتحطم المرآة وتعود الواحة إلى طبيعتها، ويحتفل الأصدقاء بانتصارهم بينما تختفي آثار الساحر من التاريخ."
+  }
+ ],
+ "final_resolution": "تم سجن الساحر قاسم في الحجر، واستعاد الأصدقاء أمان الواحة، وعادوا إلى رحلتهم بعد أن تعلموا أن الذكاء هو أقوى سلاح في مواجهة الظلام.",
+ "done": [],
+ "recaps": [],
+ "idea": "proposed"
+}

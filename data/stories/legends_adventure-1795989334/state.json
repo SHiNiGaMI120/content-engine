@@ -1,0 +1,60 @@
+{
+ "id": "legends_adventure-1795989334",
+ "niche": "legends_adventure",
+ "style": "epic fantasy concept art, vertical 9:16, golden desert, ancient Egyptian and Arabian Nights settings, dramatic lighting",
+ "voice": "ar-SA-HamedNeural",
+ "rate": "+2%",
+ "title": "متاهة الرمال الذهبية",
+ "total_parts": 3,
+ "characters": [
+  {
+   "id": "hero",
+   "name": "سالم",
+   "look": "young hero with a turban and a curved sword",
+   "voice": "male1",
+   "role": "hero"
+  },
+  {
+   "id": "girl",
+   "name": "ياسمين",
+   "look": "clever girl with purple veil holding a magic lamp",
+   "voice": "female1",
+   "role": "ally"
+  },
+  {
+   "id": "genie",
+   "name": "المارد صغير",
+   "look": "small friendly blue genie with a big smile",
+   "voice": "child",
+   "role": "ally"
+  },
+  {
+   "id": "rival",
+   "name": "زرقان",
+   "look": "villain with a menacing expression, sharp angry features, wearing dark obsidian armor",
+   "role": "villain",
+   "voice": "deep"
+  }
+ ],
+ "parts": [
+  {
+   "n": 1,
+   "summary": "يجد سالم وياسمين خريطة قديمة في كهف مهجور تشير إلى مدينة الرمال المفقودة. يخرج المارد الصغير من المصباح ليحذرهم من أن الكنز محمي بحارس لا ينام.",
+   "ending": "بينما هم في طريقهم، يظهر زرقان فجأة بجيشه ليخطف المصباح، فهل يستطيع سالم استعادته قبل أن يفتح زرقان بوابة الظلام؟"
+  },
+  {
+   "n": 2,
+   "summary": "يتسلل سالم وياسمين إلى معسكر زرقان لاستعادة المصباح. يواجهون لغزاً حجرياً على باب الخزنة: ما هو الشيء الذي ينمو كلما أخذت منه؟",
+   "ending": "تفتح البوابة ولكن يندفع زرقان من خلفهم ويحاصرهم، هل يضحي سالم بنفسه لإنقاذ ياسمين والمارد؟"
+  },
+  {
+   "n": 3,
+   "summary": "يستخدم سالم ذكاءه لحل اللغز بأن الإجابة هي الحفرة، مما يسبب انهياراً أرضياً يبتلع جيش زرقان. يهرب الثلاثة بينما تغلق المدينة المفقودة أبوابها للأبد.",
+   "ending": "ينجح الأبطال في الحفاظ على أمان المصباح والعودة إلى ديارهم، فهل انتهت مغامرتهم أم بدأت رحلة جديدة؟"
+  }
+ ],
+ "final_resolution": "يستعيد سالم وياسمين السلام للصحراء بعد دفن سر المدينة المفقودة، ويقررون حماية المصباح من أي طامع جديد.",
+ "done": [],
+ "recaps": [],
+ "idea": "proposed"
+}

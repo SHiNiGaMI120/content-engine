@@ -1,0 +1,60 @@
+{
+ "id": "animal_fables-1795989328",
+ "niche": "animal_fables",
+ "style": "warm storybook 3D animation, vertical 9:16, expressive animals with clothes, soft daylight",
+ "voice": "ar-SA-HamedNeural",
+ "rate": "+2%",
+ "title": "سر البئر الجاف",
+ "total_parts": 3,
+ "characters": [
+  {
+   "id": "fox",
+   "name": "الثعلب مكّار",
+   "look": "clever fox with a red scarf",
+   "voice": "male2",
+   "role": "hero"
+  },
+  {
+   "id": "camel",
+   "name": "الجمل حكيم",
+   "look": "wise old camel with round glasses",
+   "voice": "deep",
+   "role": "ally"
+  },
+  {
+   "id": "rooster",
+   "name": "الديك فخور",
+   "look": "proud rooster with colorful feathers",
+   "voice": "male1",
+   "role": "ally"
+  },
+  {
+   "id": "badger",
+   "name": "الغرير طماع",
+   "look": "badger with a menacing expression and sharp angry features, wearing a dark dusty cloak",
+   "role": "villain",
+   "voice": "male1"
+  }
+ ],
+ "parts": [
+  {
+   "n": 1,
+   "summary": "بينما كانت الحيوانات تعاني من جفاف بئر الواحة، اكتشف مكّار أن الغرير طماع يغلق مجرى الماء السري بصخور ثقيلة ليحتكر المورد لنفسه.",
+   "ending": "هل سيتمكن مكّار من العثور على طريقة لفتح المجرى قبل أن يعود طماع ويمنعه بالقوة؟"
+  },
+  {
+   "n": 2,
+   "summary": "طلب مكّار المساعدة من حكيم وفخور، حيث خططوا لاستدراج الغرير طماع بعيداً عن البئر، لكن طماع نصب لهم فخاً داخل كهف مظلم.",
+   "ending": "تتقاطع الطرق ويجد الأصدقاء أنفسهم محاصرين خلف جدار صخري، فكيف سينجون من فخ طماع؟"
+  },
+  {
+   "n": 3,
+   "summary": "استخدم فخور صوته العالي لإحداث صدى أرعب الغرير طماع، بينما قام حكيم بدفع الصخور بكتفه القوي، ونجح مكّار في إعادة تدفق الماء للواحة.",
+   "ending": "هرب طماع خائباً، وتعلم الجميع أن التعاون يغلب الأنانية، وعادت الحياة لتزدهر من جديد في الصحراء."
+  }
+ ],
+ "final_resolution": "تنتصر روح الجماعة على الطمع الفردي، حيث أدرك طماع أن العيش بمفرده لن يمنحه السعادة، بينما احتفلت الواحة بعودة المياه بفضل ذكاء الفريق.",
+ "done": [],
+ "recaps": [],
+ "idea": "proposed"
+}

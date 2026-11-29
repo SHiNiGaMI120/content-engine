@@ -1,0 +1,60 @@
+{
+ "id": "legends_adventure-1795989340",
+ "niche": "legends_adventure",
+ "style": "epic fantasy concept art, vertical 9:16, golden desert, ancient Egyptian and Arabian Nights settings, dramatic lighting",
+ "voice": "ar-SA-HamedNeural",
+ "rate": "+2%",
+ "title": "رحلة إلى عرش القمر الغارق",
+ "total_parts": 3,
+ "characters": [
+  {
+   "id": "hero",
+   "name": "سالم",
+   "look": "young hero with a turban and a curved sword",
+   "voice": "male1",
+   "role": "hero"
+  },
+  {
+   "id": "girl",
+   "name": "ياسمين",
+   "look": "clever girl with purple veil holding a magic lamp",
+   "voice": "female1",
+   "role": "ally"
+  },
+  {
+   "id": "genie",
+   "name": "المارد صغير",
+   "look": "small friendly blue genie with a big smile",
+   "voice": "child",
+   "role": "ally"
+  },
+  {
+   "id": "villain",
+   "name": "القرصان كنعان",
+   "look": "pirate with a menacing expression, sharp angry features, wearing a black eyepatch and a ragged red coat",
+   "role": "villain",
+   "voice": "deep"
+  }
+ ],
+ "parts": [
+  {
+   "n": 1,
+   "summary": "يصل سالم وياسمين إلى شاطئ مهجور بحثاً عن عرش القمر الغارق، لكن القرصان كنعان يظهر فجأة ويحاصرهم بسفينته الحربية. يطلب كنعان المصباح مقابل حياتهم، ويضعهم أمام لغز حجر القمر: ما هو الشيء الذي يملك مدناً بلا بيوت، وجبالاً بلا أشجار، وبحاراً بلا ماء؟",
+   "ending": "هل سيتمكن سالم من حل اللغز قبل أن تطلق مدافع كنعان نيرانها؟"
+  },
+  {
+   "n": 2,
+   "summary": "يجيب سالم بأن الإجابة هي الخريطة، فيبدأ الشاطئ بالانشقاق ليكشف عن سلم يؤدي إلى تحت الماء. يهرب الأبطال إلى الأسفل، لكن كنعان يلحق بهم وهو يرفع سيفه، ويقوم بقطع الحبل الذي يربطهم بالسطح.",
+   "ending": "كيف سينجو الثلاثة في أعماق المحيط بينما يغلق كنعان بوابة العودة الوحيدة؟"
+  },
+  {
+   "n": 3,
+   "summary": "يستخدم المارد قوته ليصنع فقاعة هوائية حول الأبطال، بينما يكتشف سالم أن عرش القمر ليس كنزاً من الذهب، بل هو بلورة تعكس ضوء القمر لتوفير الأكسجين. يستخدم سالم انعكاس البلورة لتعمية كنعان، مما يجعله يسقط في دوامة مائية.",
+   "ending": "يستعيد سالم المصباح ويهربون بسلام إلى السطح، تاركين كنعان عالقاً في قاع البحر للأبد."
+  }
+ ],
+ "final_resolution": "تتحطم سفينة كنعان وتعود الأمور إلى الهدوء، ويقرر الأبطال إخفاء موقع العرش في أعماق البحر ليبقى سراً محمياً بعيداً عن أيدي الأشرار.",
+ "done": [],
+ "recaps": [],
+ "idea": "proposed"
+}

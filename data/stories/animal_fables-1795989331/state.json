@@ -1,0 +1,60 @@
+{
+ "id": "animal_fables-1795989331",
+ "niche": "animal_fables",
+ "style": "warm storybook 3D animation, vertical 9:16, expressive animals with clothes, soft daylight",
+ "voice": "ar-SA-HamedNeural",
+ "rate": "+2%",
+ "title": "مهرجان النجوم الساقطة",
+ "total_parts": 3,
+ "characters": [
+  {
+   "id": "fox",
+   "name": "الثعلب مكّار",
+   "look": "clever fox with a red scarf",
+   "voice": "male2",
+   "role": "hero"
+  },
+  {
+   "id": "camel",
+   "name": "الجمل حكيم",
+   "look": "wise old camel with round glasses",
+   "voice": "deep",
+   "role": "ally"
+  },
+  {
+   "id": "rooster",
+   "name": "الديك فخور",
+   "look": "proud rooster with colorful feathers",
+   "voice": "male1",
+   "role": "ally"
+  },
+  {
+   "id": "owl",
+   "name": "البومة ظلام",
+   "look": "mysterious owl with a menacing expression, sharp angry features, and dark grey feathers",
+   "role": "villain",
+   "voice": "female1"
+  }
+ ],
+ "parts": [
+  {
+   "n": 1,
+   "summary": "بدأت السماء تمطر أحجاراً مضيئة في ليلة المهرجان، فقرر مكّار جمعها لتزيين الواحة، لكنه لاحظ أن البومة ظلام تسرق كل الأحجار وتخفيها في عشها العالي.",
+   "ending": "هل سيتمكن مكّار من استعادة الأحجار المضيئة قبل أن يحل الظلام الدامس على الواحة؟"
+  },
+  {
+   "n": 2,
+   "summary": "طلب مكّار المساعدة من حكيم وفخور للوصول إلى عش البومة ظلام، حيث قام فخور بتشتيت انتباهها بصوته القوي بينما تسلل مكّار وحكيم نحو العش المرتفع.",
+   "ending": "فجأة، تعثر حكيم وأصدر صوتاً عالياً كشف مكانهم للبومة ظلام، فهل ستنجح البومة في حبسهم داخل العش؟"
+  },
+  {
+   "n": 3,
+   "summary": "استخدم مكّار ذكاءه لإقناع ظلام بأن الضوء لا يكتمل إلا إذا شاركه الجميع، وقام حكيم برفع مكّار ليصل إلى العش، بينما استخدم فخور ريشه الملون ليعكس ضوء الأحجار في كل مكان.",
+   "ending": "أدركت ظلام خطأها وأعادت الأحجار للجميع، فاحتفلت الحيوانات بليلة مليئة بالنور والتعاون."
+  }
+ ],
+ "final_resolution": "العبرة: الضوء الحقيقي يزداد جمالاً عندما نتشاركه مع الآخرين، والأنانية لا تجلب سوى العزلة.",
+ "done": [],
+ "recaps": [],
+ "idea": "proposed"
+}

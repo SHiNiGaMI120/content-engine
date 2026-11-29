@@ -1,0 +1,53 @@
+{
+ "id": "egypt_daily-1795989343",
+ "niche": "egypt_daily",
+ "style": "3D animated Pixar-style cartoon humans, vertical 9:16, warm realistic Cairo alley (hara), tea shop, microbus, balconies with laundry, golden evening light",
+ "voice": "ar-EG-ShakirNeural",
+ "rate": "+2%",
+ "title": "سر علبة البقلاوة المفقودة",
+ "total_parts": 3,
+ "characters": [
+  {
+   "id": "owner",
+   "name": "عم سيد",
+   "look": "Egyptian tea-shop owner man with a moustache and striped galabeya",
+   "voice": "egy_m",
+   "role": "hero"
+  },
+  {
+   "id": "grandma",
+   "name": "تيتة نعمة",
+   "look": "kind grandmother in headscarf and floral dress",
+   "voice": "egy_f",
+   "role": "ally"
+  },
+  {
+   "id": "driver",
+   "name": "سواق الميكروباص",
+   "look": "young microbus driver with cap and bright flowered shirt",
+   "voice": "egy_child",
+   "role": "ally"
+  }
+ ],
+ "parts": [
+  {
+   "n": 1,
+   "summary": "يستعد عم سيد للاحتفال بعيد ميلاد تيتة نعمة ويضع علبة بقلاوة فاخرة على طاولة المقهى، لكنه يلتفت للحظة ليجد العلبة قد اختفت.",
+   "ending": "تيتة نعمة تقترب من المقهى، فهل سيكتشف عم سيد السارق قبل أن تصل وتعرف أن هديتها ضاعت؟"
+  },
+  {
+   "n": 2,
+   "summary": "يستعين عم سيد بسواق الميكروباص الذي شاهد شخصاً يركض بجلباب أسود نحو زقاق ضيق، ويبدآن في تتبع الأثر وسط زحمة الحارة.",
+   "ending": "يصلون إلى باب مسدود يخرج منه صوت مضغ بقلاوة، فهل يواجهون لصاً خطيراً أم أن الأمر مجرد سوء تفاهم؟"
+  },
+  {
+   "n": 3,
+   "summary": "يكتشف الجميع أن قطة تيتة نعمة هي التي سرقت العلبة وفتحتها خلف الباب، فيقرر الجميع مشاركة ما تبقى من البقلاوة مع القطة.",
+   "ending": "تجتمع العائلة والجار على طاولة واحدة، وتضحك تيتة نعمة قائلة: 'الرزق يحب الخفية، والقطة هي اللي عزمتنا النهاردة!'"
+  }
+ ],
+ "final_resolution": "الحكمة هي أن السعادة لا تكتمل إلا بالمشاركة، وأن العائلة والجيران هم أجمل هدية في الحياة مهما كانت الظروف.",
+ "done": [],
+ "recaps": [],
+ "idea": "proposed"
+}

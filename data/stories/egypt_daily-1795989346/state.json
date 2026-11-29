@@ -1,0 +1,60 @@
+{
+ "id": "egypt_daily-1795989346",
+ "niche": "egypt_daily",
+ "style": "3D animated Pixar-style cartoon humans, vertical 9:16, warm realistic Cairo alley (hara), tea shop, microbus, balconies with laundry, golden evening light",
+ "voice": "ar-EG-ShakirNeural",
+ "rate": "+2%",
+ "title": "مقلب التكنولوجيا في حارة السعادة",
+ "total_parts": 3,
+ "characters": [
+  {
+   "id": "owner",
+   "name": "عم سيد",
+   "look": "Egyptian tea-shop owner man with a moustache and striped galabeya",
+   "voice": "egy_m",
+   "role": "hero"
+  },
+  {
+   "id": "grandma",
+   "name": "تيتة نعمة",
+   "look": "kind grandmother in headscarf and floral dress",
+   "voice": "egy_f",
+   "role": "ally"
+  },
+  {
+   "id": "driver",
+   "name": "سواق الميكروباص",
+   "look": "young microbus driver with cap and bright flowered shirt",
+   "voice": "egy_child",
+   "role": "ally"
+  },
+  {
+   "id": "guest_tech",
+   "name": "كريم",
+   "look": "Young man with glasses, holding a tablet, looking confused and stressed",
+   "role": "ally",
+   "voice": "egy_m"
+  }
+ ],
+ "parts": [
+  {
+   "n": 1,
+   "summary": "يصل كريم، ابن اخت عم سيد، للحارة وهو يحمل تابلت حديث، ويحاول إقناع عم سيد وتيتة نعمة بتطوير المقهى عبر تطبيق طلبات إلكتروني، لكن الجميع يرفض التكنولوجيا.",
+   "ending": "فجأة، يصدر التابلت صوتاً غريباً جداً، وتظهر رسالة تقول: 'تم اختراق المقهى'.. ماذا سيفعل عم سيد؟"
+  },
+  {
+   "n": 2,
+   "summary": "ينتشر الذعر في الحارة، ويظن سواق الميكروباص أن 'هاكر' سرق حساب المقهى. يحاولون إغلاق الحساب وسط صراخ تيتة نعمة من أجل 'الزبائن الإلكترونيين'.",
+   "ending": "يكتشف سواق الميكروباص أن هناك شخصاً يراقبهم من فوق سطح المنزل المجاور.. من يكون؟"
+  },
+  {
+   "n": 3,
+   "summary": "يصعد الجميع للسطح ليجدوا طفلاً صغيراً يلعب بلعبة فيديو، والرسالة كانت مجرد تحديث للنظام. يضحك الجميع ويقررون تعلم التكنولوجيا ببساطة.",
+   "ending": "يتعلم عم سيد كيف يطلب كوب شاي لنفسه عبر التطبيق ويضحك الجميع."
+  }
+ ],
+ "final_resolution": "لا تحكم على شيء جديد قبل أن تفهمه، فالعلم والتكنولوجيا في خدمة الطيبين.",
+ "done": [],
+ "recaps": [],
+ "idea": "proposed"
+}

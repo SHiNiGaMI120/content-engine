@@ -1,0 +1,60 @@
+{
+ "id": "animal_fables-1795989325",
+ "niche": "animal_fables",
+ "style": "warm storybook 3D animation, vertical 9:16, expressive animals with clothes, soft daylight",
+ "voice": "ar-SA-HamedNeural",
+ "rate": "+2%",
+ "title": "لغز الواحة المفقودة",
+ "total_parts": 3,
+ "characters": [
+  {
+   "id": "fox",
+   "name": "الثعلب مكّار",
+   "look": "clever fox with a red scarf",
+   "voice": "male2",
+   "role": "hero"
+  },
+  {
+   "id": "camel",
+   "name": "الجمل حكيم",
+   "look": "wise old camel with round glasses",
+   "voice": "deep",
+   "role": "ally"
+  },
+  {
+   "id": "rooster",
+   "name": "الديك فخور",
+   "look": "proud rooster with colorful feathers",
+   "voice": "male1",
+   "role": "ally"
+  },
+  {
+   "id": "wolf",
+   "name": "الذئب غادر",
+   "look": "menacing wolf with a scar and sharp angry features",
+   "role": "villain",
+   "voice": "male2"
+  }
+ ],
+ "parts": [
+  {
+   "n": 1,
+   "summary": "بينما كان مكّار يبحث عن الماء، اكتشف خريطة قديمة تخبئها رمال الصحراء تشير إلى واحة مخفية، لكنه لاحظ أثار أقدام الذئب غادر تلاحقه في الخفاء.",
+   "ending": "هل سيتمكن مكّار من الوصول إلى الواحة قبل أن يقطعه الذئب غادر عن الطريق؟"
+  },
+  {
+   "n": 2,
+   "summary": "يطلب مكّار المساعدة من حكيم وفخور، حيث يقررون عبور وادي العواصف الرملية للوصول إلى الكنز قبل الذئب، لكن غادر يغلق مخرج الوادي بكتلة صخرية كبيرة.",
+   "ending": "كيف سيهرب الأصدقاء من هذا المأزق المحكم قبل فوات الأوان؟"
+  },
+  {
+   "n": 3,
+   "summary": "بفضل حكمة حكيم وشجاعة فخور وذكاء مكّار، استخدموا الخريطة لإيجاد ممر سري خلف الصخور، وواجهوا الذئب غادر الذي كان يحاول الاستيلاء على الواحة لنفسه.",
+   "ending": "أدرك الجميع أن التعاون هو المفتاح الحقيقي للنجاة وليس القوة الفردية."
+  }
+ ],
+ "final_resolution": "تعلّم غادر أن الأنانية لا تجلب إلا العزلة، بينما تقاسم مكّار وأصدقاؤه موارد الواحة مع الجميع، مؤكدين أن الوحدة هي أعظم كنز.",
+ "done": [],
+ "recaps": [],
+ "idea": "proposed"
+}
