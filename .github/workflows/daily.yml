@@ -7,8 +7,28 @@ on:
       niche: {description: "start a new story in this niche (blank = rotation)", required: false}
 permissions:
   contents: write
+  actions: read
 jobs:
+  gate:
+    runs-on: ubuntu-latest
+    outputs:
+      skip: ${{ steps.g.outputs.skip }}
+    steps:
+      - id: g
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          skip=false
+          if [ "${{ github.event_name }}" = schedule ]; then
+            since=$(date -u -d '-6 hours' +%Y-%m-%dT%H:%M:%SZ)
+            n=$(gh run list -R "${{ github.repository }}" -w daily.yml --limit 20 --json databaseId,status,conclusion,createdAt --jq "[.[]|select(.databaseId != ${{ github.run_id }})|select(.createdAt > \"$since\")|select(.status != \"completed\" or .conclusion == \"success\")]|length" || echo 0)
+            echo "recent daily runs in last 6h: $n"
+            [ "${n:-0}" -gt 0 ] && skip=true
+          fi
+          echo "skip=$skip" >> "$GITHUB_OUTPUT"
   make:
+    needs: gate
+    if: ${{ !cancelled() && needs.gate.outputs.skip != 'true' }}
     runs-on: ubuntu-latest
     timeout-minutes: 120
     steps:
