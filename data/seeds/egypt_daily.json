@@ -1,0 +1,26 @@
+[
+ {
+  "id": "owner",
+  "name": "عم سيد",
+  "look": "Egyptian tea-shop owner man with a moustache and striped galabeya",
+  "voice": "egy_m",
+  "role": "hero",
+  "ref": "data/seeds/egypt_daily/owner.png"
+ },
+ {
+  "id": "grandma",
+  "name": "تيتة نعمة",
+  "look": "kind grandmother in headscarf and floral dress",
+  "voice": "egy_f",
+  "role": "ally",
+  "ref": "data/seeds/egypt_daily/grandma.png"
+ },
+ {
+  "id": "driver",
+  "name": "سواق الميكروباص",
+  "look": "young microbus driver with cap and bright flowered shirt",
+  "voice": "egy_child",
+  "role": "ally",
+  "ref": "data/seeds/egypt_daily/driver.png"
+ }
+]

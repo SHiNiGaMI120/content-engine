@@ -29,7 +29,14 @@ def plan(niche,idea=None,cast=None):
             except Exception: pass
         lib=n["variety"] if isinstance(n["variety"],list) else []
         variety=("\nCAST VARIETY RULE: invent a FRESH cast for this story. Do NOT reuse any previous character or the same fruit/vegetable heads: "+"; ".join(used[-24:])+". Choose 2-4 NEW characters whose heads are different vegetables or fruits"+((" (ideas: "+", ".join(lib)+")") if lib else "")+", each with a distinct personality, outfit and colour palette, and give the villain a menacing look.") if True else ""
-    castnote=('Use EXACTLY this existing cast (same ids, names, looks, voices); do not add characters unless essential:\n'+json.dumps([{k:c.get(k) for k in('id','name','look','voice','role')} for c in cast],ensure_ascii=False)) if cast else ''
+    prev=[]
+    for _i in list_stories():
+        try:
+            _s=load(_i)
+            if _s["niche"]==niche: prev.append(_s["title"]+": "+" / ".join(p["summary"] for p in _s["parts"]))
+        except Exception: pass
+    prevnote=("\nPREVIOUS STORIES of this channel (do NOT repeat these plots; write a NEW adventure with the same core cast, 3 parts; you may add 1-2 guest characters with new ids, same voice options):\n"+"\n".join(prev[-8:])) if (cast and prev) else ("\nWrite exactly 3 parts. Guest characters allowed (new ids)." if cast else "")
+    castnote=prevnote+('\nUse this FIXED core cast (same ids, names, looks, voices for these characters):\n'+json.dumps([{k:c.get(k) for k in('id','name','look','voice','role')} for c in cast],ensure_ascii=False)) if cast else ''
     p=f"""You are the head writer of a serialized short-video story channel. Niche: {n['brief']}
 {('User idea: '+idea) if idea else 'Invent an original, gripping story.'}
 {castnote}{variety}\nDecide up front how many parts the story needs (1 to 5; a short tale can be one part), based on how much story there is. Lock the cast now.
@@ -41,7 +48,9 @@ Every part except the last must end on a cliffhanger question; the last part res
     if cast:
         for c in cast:
             if c.get('ref'): shutil.copy(c['ref'],os.path.join(sdir(sid),'refs',c['id']+'.png'))
-        b['characters']=[{k:c[k] for k in('id','name','look','voice','role') if k in c} for c in cast]
+        core=[{k:c[k] for k in('id','name','look','voice','role') if k in c} for c in cast]
+        ids={c['id'] for c in core}
+        b['characters']=core+[g for g in b.get('characters',[]) if g.get('id') not in ids and g.get('id')!='narrator']
     s={"id":sid,"niche":niche,"style":n["style"],"voice":n["voice"],"rate":n["rate"],**b,"done":[],"recaps":[]}
     save(s);return s
 

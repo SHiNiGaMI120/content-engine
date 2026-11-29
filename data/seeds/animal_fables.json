@@ -1,0 +1,26 @@
+[
+ {
+  "id": "fox",
+  "name": "الثعلب مكّار",
+  "look": "clever fox with a red scarf",
+  "voice": "male2",
+  "role": "hero",
+  "ref": "data/seeds/animal_fables/fox.png"
+ },
+ {
+  "id": "camel",
+  "name": "الجمل حكيم",
+  "look": "wise old camel with round glasses",
+  "voice": "deep",
+  "role": "ally",
+  "ref": "data/seeds/animal_fables/camel.png"
+ },
+ {
+  "id": "rooster",
+  "name": "الديك فخور",
+  "look": "proud rooster with colorful feathers",
+  "voice": "male1",
+  "role": "ally",
+  "ref": "data/seeds/animal_fables/rooster.png"
+ }
+]

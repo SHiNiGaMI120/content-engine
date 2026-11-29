@@ -1,0 +1,26 @@
+[
+ {
+  "id": "hero",
+  "name": "سالم",
+  "look": "young hero with a turban and a curved sword",
+  "voice": "male1",
+  "role": "hero",
+  "ref": "data/seeds/legends_adventure/hero.png"
+ },
+ {
+  "id": "girl",
+  "name": "ياسمين",
+  "look": "clever girl with purple veil holding a magic lamp",
+  "voice": "female1",
+  "role": "ally",
+  "ref": "data/seeds/legends_adventure/girl.png"
+ },
+ {
+  "id": "genie",
+  "name": "المارد صغير",
+  "look": "small friendly blue genie with a big smile",
+  "voice": "child",
+  "role": "ally",
+  "ref": "data/seeds/legends_adventure/genie.png"
+ }
+]

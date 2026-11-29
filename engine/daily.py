@@ -13,6 +13,9 @@ def pick(c):
 def _plan(niche):
     f=os.path.join(os.path.dirname(CFG),"data","seeds",niche+".json")
     cast=json.load(open(f)) if os.path.exists(f) and niche!="veg_market" else None  # veg_market: fresh cast per story
+    root=os.path.dirname(CFG)
+    for c in cast or []:
+        if c.get("ref") and not os.path.isabs(c["ref"]): c["ref"]=os.path.join(root,c["ref"])
     return story.plan(niche,None,cast) if cast else story.plan(niche)
 def pick_niche(niche):
     """open series of this niche first, else a new one (seeded cast if data/seeds/<niche>.json exists)."""

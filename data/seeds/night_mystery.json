@@ -1,0 +1,26 @@
+[
+ {
+  "id": "girl",
+  "name": "ليلى",
+  "look": "brave girl in yellow raincoat holding a flashlight",
+  "voice": "female2",
+  "role": "hero",
+  "ref": "data/seeds/night_mystery/girl.png"
+ },
+ {
+  "id": "boy",
+  "name": "عمر",
+  "look": "nervous boy with big round glasses and scarf",
+  "voice": "child",
+  "role": "ally",
+  "ref": "data/seeds/night_mystery/boy.png"
+ },
+ {
+  "id": "caretaker",
+  "name": "العم حسّان",
+  "look": "old caretaker with long grey beard holding a lantern",
+  "voice": "deep",
+  "role": "ally",
+  "ref": "data/seeds/night_mystery/caretaker.png"
+ }
+]
