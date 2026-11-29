@@ -32,6 +32,15 @@ jobs:
             data/stories/*/part*/part*.mp4
             data/stories/*/part*/meta.json
           retention-days: 7
+      - name: rebuild dashboard (never fails the run)
+        continue-on-error: true
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CF_PAGES_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
+          ENGINE_DATA: data
+        run: |
+          python -m engine.dashboard dashboard
+          if [ -n "$CLOUDFLARE_API_TOKEN" ]; then npx --yes wrangler@3 pages deploy dashboard --project-name=content-dashboard --branch=main; else echo "no CF_PAGES_TOKEN yet, dashboard built but not deployed"; fi
       - name: save state (plans, character refs, budget; not videos)
         run: |
           git config user.name bot; git config user.email bot@users.noreply.github.com
