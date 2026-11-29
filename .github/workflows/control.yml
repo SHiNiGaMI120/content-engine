@@ -56,7 +56,7 @@ jobs:
       - name: save state
         run: |
           git config user.name bot; git config user.email bot@users.noreply.github.com
-          git add -A data/stories/*/state.json data/stories/*/refs data/budget.json data/last_control.json || true
+          git add -A data/stories/*/state.json data/stories/*/refs data/budget.json || true
           git add -f data/stories/*/part*/cover.jpg data/published.json data/stories/*/part*/script.json data/stories/*/part*/meta.json || true
           git commit -m "control: ${{ inputs.action }}" || true
           for i in 1 2 3; do git pull --rebase && git push && break || sleep 5; done

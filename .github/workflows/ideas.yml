@@ -26,7 +26,7 @@ jobs:
           ENGINE_DATA: data
         run: |
           git config user.name bot; git config user.email bot@users.noreply.github.com
-          git add -A data/stories/*/state.json data/last_control.json || true
+          git add -A data/stories/*/state.json || true
           git commit -m "ideas: top-up" || true
           for i in 1 2 3; do git pull --rebase && git push && break || sleep 5; done
           python -m engine.dashboard dashboard && npx --yes wrangler@3 pages deploy dashboard --project-name=content-dashboard --branch=main || true
