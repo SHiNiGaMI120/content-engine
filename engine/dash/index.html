@@ -26,7 +26,7 @@ function approve(sid,n){if(confirm("نشر الجزء "+n+" علني على يو
 function reject(sid,n){if(confirm("رفض الجزء "+n+" وإعادة توليده من الصفر؟ (بياخد من 5 لـ 20 دقيقة)"))act({action:"reject",story:sid,part:n})}
 function edit(sid,n){const v=$("e_"+sid+n).value.trim();if(!v)return toast("اكتب التعديل أولًا");if(confirm("تنفيذ التعديل على الجزء "+n+"؟"))act({action:"edit",story:sid,part:n,text:v})}
 function gen(k){const v=$("g_"+k).value.trim();if(confirm(v?"إنشاء قصة جديدة بالفكرة دي؟":"إنشاء الجزء التالي/قصة جديدة لهذا القسم؟"))act({action:"generate",niche:k,text:v})}
-function ia(a,sid){if(a=="idea_reject"&&!confirm("رفض الفكرة دي؟"))return;act({action:a,story:sid})}
+function ia(a,sid){if(a=="idea_reject"&&!confirm("رفض الفكرة دي؟"))return;const b=event&&event.target;if(b){b.disabled=true;b.textContent="اتبعت... (الحالة بتتحدث بعد دقيقة)"}act({action:a,story:sid})}
 function ie(sid){const v=$("i_"+sid).value.trim();if(!v)return toast("اكتب التعديل أولًا");act({action:"idea_edit",story:sid,text:v})}
 function pr(k){act({action:"propose",niche:k})}
 function vid(sid,n,el){el.outerHTML=`<video controls playsinline preload="metadata" src="/api/video?sid=${sid}&n=${n}"></video>`}
