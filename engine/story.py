@@ -62,6 +62,18 @@ Target 80 seconds spoken: 170-210 Arabic words in total. {RULES_EG if s['niche']
 Split into 8-11 scenes. Return JSON: {{"recap_line":str(one Arabic sentence for the next part),"caption":str(Arabic, platform-ready, engaging, no spoilers of the final twist),"hashtags":[5-8 hashtags],"thumbnail_concept":str(english: one vertical frame + 3-word Arabic cover text),"call_to_action":str(Arabic comment prompt),"best_post_time":str(e.g. 19:00-21:00 Cairo time, with a short reason),"alt_hooks":[2 Arabic opening lines],"scenes":[{{"narration":str,"speaker":str(character id who speaks this narration/line, or "narrator"),"characters":[ids in the scene],"image_prompt":str(english: what is happening, camera, light; do NOT redescribe characters)}}]}}"""
     return providers.llm_json(p)
 
+_DIA=re.compile('[\u0610-\u061A\u064B-\u065F\u0670\u06D6-\u06ED\u0640]')
+def strip_dia(t): return _DIA.sub('',t)
+def tashkeel(text):
+    """Full diacritics for the VOICE text only (Fusha niches). Words must stay identical; else retry, then fall back to clean text."""
+    base=strip_dia(text)
+    for _ in range(3):
+        try:
+            r=providers.llm_json('Add full Arabic tashkeel to every word of this Modern Standard Arabic sentence for a text-to-speech voice: fatha, damma, kasra, sukun, shadda, tanween, and the CORRECT grammatical case ending (i3rab) of each word (e.g. a word after a preposition ends with kasra, a direct object with fatha). Do NOT change, add, remove or reorder any letter or word; keep punctuation. Return JSON {"t":str}. Text: '+base)
+            t=r["t"] if isinstance(r,dict) else None
+            if t and strip_dia(t).split()==base.split(): return t
+        except Exception: pass
+    return text
 async def _tts(text,voice,rate,mp3,pitch="+0Hz"):
     com=edge_tts.Communicate(text,voice,rate=rate,pitch=pitch,boundary="WordBoundary")
     words=[]
@@ -89,7 +101,7 @@ def build_part(s,n,script,progress=print):
     clips=[];events=[];t0=0.0;ml=[]
     for i,sc in enumerate(script["scenes"],1):
         progress(f"scene {i}/{len(script['scenes'])}")
-        mp3=f"{d}/a{i}.mp3";vn,vr,vp=voice_for(s,sc.get("speaker"));words=asyncio.run(_tts(sc["narration"],vn,vr,mp3,vp));ad=dur(mp3)+0.25
+        mp3=f"{d}/a{i}.mp3";vn,vr,vp=voice_for(s,sc.get("speaker"));spoken=sc.get("tts") or (sc["narration"] if s["niche"]=="egypt_daily" else tashkeel(sc["narration"]));sc["tts"]=spoken;words=[(a,b,strip_dia(w)) for a,b,w in asyncio.run(_tts(spoken,vn,vr,mp3,vp))];ad=dur(mp3)+0.25
         img=f"{d}/s{i}.png";ids=[x for x in sc.get("characters",[]) if x in byid]
         looks=" ".join(f"[{byid[x]['name']}: {byid[x]['look']}]" for x in ids)
         if not os.path.exists(img): _gen(s,i,sc,ids,refs,byid,looks,img,progress)
