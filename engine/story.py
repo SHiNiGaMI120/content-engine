@@ -115,7 +115,8 @@ def build_part(s,n,script,progress=print):
         mp3=f"{d}/a{i}.mp3";vn,vr,vp=voice_for(s,sc.get("speaker"));cf_=f"{d}/a{i}.json"
         if os.path.exists(cf_) and os.path.exists(mp3): words=[tuple(x) for x in json.load(open(cf_))]
         else:
-            spoken=sc.get("tts") or (sc["narration"] if s["niche"]=="egypt_daily" else tashkeel(sc["narration"]));sc["tts"]=spoken;words=[(a,b,strip_dia(w)) for a,b,w in asyncio.run(_tts(spoken,vn,vr,mp3,vp))];json.dump(words,open(cf_,"w"));ad=dur(mp3)+0.25
+            spoken=sc.get("tts") or (sc["narration"] if s["niche"]=="egypt_daily" else tashkeel(sc["narration"]));sc["tts"]=spoken;words=[(a,b,strip_dia(w)) for a,b,w in asyncio.run(_tts(spoken,vn,vr,mp3,vp))];json.dump(words,open(cf_,"w"))
+        ad=dur(mp3)+0.25
         img=f"{d}/s{i}.png";ids=[x for x in sc.get("characters",[]) if x in byid]
         looks=" ".join(f"[{byid[x]['name']}: {byid[x]['look']}]" for x in ids)
         if not os.path.exists(img): _gen(s,i,sc,ids,refs,byid,looks,img,progress)
