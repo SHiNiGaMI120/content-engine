@@ -1,4 +1,4 @@
-import os,json,re,asyncio,subprocess,shutil,time,edge_tts
+import glob,os,json,re,asyncio,subprocess,shutil,time,edge_tts
 from . import providers,motion
 ROOT=os.getenv("ENGINE_DATA",os.path.join(os.path.dirname(os.path.dirname(__file__)),"data"))
 NICHES=json.load(open(os.path.join(os.path.dirname(os.path.dirname(__file__)),"niches.json")))
@@ -173,8 +173,6 @@ def build_part(s,n,script,progress=print):
             txt=" ".join(f"{{\\c&H00FFFF&}}{x}{{\\c&HFFFFFF&}}" if j==k else x for j,(_,_,x) in enumerate(grp))
             lines.append(f"Dialogue: 0,{_t(a+INTRO)},{_t(end+INTRO)},Default,,0,0,0,,{txt}")
     last=n>=s["total_parts"]
-    lines.append(f"Dialogue: 1,{_t(0.1)},{_t(INTRO)},Title,,0,0,0,,{{\\fad(300,300)\\pos(540,820)}}{s['title']}")
-    lines.append(f"Dialogue: 1,{_t(0.1)},{_t(INTRO)},Sub,,0,0,0,,{{\\fad(300,300)\\pos(540,1010)}}الجزء {ORD[min(n,6)-1]}" + (f" من {s['total_parts']}" if s["total_parts"]>1 else ""))
     o0=INTRO+body
     if last:
         lines.append(f"Dialogue: 1,{_t(o0)},{_t(total)},Title,,0,0,0,,{{\\fad(400,500)\\pos(540,820)}}النهاية")
@@ -185,13 +183,19 @@ def build_part(s,n,script,progress=print):
     open(f"{d}/subs.ass","w").write(hdr+"\n".join(lines)+"\n")
     music=os.path.join(ROOT,"music.mp3");out=f"{d}/part{n}.mp4"
     dl=int(INTRO*1000)
+    from . import cover as _cv
+    simg=next((p for p in (f"{d}/s1.png",) if os.path.exists(p)),None) or next(iter(sorted(glob.glob(os.path.join(sdir(s["id"]),"refs","*.png")))))
+    cvp=_cv.make(s["niche"],n,s["total_parts"],s["title"],simg,f"{d}/cover.jpg")
     cmd=["ffmpeg","-y","-loglevel","error","-i",f"{d}/raw.mp4","-i",f"{d}/voice.wav"]
     af=f"[1:a]adelay={dl}|{dl},apad=whole_dur={total}[v]"
-    if os.path.exists(music):
-        cmd+=["-stream_loop","-1","-i",music,"-filter_complex",af+f";[2:a]volume=0.12[m];[v][m]amix=inputs=2:duration=first:normalize=0,afade=t=in:d=0.4,afade=t=out:st={total-0.9}:d=0.9[a]"]
-    else: cmd+=["-filter_complex",af.replace("[v]","[a]")]
-    vf=f"tpad=start_duration={INTRO}:start_mode=clone:stop_duration={OUTRO}:stop_mode=clone,drawbox=x=0:y=0:w=iw:h=ih:color=black@0.55:t=fill:enable='lt(t,{INTRO})+gt(t,{o0})',ass={d}/subs.ass,fade=t=in:st=0:d=0.4,fade=t=out:st={total-0.6}:d=0.6,format=yuv420p"
-    cmd+=["-vf",vf,"-map","0:v","-map","[a]","-c:v","libx264","-preset","veryfast","-crf","24","-c:a","aac","-t",f"{total}",out]
+    if os.path.exists(music): cmd+=["-stream_loop","-1","-i",music]
+    cmd+=["-loop","1","-framerate","25","-i",cvp]
+    ci=3 if os.path.exists(music) else 2
+    if os.path.exists(music): af+=f";[2:a]volume=0.12[m];[v][m]amix=inputs=2:duration=first:normalize=0,afade=t=in:d=0.4,afade=t=out:st={total-0.9}:d=0.9[a]"
+    else: af=af.replace("[v]","[a]")
+    vf=(f"[0:v]tpad=start_duration={INTRO}:start_mode=clone:stop_duration={OUTRO}:stop_mode=clone,drawbox=x=0:y=0:w=iw:h=ih:color=black@0.55:t=fill:enable='gt(t,{o0})',ass={d}/subs.ass[b];"
+        f"[{ci}:v]scale=432:768,format=yuva420p,fade=t=out:st={INTRO-0.35}:d=0.35:alpha=1[cv];[b][cv]overlay=0:0:enable='lt(t,{INTRO})':shortest=0,fade=t=out:st={total-0.6}:d=0.6,format=yuv420p[vo]")
+    cmd+=["-filter_complex",af+";"+vf,"-map","[vo]","-map","[a]","-c:v","libx264","-preset","veryfast","-crf","24","-c:a","aac","-t",f"{total}",out]
     subprocess.run(cmd,check=True)
     s["done"].append(n);s["recaps"].append(script.get("recap_line",""));save(s)
     json.dump(script,open(f"{d}/script.json","w"),ensure_ascii=False,indent=1)

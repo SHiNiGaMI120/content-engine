@@ -14,4 +14,13 @@ def upload_story(s,part,path,meta=None,privacy="private"):
     """Auto-writes title/description/hashtags (publish_meta) and uploads. Call only after the user approved this video."""
     from . import publish_meta
     m=publish_meta.build(s,part,meta)
-    return upload(path,m["title"],m["description"],m["tags"],privacy),m
+    vid=upload(path,m["title"],m["description"],m["tags"],privacy)
+    cv=os.path.join(os.path.dirname(path),"cover.jpg")
+    m["thumbnail"]=set_thumbnail(vid,cv) if os.path.exists(cv) else "no cover"
+    return vid,m
+def set_thumbnail(vid,cover):
+    """Best effort: custom thumbnails may need the channel to be verified; never fails the upload."""
+    try:
+        r=requests.post("https://www.googleapis.com/upload/youtube/v3/thumbnails/set",params={"videoId":vid},headers={"Authorization":"Bearer "+token(),"Content-Type":"image/jpeg"},data=open(cover,"rb"),timeout=60)
+        return "ok" if r.status_code==200 else f"{r.status_code} {r.text[:120]}"
+    except Exception as e: return repr(e)[:120]
