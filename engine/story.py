@@ -42,6 +42,13 @@ def plan(niche,idea=None,cast=None):
 {castnote}{variety}\nDecide up front how many parts the story needs (1 to 5; a short tale can be one part), based on how much story there is. Lock the cast now.
 Return JSON: {{"title":str,"total_parts":int,"characters":[{{"id":str(ascii),"name":str(arabic),"look":str(english, exact fixed visual description: species/head, colors, clothes, props; reused verbatim in every image),"role":one of hero|ally|villain (a villain's look MUST include a menacing expression and sharp angry features),"voice":one of {vopts} (distinct per character)}}],"parts":[{{"n":int,"summary":str,"ending":str}}],"final_resolution":str}}.
 Every part except the last must end on a cliffhanger question; the last part resolves everything. {RULES_EG if niche=='egypt_daily' else RULES}"""
+    _tt=[]
+    for _i in list_stories():
+        try:
+            _s=load(_i)
+            if _s["niche"]==niche and not _s.get("idea")=="rejected": _tt.append(_s["title"])
+        except Exception: pass
+    if _tt: p+="\nTITLES ALREADY USED OR PROPOSED in this niche (your title and plot must be clearly DIFFERENT from all of them, no repeated key words like the same object or setting): "+" | ".join(_tt)
     b=providers.llm_json(p)
     sid=f"{niche}-{int(time.time())}"
     os.makedirs(os.path.join(sdir(sid),"refs"),exist_ok=True)
