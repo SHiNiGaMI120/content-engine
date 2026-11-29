@@ -2,7 +2,8 @@
 import subprocess,numpy as np
 from PIL import Image
 from scipy.ndimage import map_coordinates
-FPS=25;W,H=540,960
+import os
+FPS=int(os.getenv("MOTION_FPS","15"));W,H=432,768
 DEFAULT={"heads":[[.5,.33,.22]],"lamps":[],"shadows":[],"embers":None,"z0":1.0,"z1":1.08,"amp":1.0}
 def render(img_path,dur,cfg,out):
     c={**DEFAULT,**(cfg or {})}

@@ -97,7 +97,7 @@ def dur(path): return float(subprocess.check_output(["ffprobe","-v","error","-sh
 def _t(x): h=int(x//3600);m=int(x%3600//60);return f"{h}:{m:02d}:{x%60:05.2f}"
 from . import budget
 def _gen(s,i,sc,ids,refs,byid,looks,img,progress):
-    prompt=f"{s['style']}. Use the attached reference images: keep these characters EXACTLY identical (same head, colors, clothes). Scene: {sc['image_prompt']}. Characters: {looks}. Vertical 9:16. No text, no signs, no letters anywhere. Characters keep big expressive eyes and a mouth."
+    prompt=f"{s['style']}. Use the attached reference images: keep these characters EXACTLY identical (same head, colors, clothes). Scene: {sc['image_prompt']}. Camera: medium shot or close-up, every character faces the camera with a LARGE head and a clearly visible face (two eyes, mouth, expression); never faceless, never turned away, never a wide shot where faces are tiny. Characters: {looks}. Vertical 9:16. No text, no signs, no letters anywhere. Characters keep big expressive eyes and a mouth."
     for attempt in (1,2,3):
         providers.image(prompt,[refs[x] for x in ids],img)
         try: v=providers.vision_json('Compare this scene with the character descriptions: '+looks+'. Return JSON {"match":true|false,"problem":str}. match=false if ANY character has no visible face (blank, faceless or hidden face, missing eyes or mouth), if a villain looks friendly or smiling instead of menacing, if a character head/color/outfit differs, has human face instead of the described head, extra limbs, or text appears.',img)
@@ -112,14 +112,19 @@ def build_part(s,n,script,progress=print):
     clips=[];events=[];t0=0.0;ml=[]
     for i,sc in enumerate(script["scenes"],1):
         progress(f"scene {i}/{len(script['scenes'])}")
-        mp3=f"{d}/a{i}.mp3";vn,vr,vp=voice_for(s,sc.get("speaker"));spoken=sc.get("tts") or (sc["narration"] if s["niche"]=="egypt_daily" else tashkeel(sc["narration"]));sc["tts"]=spoken;words=[(a,b,strip_dia(w)) for a,b,w in asyncio.run(_tts(spoken,vn,vr,mp3,vp))];ad=dur(mp3)+0.25
+        mp3=f"{d}/a{i}.mp3";vn,vr,vp=voice_for(s,sc.get("speaker"));cf_=f"{d}/a{i}.json"
+        if os.path.exists(cf_) and os.path.exists(mp3): words=[tuple(x) for x in json.load(open(cf_))]
+        else:
+            spoken=sc.get("tts") or (sc["narration"] if s["niche"]=="egypt_daily" else tashkeel(sc["narration"]));sc["tts"]=spoken;words=[(a,b,strip_dia(w)) for a,b,w in asyncio.run(_tts(spoken,vn,vr,mp3,vp))];json.dump(words,open(cf_,"w"));ad=dur(mp3)+0.25
         img=f"{d}/s{i}.png";ids=[x for x in sc.get("characters",[]) if x in byid]
         looks=" ".join(f"[{byid[x]['name']}: {byid[x]['look']}]" for x in ids)
         if not os.path.exists(img): _gen(s,i,sc,ids,refs,byid,looks,img,progress)
-        lay=None
-        if not os.path.exists(f"{d}/c{i}.mp4"):
+        lay=None;lf=f"{d}/lay{i}.json"
+        if os.path.exists(lf): lay=json.load(open(lf))
+        elif not os.path.exists(f"{d}/c{i}.mp4"):
           try: lay=providers.vision_json('Return JSON {"heads":[[cx,cy,r]],"lamps":[[cx,cy]],"shadows":[[cx,cy,rx,ry]]} with coordinates as fractions of image width/height: heads=center and radius (fraction of width) of each character head, lamps=lanterns/light sources held or hanging, shadows=large dark figures.',img)
           except Exception as e: progress(f"layout fallback: {e}")
+          json.dump(lay or {},open(lf,'w'))
         cfg=dict(lay or {});cfg["z0"],cfg["z1"]=(1.0,1.1) if i%2 else (1.1,1.0)
         c=f"{d}/c{i}.mp4"
         if not os.path.exists(c):

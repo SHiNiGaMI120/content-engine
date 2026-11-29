@@ -8,8 +8,9 @@ def _key():
     return k
 def _post(model,body):
     import time
-    for _t in range(5):
-        r=requests.post(f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",headers={"x-goog-api-key":_key()},json=body,timeout=180)
+    vis='inline_data' in json.dumps(body)[:200000] and 'inlineData' not in '' and len(json.dumps(body))>20000
+    for _t in range(1 if vis else 5):
+        r=requests.post(f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",headers={"x-goog-api-key":_key()},json=body,timeout=(25 if vis else 180))
         if r.status_code not in (429,500,502,503,504): break
         time.sleep(4*(_t+1))
     r.raise_for_status();return r.json()
