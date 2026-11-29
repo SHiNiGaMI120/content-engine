@@ -59,7 +59,7 @@ jobs:
           git add -A data/stories/*/state.json data/stories/*/refs data/budget.json || true
           git add -f data/stories/*/part*/cover.jpg data/published.json data/stories/*/part*/script.json data/stories/*/part*/meta.json || true
           git commit -m "control: ${{ inputs.action }}" || true
-          for i in 1 2 3; do git pull --rebase && git push && break || sleep 5; done
+          ok=0; for i in 1 2 3 4 5; do git pull --rebase --autostash && git push && ok=1 && break; sleep $((RANDOM%8+3)); done; [ $ok = 1 ]
       - name: rebuild dashboard (never fails the run)
         continue-on-error: true
         env:
