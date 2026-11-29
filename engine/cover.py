@@ -36,8 +36,7 @@ def make(niche,part,total,title,img,out):
     # progress dots
     for i in range(total): d.ellipse([60+i*44,200,92+i*44,232],fill=acc if i<part else (255,255,255,90),outline=(255,255,255))
     # title
-    ft=font(76);lines=_wrap(d,title,ft,W-90);y=H-130-len(lines)*98
+    ft=font(76);lines=_wrap(d,title,ft,W-90);y=H-110-len(lines)*98
     for ln in lines:
         d.text((W/2,y),ln,font=ft,fill=(255,255,255),anchor="mm",direction="rtl",language="ar",stroke_width=5,stroke_fill=dark);y+=98
-    d.text((W/2,H-72),"شاهد الجزء التالي" if part<total else "الجزء الأخير",font=font(38),fill=acc,anchor="mm",direction="rtl",language="ar")
     im.convert("RGB").save(out,quality=92);return out
