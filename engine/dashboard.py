@@ -25,12 +25,17 @@ def build(out="dashboard"):
             p=pub.get(f"{sid}/{n}")
             st="public" if p and p["privacy"]=="public" else "private" if p else ("review" if n in s["done"] else "todo")
             summ=next((x["summary"] for x in s["parts"] if x["n"]==n),"")
-            parts.append({"n":n,"cover":img,"status":st,"yt":p and p["id"],"at":p and p["at"],"stats":p and stats["videos"].get(p["id"]) and {k:stats["videos"][p["id"]].get(k) for k in ("views","likes","comments")} and _st(stats["videos"][p["id"]]),"summary":summ})
+            names={c["id"]:c["name"] for c in s["characters"]};scr=None;meta={}
+            for nm in ("script","meta"):
+                fp=f"{ROOT}/stories/{sid}/part{n}/{nm}.json"
+                if os.path.exists(fp):
+                    j=json.load(open(fp))
+                    if nm=="script": scr=[{"who":names.get(x.get("speaker"),x.get("speaker")),"text":x.get("narration","")} for x in j.get("scenes",[])];meta={k:j.get(k) for k in("caption","hashtags","call_to_action")}
+            parts.append({"n":n,"cover":img,"status":st,"yt":p and p["id"],"at":p and p["at"],"stats":p and stats["videos"].get(p["id"]) and {k:stats["videos"][p["id"]].get(k) for k in ("views","likes","comments")} and _st(stats["videos"][p["id"]]),"summary":summ,"script":scr,"caption":meta.get("caption"),"hashtags":meta.get("hashtags"),"cta":meta.get("call_to_action")})
         b=BRAND.get(s["niche"],((255,200,0),(0,0,0),s["niche"]))
         niches.setdefault(s["niche"],{"name":b[2],"color":"#%02x%02x%02x"%b[0],"stories":[]})["stories"].append({"id":sid,"title":s["title"],"total":s["total_parts"],"done":len(s["done"]),"parts":parts})
     data={"stats_at":stats.get("updated"),"niches":niches,"last_run":last,"neurons_used":bud.get("used"),"neurons_day":bud.get("day"),"images":bud.get("images")}
     json.dump(data,open(out+"/data.json","w"),ensure_ascii=False)
-    for f in ("index.html","manifest.webmanifest","sw.js"): shutil.copy(os.path.join(os.path.dirname(__file__),"dash",f),out)
-    Image.new("RGB",(192,192),(255,92,56)).save(out+"/icon.png")
+    for f in ("index.html","login.html","manifest.webmanifest","sw.js","icon-192.png","icon-512.png","icon-maskable.png"): shutil.copy(os.path.join(os.path.dirname(__file__),"dash",f),out)
     return out
 if __name__=="__main__": print(build(*sys.argv[1:]))

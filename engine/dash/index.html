@@ -8,7 +8,7 @@ section{padding:14px 16px}h2{margin:0 0 10px;font-size:17px;display:flex;align-i
 .parts{display:flex;gap:10px;overflow-x:auto;padding-bottom:4px}.part{flex:0 0 120px}.cv{width:120px;aspect-ratio:9/16;border-radius:12px;background:#2a2420;object-fit:cover;display:flex;align-items:center;justify-content:center;color:#7d7168;font-size:12px}
 .badge{display:inline-block;margin-top:6px;padding:3px 9px;border-radius:99px;font-size:11px;font-weight:600}
 .public{background:#1f6b3a}.private{background:#6b5a1f}.review{background:#1f4a6b}.todo{background:#3a332e;color:#b9aca1}
-a{color:#7fb7ff;font-size:12px;text-decoration:none}.pn{font-size:12px;margin-top:5px}.nums{font-size:12px;margin-top:4px;color:#f3ece6}.nums i{font-style:normal;color:#b9aca1;margin-inline-end:8px}
+a{color:#7fb7ff;font-size:12px;text-decoration:none}.sc{margin-top:8px;background:#221c17;border-radius:12px;padding:8px 10px}.sc summary{font-size:13px;cursor:pointer}.ln{font-size:13px;line-height:1.7;margin:6px 0}.ln b{color:#ffb199;margin-inline-end:6px}.cap{font-size:12px;color:#b9aca1;margin-top:8px;white-space:pre-wrap}.pn{font-size:12px;margin-top:5px}.nums{font-size:12px;margin-top:4px;color:#f3ece6}.nums i{font-style:normal;color:#b9aca1;margin-inline-end:8px}
 </style></head><body><header><h1>محرك المحتوى</h1><div class="stats" id="stats"></div></header><main id="m"></main>
 <script>
 const L={public:"منشور",private:"خاص",review:"جاهز للمراجعة",todo:"لم يُنتج بعد"};
@@ -20,7 +20,9 @@ fetch("data.json").then(r=>r.json()).then(d=>{
  let h="";for(const k in d.niches){const N=d.niches[k];h+=`<section><h2><span class="dot" style="background:${N.color}"></span>${N.name}</h2>`;
   for(const st of N.stories){h+=`<div class="story"><h3>${st.title}</h3><div class="sub">${st.done} من ${st.total} أجزاء جاهزة</div><div class="parts">`;
    for(const p of st.parts){h+=`<div class="part">${p.cover?`<img class="cv" src="${p.cover}">`:`<div class="cv">الجزء ${p.n}</div>`}<div class="pn">الجزء ${p.n}</div><span class="badge ${p.status}">${L[p.status]}</span>${p.stats?`<div class="nums"><i>👁 ${p.stats.views}${p.stats.d?` (+${p.stats.d})`:""}</i><i>👍 ${p.stats.likes}</i><i>💬 ${p.stats.comments}</i></div>`:""}${p.yt?`<div><a href="https://www.youtube.com/watch?v=${p.yt}" target="_blank">فتح على يوتيوب</a></div>`:""}</div>`}
-   h+=`</div></div>`}
+   h+=`</div>`;
+   for(const p of st.parts){if(p.script)h+=`<details class="sc"><summary>الجزء ${p.n}: قراءة السكريبت (${p.script.length} سطر)</summary>${p.script.map(x=>`<div class="ln"><b>${x.who}:</b>${x.text}</div>`).join("")}${p.caption?`<div class="cap">${p.caption}\n${(p.hashtags||[]).join(" ")}</div>`:""}</details>`}
+   h+=`</div>`}
   h+=`</section>`}
  if(lr&&lr.errors&&lr.errors.length)h+=`<section><h2>أخطاء آخر تشغيل</h2>${lr.errors.map(e=>`<div class="story">${e[0]}: ${e[1]}</div>`).join("")}</section>`;
  document.getElementById("m").innerHTML=h});

@@ -1,0 +1,106 @@
+{
+ "recap_line": "Part 2",
+ "caption": "تخيل أن بذور السوق بدأت تتوهج وتدمر كل شيء حولها! ما هو سر هذا الضوء الأزرق الغامض؟",
+ "hashtags": [
+  "#سر_البذور_المتوهجة",
+  "#قصص_أطفال",
+  "#خيال",
+  "#طماطم_وخيار",
+  "#مغامرة",
+  "#قصص_قصيرة",
+  "#عالم_الخضروات"
+ ],
+ "thumbnail_concept": "Tomato looking at glowing blue seeds in a dark market, 'سر البذور المتوهجة'",
+ "call_to_action": "هل تتوقعون أن يكون ملك البصل شريراً أم مظلوماً؟ شاركونا آراءكم!",
+ "best_time": "19:00-21:00 Cairo time, as it is the perfect time for children and families to watch bedtime stories.",
+ "alt_hooks": [
+  "هل رأيت يوماً بذوراً تتوهج في الظلام وتذبل الخضروات من حولها؟",
+  "السوق في خطر، والضوء الأزرق الغريب ينتشر بسرعة تحت أقدامنا!"
+ ],
+ "scenes": [
+  {
+   "narration": "يا إلهي، ما هذا الضوء الأزرق المنبعث من أكياس البذور في زاوية السوق؟",
+   "speaker": "tomato",
+   "characters": [
+    "tomato"
+   ],
+   "image_prompt": "Tomato standing in the dark market, holding a tiny glowing lantern, looking at blue glowing seeds on the ground, cinematic lighting, wide shot."
+  },
+  {
+   "narration": "خيار، هل أنت هنا؟ انظر بسرعة، البذور تتوهج وتذبل الخضروات المجاورة لها فوراً!",
+   "speaker": "tomato",
+   "characters": [
+    "tomato",
+    "cucumber"
+   ],
+   "image_prompt": "Tomato calling out in the market, Cucumber walks in from the shadows with round glasses, urgent atmosphere."
+  },
+  {
+   "narration": "طماطم، توقفي قليلاً! هل تقصدين أن هذه البذور الجميلة هي سبب ذبول كل هذا المحصول؟",
+   "speaker": "cucumber",
+   "characters": [
+    "tomato",
+    "cucumber"
+   ],
+   "image_prompt": "Cucumber looking down at the glowing seeds with a worried expression, reflecting the blue light on his glasses."
+  },
+  {
+   "narration": "انظر بنفسك يا صديقي، الفلفل والخس بجانبي بدأا يفقدان لونهما الطبيعي ويذبلان أمام أعيننا!",
+   "speaker": "tomato",
+   "characters": [
+    "tomato",
+    "cucumber"
+   ],
+   "image_prompt": "Close up on wilting vegetables losing color near the glowing blue seeds, dark market background."
+  },
+  {
+   "narration": "هذا أمر مرعب، لم أرَ شيئاً كهذا طوال سنوات عملي في إدارة السوق.",
+   "speaker": "cucumber",
+   "characters": [
+    "cucumber"
+   ],
+   "image_prompt": "Cucumber pacing nervously in the aisle, clutching his brown vest, light from the lantern casting long shadows."
+  },
+  {
+   "narration": "يجب أن نفعل شيئاً، الضوء ينتشر بسرعة إلى باقي الأقسام، والسوق كله في خطر!",
+   "speaker": "tomato",
+   "characters": [
+    "tomato"
+   ],
+   "image_prompt": "Tomato pointing her lantern towards the dark end of the market where the blue glow is spreading, intense look."
+  },
+  {
+   "narration": "هل تعتقدين أن هذا الضوء سحر قديم أم شيئاً يختبئ تحت الأرض؟",
+   "speaker": "cucumber",
+   "characters": [
+    "cucumber"
+   ],
+   "image_prompt": "Cucumber looking towards the ground, his expression wise and suspicious, blue light flickering on the wooden market floor."
+  },
+  {
+   "narration": "لا أعلم، لكنني أشعر أن هذا الضوء ليس طبيعياً على الإطلاق، فهو ينبض مثل قلب مضطرب.",
+   "speaker": "tomato",
+   "characters": [
+    "tomato"
+   ],
+   "image_prompt": "Close up of Tomato's expressive eyes reflecting the blue light, holding her cloak tight."
+  },
+  {
+   "narration": "علينا تتبع مصدر هذا النبض قبل أن يبتلع الضوء كل شيء في سوقنا العزيز.",
+   "speaker": "cucumber",
+   "characters": [
+    "cucumber"
+   ],
+   "image_prompt": "Cucumber gesturing towards a dark alleyway inside the market, determined look."
+  },
+  {
+   "narration": "يا خيار، هل ستتمكن طماطم من اكتشاف مصدر هذا الضوء قبل أن يختفي السوق بأكمله؟",
+   "speaker": "tomato",
+   "characters": [
+    "tomato",
+    "cucumber"
+   ],
+   "image_prompt": "Tomato and Cucumber looking into the dark abyss of the market together, cinematic cliffhanger shot."
+  }
+ ]
+}

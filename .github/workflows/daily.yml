@@ -32,6 +32,18 @@ jobs:
             data/stories/*/part*/part*.mp4
             data/stories/*/part*/meta.json
           retention-days: 7
+      - name: keep videos in private releases (never fails the run)
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          for f in data/stories/*/part*/part*.mp4; do
+            [ -f "$f" ] || continue
+            n=$(basename "$(dirname "$f")"); sid=$(basename "$(dirname "$(dirname "$f")")"); tag="v-$sid-$n"
+            gh release view "$tag" >/dev/null 2>&1 || gh release create "$tag" --title "$tag" --notes "video" || continue
+            gh release upload "$tag" "$f" --clobber || true
+          done
       - name: rebuild dashboard (never fails the run)
         continue-on-error: true
         env:
@@ -47,5 +59,5 @@ jobs:
         run: |
           git config user.name bot; git config user.email bot@users.noreply.github.com
           git add data/stories/*/state.json data/stories/*/refs data/budget.json data/last_run.json || true
-          git add -f data/stories/*/part*/cover.jpg data/published.json data/stats.json || true
+          git add -f data/stories/*/part*/cover.jpg data/published.json data/stats.json data/stories/*/part*/script.json data/stories/*/part*/meta.json || true
           git commit -m "state" || true; git push || true
