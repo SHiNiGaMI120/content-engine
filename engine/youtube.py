@@ -10,3 +10,8 @@ def upload(path,title,description="",tags=None,privacy="private",short=True):
     u=r.headers["Location"]
     with open(path,"rb") as f: r=requests.put(u,data=f,headers={"Content-Type":"video/mp4"},timeout=900)
     r.raise_for_status();return r.json()["id"]
+def upload_story(s,part,path,meta=None,privacy="private"):
+    """Auto-writes title/description/hashtags (publish_meta) and uploads. Call only after the user approved this video."""
+    from . import publish_meta
+    m=publish_meta.build(s,part,meta)
+    return upload(path,m["title"],m["description"],m["tags"],privacy),m
