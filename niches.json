@@ -5,7 +5,29 @@
   "rate": "+4%",
   "style": "3D animated Pixar-style, vertical 9:16, warm cinematic lighting, cute vegetable/fruit-headed characters on small human bodies",
   "brief": "Serialized micro-drama in a magical market where characters have vegetable or fruit heads on human bodies. Gripping: secrets, theft, betrayal, hidden royalty, cliffhangers. Family friendly.",
-  "why": "AI fruit/veg drama is a current viral format (BBC, NBC, Hook Studio)"
+  "why": "AI fruit/veg drama is a current viral format (BBC, NBC, Hook Studio)",
+  "variety": [
+   "carrot",
+   "eggplant",
+   "pumpkin",
+   "potato",
+   "corn",
+   "garlic",
+   "pepper",
+   "broccoli",
+   "strawberry",
+   "banana",
+   "watermelon",
+   "orange",
+   "pomegranate",
+   "grapes",
+   "lemon",
+   "apple",
+   "mango",
+   "dates",
+   "fig",
+   "mushroom"
+  ]
  },
  "night_mystery": {
   "name_ar": "ألغاز الليل",
@@ -33,7 +55,7 @@
  },
  "egypt_daily": {
   "name_ar": "حكايات الحارة المصرية",
-  "voice":"ar-EG-ShakirNeural",
+  "voice": "ar-EG-ShakirNeural",
   "rate": "+2%",
   "style": "3D animated Pixar-style cartoon humans, vertical 9:16, warm realistic Cairo alley (hara), tea shop, microbus, balconies with laundry, golden evening light",
   "brief": "Serialized comedy-drama about everyday Egyptian life in one Cairo alley: neighbors, a tea-shop owner, a microbus driver, a grandmother, school and family situations. Funny, warm, with a hook and cliffhanger each part, light Egyptian-flavored simple Arabic, a small life lesson at the end of the arc. Family friendly.",

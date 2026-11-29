@@ -21,11 +21,18 @@ RULES="Language: simplified Modern Standard Arabic (Fusha), short clear sentence
 def plan(niche,idea=None,cast=None):
     n=NICHES[niche]
     vopts='egy_m|egy_f|egy_child|deep' if niche=='egypt_daily' else 'male1|male2|female1|female2|child|deep'
+    variety=""
+    if n.get("variety") and not cast:
+        used=[]
+        for _i in list_stories():
+            try: used+= [c["name"]+" ("+c["look"][:60]+")" for c in load(_i)["characters"]]
+            except Exception: pass
+        lib=n["variety"] if isinstance(n["variety"],list) else []
+        variety=("\nCAST VARIETY RULE: invent a FRESH cast for this story. Do NOT reuse any previous character or the same fruit/vegetable heads: "+"; ".join(used[-24:])+". Choose 2-4 NEW characters whose heads are different vegetables or fruits"+((" (ideas: "+", ".join(lib)+")") if lib else "")+", each with a distinct personality, outfit and colour palette, and give the villain a menacing look.") if True else ""
     castnote=('Use EXACTLY this existing cast (same ids, names, looks, voices); do not add characters unless essential:\n'+json.dumps([{k:c.get(k) for k in('id','name','look','voice','role')} for c in cast],ensure_ascii=False)) if cast else ''
     p=f"""You are the head writer of a serialized short-video story channel. Niche: {n['brief']}
 {('User idea: '+idea) if idea else 'Invent an original, gripping story.'}
-{castnote}
-Decide up front how many parts the story needs (1 to 5; a short tale can be one part), based on how much story there is. Lock the cast now.
+{castnote}{variety}\nDecide up front how many parts the story needs (1 to 5; a short tale can be one part), based on how much story there is. Lock the cast now.
 Return JSON: {{"title":str,"total_parts":int,"characters":[{{"id":str(ascii),"name":str(arabic),"look":str(english, exact fixed visual description: species/head, colors, clothes, props; reused verbatim in every image),"role":one of hero|ally|villain (a villain's look MUST include a menacing expression and sharp angry features),"voice":one of {vopts} (distinct per character)}}],"parts":[{{"n":int,"summary":str,"ending":str}}],"final_resolution":str}}.
 Every part except the last must end on a cliffhanger question; the last part resolves everything. {RULES_EG if niche=='egypt_daily' else RULES}"""
     b=providers.llm_json(p)
