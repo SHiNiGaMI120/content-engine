@@ -21,12 +21,12 @@ RULES="Language: simplified Modern Standard Arabic (Fusha), short clear sentence
 def plan(niche,idea=None,cast=None):
     n=NICHES[niche]
     vopts='egy_m|egy_f|egy_child|deep' if niche=='egypt_daily' else 'male1|male2|female1|female2|child|deep'
-    castnote=('Use EXACTLY this existing cast (same ids, names, looks, voices); do not add characters unless essential:\n'+json.dumps([{k:c[k] for k in('id','name','look','voice')} for c in cast],ensure_ascii=False)) if cast else ''
+    castnote=('Use EXACTLY this existing cast (same ids, names, looks, voices); do not add characters unless essential:\n'+json.dumps([{k:c.get(k) for k in('id','name','look','voice','role')} for c in cast],ensure_ascii=False)) if cast else ''
     p=f"""You are the head writer of a serialized short-video story channel. Niche: {n['brief']}
 {('User idea: '+idea) if idea else 'Invent an original, gripping story.'}
 {castnote}
 Decide up front how many parts the story needs (1 to 5; a short tale can be one part), based on how much story there is. Lock the cast now.
-Return JSON: {{"title":str,"total_parts":int,"characters":[{{"id":str(ascii),"name":str(arabic),"look":str(english, exact fixed visual description: species/head, colors, clothes, props; reused verbatim in every image),"voice":one of {vopts} (distinct per character)}}],"parts":[{{"n":int,"summary":str,"ending":str}}],"final_resolution":str}}.
+Return JSON: {{"title":str,"total_parts":int,"characters":[{{"id":str(ascii),"name":str(arabic),"look":str(english, exact fixed visual description: species/head, colors, clothes, props; reused verbatim in every image),"role":one of hero|ally|villain (a villain's look MUST include a menacing expression and sharp angry features),"voice":one of {vopts} (distinct per character)}}],"parts":[{{"n":int,"summary":str,"ending":str}}],"final_resolution":str}}.
 Every part except the last must end on a cliffhanger question; the last part resolves everything. {RULES_EG if niche=='egypt_daily' else RULES}"""
     b=providers.llm_json(p)
     sid=f"{niche}-{int(time.time())}"
@@ -34,15 +34,21 @@ Every part except the last must end on a cliffhanger question; the last part res
     if cast:
         for c in cast:
             if c.get('ref'): shutil.copy(c['ref'],os.path.join(sdir(sid),'refs',c['id']+'.png'))
-        b['characters']=[{k:c[k] for k in('id','name','look','voice')} for c in cast]
+        b['characters']=[{k:c[k] for k in('id','name','look','voice','role') if k in c} for c in cast]
     s={"id":sid,"niche":niche,"style":n["style"],"voice":n["voice"],"rate":n["rate"],**b,"done":[],"recaps":[]}
     save(s);return s
 
+def _expr(c):
+    return ("a clearly visible MENACING face: narrow angry eyes, sharp slanted eyebrows, a cruel sneering grin with sharp teeth, villainous look, never friendly" if c.get("role")=="villain" else "a clearly visible cute expressive FACE: big round eyes with eyebrows and a small smiling mouth")
 def ensure_refs(s):
     for c in s["characters"]:
         out=os.path.join(sdir(s["id"]),"refs",c["id"]+".png")
         if not os.path.exists(out):
-            providers.image(f"Character reference sheet, single character, full body, neutral friendly pose, plain dark background. The character has a clearly visible cute expressive FACE: big round eyes with eyebrows and a small smiling mouth, on its head. {s['style']}. {c['look']}",[],out)
+            for _a in range(3):
+                providers.image(f"Character reference sheet, single character, full body, neutral pose, plain dark background. The character has {_expr(c)}, on its head. {s['style']}. {c['look']}",[],out)
+                try: v=providers.vision_json('Does this character have a clearly visible FACE with two eyes and a mouth on its head'+(' and does the face look menacing and villainous (not friendly)' if c.get("role")=="villain" else '')+'? Return JSON {"ok":true|false}.',out)
+                except Exception: v=None
+                if not v or v.get("ok",True): break
     return {c["id"]:os.path.join(sdir(s["id"]),"refs",c["id"]+".png") for c in s["characters"]}
 
 def write_part(s,n):
@@ -92,9 +98,9 @@ def _t(x): h=int(x//3600);m=int(x%3600//60);return f"{h}:{m:02d}:{x%60:05.2f}"
 from . import budget
 def _gen(s,i,sc,ids,refs,byid,looks,img,progress):
     prompt=f"{s['style']}. Use the attached reference images: keep these characters EXACTLY identical (same head, colors, clothes). Scene: {sc['image_prompt']}. Characters: {looks}. Vertical 9:16. No text, no signs, no letters anywhere. Characters keep big expressive eyes and a mouth."
-    for attempt in (1,2):
+    for attempt in (1,2,3):
         providers.image(prompt,[refs[x] for x in ids],img)
-        try: v=providers.vision_json('Compare this scene with the character descriptions: '+looks+'. Return JSON {"match":true|false,"problem":str}. match=false if a character head/color/outfit differs, has human face instead of the described head, extra limbs, or text appears.',img)
+        try: v=providers.vision_json('Compare this scene with the character descriptions: '+looks+'. Return JSON {"match":true|false,"problem":str}. match=false if ANY character has no visible face (blank, faceless or hidden face, missing eyes or mouth), if a villain looks friendly or smiling instead of menacing, if a character head/color/outfit differs, has human face instead of the described head, extra limbs, or text appears.',img)
         except Exception: v=None
         if not v or v.get("match",True): return
         progress(f"scene {i} rejected ({v.get('problem')}), retry"); budget.record(0,ok=False)
