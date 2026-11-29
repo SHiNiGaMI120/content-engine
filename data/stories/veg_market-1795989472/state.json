@@ -1,0 +1,53 @@
+{
+ "id": "veg_market-1795989472",
+ "niche": "veg_market",
+ "style": "3D animated Pixar-style, vertical 9:16, warm cinematic lighting, cute vegetable/fruit-headed characters on small human bodies",
+ "voice": "ar-SA-HamedNeural",
+ "rate": "+4%",
+ "title": "لغز رمانة النسيان",
+ "total_parts": 3,
+ "characters": [
+  {
+   "id": "pomegranate_boy",
+   "name": "رمان",
+   "look": "Pomegranate-headed boy with deep crimson textured skin, wearing a dusty brown artisan apron over a cream linen shirt, carrying a wooden carving chisel.",
+   "role": "hero",
+   "voice": "male1"
+  },
+  {
+   "id": "artichoke_merchant",
+   "name": "العم خرشوف",
+   "look": "Artichoke-headed elderly man with layers of green leafy skin, wearing a heavy velvet merchant coat with golden buttons, holding a rusted iron key.",
+   "role": "ally",
+   "voice": "deep"
+  },
+  {
+   "id": "chili_villain",
+   "name": "الفلفل الأحمر",
+   "look": "Chili pepper-headed villain with sharp angry features, twisted menacing expression, wearing a sleek black leather cloak with glowing red embers, carrying a dark obsidian staff.",
+   "role": "villain",
+   "voice": "male2"
+  }
+ ],
+ "parts": [
+  {
+   "n": 1,
+   "summary": "يجد رمان في سوق الخضار رمانة ذهبية غريبة مخبأة تحت طاولة العم خرشوف. يلمسها رمان فتتلاشى ذكرياته عن والده فجأة، ويظهر الفلفل الأحمر في الظلال ليبدأ بمطاردته.",
+   "ending": "هل سيتمكن رمان من الهروب بالرمانة الذهبية قبل أن يمسك به الفلفل الأحمر؟"
+  },
+  {
+   "n": 2,
+   "summary": "يهرب رمان إلى مستودع التوابل القديم ليجد العم خرشوف ينتظره، ليكتشف أن العم خرشوف هو حارس ذكريات السوق المسروقة. يقتحم الفلفل الأحمر المستودع ويحاصرهم، مطالباً بالرمانة لإطفاء ذاكرة كل سكان السوق.",
+   "ending": "هل يخون العم خرشوف رمان ويسلم الرمانة للشرير من أجل حماية نفسه؟"
+  },
+  {
+   "n": 3,
+   "summary": "يستخدم رمان إزميل النحت الخاص به لفتح الرمانة الذهبية، مما يطلق وهجاً ذكرياتياً يغمر السوق بالكامل. يستعيد الجميع ذكرياتهم، ويجبر الوهج الفلفل الأحمر على التراجع والتحول إلى فلفل حلو غير ضار.",
+   "ending": "لقد استعاد رمان ذكريات والده وأصبح حارساً جديداً لذكريات السوق بفضل شجاعته."
+  }
+ ],
+ "final_resolution": "تتحول الرمانة الذهبية إلى رمز للسلام في السوق، ويصبح رمان والعم خرشوف حماة لأسرار السوق، بينما يختفي الفلفل الأحمر للأبد.",
+ "done": [],
+ "recaps": [],
+ "idea": "proposed"
+}

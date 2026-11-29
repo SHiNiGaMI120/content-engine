@@ -1,0 +1,53 @@
+{
+ "id": "veg_market-1795989476",
+ "niche": "veg_market",
+ "style": "3D animated Pixar-style, vertical 9:16, warm cinematic lighting, cute vegetable/fruit-headed characters on small human bodies",
+ "voice": "ar-SA-HamedNeural",
+ "rate": "+4%",
+ "title": "خيانة في سوق العطور المسحورة",
+ "total_parts": 3,
+ "characters": [
+  {
+   "id": "c1",
+   "name": "سيدرا",
+   "look": "Mushroom-headed girl with a wide brown spotted cap, wearing a soft cream-colored linen tunic and holding a glowing glass vial.",
+   "role": "hero",
+   "voice": "female1"
+  },
+  {
+   "id": "c2",
+   "name": "كرم",
+   "look": "Grape-headed boy with multiple tiny purple sphere-like features, wearing a dark green explorer's vest with many pockets.",
+   "role": "ally",
+   "voice": "male1"
+  },
+  {
+   "id": "c3",
+   "name": "الزعفران الشرير",
+   "look": "Saffron-thread headed villain with sharp angry features, menacing squint, wearing a jagged crimson cloak and holding a rusted metal dagger.",
+   "role": "villain",
+   "voice": "deep"
+  }
+ ],
+ "parts": [
+  {
+   "n": 1,
+   "summary": "تكتشف سيدرا أن عطرها النادر قد سُرق من متجر الأعشاب في السوق، وتجد ريشة حمراء غريبة في مكان الحادث.",
+   "ending": "هل الريشة الحمراء هي دليل كافٍ لكشف هوية السارق المختبئ في الظلال؟"
+  },
+  {
+   "n": 2,
+   "summary": "يتبع كرم وسيدرا أثر الرائحة حتى وصلا إلى كهف الزعفران الشرير، حيث يكتشفان أنه يخطط لتجفيف السوق بالكامل.",
+   "ending": "بينما كانا يحاولان استعادة العطر، حاصرهم الزعفران الشرير بأسلاكه السحرية الحادة، فكيف سيهربان؟"
+  },
+  {
+   "n": 3,
+   "summary": "تستخدم سيدرا العطر المسحور لإطلاق فقاعات ضوئية تعمي بصر الزعفران الشرير، بينما يقوم كرم بكسر قفصه المعدني.",
+   "ending": "تمت استعادة العطر وعاد الأمان إلى السوق، وأُلقي القبض على الزعفران الشرير ليواجه عواقب أفعاله."
+  }
+ ],
+ "final_resolution": "تُغلق القضية ويعود السلام لسوق العطور، حيث يدرك الجميع أن التعاون هو أقوى سلاح ضد الطمع والشر.",
+ "done": [],
+ "recaps": [],
+ "idea": "proposed"
+}

@@ -1,0 +1,53 @@
+{
+ "id": "veg_market-1795989466",
+ "niche": "veg_market",
+ "style": "3D animated Pixar-style, vertical 9:16, warm cinematic lighting, cute vegetable/fruit-headed characters on small human bodies",
+ "voice": "ar-SA-HamedNeural",
+ "rate": "+4%",
+ "title": "لغز التوابل المفقودة",
+ "total_parts": 3,
+ "characters": [
+  {
+   "id": "ananas",
+   "name": "الأميرة أناناس",
+   "look": "Pineapple-headed girl with golden spiky hair crown, wearing a sparkling emerald silk dress, holding a small silver spoon.",
+   "role": "hero",
+   "voice": "female1"
+  },
+  {
+   "id": "fujl",
+   "name": "الفجل الحاد",
+   "look": "Radish-headed villain with sharp angry features, menacing squinty eyes, wearing a jagged obsidian black cloak and leather gloves.",
+   "role": "villain",
+   "voice": "deep"
+  },
+  {
+   "id": "zum",
+   "name": "حبة الثوم",
+   "look": "Garlic-headed boy with paper-thin white skin, wearing a dusty brown merchant vest and carrying a large woven basket.",
+   "role": "ally",
+   "voice": "child"
+  }
+ ],
+ "parts": [
+  {
+   "n": 1,
+   "summary": "في سوق التوابل السحري، اختفت فجأة جرة التوابل الملكية التي تحفظ توازن السوق. الأميرة أناناس تكتشف أن حبة الثوم هو آخر من شوهد بجانب الخزانة المفتوحة.",
+   "ending": "هل سرق حبة الثوم التوابل حقاً أم أنه يحاول حمايتها من شخص آخر يختبئ في الظلال؟"
+  },
+  {
+   "n": 2,
+   "summary": "تكتشف الأميرة أناناس أن الفجل الحاد كان يراقب المكان بانتظار لحظة الفوضى. يظهر الفجل الحاد فجأة ويحاول انتزاع مفتاح المخزن السري من جيب حبة الثوم المرتجف.",
+   "ending": "كيف ستتمكن الأميرة أناناس من استعادة التوابل قبل أن يفتح الفجل الحاد بوابة الظلام؟"
+  },
+  {
+   "n": 3,
+   "summary": "تستخدم الأميرة أناناس ملعقتها الفضية لتعكس ضوء الشمس وتعمي بصر الفجل الحاد. يتمكن حبة الثوم من استعادة الجرة وإغلاق البوابة السحرية في اللحظة الأخيرة.",
+   "ending": "لقد عاد الأمان للسوق، وتم نفي الفجل الحاد إلى أطراف المزرعة المنسية."
+  }
+ ],
+ "final_resolution": "تعتذر الأميرة للأميرة أناناس من حبة الثوم لظنها به السوء، ويتم تكريم حبة الثوم كحارس جديد لتوابل السوق الملكية.",
+ "done": [],
+ "recaps": [],
+ "idea": "proposed"
+}
