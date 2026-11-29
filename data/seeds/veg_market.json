@@ -1,0 +1,23 @@
+[
+ {
+  "id": "tomato",
+  "name": "طماطم",
+  "look": "small round red tomato-headed girl with big expressive eyes, green leaf hat on the tomato head, small human body in a green cloak and green dress with brown boots, carries a tiny glowing lantern; brave night guard",
+  "voice": "female2",
+  "ref": "data/seeds/veg_market/tomato-ref.png"
+ },
+ {
+  "id": "cucumber",
+  "name": "خيار",
+  "look": "tall calm green cucumber-headed man with round glasses, brown vest and white shirt, dark trousers, human body; wise market clerk and her only friend",
+  "voice": "male1",
+  "ref": "data/seeds/veg_market/cucumber-ref.jpg"
+ },
+ {
+  "id": "onionking",
+  "name": "ملك البصل",
+  "look": "large purple onion-headed king with sad eyes, patched dark cloak, layers on his body, human body; hidden under the market",
+  "voice": "deep",
+  "ref": "data/seeds/veg_market/onion-king-ref.png"
+ }
+]

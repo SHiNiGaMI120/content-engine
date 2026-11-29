@@ -1,0 +1,42 @@
+{
+ "veg_market": {
+  "name_ar": "دراما الخضار",
+  "voice": "ar-SA-HamedNeural",
+  "rate": "+4%",
+  "style": "3D animated Pixar-style, vertical 9:16, warm cinematic lighting, cute vegetable/fruit-headed characters on small human bodies",
+  "brief": "Serialized micro-drama in a magical market where characters have vegetable or fruit heads on human bodies. Gripping: secrets, theft, betrayal, hidden royalty, cliffhangers. Family friendly.",
+  "why": "AI fruit/veg drama is a current viral format (BBC, NBC, Hook Studio)"
+ },
+ "night_mystery": {
+  "name_ar": "ألغاز الليل",
+  "voice": "ar-SA-HamedNeural",
+  "rate": "0%",
+  "style": "dark moody cinematic illustration, vertical 9:16, deep blue and amber light, painterly, mild suspense, never gore",
+  "brief": "Serialized mystery and eerie-but-not-gory stories set in old Arabic towns, abandoned houses, desert nights. Each part ends on an unanswered question.",
+  "why": "Suspense stories hold retention and invite 'part 2' comments"
+ },
+ "animal_fables": {
+  "name_ar": "حكايات الحيوان",
+  "voice": "ar-SA-HamedNeural",
+  "rate": "+2%",
+  "style": "warm storybook 3D animation, vertical 9:16, expressive animals with clothes, soft daylight",
+  "brief": "Fables with recurring animal heroes, a clear moral at the end, serialized adventures and rivalries. Family friendly.",
+  "why": "Fables and recurring-character episodic series are repeatedly listed as top faceless story formats"
+ },
+ "legends_adventure": {
+  "name_ar": "أساطير ومغامرات",
+  "voice": "ar-SA-HamedNeural",
+  "rate": "+2%",
+  "style": "epic fantasy concept art, vertical 9:16, golden desert, ancient Egyptian and Arabian Nights settings, dramatic lighting",
+  "brief": "Serialized legends and treasure-hunt adventures in ancient Egypt, Arabian Nights style worlds. A young hero, a riddle, a rival, a cliffhanger each part.",
+  "why": "Fantasy micro-stories in a consistent art style are a top listed faceless niche"
+ },
+ "egypt_daily": {
+  "name_ar": "حكايات الحارة المصرية",
+  "voice":"ar-EG-ShakirNeural",
+  "rate": "+2%",
+  "style": "3D animated Pixar-style cartoon humans, vertical 9:16, warm realistic Cairo alley (hara), tea shop, microbus, balconies with laundry, golden evening light",
+  "brief": "Serialized comedy-drama about everyday Egyptian life in one Cairo alley: neighbors, a tea-shop owner, a microbus driver, a grandmother, school and family situations. Funny, warm, with a hook and cliffhanger each part, light Egyptian-flavored simple Arabic, a small life lesson at the end of the arc. Family friendly.",
+  "why": "Local everyday-life stories fit the Egyptian audience; user asked for at least one everyday Egyptian niche"
+ }
+}

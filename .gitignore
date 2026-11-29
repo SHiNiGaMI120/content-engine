@@ -1,0 +1,5 @@
+__pycache__/
+data/stories/*/part*/
+data/stories/*/refs_tmp/
+*.mp4
+*.part

@@ -1,0 +1,35 @@
+"""Daily generation loop: rotates niches, continues unfinished series first, then asks for approval. Run by bot.py scheduler thread."""
+import json,os,datetime
+from . import story
+CFG=os.path.join(os.path.dirname(os.path.dirname(__file__)),"schedule.json")
+def cfg(): return json.load(open(CFG))
+def pick(c):
+    ids=story.list_stories();st=[story.load(i) for i in ids]
+    if c["continue_series_first"]:
+        open_=[s for s in st if len(s["done"])<s["total_parts"]]
+        if open_: return open_[0]
+    used=sum(1 for s in st);niche=c["niche_rotation"][used%len(c["niche_rotation"])]
+    return _plan(niche)
+def _plan(niche):
+    f=os.path.join(os.path.dirname(CFG),"data","seeds",niche+".json")
+    cast=json.load(open(f)) if os.path.exists(f) else None
+    return story.plan(niche,None,cast) if cast else story.plan(niche)
+def pick_niche(niche):
+    """open series of this niche first, else a new one (seeded cast if data/seeds/<niche>.json exists)."""
+    for i in story.list_stories():
+        s=story.load(i)
+        if s["niche"]==niche and len(s["done"])<s["total_parts"]: return s
+    return _plan(niche)
+def run_batch(progress=print):
+    """One video per niche per day, but only as many as the free neuron budget affords. Surplus niches are skipped, never paid for."""
+    from . import budget,cf
+    c=cfg();out=[];skipped=[]
+    rot=c["niche_rotation"]
+    for k in range(c.get("videos_per_day",c["parts_per_day"])):
+        if budget.videos_affordable()<1: skipped.append(k);continue
+        try:
+            s=pick_niche(rot[k%len(rot)]);out.append((s,story.make_next(s,progress)))
+        except cf.OverBudget: skipped.append(k);break
+    return out,skipped
+def run_once(progress=print):
+    s=pick(cfg());return s,story.make_next(s,progress)

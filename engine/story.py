@@ -1,0 +1,144 @@
+import os,json,re,asyncio,subprocess,shutil,time,edge_tts
+from . import providers,motion
+ROOT=os.getenv("ENGINE_DATA",os.path.join(os.path.dirname(os.path.dirname(__file__)),"data"))
+NICHES=json.load(open(os.path.join(os.path.dirname(os.path.dirname(__file__)),"niches.json")))
+def sdir(sid): return os.path.join(ROOT,"stories",sid)
+def load(sid): return json.load(open(os.path.join(sdir(sid),"state.json")))
+def save(s): json.dump(s,open(os.path.join(sdir(s["id"]),"state.json"),"w"),ensure_ascii=False,indent=1)
+def list_stories():
+    p=os.path.join(ROOT,"stories");return sorted(os.listdir(p)) if os.path.isdir(p) else []
+
+# Fusha text: use Saudi/Gulf voices (clear standard pronunciation). Egyptian voices (egy_*) say ج as "g" etc, use ONLY for Egyptian-dialect niches.
+VOICES={"narrator":("ar-SA-HamedNeural","+4%","+0Hz"),"male1":("ar-AE-HamdanNeural","+0%","+0Hz"),"male2":("ar-SA-HamedNeural","+6%","+22Hz"),
+ "female1":("ar-SA-ZariyahNeural","+0%","+0Hz"),"female2":("ar-SA-ZariyahNeural","+3%","+18Hz"),"child":("ar-SA-ZariyahNeural","+10%","+40Hz"),"deep":("ar-SA-HamedNeural","-6%","-25Hz"),
+ "egy_m":("ar-EG-ShakirNeural","+0%","+0Hz"),"egy_f":("ar-EG-SalmaNeural","+0%","+0Hz"),"egy_child":("ar-EG-SalmaNeural","+8%","+30Hz")}
+def voice_for(s,cid):
+    c=next((x for x in s["characters"] if x["id"]==cid),None)
+    return VOICES.get((c or {}).get("voice","narrator"),VOICES["narrator"]) if cid and cid!="narrator" else VOICES["narrator"]
+RULES_EG="Language: Egyptian colloquial Arabic (Masri) in dialogue, simple and natural, narrator in light Egyptian-flavored simple Arabic. Family friendly. Funny and warm, strong hook in the first sentence, rising tension, end on the stated ending."
+RULES="Language: simplified Modern Standard Arabic (Fusha), short clear sentences, no dialect. Family friendly. Gripping: strong hook in the first sentence, rising tension, end on the stated ending."
+
+def plan(niche,idea=None,cast=None):
+    n=NICHES[niche]
+    vopts='egy_m|egy_f|egy_child|deep' if niche=='egypt_daily' else 'male1|male2|female1|female2|child|deep'
+    castnote=('Use EXACTLY this existing cast (same ids, names, looks, voices); do not add characters unless essential:\n'+json.dumps([{k:c[k] for k in('id','name','look','voice')} for c in cast],ensure_ascii=False)) if cast else ''
+    p=f"""You are the head writer of a serialized short-video story channel. Niche: {n['brief']}
+{('User idea: '+idea) if idea else 'Invent an original, gripping story.'}
+{castnote}
+Decide up front how many parts the story needs (1 to 5; a short tale can be one part), based on how much story there is. Lock the cast now.
+Return JSON: {{"title":str,"total_parts":int,"characters":[{{"id":str(ascii),"name":str(arabic),"look":str(english, exact fixed visual description: species/head, colors, clothes, props; reused verbatim in every image),"voice":one of {vopts} (distinct per character)}}],"parts":[{{"n":int,"summary":str,"ending":str}}],"final_resolution":str}}.
+Every part except the last must end on a cliffhanger question; the last part resolves everything. {RULES_EG if niche=='egypt_daily' else RULES}"""
+    b=providers.llm_json(p)
+    sid=f"{niche}-{int(time.time())}"
+    os.makedirs(os.path.join(sdir(sid),"refs"),exist_ok=True)
+    if cast:
+        for c in cast:
+            if c.get('ref'): shutil.copy(c['ref'],os.path.join(sdir(sid),'refs',c['id']+'.png'))
+        b['characters']=[{k:c[k] for k in('id','name','look','voice')} for c in cast]
+    s={"id":sid,"niche":niche,"style":n["style"],"voice":n["voice"],"rate":n["rate"],**b,"done":[],"recaps":[]}
+    save(s);return s
+
+def ensure_refs(s):
+    for c in s["characters"]:
+        out=os.path.join(sdir(s["id"]),"refs",c["id"]+".png")
+        if not os.path.exists(out):
+            providers.image(f"Character reference sheet, single character, full body, neutral friendly pose, plain dark background. The character has a clearly visible cute expressive FACE: big round eyes with eyebrows and a small smiling mouth, on its head. {s['style']}. {c['look']}",[],out)
+    return {c["id"]:os.path.join(sdir(s["id"]),"refs",c["id"]+".png") for c in s["characters"]}
+
+def write_part(s,n):
+    assert n==len(s["done"])+1, f"next part is {len(s['done'])+1}"
+    last=n==s["total_parts"]
+    cast="\n".join(f"- {c['id']}: {c['name']}: {c['look']}" for c in s["characters"])
+    prev="\n".join(f"Part {i+1} recap: {r}" for i,r in enumerate(s["recaps"]))
+    outline="\n".join(f"Part {p['n']}: {p['summary']} | ending: {p['ending']}" for p in s["parts"])
+    p=f"""Write part {n} of {s['total_parts']} of the story "{s['title']}". Cast (never change their look or names):
+{cast}
+Full plan:
+{outline}
+{prev}
+{'This is the FINAL part: resolve everything: '+s['final_resolution'] if last else 'End on the cliffhanger: '+s['parts'][n-1]['ending']+' and say the next part number.'}
+{'Start with ONE sentence recalling the previous part, then continue exactly from its ending.' if n>1 else 'Start with a strong hook.'}
+Target 80 seconds spoken: 170-210 Arabic words in total. {RULES_EG if s['niche']=='egypt_daily' else RULES}
+Split into 8-11 scenes. Return JSON: {{"recap_line":str(one Arabic sentence for the next part),"caption":str(Arabic, platform-ready, engaging, no spoilers of the final twist),"hashtags":[5-8 hashtags],"thumbnail_concept":str(english: one vertical frame + 3-word Arabic cover text),"call_to_action":str(Arabic comment prompt),"best_post_time":str(e.g. 19:00-21:00 Cairo time, with a short reason),"alt_hooks":[2 Arabic opening lines],"scenes":[{{"narration":str,"speaker":str(character id who speaks this narration/line, or "narrator"),"characters":[ids in the scene],"image_prompt":str(english: what is happening, camera, light; do NOT redescribe characters)}}]}}"""
+    return providers.llm_json(p)
+
+async def _tts(text,voice,rate,mp3,pitch="+0Hz"):
+    com=edge_tts.Communicate(text,voice,rate=rate,pitch=pitch,boundary="WordBoundary")
+    words=[]
+    with open(mp3,"wb") as f:
+        async for ch in com.stream():
+            if ch["type"]=="audio": f.write(ch["data"])
+            elif ch["type"]=="WordBoundary": words.append((ch["offset"]/1e7,(ch["offset"]+ch["duration"])/1e7,ch["text"]))
+    return words
+def dur(path): return float(subprocess.check_output(["ffprobe","-v","error","-show_entries","format=duration","-of","csv=p=0",path]).decode())
+def _t(x): h=int(x//3600);m=int(x%3600//60);return f"{h}:{m:02d}:{x%60:05.2f}"
+from . import budget
+def _gen(s,i,sc,ids,refs,byid,looks,img,progress):
+    prompt=f"{s['style']}. Use the attached reference images: keep these characters EXACTLY identical (same head, colors, clothes). Scene: {sc['image_prompt']}. Characters: {looks}. Vertical 9:16. No text, no signs, no letters anywhere. Characters keep big expressive eyes and a mouth."
+    for attempt in (1,2):
+        providers.image(prompt,[refs[x] for x in ids],img)
+        try: v=providers.vision_json('Compare this scene with the character descriptions: '+looks+'. Return JSON {"match":true|false,"problem":str}. match=false if a character head/color/outfit differs, has human face instead of the described head, extra limbs, or text appears.',img)
+        except Exception: v=None
+        if not v or v.get("match",True): return
+        progress(f"scene {i} rejected ({v.get('problem')}), retry"); budget.record(0,ok=False)
+        prompt+=" Fix: "+str(v.get("problem"))
+
+def build_part(s,n,script,progress=print):
+    d=os.path.join(sdir(s["id"]),f"part{n}");os.makedirs(d,exist_ok=True)
+    refs=ensure_refs(s);byid={c["id"]:c for c in s["characters"]}
+    clips=[];events=[];t0=0.0;ml=[]
+    for i,sc in enumerate(script["scenes"],1):
+        progress(f"scene {i}/{len(script['scenes'])}")
+        mp3=f"{d}/a{i}.mp3";vn,vr,vp=voice_for(s,sc.get("speaker"));words=asyncio.run(_tts(sc["narration"],vn,vr,mp3,vp));ad=dur(mp3)+0.25
+        img=f"{d}/s{i}.png";ids=[x for x in sc.get("characters",[]) if x in byid]
+        looks=" ".join(f"[{byid[x]['name']}: {byid[x]['look']}]" for x in ids)
+        if not os.path.exists(img): _gen(s,i,sc,ids,refs,byid,looks,img,progress)
+        lay=None
+        if not os.path.exists(f"{d}/c{i}.mp4"):
+          try: lay=providers.vision_json('Return JSON {"heads":[[cx,cy,r]],"lamps":[[cx,cy]],"shadows":[[cx,cy,rx,ry]]} with coordinates as fractions of image width/height: heads=center and radius (fraction of width) of each character head, lamps=lanterns/light sources held or hanging, shadows=large dark figures.',img)
+          except Exception as e: progress(f"layout fallback: {e}")
+        cfg=dict(lay or {});cfg["z0"],cfg["z1"]=(1.0,1.1) if i%2 else (1.1,1.0)
+        c=f"{d}/c{i}.mp4"
+        if not os.path.exists(c):
+            motion.render(img,ad,cfg,c+'.part');os.rename(c+'.part',c)
+        clips.append((c,ad))
+        for (a,b,w) in words: events.append((t0+a,t0+b,w))
+        ml.append(mp3);t0+=ad
+    # audio: concat per-scene tts padded to clip length
+    with open(f"{d}/al.txt","w") as f:
+        for (c,ad),m in zip(clips,ml):
+            p=m.replace(".mp3","_p.wav");subprocess.run(["ffmpeg","-y","-loglevel","error","-i",m,"-af","apad","-t",f"{ad}","-ar","44100","-ac","1",p],check=True);f.write(f"file '{os.path.abspath(p)}'\n")
+    subprocess.run(["ffmpeg","-y","-loglevel","error","-f","concat","-safe","0","-i",f"{d}/al.txt","-c","copy",f"{d}/voice.wav"],check=True)
+    with open(f"{d}/cl.txt","w") as f:
+        for c,_ in clips: f.write(f"file '{os.path.abspath(c)}'\n")
+    subprocess.run(["ffmpeg","-y","-loglevel","error","-f","concat","-safe","0","-i",f"{d}/cl.txt","-c","copy",f"{d}/raw.mp4"],check=True)
+    # karaoke-ish subtitles: group 4 words, highlight current word
+    hdr=open(os.path.join(os.path.dirname(__file__),"header.ass")).read()
+    lines=[]
+    for g in range(0,len(events),4):
+        grp=events[g:g+4]
+        for k,(a,b,w) in enumerate(grp):
+            nxt=events[g+k+1][0] if g+k+1<len(events) else b+0.2
+            end=min(b+0.2,nxt) if nxt>a else b+0.2
+            txt=" ".join(f"{{\\c&H00FFFF&}}{x}{{\\c&HFFFFFF&}}" if j==k else x for j,(_,_,x) in enumerate(grp))
+            lines.append(f"Dialogue: 0,{_t(a)},{_t(end)},Default,,0,0,0,,{txt}")
+    open(f"{d}/subs.ass","w").write(hdr+"\n".join(lines)+"\n")
+    music=os.path.join(ROOT,"music.mp3");out=f"{d}/part{n}.mp4"
+    cmd=["ffmpeg","-y","-loglevel","error","-i",f"{d}/raw.mp4","-i",f"{d}/voice.wav"]
+    if os.path.exists(music):
+        cmd+=["-stream_loop","-1","-i",music,"-filter_complex","[2:a]volume=0.12[m];[1:a][m]amix=inputs=2:duration=first:normalize=0[a]"]
+    else: cmd+=["-filter_complex","[1:a]anull[a]"]
+    cmd+=["-vf",f"ass={d}/subs.ass,format=yuv420p","-map","0:v","-map","[a]","-c:v","libx264","-preset","veryfast","-crf","24","-c:a","aac","-shortest",out]
+    subprocess.run(cmd,check=True)
+    s["done"].append(n);s["recaps"].append(script.get("recap_line",""));save(s)
+    json.dump(script,open(f"{d}/script.json","w"),ensure_ascii=False,indent=1)
+    meta={k:script.get(k) for k in("caption","hashtags","thumbnail_concept","call_to_action","best_post_time","alt_hooks")}
+    json.dump(meta,open(f"{d}/meta.json","w"),ensure_ascii=False,indent=1)
+    return out
+def make_next(s,progress=print):
+    n=len(s["done"])+1
+    if n>s["total_parts"]: raise RuntimeError("story finished")
+    dr=os.path.join(sdir(s['id']),f'part{n}');os.makedirs(dr,exist_ok=True);dp=os.path.join(dr,'draft.json')
+    if os.path.exists(dp): sc=json.load(open(dp))
+    else: sc=write_part(s,n);json.dump(sc,open(dp,'w'),ensure_ascii=False)
+    return build_part(s,n,sc,progress)

@@ -1,0 +1,5 @@
+edge-tts
+numpy
+scipy
+Pillow
+requests

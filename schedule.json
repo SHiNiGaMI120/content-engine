@@ -1,0 +1,25 @@
+{
+ "timezone": "Africa/Cairo",
+ "generate_at": "03:00",
+ "niche_rotation": [
+  "veg_market",
+  "night_mystery",
+  "animal_fables",
+  "legends_adventure",
+  "egypt_daily"
+ ],
+ "parts_per_day": 5,
+ "continue_series_first": true,
+ "post_times": [
+  "19:00"
+ ],
+ "posting_mode": "approve",
+ "platforms": {
+  "youtube": false,
+  "tiktok": false,
+  "instagram": false,
+  "facebook": false
+ },
+ "videos_per_day": 5,
+ "budget_guard": "skip surplus, never pay"
+}

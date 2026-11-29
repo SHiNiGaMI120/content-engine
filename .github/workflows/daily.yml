@@ -1,0 +1,39 @@
+name: daily-videos
+on:
+  schedule: [{cron: "0 1 * * *"}]   # 03:00 Cairo (UTC+2); times may be delayed
+  workflow_dispatch:
+    inputs:
+      story_id: {description: "continue this story id (blank = auto)", required: false}
+      niche: {description: "start a new story in this niche (blank = rotation)", required: false}
+permissions:
+  contents: write
+jobs:
+  make:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update && sudo apt-get install -y ffmpeg fonts-noto-core && pip install -r requirements.txt
+      - run: python run_job.py
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
+          CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          ALLOWED_CHAT_ID: ${{ secrets.ALLOWED_CHAT_ID }}
+          ENGINE_DATA: data
+          STORY_ID: ${{ inputs.story_id }}
+          NICHE: ${{ inputs.niche }}
+      - name: upload videos for approval (kept 7 days)
+        uses: actions/upload-artifact@v4
+        with:
+          name: videos
+          path: |
+            data/stories/*/part*/part*.mp4
+            data/stories/*/part*/meta.json
+          retention-days: 7
+      - name: save state (plans, character refs, budget; not videos)
+        run: |
+          git config user.name bot; git config user.email bot@users.noreply.github.com
+          git add data/stories/*/state.json data/stories/*/refs data/budget.json || true
+          git commit -m "state" || true; git push || true
