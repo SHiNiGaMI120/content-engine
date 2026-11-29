@@ -23,6 +23,7 @@ def pick_niche(niche):
         s=story.load(i)
         if s["niche"]==niche and not s.get("abandoned") and len(s["done"])<s["total_parts"]: return s
     return _plan(niche)
+ERRORS=[]
 def run_batch(progress=print):
     """One video per niche per day, but only as many as the free neuron budget affords. Surplus niches are skipped, never paid for."""
     from . import budget,cf
@@ -33,6 +34,8 @@ def run_batch(progress=print):
         try:
             s=pick_niche(rot[k%len(rot)]);out.append((s,story.make_next(s,progress)))
         except cf.OverBudget: skipped.append(k);break
+        except Exception as e:
+            import traceback;traceback.print_exc();ERRORS.append((rot[k%len(rot)],repr(e)[:300]));skipped.append(k)
     return out,skipped
 def run_once(progress=print):
     s=pick(cfg());return s,story.make_next(s,progress)
