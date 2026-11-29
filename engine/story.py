@@ -191,10 +191,11 @@ def build_part(s,n,script,progress=print):
     if os.path.exists(music): cmd+=["-stream_loop","-1","-i",music]
     cmd+=["-loop","1","-framerate","25","-i",cvp]
     ci=3 if os.path.exists(music) else 2
+    _w,_h=subprocess.check_output(["ffprobe","-v","error","-select_streams","v:0","-show_entries","stream=width,height","-of","csv=p=0:s=x",f"{d}/raw.mp4"],text=True).strip().split("x")
     if os.path.exists(music): af+=f";[2:a]volume=0.12[m];[v][m]amix=inputs=2:duration=first:normalize=0,afade=t=in:d=0.4,afade=t=out:st={total-0.9}:d=0.9[a]"
     else: af=af.replace("[v]","[a]")
     vf=(f"[0:v]tpad=start_duration={INTRO}:start_mode=clone:stop_duration={OUTRO}:stop_mode=clone,drawbox=x=0:y=0:w=iw:h=ih:color=black@0.55:t=fill:enable='gt(t,{o0})',ass={d}/subs.ass[b];"
-        f"[{ci}:v]scale=432:768,format=yuva420p,fade=t=out:st={INTRO-0.35}:d=0.35:alpha=1[cv];[b][cv]overlay=0:0:enable='lt(t,{INTRO})':shortest=0,fade=t=out:st={total-0.6}:d=0.6,format=yuv420p[vo]")
+        f"[{ci}:v]scale={_w}:{_h},format=yuva420p,fade=t=out:st={INTRO-0.35}:d=0.35:alpha=1[cv];[b][cv]overlay=0:0:enable='lt(t,{INTRO})':shortest=0,fade=t=out:st={total-0.6}:d=0.6,format=yuv420p[vo]")
     cmd+=["-filter_complex",af+";"+vf,"-map","[vo]","-map","[a]","-c:v","libx264","-preset","veryfast","-crf","24","-c:a","aac","-t",f"{total}",out]
     subprocess.run(cmd,check=True)
     s["done"].append(n);s["recaps"].append(script.get("recap_line",""));save(s)
