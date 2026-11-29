@@ -1,0 +1,53 @@
+{
+ "id": "veg_market-1795968412",
+ "niche": "veg_market",
+ "style": "3D animated Pixar-style, vertical 9:16, warm cinematic lighting, cute vegetable/fruit-headed characters on small human bodies",
+ "voice": "ar-SA-HamedNeural",
+ "rate": "+4%",
+ "title": "سر البطيخة الذهبية",
+ "total_parts": 3,
+ "characters": [
+  {
+   "id": "c1",
+   "name": "بصلة",
+   "look": "A male onion-headed character with a pale yellow skin, wearing a tattered brown merchant vest and carrying a wooden crate.",
+   "voice": "male1"
+  },
+  {
+   "id": "c2",
+   "name": "توتة",
+   "look": "A female blueberry-headed character with deep blue skin, wearing a silk emerald green dress and a silver necklace.",
+   "voice": "female1"
+  },
+  {
+   "id": "c3",
+   "name": "جزر",
+   "look": "A male carrot-headed character with bright orange skin, wearing a dark velvet cloak and holding a heavy iron key.",
+   "voice": "deep"
+  }
+ ],
+ "parts": [
+  {
+   "n": 1,
+   "summary": "يجد بصلة بطيخة ذهبية غامضة في زاوية السوق المهجورة. يقرر إخفاءها في عربته ولكن يراقبه جزر من بعيد.",
+   "ending": "هل سيتمكن بصلة من حماية البطيخة من أعين جزر الشريرة؟"
+  },
+  {
+   "n": 2,
+   "summary": "تظهر توتة وتدعي أنها أميرة السوق المفقودة وأن البطيخة هي مفتاح استعادة عرشها. يطلب جزر منهما تسليم البطيخة مقابل أمنهما.",
+   "ending": "هل توتة هي أميرة حقيقية أم أنها تخدع بصلة للسيطرة على القوة؟"
+  },
+  {
+   "n": 3,
+   "summary": "يفتح بصلة البطيخة بذكاء ليكشف أنها ليست مجرد كنز، بل هي مخزن لبذور سحرية تزرع الخير في السوق. يهرب جزر خائفاً بينما تصبح توتة الحاكمة العادلة للسوق.",
+   "ending": "أصبحت توتة ملكة، وبصلة هو مستشارها الموثوق في سوق يسوده السلام والعدل."
+  }
+ ],
+ "final_resolution": "تتضح الحقيقة أن البطيخة كانت اختباراً للقلوب النقية، وقد نال بصلة الأمان والتقدير.",
+ "done": [
+  1
+ ],
+ "recaps": [
+  "في الجزء الثاني، تظهر توتة وتدعي أن البطيخة الذهبية هي مفتاح استعادة عرشها المفقود."
+ ]
+}
