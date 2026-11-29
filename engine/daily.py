@@ -18,11 +18,14 @@ def _plan(niche,idea=None):
         if c.get("ref") and not os.path.isabs(c["ref"]): c["ref"]=os.path.join(root,c["ref"])
     return story.plan(niche,idea,cast) if cast else story.plan(niche,idea)
 def pick_niche(niche):
-    """open series of this niche first, else a new one (seeded cast if data/seeds/<niche>.json exists)."""
+    """open series first (started parts), then the oldest APPROVED idea, else a new engine-invented story (seeded cast if data/seeds/<niche>.json exists)."""
+    appr=None
     for i in story.list_stories():
         s=story.load(i)
-        if s["niche"]==niche and not s.get("abandoned") and len(s["done"])<s["total_parts"]: return s
-    return _plan(niche)
+        if s["niche"]!=niche or s.get("abandoned") or s.get("idea") in ("proposed","rejected") or len(s["done"])>=s["total_parts"]: continue
+        if s["done"]: return s
+        if appr is None: appr=s
+    return appr or _plan(niche)
 ERRORS=[]
 def run_batch(progress=print):
     """One video per niche per day, but only as many as the free neuron budget affords. Surplus niches are skipped, never paid for."""

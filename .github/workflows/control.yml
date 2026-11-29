@@ -3,7 +3,7 @@ run-name: ${{ inputs.action }} ${{ inputs.story_id }} ${{ inputs.part }} ${{ inp
 on:
   workflow_dispatch:
     inputs:
-      action: {description: "approve | reject | edit | generate", required: true}
+      action: {description: "approve | reject | edit | generate | propose | topup | idea_approve | idea_reject | idea_edit", required: true}
       story_id: {required: false}
       part: {required: false}
       niche: {required: false}
@@ -21,7 +21,7 @@ jobs:
       - uses: actions/checkout@v4
       - name: install
         run: |
-          if [ "${{ inputs.action }}" != "approve" ]; then sudo apt-get update && sudo apt-get install -y ffmpeg fonts-noto-core; fi
+          case "${{ inputs.action }}" in reject|edit|generate) NEED=1;; esac; if [ -n "$NEED" ]; then sudo apt-get update && sudo apt-get install -y ffmpeg fonts-noto-core; fi
           pip install -r requirements.txt
       - name: run action
         env:
@@ -41,7 +41,7 @@ jobs:
           C_ACTION: ${{ inputs.action }}
         run: python -m engine.control "$C_ACTION"
       - name: keep new video in its release
-        if: inputs.action != 'approve'
+        if: contains(fromJSON('["reject","edit","generate"]'), inputs.action)
         continue-on-error: true
         env:
           GH_TOKEN: ${{ github.token }}
@@ -56,7 +56,7 @@ jobs:
       - name: save state
         run: |
           git config user.name bot; git config user.email bot@users.noreply.github.com
-          git add data/stories/*/state.json data/stories/*/refs data/budget.json data/last_control.json || true
+          git add -A data/stories/*/state.json data/stories/*/refs data/budget.json data/last_control.json || true
           git add -f data/stories/*/part*/cover.jpg data/published.json data/stories/*/part*/script.json data/stories/*/part*/meta.json || true
           git commit -m "control: ${{ inputs.action }}" || true
           for i in 1 2 3; do git pull --rebase && git push && break || sleep 5; done

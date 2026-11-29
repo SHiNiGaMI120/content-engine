@@ -30,10 +30,45 @@ def regen(sid,n,note=None):
 def generate(niche,idea=None):
     s=daily._plan(niche,idea) if idea else daily.pick_niche(niche)
     story.make_next(s);return f"generated {s['id']} part {len(s['done'])}"
+def _restore_refs(s):
+    import shutil
+    sd=os.path.join(os.path.dirname(daily.CFG),"data","seeds",s["niche"])
+    os.makedirs(os.path.join(story.sdir(s["id"]),"refs"),exist_ok=True)
+    for c in s["characters"]:
+        f=os.path.join(sd,c["id"]+".png")
+        if s["niche"]!="veg_market" and os.path.exists(f): shutil.copy(f,os.path.join(story.sdir(s["id"]),"refs",c["id"]+".png"))
+def propose(niche,count=3):
+    import shutil
+    have=sum(1 for i in story.list_stories() if story.load(i).get("idea")=="proposed" and story.load(i)["niche"]==niche)
+    made=0
+    for _ in range(max(0,count-have)):
+        try:
+            s=daily._plan(niche);s["idea"]="proposed";story.save(s);shutil.rmtree(os.path.join(story.sdir(s["id"]),"refs"),ignore_errors=True);made+=1
+        except Exception as e: print("propose failed:",repr(e)[:150])
+    return f"{niche}: {made} new ideas ({have} already waiting)"
+def topup():
+    return "; ".join(propose(k,3) for k in list(story.NICHES))
+def idea_set(sid,status):
+    s=story.load(sid)
+    if s["done"]: raise SystemExit("story already started")
+    s["idea"]=status
+    if status=="approved": _restore_refs(s)
+    story.save(s);return f"{sid} {status}"
+def idea_edit(sid,text):
+    from . import providers
+    s=story.load(sid)
+    if s["done"]: raise SystemExit("story already started")
+    keep={k:s[k] for k in("title","total_parts","parts","final_resolution")}
+    if s["niche"]=="veg_market": keep["characters"]=s["characters"]
+    r=providers.llm_json("Here is a planned short-video story (JSON). Apply the owner's change request and return the SAME JSON structure with all fields (title, total_parts, parts[{n,summary,ending}], final_resolution"+(", characters" if "characters" in keep else "")+"), keeping everything else consistent. Every part except the last ends on a cliffhanger. Keep Arabic. Do not rename or alter existing character ids.\nCURRENT:\n"+json.dumps(keep,ensure_ascii=False)+"\nOWNER CHANGE REQUEST: "+text)
+    if len(r.get("parts",[]))!=int(r.get("total_parts",0)): raise SystemExit("edit produced inconsistent parts; unchanged")
+    for k in keep:
+        if k in r: s[k]=r[k]
+    s["idea"]="proposed";story.save(s);return f"{sid} edited"
 if __name__=="__main__":
     a=sys.argv[1];e=os.environ;sid=e.get("C_STORY") or None;n=int(e.get("C_PART") or 0);txt=(e.get("C_TEXT") or "").strip()[:1500] or None
     try:
-        msg={"approve":lambda:approve(sid,n),"reject":lambda:regen(sid,n,None),"edit":lambda:regen(sid,n,txt),"generate":lambda:generate(e.get("C_NICHE"),txt)}[a]()
+        msg={"approve":lambda:approve(sid,n),"reject":lambda:regen(sid,n,None),"edit":lambda:regen(sid,n,txt),"generate":lambda:generate(e.get("C_NICHE"),txt),"propose":lambda:propose(e.get("C_NICHE"),3),"topup":topup,"idea_approve":lambda:idea_set(sid,"approved"),"idea_reject":lambda:idea_set(sid,"rejected"),"idea_edit":lambda:idea_edit(sid,txt)}[a]()
         ok=True
     except SystemExit as x: msg=str(x);ok=False
     json.dump({"action":a,"story":sid,"part":n,"ok":ok,"msg":msg,"at":datetime.datetime.now().astimezone().isoformat(timespec="seconds")},open(f"{ROOT}/last_control.json","w"),ensure_ascii=False)
