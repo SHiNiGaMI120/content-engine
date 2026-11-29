@@ -17,6 +17,11 @@ def upload_story(s,part,path,meta=None,privacy="private"):
     vid=upload(path,m["title"],m["description"],m["tags"],privacy)
     cv=os.path.join(os.path.dirname(path),"cover.jpg")
     m["thumbnail"]=set_thumbnail(vid,cv) if os.path.exists(cv) else "no cover"
+    try:
+        import datetime
+        pf=os.path.join(os.getenv("ENGINE_DATA","data"),"published.json");d=json.load(open(pf)) if os.path.exists(pf) else {}
+        d[f"{s['id']}/{part}"]={"platform":"youtube","id":vid,"privacy":privacy,"at":datetime.datetime.now().astimezone().isoformat(timespec="seconds")};json.dump(d,open(pf,"w"),indent=1)
+    except Exception: pass
     return vid,m
 def set_thumbnail(vid,cover):
     """Best effort: custom thumbnails may need the channel to be verified; never fails the upload."""

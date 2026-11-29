@@ -1,0 +1,28 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#14110f"><title>محرك المحتوى</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#14110f;color:#f3ece6;font-family:system-ui,"Noto Sans Arabic",sans-serif}
+header{padding:18px 16px 10px;position:sticky;top:0;background:#14110f;z-index:2;border-bottom:1px solid #2a2420}h1{margin:0;font-size:20px}
+.stats{display:flex;gap:8px;margin-top:10px;overflow-x:auto}.stat{background:#201a16;border-radius:12px;padding:8px 12px;min-width:110px;white-space:nowrap}.stat b{display:block;font-size:18px}.stat span{font-size:11px;color:#b9aca1}
+section{padding:14px 16px}h2{margin:0 0 10px;font-size:17px;display:flex;align-items:center;gap:8px}.dot{width:12px;height:12px;border-radius:50%}
+.story{background:#1b1612;border-radius:16px;padding:12px;margin-bottom:12px}.story h3{margin:0 0 4px;font-size:15px}.sub{font-size:12px;color:#b9aca1;margin-bottom:10px}
+.parts{display:flex;gap:10px;overflow-x:auto;padding-bottom:4px}.part{flex:0 0 120px}.cv{width:120px;aspect-ratio:9/16;border-radius:12px;background:#2a2420;object-fit:cover;display:flex;align-items:center;justify-content:center;color:#7d7168;font-size:12px}
+.badge{display:inline-block;margin-top:6px;padding:3px 9px;border-radius:99px;font-size:11px;font-weight:600}
+.public{background:#1f6b3a}.private{background:#6b5a1f}.review{background:#1f4a6b}.todo{background:#3a332e;color:#b9aca1}
+a{color:#7fb7ff;font-size:12px;text-decoration:none}.pn{font-size:12px;margin-top:5px}
+</style></head><body><header><h1>محرك المحتوى</h1><div class="stats" id="stats"></div></header><main id="m"></main>
+<script>
+const L={public:"منشور",private:"خاص",review:"جاهز للمراجعة",todo:"لم يُنتج بعد"};
+fetch("data.json").then(r=>r.json()).then(d=>{
+ const s=document.getElementById("stats"),lr=d.last_run;
+ const stat=(v,l)=>`<div class="stat"><b>${v}</b><span>${l}</span></div>`;
+ let n=0,pub=0,rev=0;for(const k in d.niches)for(const st of d.niches[k].stories)for(const p of st.parts){if(p.status=="public")pub++;if(p.status=="review")rev++}
+ s.innerHTML=stat(pub,"منشور")+stat(rev,"بانتظار موافقتك")+stat(lr?lr.minutes+" د":"-","آخر تشغيل")+stat(d.neurons_used!=null?d.neurons_used+" / 10000":"-","نيوترون اليوم");
+ let h="";for(const k in d.niches){const N=d.niches[k];h+=`<section><h2><span class="dot" style="background:${N.color}"></span>${N.name}</h2>`;
+  for(const st of N.stories){h+=`<div class="story"><h3>${st.title}</h3><div class="sub">${st.done} من ${st.total} أجزاء جاهزة</div><div class="parts">`;
+   for(const p of st.parts){h+=`<div class="part">${p.cover?`<img class="cv" src="${p.cover}">`:`<div class="cv">الجزء ${p.n}</div>`}<div class="pn">الجزء ${p.n}</div><span class="badge ${p.status}">${L[p.status]}</span>${p.yt?`<div><a href="https://www.youtube.com/watch?v=${p.yt}" target="_blank">فتح على يوتيوب</a></div>`:""}</div>`}
+   h+=`</div></div>`}
+  h+=`</section>`}
+ if(lr&&lr.errors&&lr.errors.length)h+=`<section><h2>أخطاء آخر تشغيل</h2>${lr.errors.map(e=>`<div class="story">${e[0]}: ${e[1]}</div>`).join("")}</section>`;
+ document.getElementById("m").innerHTML=h});
+if("serviceWorker"in navigator)navigator.serviceWorker.register("sw.js");
+</script></body></html>
