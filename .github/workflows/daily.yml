@@ -5,6 +5,7 @@ on:
     inputs:
       story_id: {description: "continue this story id (blank = auto)", required: false}
       niche: {description: "start a new story in this niche (blank = rotation)", required: false}
+      skip_niches: {description: "comma list of niches to skip in the rotation (already done today)", required: false}
 permissions:
   contents: write
   actions: read
@@ -46,6 +47,7 @@ jobs:
           ENGINE_DATA: data
           STORY_ID: ${{ inputs.story_id }}
           NICHE: ${{ inputs.niche }}
+          SKIP_NICHES: ${{ inputs.skip_niches }}
       - name: upload videos for approval (kept 7 days)
         uses: actions/upload-artifact@v4
         with:

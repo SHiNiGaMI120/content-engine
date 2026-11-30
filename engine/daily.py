@@ -1,3 +1,4 @@
+import os
 """Daily generation loop: rotates niches, continues unfinished series first, then asks for approval. Run by bot.py scheduler thread."""
 import json,os,datetime
 from . import story
@@ -33,6 +34,7 @@ def run_batch(progress=print):
     c=cfg();out=[];skipped=[]
     rot=c["niche_rotation"]
     for k in range(c.get("videos_per_day",c["parts_per_day"])):
+        if rot[k%len(rot)] in [x.strip() for x in os.getenv('SKIP_NICHES','').split(',') if x.strip()]: continue
         if budget.videos_affordable()<1 and not (poll.available() or agnes.available()): ERRORS.append((rot[k%len(rot)],'OverBudget: Cloudflare free neurons used up, no fallback'));skipped.append(k);continue
         try:
             s=pick_niche(rot[k%len(rot)]);out.append((s,story.make_next(s,progress)))

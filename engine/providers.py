@@ -6,13 +6,25 @@ def _key():
     k=os.getenv("GEMINI_API_KEY")
     if not k: raise RuntimeError("GEMINI_API_KEY missing")
     return k
+_last=[0.0]
 def _post(model,body):
+    """Gemini free tier is rate limited per minute: pace calls (GEMINI_MIN_GAP s apart) and back off hard on 429/5xx."""
     import time
-    vis='inline_data' in json.dumps(body)[:200000] and 'inlineData' not in '' and len(json.dumps(body))>20000
-    for _t in range(1 if vis else 5):
-        r=requests.post(f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",headers={"x-goog-api-key":_key()},json=body,timeout=(25 if vis else 180))
+    gap=float(os.getenv("GEMINI_MIN_GAP","4.2"))
+    vis=len(json.dumps(body))>20000
+    waits=[0,20,40,70,100] if True else [0]
+    r=None
+    for _t,w in enumerate(waits):
+        if w: time.sleep(w)
+        d=_last[0]+gap-time.time()
+        if d>0: time.sleep(d)
+        _last[0]=time.time()
+        try: r=requests.post(f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",headers={"x-goog-api-key":_key()},json=body,timeout=(60 if vis else 180))
+        except requests.exceptions.RequestException as e:
+            if _t==len(waits)-1: raise
+            continue
         if r.status_code not in (429,500,502,503,504): break
-        time.sleep(4*(_t+1))
+        print("Gemini",r.status_code,"retry",_t+1,flush=True)
     r.raise_for_status();return r.json()
 def llm_json(prompt,schema_hint=""):
     if os.getenv("PROVIDER")=="mock" or os.getenv("TEXT_MOCK"): return json.load(open(os.path.join(os.environ["MOCK_DIR"],"script.json" if "Write part" in prompt else "plan.json")))
