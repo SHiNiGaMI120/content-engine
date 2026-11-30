@@ -14,7 +14,7 @@ def image(prompt,refs,out):
     acc,tok=os.environ["CF_ACCOUNT_ID"],os.environ["CF_API_TOKEN"]
     files={"prompt":(None,prompt),"width":(None,str(W)),"height":(None,str(H))}
     for i,r in enumerate(refs[:4]): files[f"input_image_{i}"]=(os.path.basename(r),open(r,"rb"),"image/png")
-    def post(f): return requests.post(f"https://api.cloudflare.com/client/v4/accounts/{acc}/ai/run/{MODEL}",headers={"Authorization":"Bearer "+tok},files=f,timeout=180)
+    def post(f): return requests.post(f"https://api.cloudflare.com/client/v4/accounts/{acc}/ai/run/{MODEL}",headers={"Authorization":"Bearer "+tok},files=f,timeout=75)
     r=post(files)
     for k in (1,2,3):
         if r.status_code!=400: break

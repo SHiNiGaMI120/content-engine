@@ -80,8 +80,9 @@ def image(prompt,refs,out):
     if os.getenv("IMAGE_PROVIDER","cloudflare")=="cloudflare" and os.getenv("PROVIDER")!="mock":
         from . import cf,poll,agnes
         try: return cf.image(prompt,refs,out)
-        except cf.OverBudget:
+        except Exception as _e:
             if not (agnes.available() or poll.available()): raise
+            if not isinstance(_e,cf.OverBudget): print("Cloudflare error, using fallback:",repr(_e)[:150],flush=True)
         if agnes.available():
             try:
                 print("Cloudflare refused -> Agnes fallback",flush=True);return agnes.image(prompt,refs,out)
