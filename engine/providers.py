@@ -7,9 +7,13 @@ def _key():
     if not k: raise RuntimeError("GEMINI_API_KEY missing")
     return k
 _last=[0.0]
+_storm=[0]
 def _post(model,body):
-    """Gemini free tier is rate limited per minute: pace calls (GEMINI_MIN_GAP s apart) and back off hard on 429/5xx."""
+    """Gemini free tier is rate limited per minute: pace calls (GEMINI_MIN_GAP s apart) and back off on 429/5xx.
+    After 6 throttled responses in one process, consider Gemini down for this run and raise at once so
+    callers fall back to Pollinations instead of burning minutes per call."""
     import time
+    if _storm[0]>=6: raise RuntimeError("Gemini storming, disabled for this run")
     gap=float(os.getenv("GEMINI_MIN_GAP","4.2"))
     vis=len(json.dumps(body))>20000
     waits=[0,8,20]
@@ -25,6 +29,7 @@ def _post(model,body):
             continue
         if r.status_code not in (429,500,502,503,504): break
         print("Gemini",r.status_code,"retry",_t+1,flush=True)
+        if r.status_code==429: _storm[0]+=1
     r.raise_for_status();return r.json()
 _plast=[0.0]
 def _loads(t):
