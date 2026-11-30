@@ -29,11 +29,11 @@ def pick_niche(niche):
 ERRORS=[]
 def run_batch(progress=print):
     """One video per niche per day, but only as many as the free neuron budget affords. Surplus niches are skipped, never paid for."""
-    from . import budget,cf,poll
+    from . import budget,cf,poll,agnes
     c=cfg();out=[];skipped=[]
     rot=c["niche_rotation"]
     for k in range(c.get("videos_per_day",c["parts_per_day"])):
-        if budget.videos_affordable()<1 and not poll.available(): ERRORS.append((rot[k%len(rot)],'OverBudget: Cloudflare free neurons used up, no fallback'));skipped.append(k);continue
+        if budget.videos_affordable()<1 and not (poll.available() or agnes.available()): ERRORS.append((rot[k%len(rot)],'OverBudget: Cloudflare free neurons used up, no fallback'));skipped.append(k);continue
         try:
             s=pick_niche(rot[k%len(rot)]);out.append((s,story.make_next(s,progress)))
         except cf.OverBudget: ERRORS.append((rot[k%len(rot)],'OverBudget: Cloudflare refused (429), fallback unavailable'));skipped.append(k);break
