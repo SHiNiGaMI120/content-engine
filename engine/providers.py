@@ -25,7 +25,11 @@ def vision_json(prompt,image_path):
     return json.loads(j["candidates"][0]["content"]["parts"][0]["text"])
 def image(prompt,refs,out):
     if os.getenv("IMAGE_PROVIDER","cloudflare")=="cloudflare" and os.getenv("PROVIDER")!="mock":
-        from . import cf;return cf.image(prompt,refs,out)
+        from . import cf,poll
+        try: return cf.image(prompt,refs,out)
+        except cf.OverBudget:
+            if not poll.available(): raise
+            print("Cloudflare refused -> Pollinations fallback",flush=True);return poll.image(prompt,refs,out)
     """Generate a scene image. refs = reference images of the characters in the scene (keeps them consistent)."""
     if os.getenv("PROVIDER")=="mock":
         import shutil;shutil.copy(os.environ["MOCK_IMAGE"],out);return out
