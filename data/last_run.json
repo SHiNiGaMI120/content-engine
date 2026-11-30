@@ -1,14 +1,10 @@
 {
- "minutes": 22.0,
- "results": [
-  {
-   "niche": "legends_adventure",
-   "story": "legends_adventure-1796028420",
-   "title": "نصل الرياح في قصر السحاب المعلق",
-   "part": 2,
-   "of": 3,
-   "video": "data/stories/legends_adventure-1796028420/part2/part2.mp4"
-  }
- ],
- "errors": []
+ "minutes": 28.1,
+ "results": [],
+ "errors": [
+  [
+   "veg_market",
+   "HTTPError('502 Server Error: Bad Gateway for url: https://api.cloudflare.com/client/v4/accounts/c8421b08fd08e141448cb5afa4fa3d9f/ai/run/@cf/black-forest-labs/flux-2-klein-4b')"
+  ]
+ ]
 }
