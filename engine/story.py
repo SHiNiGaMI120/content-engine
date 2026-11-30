@@ -62,7 +62,12 @@ Every part except the last must end on a cliffhanger question; the last part res
     save(s);return s
 
 def _expr(c):
-    return ("a clearly visible MENACING face: narrow angry eyes, sharp slanted eyebrows, a cruel sneering grin with sharp teeth, villainous look, never friendly" if c.get("role")=="villain" else "a clearly visible cute expressive FACE: big round eyes with eyebrows and a small smiling mouth")
+    if c.get("role")=="villain":
+        return "a clearly visible MENACING face: narrow angry eyes, sharp slanted eyebrows, a cruel sneering grin with sharp teeth, villainous look, never friendly"
+    lk=(c.get("look") or "").lower()
+    if any(w in lk for w in ("adult","woman","young man","old ","elderly","grandmother","grandfather","caretaker","man around","man in his","man with")):
+        return "a clearly visible expressive ADULT face with natural adult proportions: eyes with eyebrows, nose and mouth"
+    return "a clearly visible cute expressive FACE: big round eyes with eyebrows and a small smiling mouth"
 def ensure_refs(s):
     for c in s["characters"]:
         out=os.path.join(sdir(s["id"]),"refs",c["id"]+".png")
@@ -74,10 +79,26 @@ def ensure_refs(s):
                 if not v or v.get("ok",True): break
     return {c["id"]:os.path.join(sdir(s["id"]),"refs",c["id"]+".png") for c in s["characters"]}
 
+def ground_looks(s,progress=print):
+    """One cached vision pass per character: describe the ACTUAL reference image so the script and
+    scene prompts match what the images show (child vs adult, clothing, items). Stored on the
+    character as 'grounded' and persisted in state.json; used in place of 'look' everywhere."""
+    refs=ensure_refs(s);changed=False
+    for c in s["characters"]:
+        if c.get("grounded"): continue
+        p=refs.get(c["id"])
+        if not p or not os.path.exists(p): continue
+        try:
+            v=providers.vision_json('Describe the character in this reference image in ONE compact English sentence for a story writer and an image generator: apparent age group (child, teenager, young adult, adult, elderly), gender presentation, build, hair, exact clothing and colors, and any held or worn items. Begin the sentence with the age group. Describe ONLY what is visible. Return JSON {"d":str}.',p)
+            d=(v or {}).get("d")
+            if d: c["grounded"]=d;changed=True
+        except Exception as e: progress(f"ground look fallback for {c.get('id')}: {e}")
+    if changed: save(s)
+
 def write_part(s,n,note=None,base=None):
     assert n==len(s["done"])+1, f"next part is {len(s['done'])+1}"
     last=n==s["total_parts"]
-    cast="\n".join(f"- {c['id']}: {c['name']}: {c['look']}" for c in s["characters"])
+    cast="\n".join(f"- {c['id']}: {c['name']}: {c.get('grounded') or c['look']}" for c in s["characters"])
     prev="\n".join(f"Part {i+1} recap: {r}" for i,r in enumerate(s["recaps"]))
     outline="\n".join(f"Part {p['n']}: {p['summary']} | ending: {p['ending']}" for p in s["parts"])
     p=f"""Write part {n} of {s['total_parts']} of the story "{s['title']}". Cast (never change their look or names):
@@ -123,7 +144,8 @@ def dur(path): return float(subprocess.check_output(["ffprobe","-v","error","-sh
 def _t(x): h=int(x//3600);m=int(x%3600//60);return f"{h}:{m:02d}:{x%60:05.2f}"
 from . import budget
 def _gen(s,i,sc,ids,refs,byid,looks,img,progress):
-    prompt=f"{s['style']}. Use the attached reference images: keep these characters EXACTLY identical (same head, colors, clothes). Scene: {sc['image_prompt']}. Camera: medium shot or close-up, every character faces the camera with a LARGE head and a clearly visible face (two eyes, mouth, expression); never faceless, never turned away, never a wide shot where faces are tiny. The speaking character ({byid[sc['speaker']]['name'] if sc.get('speaker') in byid else ''}) is framed in a medium close-up from the chest up with the face large and well lit. Eyes are always natural (white with dark pupils), never glowing, never blue-lit. Characters: {looks}. Vertical 9:16. No text, no signs, no letters anywhere. Characters keep big expressive eyes and a mouth."
+    _ad="adult" in s['style'].lower()
+    prompt=f"{s['style']}. Use the attached reference images: keep these characters EXACTLY identical (same face, age, colors, clothes). Scene: {sc['image_prompt']}. Camera: medium shot or close-up, every character faces the camera with a clearly visible face (two eyes, mouth, expression); never faceless, never turned away, never a wide shot where faces are tiny. The speaking character ({byid[sc['speaker']]['name'] if sc.get('speaker') in byid else ''}) is framed in a medium close-up from the chest up with the face large and well lit. Eyes are always natural (white with dark pupils), never glowing, never blue-lit. Characters: {looks}. Vertical 9:16. No text, no signs, no letters anywhere. "+("Characters keep natural adult proportions and expressive adult faces." if _ad else "Characters keep big expressive eyes and a mouth.")
     for attempt in (1,2,3):
         providers.image(prompt,[refs[x] for x in ids],img)
         try: v=providers.vision_json('Compare this scene with the character descriptions: '+looks+'. Return JSON {"match":true|false,"problem":str}. match=false if ANY character has no visible face (blank, faceless or hidden face, missing eyes or mouth), if a villain looks friendly or smiling instead of menacing, if a character head/color/outfit differs, has human face instead of the described head, extra limbs, or text appears.',img)
@@ -141,10 +163,10 @@ def build_part(s,n,script,progress=print):
         mp3=f"{d}/a{i}.mp3";vn,vr,vp=voice_for(s,sc.get("speaker"));cf_=f"{d}/a{i}.json"
         if os.path.exists(cf_) and os.path.exists(mp3): words=[tuple(x) for x in json.load(open(cf_))]
         else:
-            spoken=sc.get("tts") or (sc["narration"] if s["niche"]=="egypt_daily" else tashkeel(sc["narration"]));sc["tts"]=spoken;words=[(a,b,strip_dia(w)) for a,b,w in asyncio.run(_tts(spoken,vn,vr,mp3,vp))];json.dump(words,open(cf_,"w"))
+            spoken=sc.get("tts") or (sc["narration"] if s["niche"]=="egypt_daily" else tashkeel(sc["narration"]));sc["tts"]=spoken;keep_dia=s["niche"]!="egypt_daily";words=[(a,b,w if keep_dia else strip_dia(w)) for a,b,w in asyncio.run(_tts(spoken,vn,vr,mp3,vp))];json.dump(words,open(cf_,"w"))
         ad=dur(mp3)+0.25
         img=f"{d}/s{i}.png";ids=[x for x in sc.get("characters",[]) if x in byid]
-        looks=" ".join(f"[{byid[x]['name']}: {byid[x]['look']}]" for x in ids)
+        looks=" ".join(f"[{byid[x]['name']}: {byid[x].get('grounded') or byid[x]['look']}]" for x in ids)
         if not os.path.exists(img): _gen(s,i,sc,ids,refs,byid,looks,img,progress)
         lay=None;lf=f"{d}/lay{i}.json"
         if os.path.exists(lf): lay=json.load(open(lf))
@@ -217,6 +239,7 @@ def make_next(s,progress=print):
     n=len(s["done"])+1
     if n>s["total_parts"]: raise RuntimeError("story finished")
     dr=os.path.join(sdir(s['id']),f'part{n}');os.makedirs(dr,exist_ok=True);dp=os.path.join(dr,'draft.json')
+    ground_looks(s,progress)
     if os.path.exists(dp): sc=json.load(open(dp))
     else: sc=write_part(s,n);json.dump(sc,open(dp,'w'),ensure_ascii=False)
     return build_part(s,n,sc,progress)

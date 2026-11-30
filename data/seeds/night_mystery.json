@@ -2,7 +2,7 @@
  {
   "id": "girl",
   "name": "ليلى",
-  "look": "brave girl in yellow raincoat holding a flashlight",
+  "look": "brave young Egyptian woman in her late twenties, long black hair, wearing a yellow raincoat over dark clothes and holding a flashlight",
   "voice": "female2",
   "role": "hero",
   "ref": "data/seeds/night_mystery/girl.png"
@@ -10,15 +10,15 @@
  {
   "id": "boy",
   "name": "عمر",
-  "look": "nervous boy with big round glasses and scarf",
-  "voice": "child",
+  "look": "nervous man around 30, clean-shaven, with big round glasses, a beige scarf and a dark green jacket",
+  "voice": "male1",
   "role": "ally",
   "ref": "data/seeds/night_mystery/boy.png"
  },
  {
   "id": "caretaker",
   "name": "العم حسّان",
-  "look": "old caretaker with long grey beard holding a lantern",
+  "look": "old caretaker around 70 with a long grey beard, wearing an olive coat and holding a lantern",
   "voice": "deep",
   "role": "ally",
   "ref": "data/seeds/night_mystery/caretaker.png"
