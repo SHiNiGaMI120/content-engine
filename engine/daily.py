@@ -33,7 +33,9 @@ def run_batch(progress=print):
     from . import budget,cf,poll,agnes
     c=cfg();out=[];skipped=[]
     rot=c["niche_rotation"]
+    import time as _t;_t0=_t.time()
     for k in range(c.get("videos_per_day",c["parts_per_day"])):
+        if _t.time()-_t0>float(os.getenv('MAX_START_MIN','70'))*60: ERRORS.append((rot[k%len(rot)],'skipped: run time budget used, will be built next run'));continue
         if rot[k%len(rot)] in [x.strip() for x in os.getenv('SKIP_NICHES','').split(',') if x.strip()]: continue
         if budget.videos_affordable()<1 and not (poll.available() or agnes.available()): ERRORS.append((rot[k%len(rot)],'OverBudget: Cloudflare free neurons used up, no fallback'));skipped.append(k);continue
         try:

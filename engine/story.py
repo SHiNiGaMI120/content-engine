@@ -165,6 +165,7 @@ def _gen(s,i,sc,ids,refs,byid,looks,img,progress):
             progress(f"scene {i} rejected (plain empty background), retry");budget.record(0,ok=False)
             prompt+=" Fix: the background came out plain and empty - fill the ENTIRE frame with a rich detailed environment: props, depth layers, visible light sources."
             continue
+        if providers._storm[0]>=6 and not os.getenv('FORCE_VISION'): return  # Gemini down: Pollinations vision is slow and strict, accept the image (flat-background check already ran)
         if not ids: return  # no characters in this scene: nothing to match, skip the check (saves regenerations)
         try: v=providers.vision_json('Compare ONLY the characters in this scene with the character descriptions: '+looks+'. The descriptions come from plain reference sheets: completely IGNORE the background, setting, props, other people and camera angle of the scene (its environment is intentional and always correct, and background details in the descriptions do not apply). Return JSON {"match":true|false,"problem":str}. match=false if ANY character has no visible face (blank, faceless or hidden face, missing eyes or mouth), if a villain looks friendly or smiling instead of menacing, if a character head/color/outfit differs, has human face instead of the described head, extra limbs, or readable text or letters appear anywhere.',img)
         except Exception: v=None
