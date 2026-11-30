@@ -1,0 +1,130 @@
+{
+ "recap_line": "سيقوم حكيم وفخور باستخدام ذكائهما ومعرفتهما لإسقاط صدى واستعادة البلورات.",
+ "caption": "مهمة إنقاذ محفوفة بالمخاطر! هل سيتمكن أصدقاؤنا من النجاة من فخ صدى المظلم؟",
+ "hashtags": [
+  "قصص_أطفال",
+  "مهمة_الصدى",
+  "مغامرات",
+  "ذكاء",
+  "حكايات",
+  "تعاون",
+  "قصص_مشوقة"
+ ],
+ "thumbnail_concept": "The camel and rooster standing on a crumbling stone bridge over a dark abyss, glowing crystals in the background. Text: صدى الظلام يتربص",
+ "call_to_action": "هل تظن أن حكيم وفخور سينجحان في خطتهما؟ شاركنا رأيك في التعليقات!",
+ "best_post_time": "18:00-20:00 Cairo time, as it is the prime time for families to watch stories together after dinner.",
+ "alt_hooks": [
+  "توقفوا! الجسر ينهار تحت أقدامنا!",
+  "مكار في خطر، علينا التحرك الآن قبل فوات الأوان!"
+ ],
+ "scenes": [
+  {
+   "speaker": "الجمل حكيم",
+   "narration": "توقفوا! الجسر ينهار تحت أقدامنا، لقد استدرجنا صدى إلى فخ محكم في هذا الكهف المهجور!",
+   "characters": [
+    "الجمل حكيم",
+    "الديك فخور"
+   ],
+   "image_prompt": "A crumbling ancient stone bridge inside a dark cavern with stalactites, glowing moss on walls, stone debris falling into a deep dark void below, dim cinematic lighting.",
+   "tts": "تَوَقَّفُوا! الْجِسْرُ يَنْهَارُ تَحْتَ أَقْدَامِنَا، لَقَدِ اسْتَدْرَجَنَا صَدَى إِلَى فَخٍّ مُحْكَمٍ فِي هَذَا الْكَهْفِ الْمَهْجُورِ!"
+  },
+  {
+   "speaker": "الديك فخور",
+   "narration": "لا وقت للذعر يا حكيم، يجب أن نجد مكار، هل تسمع صدى أصواته من وراء تلك البلورات السوداء؟",
+   "characters": [
+    "الجمل حكيم",
+    "الديك فخور"
+   ],
+   "image_prompt": "Close up of the rooster looking concerned, pointing his wing toward a pile of glowing black crystals resting on a rocky ledge.",
+   "tts": "لَا وَقْتَ لِلذُّعْرِ يَا حَكِيمُ، يَجِبُ أَنْ نَجِدَ مَكَّارَ، هَلْ تَسْمَعُ صَدَى أَصْوَاتِهِ مِنْ وَرَاءِ تِلْكَ الْبِلُّورَاتِ السَّوْدَاءِ؟"
+  },
+  {
+   "speaker": "الخفاش صدى",
+   "narration": "أصواتكم ستصبح ملكي قريباً، لن يخرج أحد من هذا الكهف ليرى نور الشمس مجدداً!",
+   "characters": [
+    "الخفاش صدى"
+   ],
+   "image_prompt": "The bat with glowing yellow eyes hovering mid-air, wearing a formal suit and cape, wings spread wide against a background of dark jagged cavern rocks.",
+   "tts": "أَصْوَاتُكُمْ سَتُصْبِحُ مِلْكِي قَرِيباً، لَنْ يَخْرُجَ أَحَدٌ مِنْ هَذَا الْكَهْفِ لِيَرَى نُورَ الشَّمْسِ مُجَدَّداً!"
+  },
+  {
+   "speaker": "الجمل حكيم",
+   "narration": "ابتعد يا صدى، لن نسمح لك بسرقة المزيد من ألحان غابتنا، نحن هنا لاستعادة مكار!",
+   "characters": [
+    "الجمل حكيم",
+    "الخفاش صدى"
+   ],
+   "image_prompt": "The camel adjusting his round glasses, standing firm on the edge of a cracked stone platform, facing the bat.",
+   "tts": "ابْتَعِدْ يَا صَدَى، لَنْ نَسْمَحَ لَكَ بِسَرِقَةِ الْمَزِيدِ مِنْ أَلْحَانِ غَابَتِنَا، نَحْنُ هُنَا لِاسْتِعَادَةِ مَكَارٍ!"
+  },
+  {
+   "speaker": "الخفاش صدى",
+   "narration": "ألحان؟ سأجعل صمتكم أبدياً بصرختي التي تمزق الجدران وتطفئ كل بصيص أمل!",
+   "characters": [
+    "الخفاش صدى"
+   ],
+   "image_prompt": "The bat opening his mouth wide, sound waves depicted as distortion in the dark air, swirling around the cave.",
+   "tts": "أَلْحَانٌ؟ سَأَجْعَلُ صَمْتَكُمْ أَبَدِيًّا بِصَرْخَتِي الَّتِي تُمَزِّقُ الْجُدْرَانَ وَتُطْفِئُ كُلَّ بَصِيصِ أَمَلٍ!"
+  },
+  {
+   "speaker": "الديك فخور",
+   "narration": "سأواجه صراخك بصوتي العالي، استعد يا صدى لتعرف قوة الغابة التي تحاول تدميرها!",
+   "characters": [
+    "الديك فخور"
+   ],
+   "image_prompt": "The rooster taking a deep breath, chest puffed out, feathers ruffled, standing on a dangerous ledge.",
+   "tts": "سَأُوَاجِهُ صُرَاخَكَ بِصَوْتِي الْعَالِي، اسْتَعِدَّ يَا صَدَى لِتَعْرِفَ قُوَّةَ الْغَابَةِ الَّتِي تُحَاوِلُ تَدْمِيرَهَا!"
+  },
+  {
+   "speaker": "الخفاش صدى",
+   "narration": "صوتك مجرد طعام لبلوراتي، انظر كيف يتحول صياحك إلى موجة تدمر كل ما حولك!",
+   "characters": [
+    "الخفاش صدى",
+    "الديك فخور"
+   ],
+   "image_prompt": "The bat catching the rooster's sound wave with his dark cape, transforming it into a crackling violet energy spark.",
+   "tts": "صَوْتُكَ مُجَرَّدُ طَعَامٍ لِبِلَوْرَاتِي، انْظُرْ كَيْفَ يَتَحَوَّلُ صِيَاحُكَ إِلَى مَوْجَةٍ تُدَمِّرُ كُلَّ مَا حَوْلَكَ!"
+  },
+  {
+   "speaker": "الجمل حكيم",
+   "narration": "فخور، توقف! هو يمتص قوتنا ليقوي البلورات، نحن نساعده على تدمير الجسر بأنفسنا!",
+   "characters": [
+    "الجمل حكيم",
+    "الديك فخور"
+   ],
+   "image_prompt": "The camel grabbing the rooster's wing, looking at the stone bridge beneath them which is cracking significantly.",
+   "tts": "فَخُورٌ، تَوَقَّفْ! هُوَ يَمْتَصُّ قُوَّتَنَا لِيُقَوِّيَ الْبِلَوْرَاتِ، نَحْنُ نُسَاعِدُهُ عَلَى تَدْمِيرِ الْجِسْرِ بِأَنْفُسِنَا!"
+  },
+  {
+   "speaker": "الديك فخور",
+   "narration": "انظر يا حكيم! الجسر يهتز بشدة، الفجوة تحتنا تتسع والظلام يبتلع الصخور!",
+   "characters": [
+    "الديك فخور",
+    "الجمل حكيم"
+   ],
+   "image_prompt": "The floor of the cave breaking apart, rocks tumbling down into the abyss, dust rising in the air.",
+   "tts": "اُنْظُرْ يَا حَكِيمُ! الْجِسْرُ يَهْتَزُّ بِشِدَّةٍ، الْفَجْوَةُ تَحْتَنَا تَتَّسِعُ وَالظَّلَامُ يَبْتَلِعُ الصُّخُورَ!"
+  },
+  {
+   "speaker": "الخفاش صدى",
+   "narration": "الآن سقطتما في دوامة الصمت، لا مفر من هذا الظلام الذي يبتلع كل شيء!",
+   "characters": [
+    "الخفاش صدى",
+    "الجمل حكيم",
+    "الديك فخور"
+   ],
+   "image_prompt": "The bat laughing in the shadows while the bridge foundation collapses completely, the friends struggling to balance.",
+   "tts": "الْآنَ سَقَطْتُمَا فِي دَوَّامَةِ الصَّمْتِ، لَا مَفَرَّ مِنْ هَذَا الظَّلَامِ الَّذِي يَبْتَلِعُ كُلَّ شَيْءٍ!"
+  },
+  {
+   "speaker": "الجمل حكيم",
+   "narration": "هل يستطيع حكيم وفخور الثبات في مكانهما أم سيجرفهما الظلام نحو المجهول؟",
+   "characters": [
+    "الجمل حكيم",
+    "الديك فخور"
+   ],
+   "image_prompt": "A dramatic wide shot of the two characters clutching the remaining edge of the bridge as everything beneath them disappears into a deep, dark void.",
+   "tts": "هَلْ يَسْتَطِيعُ حَكِيمٌ وَفَخُورٌ الثَّبَاتَ فِي مَكَانِهِمَا أَمْ سَيَجْرِفُهُمَا الظَّلَامُ نَحْوَ الْمَجْهُولِ؟"
+  }
+ ]
+}

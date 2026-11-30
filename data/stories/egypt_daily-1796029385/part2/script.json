@@ -1,0 +1,123 @@
+{
+ "recap_line": "الرسالة الغامضة تظهر فجأة فوق المئذنة وتغير مجرى الأحداث.",
+ "caption": "مغامرة مشوقة فوق المئذنة! سر قديم بيظهر في وقت غير متوقع، يا ترى إيه حكاية الظرف اللي متعلق بطيارة عم سيد؟",
+ "hashtags": [
+  "#مغامرات",
+  "#حارة_مصرية",
+  "#قصص_أطفال",
+  "#غموض",
+  "#مغامرة_الطائرة_الورقية",
+  "#حكايات",
+  "#مصر"
+ ],
+ "thumbnail_concept": "سواق الميكروباص يتسلق السلم ويشير للظرف المعلق بالطيارة فوق المئذنة - سر الطيارة العجيبة",
+ "call_to_action": "تفتكروا إيه اللي جوه الظرف؟ شاركونا توقعاتكم في التعليقات!",
+ "best_post_time": "19:00-21:00 Cairo time, because families gather after dinner to watch short stories together.",
+ "alt_hooks": [
+  "يا خبر! الطيارة مش لوحدها فوق المئذنة، فيه حاجة غريبة متعلقة فيها!",
+  "مستحيل! السلم بيتأرجح بيا وأنا شايف حاجة بتلمع في طرف الطيارة!"
+ ],
+ "scenes": [
+  {
+   "narration": "يا عم سيد، الطيارة مش لوحدها فوق، فيه حاجة غريبة متعلقة في خيطها وبتلمع مع ضوء الشمس!",
+   "speaker": "سواق الميكروباص",
+   "characters": [
+    "سواق الميكروباص",
+    "عم سيد"
+   ],
+   "image_prompt": "The driver climbing a shaky wooden ladder leaned against the mosque's ancient stone wall, pointing up at a colorful kite stuck on the minaret, bright sunlight reflecting off a metallic object attached to the kite string.",
+   "tts": "يا عم سيد، الطيارة مش لوحدها فوق، فيه حاجة غريبة متعلقة في خيطها وبتلمع مع ضوء الشمس!"
+  },
+  {
+   "narration": "سيبك من الطيارة يا ابني، انزل بسرعة قبل ما تقع، المئذنة عالية جداً والأرض بعيدة تحت رجلك!",
+   "speaker": "عم سيد",
+   "characters": [
+    "عم سيد",
+    "سواق الميكروباص"
+   ],
+   "image_prompt": "Uncle Sayed standing below on the dusty cobblestone street, looking up with a worried expression, hands gripping his vest, colorful laundry hanging on balconies in the blurred background.",
+   "tts": "سيبك من الطيارة يا ابني، انزل بسرعة قبل ما تقع، المئذنة عالية جداً والأرض بعيدة تحت رجلك!"
+  },
+  {
+   "narration": "لا يا عم سيد، أنا قربت خلاص، ده مش مجرد خيط، ده ظرف قديم ومربوط بإحكام بخيط خيش!",
+   "speaker": "سواق الميكروباص",
+   "characters": [
+    "سواق الميكروباص"
+   ],
+   "image_prompt": "Close-up of the driver's face, his blue baseball cap visible, looking up at the kite which has a yellowed, sealed paper envelope tied to it, against a clear blue sky.",
+   "tts": "لا يا عم سيد، أنا قربت خلاص، ده مش مجرد خيط، ده ظرف قديم ومربوط بإحكام بخيط خيش!"
+  },
+  {
+   "narration": "ظرف؟ إيه اللي جاب ظرف لطيارة ورقية طارت في السما فجأة؟ هات الظرف ده بسرعة يا بطل!",
+   "speaker": "عم سيد",
+   "characters": [
+    "عم سيد",
+    "سواق الميكروباص"
+   ],
+   "image_prompt": "Uncle Sayed reaching up with his hands, excitement replacing his worry, the narrow alleyway architecture visible with arched windows.",
+   "tts": "ظرف؟ إيه اللي جاب ظرف لطيارة ورقية طارت في السما فجأة؟ هات الظرف ده بسرعة يا بطل!"
+  },
+  {
+   "narration": "استنوا، أنا حاسس إن السلم بيتحرك، الظرف ده تقيل جداً وكأنه مليان أسرار مش مجرد ورق!",
+   "speaker": "سواق الميكروباص",
+   "characters": [
+    "سواق الميكروباص",
+    "تيتة نعمة"
+   ],
+   "image_prompt": "The driver struggling to maintain balance on the ladder, his green floral shirt flapping in the wind, Grandma Neama standing nearby looking concerned.",
+   "tts": "استنوا، أنا حاسس إن السلم بيتحرك، الظرف ده تقيل جداً وكأنه مليان أسرار مش مجرد ورق!"
+  },
+  {
+   "narration": "يا ولدي خلى بالك، الظرف ده شكله من أيام زمان، الورق بتاعه أصفر ومكتوب عليه كلام بخط غريب!",
+   "speaker": "تيتة نعمة",
+   "characters": [
+    "تيتة نعمة",
+    "سواق الميكروباص"
+   ],
+   "image_prompt": "Grandma Neama in her cream floral dress looking up, holding her hijab in place, the mosque minaret towering above them in the fading light.",
+   "tts": "يا ولدي خلى بالك، الظرف ده شكله من أيام زمان، الورق بتاعه أصفر ومكتوب عليه كلام بخط غريب!"
+  },
+  {
+   "narration": "مسكت الطيارة! الظرف في إيدي، بس بصوا، فيه ختوم شمعية حمراء عليه زي اللي بنشوفها في الأفلام!",
+   "speaker": "سواق الميكروباص",
+   "characters": [
+    "سواق الميكروباص",
+    "عم سيد",
+    "تيتة نعمة"
+   ],
+   "image_prompt": "The driver carefully detaching the envelope from the kite while perched on the ladder, a look of awe on his face, the red wax seal clearly visible.",
+   "tts": "مسكت الطيارة! الظرف في إيدي، بس بصوا، فيه ختوم شمعية حمراء عليه زي اللي بنشوفها في الأفلام!"
+  },
+  {
+   "narration": "خايف أفتحه يتقطع، الورق بقى هش جداً من الرطوبة، ده أكيد موجود فوق المئذنة من سنين طويلة!",
+   "speaker": "عم سيد",
+   "characters": [
+    "عم سيد",
+    "سواق الميكروباص"
+   ],
+   "image_prompt": "The driver now back on the ground, handing the fragile envelope to Uncle Sayed, who inspects it with his thick mustache twitching in curiosity.",
+   "tts": "خايف أفتحه يتقطع، الورق بقى هش جداً من الرطوبة، ده أكيد موجود فوق المئذنة من سنين طويلة!"
+  },
+  {
+   "narration": "الريح رجعت تشد، كأنها مش عايزانا نعرف إيه اللي مكتوب، إيدي بتترعش وأنا بلمس الختم ده!",
+   "speaker": "تيتة نعمة",
+   "characters": [
+    "تيتة نعمة",
+    "عم سيد"
+   ],
+   "image_prompt": "The three of them huddled together in the alleyway, the envelope held between their hands, shadows growing long as evening approaches.",
+   "tts": "الريح رجعت تشد، كأنها مش عايزانا نعرف إيه اللي مكتوب، إيدي بتترعش وأنا بلمس الختم ده!"
+  },
+  {
+   "narration": "يا ترى هل الرسالة اللي بتحملها الطيارة هي سر مدفون في الحارة من سنين، وإيه اللي ممكن يكون مكتوب جواها؟",
+   "speaker": "عم سيد",
+   "characters": [
+    "عم سيد",
+    "تيتة نعمة",
+    "سواق الميكروباص"
+   ],
+   "image_prompt": "Close-up shot of the three characters looking intensely at the envelope, the light focusing on the mysterious seal, Part 2 ending frame.",
+   "tts": "يا ترى هل الرسالة اللي بتحملها الطيارة هي سر مدفون في الحارة من سنين، وإيه اللي ممكن يكون مكتوب جواها؟"
+  }
+ ]
+}

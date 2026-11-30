@@ -1,0 +1,124 @@
+{
+ "recap_line": "الجزء الثالث: كشف سر الرسائل المختبئة خلف دقات الساعة.",
+ "caption": "هل تجرؤ على دخول الغرفة التي يتوقف فيها الزمن؟ ليلى وعمر يواجهان الحقيقة المرعبة داخل البيت المهجور. شاهدوا الغموض يتكشف!",
+ "hashtags": [
+  "#ساعة_الزمن",
+  "#غموض",
+  "#قصص_رعب_خفيفة",
+  "#مغامرة",
+  "#القاهرة_القديمة",
+  "#أسرار",
+  "#إثارة"
+ ],
+ "thumbnail_concept": "A close-up of a broken clock face with a mysterious reflection in the glass. Text: سر الساعة المتوقفة",
+ "call_to_action": "من تعتقدون أنه يقف خلفهما في المرآة؟ شاركونا توقعاتكم في التعليقات!",
+ "best_time": "20:00-22:00 القاهرة، لأن الغموض يتناسب مع أجواء الليل والسهر.",
+ "alt_hooks": [
+  "لا تفتحوا هذا الباب، فما بالداخل لا ينتمي لعالمنا!",
+  "توقف الزمن، لكن دقات الساعة تزداد صخباً في الغرفة المهجورة."
+ ],
+ "scenes": [
+  {
+   "narration": "يا عم حسان، انظر، الباب يرتجف وكأن شيئاً يحاول الخروج لا الدخول!",
+   "speaker": "ليلى",
+   "characters": [
+    "ليلى",
+    "عمر",
+    "العم حسّان"
+   ],
+   "image_prompt": "Leila holds her flashlight trembling at a heavy, rotting wooden door in an ancient Cairo hallway, dust motes dancing in the beam, dark shadows, moody atmosphere.",
+   "tts": "يَا عَمُّ حَسَّانُ، انْظُرْ، الْبَابُ يَرْتَجِفُ وَكَأَنَّ شَيْئًا يُحَاوِلُ الْخُرُوجَ لَا الدُّخُولَ!"
+  },
+  {
+   "narration": "لا تتراجعوا الآن يا ليلى، الحقيقة لا تُكشف إلا لأولئك الذين يجرؤون على سماع دقات الزمن المكسور.",
+   "speaker": "العم حسّان",
+   "characters": [
+    "ليلى",
+    "عمر",
+    "العم حسّان"
+   ],
+   "image_prompt": "Uncle Hassan holds a glowing vintage lantern, his olive-green coat catching the dim yellow light, casting long shadows on cracked walls, interior of a decrepit Cairo house.",
+   "tts": "لَا تَتَرَاجَعُوا الْآنَ يَا لَيْلَى، الْحَقِيقَةُ لَا تُكْشَفُ إِلَّا لِأُولَئِكَ الَّذِينَ يَجْرُؤُونَ عَلَى سَمَاعِ دَقَّاتِ الزَّمَنِ الْمَكْسُورِ."
+  },
+  {
+   "narration": "انظر يا عمر، الغرفة فارغة تماماً، لكن هذا الصوت... إنه يصم الآذان ويجعل الأرضية تهتز تحت أقدامي!",
+   "speaker": "ليلى",
+   "characters": [
+    "ليلى",
+    "عمر"
+   ],
+   "image_prompt": "Leila stands in a dusty, dilapidated room with wooden floors, pointing at a central antique grandfather clock, debris on the floor, dim moonlight filtering through broken shutters.",
+   "tts": "اُنْظُرْ يَا عُمَرُ، الْغُرْفَةُ فَارِغَةٌ تَمَامًا، لَكِنَّ هَذَا الصَّوْتَ... إِنَّهُ يَصُمُّ الْآذَانَ وَيَجْعَلُ الْأَرْضِيَّةَ تَهْتَزُّ تَحْتَ أَقْدَامِي!"
+  },
+  {
+   "narration": "ليلى، هذا مستحيل، انظري إلى البندول، إنه ثابت كالموت، فمن أين يأتي هذا الضجيج المعدني الذي يمزق الجدران؟",
+   "speaker": "عمر",
+   "characters": [
+    "ليلى",
+    "عمر"
+   ],
+   "image_prompt": "Omar adjusts his glasses, looking intently at the motionless brass pendulum of the clock, the room is filled with cobwebs and peeling wallpaper.",
+   "tts": "لَيْلَى، هَذَا مُسْتَحِيلٌ، انْظُرِي إِلَى الْبَنْدُولِ، إِنَّهُ ثَابِتٌ كَالْمَوْتِ، فَمِنْ أَيْنَ يَأْتِي هَذَا الضَّجِيجُ الْمَعْدَنِيُّ الَّذِي يُمَزِّقُ الْجُدْرَانَ؟"
+  },
+  {
+   "narration": "ربما الساعة ليست مكسورة كما نظن، ربما هي عالقة في لحظة زمنية تحاول التحرر منا!",
+   "speaker": "ليلى",
+   "characters": [
+    "ليلى",
+    "عمر"
+   ],
+   "image_prompt": "Leila moves closer to the clock, her yellow raincoat vivid against the dull grey surroundings, her flashlight beam sweeping across the clock face.",
+   "tts": "رُبَّمَا السَّاعَةُ لَيْسَتْ مَكْسُورَةً كَمَا نَظُنُّ، رُبَّمَا هِيَ عَالِقَةٌ فِي لَحْظَةٍ زَمَنِيَّةٍ تُحَاوِلُ التَّحَرُّرَ مِنَّا!"
+  },
+  {
+   "narration": "توقفي يا ليلى، الغبار على الساعة يتحرك بنمط غريب، كأن أنفاساً خفية تلمس الزجاج!",
+   "speaker": "عمر",
+   "characters": [
+    "ليلى",
+    "عمر"
+   ],
+   "image_prompt": "Omar grabs Leila’s arm, his eyes wide behind his glasses, looking at the glass surface of the clock which shows ripples of dust like breath.",
+   "tts": "تَوَقَّفِي يَا لَيْلَى، الْغُبَارُ عَلَى السَّاعَةِ يَتَحَرَّكُ بِنَمَطٍ غَرِيبٍ، كَأَنَّ أَنْفَاسًا خَفِيَّةً تَلْمِسُ الزُّجَاجَ!"
+  },
+  {
+   "narration": "أشعر ببرودة شديدة تقترب منا، يا عم حسان، هل هذا جزء من اللعبة أم أننا في خطر حقيقي؟",
+   "speaker": "ليلى",
+   "characters": [
+    "ليلى",
+    "العم حسّان"
+   ],
+   "image_prompt": "Leila shivers in her grey sweater, looking back towards the doorway where Uncle Hassan stands, the lantern light flickering violently.",
+   "tts": "أَشْعُرُ بِبُرُودَةٍ شَدِيدَةٍ تَقْتَرِبُ مِنَّا، يَا عَمُّ حَسَّانُ، هَلْ هَذَا جُزْءٌ مِنَ اللُّعْبَةِ أَمْ أَنَّنَا فِي خَطَرٍ حَقِيقِيٍّ؟"
+  },
+  {
+   "narration": "الخطر بدأ حين وضعتم أقدامكم على عتبة هذا البيت، الآن لا مفر إلا بمواجهة ما يرفض الرحيل.",
+   "speaker": "العم حسّان",
+   "characters": [
+    "ليلى",
+    "عمر",
+    "العم حسّان"
+   ],
+   "image_prompt": "Uncle Hassan standing in the doorway, his face partially obscured by shadow, his expression stern and mysterious, the lantern light glowing intensely.",
+   "tts": "الخَطَرُ بَدَأَ حِينَ وَضَعْتُمْ أَقْدَامَكُمْ عَلَى عَتَبَةِ هَذَا الْبَيْتِ، الْآنَ لَا مَفَرَّ إِلَّا بِمُوَاجَهَةِ مَا يَرْفُضُ الرَّحِيلَ."
+  },
+  {
+   "narration": "سأقترب أكثر، يجب أن أعرف ما الذي يختبئ خلف هذا الزجاج العتيق!",
+   "speaker": "عمر",
+   "characters": [
+    "عمر"
+   ],
+   "image_prompt": "Omar steps forward, his hands reaching towards the glass of the grandfather clock, the room is dark and silent except for the rhythmic thumping sound.",
+   "tts": "سَأَقْتَرِبُ أَكْثَرَ، يَجِبُ أَنْ أَعْرِفَ مَا الَّذِي يَخْتَبِئُ خَلْفَ هَذَا الزُّجَاجِ الْعَتِيقِ!"
+  },
+  {
+   "narration": "يا إلهي، عندما اقتربت من الساعة، وجدت انعكاساً في زجاجها لا يظهر في الغرفة، فمن الذي يقف خلفنا في المرآة؟",
+   "speaker": "عمر",
+   "characters": [
+    "عمر",
+    "ليلى"
+   ],
+   "image_prompt": "Extreme close-up on Omar’s terrified face reflected in the antique clock glass, behind his reflection, a shadowy, indistinct figure is visible in the glass but absent in the room.",
+   "tts": "يَا إِلَهِي، عِنْدَمَا اقْتَرَبْتُ مِنَ السَّاعَةِ، وَجَدْتُ انْعِكَاسًا فِي زُجَاجِهَا لَا يَظْهَرُ فِي الْغُرْفَةِ، فَمَنِ الَّذِي يَقِفُ خَلْفَنَا فِي الْمِرْآةِ؟"
+  }
+ ]
+}
