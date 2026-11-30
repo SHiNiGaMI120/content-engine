@@ -1,0 +1,53 @@
+{
+ "id": "night_mystery-1796064410",
+ "niche": "night_mystery",
+ "style": "Stylized 3D animated feature-film look with semi-realistic adult characters (the same adults as the reference images), dark moody night setting, vertical 9:16, deep blue and amber light, mild suspense, never gore",
+ "voice": "ar-SA-HamedNeural",
+ "rate": "0%",
+ "title": "فوانيس الرياح المعلقة",
+ "total_parts": 3,
+ "characters": [
+  {
+   "id": "girl",
+   "name": "ليلى",
+   "look": "brave young Egyptian woman in her late twenties, long black hair, wearing a yellow raincoat over dark clothes and holding a flashlight",
+   "voice": "female2",
+   "role": "hero"
+  },
+  {
+   "id": "boy",
+   "name": "عمر",
+   "look": "nervous man around 30, clean-shaven, with big round glasses, a beige scarf and a dark green jacket",
+   "voice": "male1",
+   "role": "ally"
+  },
+  {
+   "id": "caretaker",
+   "name": "العم حسّان",
+   "look": "old caretaker around 70 with a long grey beard, wearing an olive coat and holding a lantern",
+   "voice": "deep",
+   "role": "ally"
+  }
+ ],
+ "parts": [
+  {
+   "n": 1,
+   "summary": "تصل ليلى وعمر والعم حسان إلى قرية جبلية مهجورة، حيث تتدلى من أسقف المنازل مئات الفوانيس النحاسية التي تشتعل فجأة دون وجود زيت أو فتائل. يلاحظ عمر أن لهب الفوانيس ليس برتقالياً، بل يميل للون الأزرق البارد الذي لا يبعث أي حرارة.",
+   "ending": "بينما نقترب من الفانوس الأكبر في ساحة القرية، سمعنا صوت همس جماعي يخرج من داخل النحاس البارد، فهل الفوانيس تخزن أصوات سكان القرية الذين رحلوا منذ زمن طويل؟"
+  },
+  {
+   "n": 2,
+   "summary": "يحاول العم حسان استخدام فانوسه الخاص لكسر الحاجز الصوتي للفوانيس المعلقة، فتتجاوب الفوانيس معه وتتحرك في الهواء لتشكل ممراً يؤدي إلى قبو تحت ساحة القرية. ليلى تقود الفريق للأسفل، حيث يجدون آلة ضخمة من النحاس والتروس تعمل بحركة الرياح الخارجية لتوليد تلك الأصوات.",
+   "ending": "تكتشف ليلى أن الآلة تتوقف عن العمل فقط عندما نطفئ جميع الفوانيس في الأعلى، لكن ظلاً غريباً بدأ يتشكل أمام المخرج ليمنعنا من العودة، فمن الذي يحرس هذه الآلة ولماذا يريد بقاء الأصوات حية؟"
+  },
+  {
+   "n": 3,
+   "summary": "يواجه الفريق الظل الذي يتضح أنه انعكاس ضوئي مبرمج لحماية المكان، ويقوم عمر بتعديل تروس الآلة لتعكس اتجاه الرياح بعيداً عن الفوانيس. تنطفئ الأضواء الزرقاء تدريجياً، ويختفي الهمس، وتعود القرية إلى صمتها الأبدي.",
+   "ending": "بعد خروجنا، نكتشف أن الفوانيس لم تكن تخزن أصوات الناس، بل كانت محاولة يائسة من صانعها للحفاظ على ذكريات القرية من النسيان، فهل قمنا بعمل صائب بإسكات التاريخ أم ارتكبنا خطأً لا يمكن إصلاحه؟"
+  }
+ ],
+ "final_resolution": "تدرك المجموعة أن التاريخ لا ينبغي أن يُحفظ عبر سجن الأصوات في آلات، بل من خلال نقله عبر الأجيال، ويقررون توثيق قصة القرية في سجلاتهم قبل المغادرة.",
+ "done": [],
+ "recaps": [],
+ "idea": "proposed"
+}

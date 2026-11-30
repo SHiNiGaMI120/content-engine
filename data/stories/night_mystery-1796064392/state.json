@@ -1,0 +1,53 @@
+{
+ "id": "night_mystery-1796064392",
+ "niche": "night_mystery",
+ "style": "Stylized 3D animated feature-film look with semi-realistic adult characters (the same adults as the reference images), dark moody night setting, vertical 9:16, deep blue and amber light, mild suspense, never gore",
+ "voice": "ar-SA-HamedNeural",
+ "rate": "0%",
+ "title": "مرايا القصر الغارق",
+ "total_parts": 3,
+ "characters": [
+  {
+   "id": "girl",
+   "name": "ليلى",
+   "look": "brave young Egyptian woman in her late twenties, long black hair, wearing a yellow raincoat over dark clothes and holding a flashlight",
+   "voice": "female2",
+   "role": "hero"
+  },
+  {
+   "id": "boy",
+   "name": "عمر",
+   "look": "nervous man around 30, clean-shaven, with big round glasses, a beige scarf and a dark green jacket",
+   "voice": "male1",
+   "role": "ally"
+  },
+  {
+   "id": "caretaker",
+   "name": "العم حسّان",
+   "look": "old caretaker around 70 with a long grey beard, wearing an olive coat and holding a lantern",
+   "voice": "deep",
+   "role": "ally"
+  }
+ ],
+ "parts": [
+  {
+   "n": 1,
+   "summary": "تصل ليلى وعمر والعم حسان إلى واحة مهجورة وسط الرمال، حيث يبرز قصر نصف مغمور تحت رمال بيضاء ناعمة. يلاحظ عمر أن ظلالهم على جدران القصر لا تتحرك مع حركتهم، بل تتأخر بثوانٍ معدودة.",
+   "ending": "تتوقف ليلى فجأة وتنظر إلى انعكاسها في مرآة ضخمة، لتجد أن انعكاسها يبتسم بينما وجهها لا يزال متجمداً من الخوف.. فهل المرآة تعكس الواقع أم تسرق ملامحهم؟"
+  },
+  {
+   "n": 2,
+   "summary": "يغامر الثلاثة بالدخول إلى القاعات السفلية للقصر، حيث تغطي المرايا كل شبر من الجدران. يكتشف العم حسان أن المرايا لا تعكس الحاضر، بل تعرض أحداثاً وقعت في هذا القصر منذ مئة عام.",
+   "ending": "يسمع عمر صوتاً يناديه باسمه قادماً من خلف الزجاج، وعندما يقترب يرى نسخة أخرى منه تحاول كسر المرآة من الداخل.. هل هناك عالم موازٍ محبوس خلف هذا الزجاج؟"
+  },
+  {
+   "n": 3,
+   "summary": "تدرك ليلى أن المرايا تعمل كبوابة زمنية مغلقة، وأن عليهم تدمير قطعة مركزية في سقف القاعة لتحرير الأرواح المحبوسة وإيقاف سحر المرايا. يتعاون الثلاثة لتركيز ضوء مصابيحهم في نقطة واحدة على السقف لكسر البلورة العاكسة.",
+   "ending": "مع تهشم البلورة، تختفي المرايا تماماً وتعود الرمال لتغطي القصر، فهل نجحوا في تحرير المكان أم أنهم أصبحوا جزءاً من التاريخ المنسي؟"
+  }
+ ],
+ "final_resolution": "تتحطم البلورة وتتلاشى ظلال المرايا، مما يعيد التوازن للمكان ويسمح لليلى وعمر والعم حسان بالخروج سالمين قبل أن يبتلع الرمال القصر تماماً، تاركين خلفهم سراً غامضاً لا يعلمه إلا من شهد الواقعة.",
+ "done": [],
+ "recaps": [],
+ "idea": "proposed"
+}

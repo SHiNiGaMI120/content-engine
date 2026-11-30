@@ -1,0 +1,53 @@
+{
+ "id": "night_mystery-1796064370",
+ "niche": "night_mystery",
+ "style": "Stylized 3D animated feature-film look with semi-realistic adult characters (the same adults as the reference images), dark moody night setting, vertical 9:16, deep blue and amber light, mild suspense, never gore",
+ "voice": "ar-SA-HamedNeural",
+ "rate": "0%",
+ "title": "صدى البئر المنسي",
+ "total_parts": 3,
+ "characters": [
+  {
+   "id": "girl",
+   "name": "ليلى",
+   "look": "brave young Egyptian woman in her late twenties, long black hair, wearing a yellow raincoat over dark clothes and holding a flashlight",
+   "voice": "female2",
+   "role": "hero"
+  },
+  {
+   "id": "boy",
+   "name": "عمر",
+   "look": "nervous man around 30, clean-shaven, with big round glasses, a beige scarf and a dark green jacket",
+   "voice": "male1",
+   "role": "ally"
+  },
+  {
+   "id": "caretaker",
+   "name": "العم حسّان",
+   "look": "old caretaker around 70 with a long grey beard, wearing an olive coat and holding a lantern",
+   "voice": "deep",
+   "role": "ally"
+  }
+ ],
+ "parts": [
+  {
+   "n": 1,
+   "summary": "بينما يتجول الثلاثة في صحراء الفيوم ليلاً، يكتشفون بئراً قديمة مغطاة بقطعة قماش مهترئة وعليها نقوش غريبة تبدو وكأنها تتحرك.",
+   "ending": "بعد أن أزاح العم حسّان القماش، هل كان الصوت الصادر من عمق البئر مجرد ريح، أم أنه نداء باسم ليلى؟"
+  },
+  {
+   "n": 2,
+   "summary": "يقرر عمر استخدام خيط طويل مع كاميرا صغيرة لإنزالها داخل البئر، لتلتقط الصور انعكاساً لغرفة مفروشة تحت الأرض لا تظهر في أي خرائط.",
+   "ending": "بينما كانوا يراقبون الشاشة، توقفت الكاميرا فجأة عن الحركة وكأن شيئاً ما في الأسفل أمسك بها، فماذا يوجد خلف ذلك الباب الحديدي الذي ظهر في قاع البئر؟"
+  },
+  {
+   "n": 3,
+   "summary": "يقرر الفريق النزول بحذر ليكتشفوا أن البئر هي مدخل لمكتبة أثرية ضائعة تعود لعلماء فلك قدامى، حيث يعملون معاً لإعادة ترتيب النجوم في خريطة حجرية لفتح مخرج آمن.",
+   "ending": "بعد أن فُتح الباب وانكشف سر البئر، تساءل الجميع: كيف ظلت هذه المكتبة مخفية كل هذه القرون دون أن يكتشفها أحد؟"
+  }
+ ],
+ "final_resolution": "يُدرك الفريق أن المكان كان مرصداً فلكياً سرياً، ويقومون بتوثيق المكان وتسليمه لهيئة الآثار لضمان حمايته كإرث تاريخي.",
+ "done": [],
+ "recaps": [],
+ "idea": "proposed"
+}
