@@ -11,7 +11,8 @@ on:
 permissions:
   contents: write
 concurrency:
-  group: control-${{ inputs.action }}-${{ inputs.story_id }}${{ inputs.niche }}
+  # one control run at a time: parallel approves raced on published.json and lost state commits
+  group: control-all
   cancel-in-progress: false
 jobs:
   act:
