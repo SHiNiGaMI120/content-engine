@@ -1,37 +1,45 @@
 {
- "minutes": 72.7,
+ "minutes": 45.2,
  "results": [
+  {
+   "niche": "veg_market",
+   "story": "veg_market-1795966024",
+   "title": "سر البذور المتوهجة",
+   "part": 3,
+   "of": 3,
+   "video": "data/stories/veg_market-1795966024/part3/part3.mp4"
+  },
   {
    "niche": "night_mystery",
    "story": "night_mystery-1796025836",
    "title": "سرّ الساعة المتوقفة",
-   "part": 1,
+   "part": 2,
    "of": 3,
-   "video": "data/stories/night_mystery-1796025836/part1/part1.mp4"
+   "video": "data/stories/night_mystery-1796025836/part2/part2.mp4"
   },
   {
    "niche": "animal_fables",
    "story": "animal_fables-1796027191",
    "title": "مهمة الصدى الغامض",
-   "part": 1,
+   "part": 2,
    "of": 3,
-   "video": "data/stories/animal_fables-1796027191/part1/part1.mp4"
+   "video": "data/stories/animal_fables-1796027191/part2/part2.mp4"
   },
   {
    "niche": "legends_adventure",
    "story": "legends_adventure-1796028420",
    "title": "نصل الرياح في قصر السحاب المعلق",
-   "part": 1,
+   "part": 2,
    "of": 3,
-   "video": "data/stories/legends_adventure-1796028420/part1/part1.mp4"
+   "video": "data/stories/legends_adventure-1796028420/part2/part2.mp4"
   },
   {
    "niche": "egypt_daily",
    "story": "egypt_daily-1796029385",
    "title": "مغامرة الطائرة الورقية العجيبة",
-   "part": 1,
+   "part": 2,
    "of": 3,
-   "video": "data/stories/egypt_daily-1796029385/part1/part1.mp4"
+   "video": "data/stories/egypt_daily-1796029385/part2/part2.mp4"
   }
  ],
  "errors": []

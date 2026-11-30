@@ -11,19 +11,22 @@
    "id": "tomato",
    "name": "طماطم",
    "look": "small round red tomato-headed girl with big expressive eyes, green leaf hat on the tomato head, small human body in a green cloak and green dress with brown boots, carries a tiny glowing lantern; brave night guard",
-   "voice": "female2"
+   "voice": "female2",
+   "grounded": "Child with a large, round, red tomato head, wearing a green hooded cape over a cream-colored blouse and olive green dress with leaf embroidery, carrying a brown leather satchel and holding a small lit lantern while walking in brown boots."
   },
   {
    "id": "cucumber",
    "name": "خيار",
    "look": "tall calm green cucumber-headed man with round glasses, brown vest and white shirt, dark trousers, human body; wise market clerk and her only friend",
-   "voice": "male1"
+   "voice": "male1",
+   "grounded": "Adult male anthropomorphic cucumber character with a slim build wearing gold-rimmed glasses, a white dress shirt with sleeves rolled up, a brown tweed vest, dark trousers, and brown leather boots, carrying a small canvas tote bag filled with fresh greens in a bustling market."
   },
   {
    "id": "onionking",
    "name": "ملك البصل",
    "look": "large purple onion-headed king with sad eyes, patched dark cloak, layers on his body, human body; hidden under the market",
-   "voice": "deep"
+   "voice": "deep",
+   "grounded": "Young adult anthropomorphic male character with a large, bulbous purple onion head, wearing a gold crown with purple gems, a fur-trimmed purple royal cape with patches, a matching purple doublet with gold trim, a belt with a gold medallion, and brown leather boots."
   }
  ],
  "parts": [
@@ -46,10 +49,12 @@
  "final_resolution": "تنجح طماطم وخيار في زرع البذور تحت ضوء الفانوس، فتزدهر الأرض وتعود الخضروات للحياة، ويعود ملك البصل إلى رعيته كحامٍ شرعي للسوق.",
  "done": [
   1,
-  2
+  2,
+  3
  ],
  "recaps": [
   "Part 2",
-  "تتسلل طماطم وخيار إلى قبو السوق لاكتشاف سر البذور المتوهجة."
+  "تتسلل طماطم وخيار إلى قبو السوق لاكتشاف سر البذور المتوهجة.",
+  "يكشف ملك البصل أن دموعه هي الحل الوحيد لإنقاذ السوق من الجفاف القاتل."
  ]
 }
