@@ -1,0 +1,145 @@
+{
+ "recap_line": "إنتو فاكرين الخطاب اللي اتعلق بالطايرة فوق المئذنة؟ عم سيد قال هنكسر القفل دلوقتي! ",
+ "caption": "فتحنا الرسالة… طلعَت خريطة كنز بسيطة رسَمَتها تيتة نعمة وهي صغيرة! من تحت بلاطة في مقهى «لعبة»… مش كنز ذهب، ده كنز ذكريات! وإحنا من دلوقتي هنحافظ على الطيارة ورمز الصداقة اللي جَمَّع أهل الحارة. ",
+ "hashtags": [
+  "#مغامرة_الطائرة_الورقية",
+  "#حكايات_الحارة",
+  "#ذكريات_الطفولة",
+  "#الصداقة",
+  "#لعبة",
+  "#كنز_بالمحبة",
+  "#عيد_مشاعر"
+ ],
+ "thumbnail_concept": "Vertical frame: the kite above the mosque minaret with an envelope and map unfolding; 3-word Arabic cover: “خريطة كنز!”",
+ "call_to_action": "إنتو بتفتكروا أكتر ذكرى حلوة في حياتكم كانت سببها لعبة بسيطة؟ قولنا في تعليق!",
+ "best_post_time": "19:30-21:00 القاهرة — وقت ذروة العيلة بعد العشا، والناس بتحب حكاوي الحارة.",
+ "alt_hooks": [
+  "الرسالة دي مش رسالة عادية… القفل لسه بيعض!",
+  "قبل ما نفتح الظرف، الريح رجّعت الطايرة تاني—مستحيل!"
+ ],
+ "scenes": [
+  {
+   "narration": "يا تيتة نعمة! القفل ده بيقولّي افتحيه دلوقتي وإلا الرسالة هتضيع تاني!",
+   "speaker": "owner",
+   "characters": [
+    "owner",
+    "grandma"
+   ],
+   "image_prompt": "A crowded street corner near the mosque courtyard at sunset, with the old closed envelope on a wooden crate, a ladder leaning against the wall, and colorful kite fragments under lantern light; warm orange light, suspenseful mood.",
+   "tts": "يا تيتة نعمة! القفل ده بيقولّي افتحيه دلوقتي وإلا الرسالة هتضيع تاني!"
+  },
+  {
+   "narration": "عم سيد! اسمعني… أنا بخاف، بس هنفتحها بسرعة قبل ما حد يشيلها منّا!",
+   "speaker": "grandma",
+   "characters": [
+    "owner",
+    "grandma"
+   ],
+   "image_prompt": "Same street near a shop display with hanging beads and small toys, a child grandma gripping the envelope with both hands; mosque minaret in the distant background, twilight blue sky, tense yet hopeful.",
+   "tts": "عم سيد! اسمعني… أنا بخاف، بس هنفتحها بسرعة قبل ما حد يشيلها منّا!"
+  },
+  {
+   "narration": "يا جماعة سيبوني أحزر… الظرف ده اتشال من زمان، وده مش مجرد ورق!",
+   "speaker": "driver",
+   "characters": [
+    "owner",
+    "grandma",
+    "driver"
+   ],
+   "image_prompt": "Microbus driver boy stands beside a small market stall with a folded ladder and paint-marked steps, a blue cap with gold crown emblem catching lantern light; background shows spice sacks and hanging rugs.",
+   "tts": "يا جماعة سيبوني أحزر… الظرف ده اتشال من زمان، وده مش مجرد ورق!"
+  },
+  {
+   "narration": "استنى! القفل اتفتح لوحده… والورق خرج منه ريحة مقهى «لعبة»!",
+   "speaker": "grandma",
+   "characters": [
+    "grandma",
+    "owner"
+   ],
+   "image_prompt": "Close-up feel at the same street stall, the envelope opened revealing a yellowed paper map; nearby are coffee cups and a small brass tray, evening lanterns casting golden glow.",
+   "tts": "استنى! القفل اتفتح لوحده… والورق خرج منه ريحة مقهى «لعبة»!"
+  },
+  {
+   "narration": "إيه؟ خريطة كنز؟ ماشي… بس ليه مرسومة بخط صغير قوي كده!",
+   "speaker": "owner",
+   "characters": [
+    "owner",
+    "driver"
+   ],
+   "image_prompt": "Nightfall street under a balcony with ropes and cloths, the map spread on the hood of a parked microbus, colorful kite strings beside it; strong flashlight beam, dramatic tension.",
+   "tts": "إيه؟ خريطة كنز؟ ماشي… بس ليه مرسومة بخط صغير قوي كده!"
+  },
+  {
+   "narration": "أنا شايف علامة شمس وشط جواها… ده شكل رسم طفل اتعلمته قلبي!",
+   "speaker": "driver",
+   "characters": [
+    "driver",
+    "grandma"
+   ],
+   "image_prompt": "The boy points at the map with his finger near an old-school ink doodle, his green shirt vivid against the lantern-lit background; far background shows a narrow alley and distant minaret lights.",
+   "tts": "أنا شايف علامة شمس وشط جواها… ده شكل رسم طفل اتعلمته قلبي!"
+  },
+  {
+   "narration": "عم سيد! انت كنت فاكر إن ده سر حد تاني… بس أنا عارفة الخريطة دي!",
+   "speaker": "grandma",
+   "characters": [
+    "owner",
+    "grandma"
+   ],
+   "image_prompt": "Grandma leans over the map while the street crowd gathers behind, with old arcade-like posters on a nearby wall; warm ambient light, rising excitement.",
+   "tts": "عم سيد! انت كنت فاكر إن ده سر حد تاني… بس أنا عارفة الخريطة دي!"
+  },
+  {
+   "narration": "إزاي تعرفيها يا تيتة؟! إنتي كنتِ بتقولي زمان إن مفيش كنوز في الحارة!",
+   "speaker": "owner",
+   "characters": [
+    "owner",
+    "grandma"
+   ],
+   "image_prompt": "Microbus parked near the curb with open doors, the map held between them like a treasure clue; mosque courtyard doors glowing softly in the distance.",
+   "tts": "إزاي تعرفيها يا تيتة؟! إنتي كنتِ بتقولي زمان إن مفيش كنوز في الحارة!"
+  },
+  {
+   "narration": "أنا رسمتها أنا! وأنا خبّيتها تحت بلاطة في مقهى «لعبة» وأنا عندي شوية سنين… ونسيتها!",
+   "speaker": "grandma",
+   "characters": [
+    "grandma",
+    "driver",
+    "owner"
+   ],
+   "image_prompt": "Front of an old cafe storefront visible down the street, signboard reading 'لعبة', cracked tiles at the entrance, lantern light reflecting on the ground; shocked faces, suspense turning to joy.",
+   "tts": "أنا رسمتها أنا! وأنا خبّيتها تحت بلاطة في مقهى «لعبة» وأنا عندي شوية سنين… ونسيتها!"
+  },
+  {
+   "narration": "يا ساتر! كنا بنجري ورا كنز… طلع تذكار ضحكتك انتِ! دلوقتي نكسر البلاطة دي فورًا!",
+   "speaker": "owner",
+   "characters": [
+    "owner",
+    "driver"
+   ],
+   "image_prompt": "At the cafe entrance with worn tile patterns, a hammer and small pry tool on a side table, framed photos inside; strong overhead bulb, urgency in the air.",
+   "tts": "يا ساتر! كنا بنجري ورا كنز… طلع تذكار ضحكتك انتِ! دلوقتي نكسر البلاطة دي فورًا!"
+  },
+  {
+   "narration": "قبل ما نكسر… الطيارة الورقية لسه بتترعش في إيدي! يعني الرسالة مش كنز بس… دي صداقة!",
+   "speaker": "driver",
+   "characters": [
+    "driver",
+    "grandma"
+   ],
+   "image_prompt": "The kite lying on a cloth near cafe steps, paper tail fluttering slightly, the map folded; warm light and soft breeze, joyful family vibe amid suspense.",
+   "tts": "قبل ما نكسر… الطيارة الورقية لسه بتترعش في إيدي! يعني الرسالة مش كنز بس… دي صداقة!"
+  },
+  {
+   "narration": "طيب يا عم سيد… هنحافظ على الطيارة كذكرى، بس تحت البلاطة هتلاقي إيه بالظبط؟!",
+   "speaker": "grandma",
+   "characters": [
+    "owner",
+    "grandma",
+    "driver"
+   ],
+   "image_prompt": "Close view of cracked cafe tiles with the opened map over a wooden bench, people gathering at the doorway, lanterns flickering; eerie-but-happy mood with anticipation.",
+   "tts": "طيب يا عم سيد… هنحافظ على الطيارة كذكرى، بس تحت البلاطة هتلاقي إيه بالظبط؟!"
+  }
+ ]
+}

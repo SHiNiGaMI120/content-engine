@@ -1,0 +1,146 @@
+{
+ "recap_line": "حين اقترب عمر من الساعة، ظهر في زجاجها انعكاسٌ لا يخص الغرفة، فما الذي كان يقف خلفهما؟",
+ "caption": "بعد اختفاء العم حسّان، فتحتُ باب الرسائل الذهبية في الساعة، واكتشفتُ الحقيقة: نحن لسنا ورثة فقط… نحن أصحاب الأرض التي سُلِبت منا. لكن قبل أن نطمئن، صمتت الساعة فجأة، فهل انتهى الخطر؟",
+ "hashtags": [
+  "#سر_الساعة_المتوقفة",
+  "#ليلى_وعمر",
+  "#غموض",
+  "#ألغاز",
+  "#تراث",
+  "#تشويق",
+  "#قصة_قصيرة"
+ ],
+ "thumbnail_concept": "Vertical frame: flashlight beam hits the clock glass; golden key glowing in Leyla’s hand. Cover text (Arabic): \"مفتاح… والوقت!\"",
+ "call_to_action": "هل تتوقعون من وقف في المرآة: العم حسّان أم شخص آخر؟ اكتبوا توقعكم بالتعليقات!",
+ "best_post_time": "20:00-21:00 Cairo time لأن الناس تكون أنهت يومها وتتابع قصص الغموض بتفاعل أعلى.",
+ "alt_hooks": [
+  "الساعة أغلقت فمها… لكن الرسائل بدأت تصرخ!",
+  "ليلى! المفتاح ظهر وحده… والبيت يشيخ من الداخل!"
+ ],
+ "scenes": [
+  {
+   "narration": "عمر! توقفت الدقات فجأة، ولاحظتُ صندوقًا صغيرًا خلف الزجاج كأنه باب!",
+   "speaker": "ليلى",
+   "characters": [
+    "ليلى",
+    "عمر",
+    "العم حسّان"
+   ],
+   "image_prompt": "In the main wooden hall of the abandoned old house in Old Cairo, a large antique wall clock dominates, its glass reflecting faint shadows; Leyla shines a lit flashlight beam toward the clock’s glass where a hidden compartment outline glows faintly. Dust motes in lantern light, old wooden beams and cracked tiles in the background, warm vintage lantern glow, tense mood.",
+   "tts": "عمر! توقفت الدقات فجأة، ولاحظتُ صندوقًا صغيرًا خلف الزجاج كأنه باب!"
+  },
+  {
+   "narration": "ليلى، هذا ليس مجرد ساعة… إنها خزانة رسائل لجدّنا، والورق مشدود بسلسلة من داخلها!",
+   "speaker": "عمر",
+   "characters": [
+    "ليلى",
+    "عمر"
+   ],
+   "image_prompt": "Same hall, عمر kneels near the clock with round black-rimmed glasses catching the flashlight and lantern reflections; his hands hover near the clock glass, while behind him the olive-green coat of the caretaker is visible near a doorway. The vintage lantern in the far background casts amber light across peeling wallpaper and old wooden panels.",
+   "tts": "ليلى، هذا ليس مجرد ساعة… إنها خزانة رسائل لجدّنا، والورق مشدود بسلسلة من داخلها!"
+  },
+  {
+   "narration": "أنا العم حسان، حارس الذكريات يا عمر… اختبأت الرسائل داخل عقارب الزمن، وهذه الشيفرة لا تُفك إلا بلمس المفتاح الذهبي!",
+   "speaker": "العم حسّان",
+   "characters": [
+    "العم حسّان",
+    "ليلى",
+    "عمر"
+   ],
+   "image_prompt": "The caretaker stands beside a heavy wooden doorframe inside the same hall, holding a glowing vintage lantern in his right hand; its light sweeps across the clock face and the hidden compartment seam. Around: hanging cords, old brass pendulum housing, cracked chandelier above, dramatic amber-green lantern glow, suspenseful atmosphere.",
+   "tts": "أنا العم حسان، حارس الذكريات يا عمر… اختبأت الرسائل داخل عقارب الزمن، وهذه الشيفرة لا تُفك إلا بلمس المفتاح الذهبي!"
+  },
+  {
+   "narration": "لا… الشيفرة ليست رقمًا، إنها كلمات مخفية على ظهر الساعة، وتظهر فقط حين يلتقي الضوء مع الختم!",
+   "speaker": "ليلى",
+   "characters": [
+    "ليلى",
+    "عمر"
+   ],
+   "image_prompt": "Close perspective inside the hall: Leyla angles her flashlight so the beam hits a brass plate on the back of the clock face; faint engraved letters appear like an inkless message. Old carved wood wall panels and a torn rug with faded patterns in the background.",
+   "tts": "لا… الشيفرة ليست رقمًا، إنها كلمات مخفية على ظهر الساعة، وتظهر فقط حين يلتقي الضوء مع الختم!"
+  },
+  {
+   "narration": "أرى ختمًا باسم جدّينا، لكن المداد تغيّر… كأنه وثيقة جديدة تُحرَّر الآن، والوقت لا ينتظرنا!",
+   "speaker": "عمر",
+   "characters": [
+    "ليلى",
+    "عمر"
+   ],
+   "image_prompt": "The clock glass shows a warped reflection behind the clock face; عمر’s glasses catch a sudden flicker. In the far background, the doorway’s darkness looks deeper, with a faint draft moving hanging curtain fabric. Lighting is harsh flashlight + warm lantern, uneasy mood.",
+   "tts": "أرى ختمًا باسم جدّينا، لكن المداد تغيّر… كأنه وثيقة جديدة تُحرَّر الآن، والوقت لا ينتظرنا!"
+  },
+  {
+   "narration": "كذاب البيت! انعكاسي في الزجاج لم يكن ظلًّا… كان رسالة من شخص يراقب، وعلى الأرض أثر خطوات حديثة قرب الموقد!",
+   "speaker": "ليلى",
+   "characters": [
+    "ليلى",
+    "عمر"
+   ],
+   "image_prompt": "The stone hearth area beside the clock: Leyla’s flashlight reveals fresh footprints in dusty ash leading toward the side corridor; a broken porcelain vase lies near the hearth, with soot streaks on the wall. Warm lantern glow mixes with cold flashlight beam, high tension.",
+   "tts": "كذاب البيت! انعكاسي في الزجاج لم يكن ظلًّا… كان رسالة من شخص يراقب، وعلى الأرض أثر خطوات حديثة قرب الموقد!"
+  },
+  {
+   "narration": "لا تقتربي من الممر يا ليلى! إنهم يعرفون الشيفرة مثلنا… راقبي يد العم حسان، هل ما زال يحمي الذكريات أم يبيعها؟",
+   "speaker": "عمر",
+   "characters": [
+    "ليلى",
+    "عمر",
+    "العم حسّان"
+   ],
+   "image_prompt": "Caretaker stands a few steps from the clock, lantern raised; the light makes his olive coat ripple. عمر points toward the lantern hand area, while the side corridor behind is shadowy. The clock’s pendulum housing is barely visible, suspenseful lighting.",
+   "tts": "لا تقتربي من الممر يا ليلى! إنهم يعرفون الشيفرة مثلنا… راقبي يد العم حسان، هل ما زال يحمي الذكريات أم يبيعها؟"
+  },
+  {
+   "narration": "أثبت لي يا عمر! افتح الرسائل… وأنا سأريك كل ما أخفيته، ثم سأنقذك من يد من يريد الأرض لنفسه!",
+   "speaker": "العم حسّان",
+   "characters": [
+    "العم حسّان",
+    "ليلى",
+    "عمر"
+   ],
+   "image_prompt": "The caretaker holds the lantern steady as a hidden compartment opens in the clock face; a bundle of aged letters wrapped with thread is visible. The hall’s wooden wall is covered with faded family portraits, hanging keys, and a small brass calendar. Lantern glow illuminates the papers, danger implied by dark corridor.",
+   "tts": "أثبت لي يا عمر! افتح الرسائل… وأنا سأريك كل ما أخفيته، ثم سأنقذك من يد من يريد الأرض لنفسه!"
+  },
+  {
+   "narration": "انظر يا عمر! الرسائل فيها ما يثبت ملكيتنا للأرض، وخريطة رسمها جدّنا على ظهر رسالة، وهذه نقطة تطابق سجل الحيّ!",
+   "speaker": "ليلى",
+   "characters": [
+    "ليلى",
+    "عمر"
+   ],
+   "image_prompt": "Leyla spreads the old letters on a carved wooden table beside the clock; her fingers align a wax seal with a hand-drawn map. In the background, a boarded window leaks pale daylight, while the lantern casts warm highlights on paper fibers and brass ink.",
+   "tts": "انظر يا عمر! الرسائل فيها ما يثبت ملكيتنا للأرض، وخريطة رسمها جدّنا على ظهر رسالة، وهذه نقطة تطابق سجل الحيّ!"
+  },
+  {
+   "narration": "هذه هي الخيانة… الرجل الذي في المرآة كان يستنسخ الوثائق ليُسقط حقنا، والآن بعد الاعتراف… لا بد من غلق الباب قبل أن يعود!",
+   "speaker": "عمر",
+   "characters": [
+    "ليلى",
+    "عمر"
+   ],
+   "image_prompt": "عمر grabs the edge of the letter bundle, his posture tense; the clock face remains silent, and the corridor beyond the door looks ready to swallow light. The lantern glow flickers, casting moving shadows over old wooden beams and hanging tools.",
+   "tts": "هذه هي الخيانة… الرجل الذي في المرآة كان يستنسخ الوثائق ليُسقط حقنا، والآن بعد الاعتراف… لا بد من غلق الباب قبل أن يعود!"
+  },
+  {
+   "narration": "أنتما أصحاب الحق… والحارس لا يملك إلا المفتاح، بعد أن عادت الملكية لأصحابها، يغادر؛ لكن انتبهوا… الساعة توقفت للأبد الآن!",
+   "speaker": "العم حسّان",
+   "characters": [
+    "العم حسّان",
+    "ليلى",
+    "عمر"
+   ],
+   "image_prompt": "The caretaker turns away toward the heavy main wooden door of the house; his lantern light streaks across the threshold as he disappears into shadow. The clock glass now reflects darkness instead of the hall. Dusty air, olive-green coat blending into dimness, dramatic suspense.",
+   "tts": "أنتما أصحاب الحق… والحارس لا يملك إلا المفتاح، بعد أن عادت الملكية لأصحابها، يغادر؛ لكن انتبهوا… الساعة توقفت للأبد الآن!"
+  },
+  {
+   "narration": "العم حسّان اختفى… والمفتاح الذهبي بيدي يلمع، والرسائل عادت لنا… لكن لماذا أسمع طرقة خلف الباب المسدود؟",
+   "speaker": "ليلى",
+   "characters": [
+    "ليلى"
+   ],
+   "image_prompt": "Leyla stands at the main wooden door inside the abandoned old house, golden key glowing in her palm; her flashlight beam points at the door lock where a faint vibration suggests someone outside. Background: the silent antique clock in the hall, warm lantern residue fading, cracked wall and hanging curtain swaying slightly, cliffhanger tension.",
+   "tts": "العم حسّان اختفى… والمفتاح الذهبي بيدي يلمع، والرسائل عادت لنا… لكن لماذا أسمع طرقة خلف الباب المسدود؟"
+  }
+ ]
+}

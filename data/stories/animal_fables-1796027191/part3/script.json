@@ -1,0 +1,139 @@
+{
+ "recap_line": "هلت أصواتكم مع فخور وحكيم حين تحطمت بلورات صدى قرب مدخل الكهف؟",
+ "caption": "نجحت الخطة… لكن الصدى لم يختفِ! هل يمكن للجمال أن يُنقذهم حين تُعاد الأغنية للغابة، ويبدأ الفخ من جديد؟",
+ "hashtags": [
+  "#مهمة_الصدى_الغامض",
+  "#أصدقاء",
+  "#إنقاذ",
+  "#مغامرة",
+  "#قصة_عائلية",
+  "#الصوت",
+  "#الشجاعة"
+ ],
+ "thumbnail_concept": "Vertical frame: bat fleeing with broken black crystal shards, fox reaching toward light beam, rooster and camel shouting in shock at cave entrance. Arabic cover text: \"أعيدوا الألحان!\"",
+ "call_to_action": "اكتبوا رأيكم: هل تعتقدون أن صدى سيعود ثانيةً؟ ومن سينقذ الموقف هذه المرة؟",
+ "best_post_time": "19:00-21:00 Cairo time — لأن عُقب العشاء تزداد متابعة القصص التفاعلية.",
+ "alt_hooks": [
+  "قف! صدى لم يختفِ… بل تُركت له مفاجأة!",
+  "انتهت البلورات؟ لا… بدأت فخاخ صدى الجديدة!"
+ ],
+ "scenes": [
+  {
+   "narration": "فخور! ما هذه الرائحة السوداء التي تتسرّب من الكهف بعد تحطّم البلورات؟",
+   "speaker": "fox",
+   "characters": [
+    "fox",
+    "camel"
+   ],
+   "image_prompt": "At the cave entrance, damp stone walls and broken black crystal shards scattered on the ground; a thin beam of light spills in from outside, warm and hopeful; far background shows the green forest edge and a glowing path, with bats flying silhouettes in the distance; mood tense, flickering light and shadows.",
+   "tts": "فَخُورٌ! مَا هٰذِهِ الرَّائِحَةُ السَّوْدَاءُ الَّتِي تَتَسَرَّبُ مِنَ الْكَهْفِ بَعْدَ تَحَطُّمِ الْبُلُّورَاتِ؟"
+  },
+  {
+   "narration": "حكيم نظارة حكيم تلتقطها… الضوء الذي أعاد الألحان ليس صافياً، إنه معكوس داخل الكهف!",
+   "speaker": "camel",
+   "characters": [
+    "fox",
+    "camel"
+   ],
+   "image_prompt": "Close view near a stone arch inside the cave mouth: the camel adjusts thin round glasses; small floating motes of reflected light swirl above scattered shards; outside light creates sharp rim highlights; background includes wooden branches of a nearby forest trail visible beyond the cave.",
+   "tts": "حكيم نظارة حكيم تلتقطها… الضوء الذي أعاد الألحان ليس صافياً، إنه معكوس داخل الكهف!"
+  },
+  {
+   "narration": "صدى يهرب بعيداً؟ لا! أنا أسمع خيطاً صوتياً يعود… كأنه يستعد لالتقاطنا!",
+   "speaker": "rooster",
+   "characters": [
+    "fox",
+    "camel",
+    "rooster"
+   ],
+   "image_prompt": "Rooster stands on a cracked stone bridge edge just outside the cave, yellow legs braced; broken chunks of the earlier bridge lie on the ground; in the far background, the oasis garden begins with palm silhouettes and distant birdsong; light is brighter now but still flickers as dark echoes linger.",
+   "tts": "صدى يهرب بعيداً؟ لا! أنا أسمع خيطاً صوتياً يعود… كأنه يستعد لالتقاطنا!"
+  },
+  {
+   "narration": "الخطر قريب! الصدى ترك وراءه صمامات سوداء على الجدران، كل صمام يبتلع صفير الأصدقاء!",
+   "speaker": "bat",
+   "characters": [
+    "camel",
+    "rooster",
+    "bat",
+    "fox"
+   ],
+   "image_prompt": "Bat mid-distance near cave wall, with glowing yellow eyes reflecting shattered crystals; black cape with high collar fluttering slightly; dark grey cave interior with soot-like trails forming circular patterns; a single narrow spotlight from above highlights the wall carvings and the black crystal residues.",
+   "tts": "الخطر قريب! الصدى ترك وراءه صمامات سوداء على الجدران، كل صمام يبتلع صفير الأصدقاء!"
+  },
+  {
+   "narration": "كيف تكلّم أنت الآن بعد أن هزمناك؟ صدى! أجبني!",
+   "speaker": "fox",
+   "characters": [
+    "fox",
+    "bat"
+   ],
+   "image_prompt": "Fox stands clutching a red scarf against wind coming from the cave; black crystal dust coats the ground near its paws; cave mouth behind shows a widening beam of light; the mood is shocked, with bat’s glowing eyes centered in the dark.",
+   "tts": "كيف تكلّم أنت الآن بعد أن هزمناك؟ صدى! أجبني!"
+  },
+  {
+   "narration": "الالتواء… كان فخاً! البلورات تكسرّت، لكن صدى زرع صمتاً داخل جدران الكهف لتختنق الأغنية من جديد!",
+   "speaker": "camel",
+   "characters": [
+    "camel",
+    "fox",
+    "rooster"
+   ],
+   "image_prompt": "Camel looks through glasses at wall etchings glowing faintly; reflected small light spot moves across stone grooves like a scanner; background: cracked bridge stones and grass outside; light source: concentrated beam from the camel’s glasses.",
+   "tts": "الالتواء… كان فخاً! البلورات تكسرّت، لكن صدى زرع صمتاً داخل جدران الكهف لتختنق الأغنية من جديد!"
+  },
+  {
+   "narration": "سأغطي الصمامات بريشتي! فخور الديك لا يترك صدى يسرق لحظة واحدة!",
+   "speaker": "rooster",
+   "characters": [
+    "rooster",
+    "camel"
+   ],
+   "image_prompt": "Rooster flaps colored feathers near the cave wall where black seal-like spots are visible; sparks of light bounce off feathers; background shows the oasis edge glowing, with palm leaves and lantern-like fireflies drifting.",
+   "tts": "سأغطي الصمامات بريشتي! فخور الديك لا يترك صدى يسرق لحظة واحدة!"
+  },
+  {
+   "narration": "لكن إن ضربناها وحدنا… سيبتلعها الصمت أسرع! حكيم، نحتاج أصوات الجميع معاً!",
+   "speaker": "fox",
+   "characters": [
+    "fox",
+    "camel",
+    "rooster"
+   ],
+   "image_prompt": "Fox and others form a small semicircle on cave steps; scattered black crystals on the ground; outside forest path visible with soft morning-like sun; bats’ distant silhouettes fade; tense but hopeful mood.",
+   "tts": "لكن إن ضربناها وحدنا… سيبتلعها الصمت أسرع! حكيم، نحتاج أصوات الجميع معاً!"
+  },
+  {
+   "narration": "أعرف الآن! الجمال لا يُمتلك ولا يُحبس… بل يزدهر إذا شاركتم الألحان، سأركّز شعاع الضوء على كل صمام بالتتابع!",
+   "speaker": "camel",
+   "characters": [
+    "camel",
+    "fox",
+    "rooster"
+   ],
+   "image_prompt": "Camel’s glasses project a narrow, steady light line tracing across multiple black seal spots on the stone; the light turns from dark to warm gold where it touches; background: oasis trail with brightening greens and distant birds.",
+   "tts": "أعرف الآن! الجمال لا يُمتلك ولا يُحبس… بل يزدهر إذا شاركتم الألحان، سأركّز شعاع الضوء على كل صمام بالتتابع!"
+  },
+  {
+   "narration": "أنا! أطلق نغمة… وأنت يا مكّار تردّ… وأنتم كلكم في الغابة، املؤوا الفضاء بالصوت!",
+   "speaker": "rooster",
+   "characters": [
+    "rooster",
+    "fox"
+   ],
+   "image_prompt": "Rooster at cave mouth, facing the forest; feathers flare in sunlight; the air shows vibrating lines of light; in the far background, animals are suggested as silhouettes moving toward the oasis path; lighting: strong daylight beam.",
+   "tts": "أنا! أطلق نغمة… وأنت يا مكّار تردّ… وأنتم كلكم في الغابة، املؤوا الفضاء بالصوت!"
+  },
+  {
+   "narration": "سمعتُ… الصدى رجع يعضّ على صمامات الجدار، لكنه الآن يضيع بين ألحانكم! لكن أين سيهرب بعد أن شعر بالهزيمة؟",
+   "speaker": "fox",
+   "characters": [
+    "fox",
+    "camel",
+    "rooster"
+   ],
+   "image_prompt": "At the cave entrance, black smoke wisps swirl away from glowing cracks in the wall; broken crystal shards sparkle; outside the oasis, palm trees and water shimmer; light is bright but with a dark afterglow suggesting danger; dramatic suspense.",
+   "tts": "سمعتُ… الصدى رجع يعضّ على صمامات الجدار، لكنه الآن يضيع بين ألحانكم! لكن أين سيهرب بعد أن شعر بالهزيمة؟"
+  }
+ ]
+}
