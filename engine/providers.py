@@ -12,7 +12,7 @@ def _post(model,body):
     import time
     gap=float(os.getenv("GEMINI_MIN_GAP","4.2"))
     vis=len(json.dumps(body))>20000
-    waits=[0,20,40,70,100] if True else [0]
+    waits=[0,8,20]
     r=None
     for _t,w in enumerate(waits):
         if w: time.sleep(w)
@@ -26,15 +26,51 @@ def _post(model,body):
         if r.status_code not in (429,500,502,503,504): break
         print("Gemini",r.status_code,"retry",_t+1,flush=True)
     r.raise_for_status();return r.json()
+_plast=[0.0]
+def _loads(t):
+    t=t.strip()
+    if t.startswith("```"): t=re.sub(r"^```[a-zA-Z]*\n?|```$","",t).strip()
+    return json.loads(t)
+def _jpeg_b64(path,maxw=640):
+    from PIL import Image
+    import io
+    im=Image.open(path).convert("RGB")
+    if im.width>maxw: im=im.resize((maxw,int(im.height*maxw/im.width)))
+    buf=io.BytesIO();im.save(buf,"JPEG",quality=82)
+    return base64.b64encode(buf.getvalue()).decode()
+def _poll_chat(parts,temperature=0.9):
+    """Pollinations OpenAI-compatible free text/vision fallback (gen.pollinations.ai)."""
+    import time
+    k=os.getenv("POLLINATIONS_API_KEY")
+    if not k: raise RuntimeError("POLLINATIONS_API_KEY missing")
+    d=_plast[0]+2.0-time.time()
+    if d>0: time.sleep(d)
+    _plast[0]=time.time()
+    content=[]
+    for p in parts:
+        if "text" in p: content.append({"type":"text","text":p["text"]})
+        else: content.append({"type":"image_url","image_url":{"url":"data:image/jpeg;base64,"+p["image_b64"]}})
+    r=requests.post("https://gen.pollinations.ai/v1/chat/completions",headers={"Authorization":"Bearer "+k},json={"model":"openai","messages":[{"role":"user","content":content}],"response_format":{"type":"json_object"},"temperature":temperature},timeout=180)
+    r.raise_for_status()
+    return _loads(r.json()["choices"][0]["message"]["content"])
 def llm_json(prompt,schema_hint=""):
     if os.getenv("PROVIDER")=="mock" or os.getenv("TEXT_MOCK"): return json.load(open(os.path.join(os.environ["MOCK_DIR"],"script.json" if "Write part" in prompt else "plan.json")))
-    j=_post(TEXT_MODEL,{"contents":[{"parts":[{"text":prompt}]}],"generationConfig":{"responseMimeType":"application/json","temperature":0.9}})
-    return json.loads(j["candidates"][0]["content"]["parts"][0]["text"])
+    try:
+        j=_post(TEXT_MODEL,{"contents":[{"parts":[{"text":prompt}]}],"generationConfig":{"responseMimeType":"application/json","temperature":0.9}})
+        return json.loads(j["candidates"][0]["content"]["parts"][0]["text"])
+    except Exception as e:
+        print("Gemini text failed:",repr(e)[:160],"-> Pollinations text fallback",flush=True)
+        return _poll_chat([{"text":prompt}])
 def vision_json(prompt,image_path):
-    if os.getenv("PROVIDER")=="mock" or os.getenv("TEXT_MOCK") or not os.getenv("GEMINI_API_KEY"): return None
-    b=base64.b64encode(open(image_path,"rb").read()).decode()
-    j=_post(TEXT_MODEL,{"contents":[{"parts":[{"text":prompt},{"inline_data":{"mime_type":"image/png","data":b}}]}],"generationConfig":{"responseMimeType":"application/json"}})
-    return json.loads(j["candidates"][0]["content"]["parts"][0]["text"])
+    if os.getenv("PROVIDER")=="mock" or os.getenv("TEXT_MOCK") or (not os.getenv("GEMINI_API_KEY") and not os.getenv("POLLINATIONS_API_KEY")): return None
+    try:
+        b=base64.b64encode(open(image_path,"rb").read()).decode()
+        j=_post(TEXT_MODEL,{"contents":[{"parts":[{"text":prompt},{"inline_data":{"mime_type":"image/png","data":b}}]}],"generationConfig":{"responseMimeType":"application/json"}})
+        return json.loads(j["candidates"][0]["content"]["parts"][0]["text"])
+    except Exception as e:
+        print("Gemini vision failed:",repr(e)[:160],"-> Pollinations vision fallback",flush=True)
+        try: return _poll_chat([{"text":prompt},{"image_b64":_jpeg_b64(image_path)}],temperature=0.2)
+        except Exception as e2: print("Pollinations vision failed:",repr(e2)[:160],flush=True); return None
 def image(prompt,refs,out):
     if os.getenv("IMAGE_PROVIDER","cloudflare")=="cloudflare" and os.getenv("PROVIDER")!="mock":
         from . import cf,poll,agnes
