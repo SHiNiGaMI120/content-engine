@@ -177,6 +177,7 @@ def build_part(s,n,script,progress=print):
     refs=ensure_refs(s);byid={c["id"]:c for c in s["characters"]}
     clips=[];events=[];t0=0.0;ml=[]
     for i,sc in enumerate(script["scenes"],1):
+        sc.setdefault("image_prompt","") if sc.get("image_prompt") else sc.__setitem__("image_prompt","the characters speaking in a detailed, atmospheric location that fits the story: "+sc.get("narration","")[:160])
         progress(f"scene {i}/{len(script['scenes'])}")
         mp3=f"{d}/a{i}.mp3";vn,vr,vp=voice_for(s,sc.get("speaker"));cf_=f"{d}/a{i}.json"
         if os.path.exists(cf_) and os.path.exists(mp3): words=[tuple(x) for x in json.load(open(cf_))]
