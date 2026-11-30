@@ -55,6 +55,7 @@ jobs:
           path: |
             data/stories/*/part*/part*.mp4
             data/stories/*/part*/meta.json
+            data/stories/*/part*/cover.jpg
           retention-days: 7
       - name: keep videos in private releases (never fails the run)
         continue-on-error: true
