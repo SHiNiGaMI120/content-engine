@@ -1,6 +1,7 @@
 name: daily-videos
 on:
-  schedule: [{cron: "0 1 * * *"}]   # 03:00 Cairo (UTC+2); times may be delayed
+  # schedule paused by request: no automatic builds until the user says so (re-enable: schedule: [{cron: "0 1 * * *"}])
+  #schedule: [{cron: "0 1 * * *"}]   # 03:00 Cairo (UTC+2); times may be delayed
   workflow_dispatch:
     inputs:
       story_id: {description: "continue this story id (blank = auto)", required: false}
