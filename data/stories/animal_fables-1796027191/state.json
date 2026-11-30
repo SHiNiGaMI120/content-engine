@@ -1,0 +1,67 @@
+{
+ "id": "animal_fables-1796027191",
+ "niche": "animal_fables",
+ "style": "warm storybook 3D animation, vertical 9:16, expressive animals with clothes, soft daylight",
+ "voice": "ar-SA-HamedNeural",
+ "rate": "+2%",
+ "title": "مهمة الصدى الغامض",
+ "total_parts": 3,
+ "characters": [
+  {
+   "id": "fox",
+   "name": "الثعلب مكّار",
+   "look": "clever fox with a red scarf",
+   "voice": "male2",
+   "role": "hero",
+   "grounded": "Child-like anthropomorphic fox with a slender build, vibrant orange fur, a fluffy white-tipped tail, and large expressive eyes, wearing a solid red scarf around its neck against a plain beige background."
+  },
+  {
+   "id": "camel",
+   "name": "الجمل حكيم",
+   "look": "wise old camel with round glasses",
+   "voice": "deep",
+   "role": "ally",
+   "grounded": "Young adult camel with smooth tan fur and a textured mane, wearing thin-rimmed round glasses against a solid off-white background."
+  },
+  {
+   "id": "rooster",
+   "name": "الديك فخور",
+   "look": "proud rooster with colorful feathers",
+   "voice": "male1",
+   "role": "ally",
+   "grounded": "Adult male rooster with a vibrant red and yellow plumage, a bright red comb, distinct black-eyed gaze, and slender yellow legs, presented in a clean, high-quality 3D digital art style against a solid light gray background."
+  },
+  {
+   "id": "bat",
+   "name": "الخفاش صدى",
+   "look": "menacing bat with sharp angry features and glowing yellow eyes",
+   "role": "villain",
+   "voice": "female1",
+   "grounded": "Young adult anthropomorphic male bat with grey fur and glowing yellow eyes stands wearing a formal black three-piece suit, a white collared shirt with a black tie, and a black cape with a high collar over a dark grey background."
+  }
+ ],
+ "parts": [
+  {
+   "n": 1,
+   "summary": "اختفت أصوات الغابة فجأة وحلّ صمت مطبق أثار قلق الحيوانات، ثم اكتشف مكّار أن الخفاش صدى يسرق الأصوات الجميلة ليحبسها في بلورات سوداء داخل كهفه المظلم. ذهب مكّار لاستعادة الأصوات، لكن صدى حاصرته داخل دوامة من الظلام.",
+   "ending": "هل سيتمكن مكّار من العثور على مخرج من هذا الكهف المظلم قبل أن تضيع أصوات أصدقائه للأبد؟"
+  },
+  {
+   "n": 2,
+   "summary": "استدعى مكّار حكيم وفخور للبحث عنه في الكهف، حيث استقبلهما صدى بصرخات حادة ومزعجة تمنعهم من التواصل. حاول فخور استخدام صوته العالي، لكن صدى امتص الصوت وحوله إلى موجة صاعقة دمرت الجسر الحجري الذي يقفون عليه.",
+   "ending": "هل يستطيع حكيم وفخور الثبات في مكانهما أم سيجرفهما الظلام نحو المجهول؟"
+  },
+  {
+   "n": 3,
+   "summary": "استخدم حكيم نظارته لتركيز شعاع ضوء صغير، بينما قام فخور بالتلويح بريشه الملون ليعكس الضوء في عيون صدى، مما أجبره على إفلات البلورات. تحطمت البلورات وعادت الأصوات إلى الغابة، مما أدى لهروب الخفاش صدى بعيداً.",
+   "ending": "عادت الألحان والأصوات إلى الواحة بفضل تعاون الأصدقاء."
+  }
+ ],
+ "final_resolution": "تدرك الحيوانات أن الجمال الحقيقي لا يمكن امتلاكه أو حبسه، بل يزدهر عندما يشارك الجميع ألحان الحياة مع بعضهم البعض.",
+ "done": [
+  1
+ ],
+ "recaps": [
+  "سيقوم حكيم وفخور بالبحث عن مكار في الكهف المظلم لإنقاذه."
+ ]
+}

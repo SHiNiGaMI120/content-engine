@@ -1,0 +1,59 @@
+{
+ "id": "egypt_daily-1796029385",
+ "niche": "egypt_daily",
+ "style": "3D animated Pixar-style cartoon humans, vertical 9:16, warm realistic Cairo alley (hara), tea shop, microbus, balconies with laundry, golden evening light",
+ "voice": "ar-EG-ShakirNeural",
+ "rate": "+2%",
+ "title": "مغامرة الطائرة الورقية العجيبة",
+ "total_parts": 3,
+ "characters": [
+  {
+   "id": "owner",
+   "name": "عم سيد",
+   "look": "Egyptian tea-shop owner man with a moustache and striped galabeya",
+   "voice": "egy_m",
+   "role": "hero",
+   "grounded": "Adult male with a slim, cartoonish build, short black hair, and a thick black mustache wears a white long-sleeved tunic underneath a sleeveless, vertically striped vest in shades of orange, teal, and blue, featuring intricate decorative borders and a small emblem on the chest, paired with dark brown shoes."
+  },
+  {
+   "id": "grandma",
+   "name": "تيتة نعمة",
+   "look": "kind grandmother in headscarf and floral dress",
+   "voice": "egy_f",
+   "role": "ally",
+   "grounded": "Child with a petite, rounded build wearing a light gray hijab over a long-sleeved, cream-colored dress patterned with orange and pink floral prints, finished with brown shoes."
+  },
+  {
+   "id": "driver",
+   "name": "سواق الميكروباص",
+   "look": "young microbus driver with cap and bright flowered shirt",
+   "voice": "egy_child",
+   "role": "ally",
+   "grounded": "Child boy with a small build and dark hair, wearing a blue baseball cap with a gold crown emblem, a vibrant green short-sleeved button-up shirt with a colorful floral pattern, dark blue pants, and black sneakers."
+  }
+ ],
+ "parts": [
+  {
+   "n": 1,
+   "summary": "يصنع عم سيد طائرة ورقية ملونة ليقدمها لحفيده، لكن فجأة تهب ريح قوية وتخطف الطائرة من يده وتطير بها بعيداً لتستقر فوق أعلى مئذنة في الحارة.",
+   "ending": "كيف سيتمكن عم سيد من استعادة الطائرة وهي في مكان مرتفع جداً ولا يمكن لأحد الوصول إليه؟"
+  },
+  {
+   "n": 2,
+   "summary": "يحاول سواق الميكروباص تسلق السلم للوصول للمئذنة، لكنه يكتشف وجود شيء غريب معلق بالطائرة، كأنه ظرف رسالة قديمة ومغلق بإحكام.",
+   "ending": "هل الرسالة التي تحملها الطائرة هي سر مدفون في الحارة منذ سنوات، وماذا سيكون مكتوباً بداخلها؟"
+  },
+  {
+   "n": 3,
+   "summary": "يفتح الجميع الرسالة بحذر ليجدوا أنها خريطة كنز بسيطة رسمها طفل منذ ٤٠ عاماً، تكتشف تيتة نعمة أنها رسمتها بنفسها عندما كانت صغيرة وتخبئ تحت بلاطة في المقهى 'لعبة' قديمة كانت تحبها.",
+   "ending": "يستعيد الجميع ذكريات طفولتهم الجميلة ويقررون الحفاظ على الطائرة كذكرى للصداقة التي تجمع أهل الحارة."
+  }
+ ],
+ "final_resolution": "الدرس المستفاد هو أن الأشياء البسيطة مثل الطائرة الورقية قد تعيد إلينا ذكريات غالية وتجمع الناس على المحبة.",
+ "done": [
+  1
+ ],
+ "recaps": [
+  "الرسالة الغامضة تظهر فجأة فوق المئذنة وتغير مجرى الأحداث."
+ ]
+}

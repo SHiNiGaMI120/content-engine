@@ -1,35 +1,38 @@
 {
- "minutes": 23.2,
+ "minutes": 72.7,
  "results": [
   {
-   "niche": "veg_market",
-   "story": "veg_market-1795966024",
-   "title": "سر البذور المتوهجة",
-   "part": 2,
-   "of": 3,
-   "video": "data/stories/veg_market-1795966024/part2/part2.mp4"
-  },
-  {
    "niche": "night_mystery",
-   "story": "night_mystery-1796017008",
-   "title": "فوانيس الظل الراقص",
+   "story": "night_mystery-1796025836",
+   "title": "سرّ الساعة المتوقفة",
    "part": 1,
    "of": 3,
-   "video": "data/stories/night_mystery-1796017008/part1/part1.mp4"
+   "video": "data/stories/night_mystery-1796025836/part1/part1.mp4"
+  },
+  {
+   "niche": "animal_fables",
+   "story": "animal_fables-1796027191",
+   "title": "مهمة الصدى الغامض",
+   "part": 1,
+   "of": 3,
+   "video": "data/stories/animal_fables-1796027191/part1/part1.mp4"
+  },
+  {
+   "niche": "legends_adventure",
+   "story": "legends_adventure-1796028420",
+   "title": "نصل الرياح في قصر السحاب المعلق",
+   "part": 1,
+   "of": 3,
+   "video": "data/stories/legends_adventure-1796028420/part1/part1.mp4"
+  },
+  {
+   "niche": "egypt_daily",
+   "story": "egypt_daily-1796029385",
+   "title": "مغامرة الطائرة الورقية العجيبة",
+   "part": 1,
+   "of": 3,
+   "video": "data/stories/egypt_daily-1796029385/part1/part1.mp4"
   }
  ],
- "errors": [
-  [
-   "animal_fables",
-   "HTTPError('429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-3.1-flash-lite:generateContent')"
-  ],
-  [
-   "legends_adventure",
-   "HTTPError('429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-3.1-flash-lite:generateContent')"
-  ],
-  [
-   "egypt_daily",
-   "HTTPError('429 Client Error: Too Many Requests for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-3.1-flash-lite:generateContent')"
-  ]
- ]
+ "errors": []
 }

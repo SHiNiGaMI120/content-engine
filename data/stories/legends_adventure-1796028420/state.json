@@ -1,0 +1,67 @@
+{
+ "id": "legends_adventure-1796028420",
+ "niche": "legends_adventure",
+ "style": "Pixar-style 3D animated characters (same look as the reference images), epic fantasy world, vertical 9:16, golden desert, ancient Egyptian and Arabian Nights settings, dramatic lighting",
+ "voice": "ar-SA-HamedNeural",
+ "rate": "+2%",
+ "title": "نصل الرياح في قصر السحاب المعلق",
+ "total_parts": 3,
+ "characters": [
+  {
+   "id": "hero",
+   "name": "سالم",
+   "look": "young hero with a turban and a curved sword",
+   "voice": "male1",
+   "role": "hero",
+   "grounded": "A child with a stylized cartoon appearance wears a beige turban and a layered beige and olive-green tunic with a belt, standing while holding an ornate curved silver sword with a blue-gem-accented hilt."
+  },
+  {
+   "id": "girl",
+   "name": "ياسمين",
+   "look": "clever girl with purple veil holding a magic lamp",
+   "voice": "female1",
+   "role": "ally",
+   "grounded": "Child, a boy wearing a tan turban and matching tan wrap tunic over a muted green undergarment with brown shoes, is holding a detailed metal sword with a blue gemstone, while next to him a girl child in a purple headscarf and dress holds a glowing golden lamp, accompanied by a small blue creature with large ears and a white draped cloth around its waist."
+  },
+  {
+   "id": "genie",
+   "name": "المارد صغير",
+   "look": "small friendly blue genie with a big smile",
+   "voice": "child",
+   "role": "ally",
+   "grounded": "Child character with light blue skin, large eyes, and a blue turban, wearing a textured olive-green and gold-trimmed robe with matching pants and brown shoes, holding a light blue sword with a golden hilt."
+  },
+  {
+   "id": "villain",
+   "name": "الجنرال رعد",
+   "look": "tall warrior with menacing expression, sharp angry features, wearing iron armor and a dark cape",
+   "voice": "deep",
+   "role": "villain",
+   "grounded": "Adult male with a muscular build and a completely bald head, wearing intricate, dark metallic plate armor with bronze accents, a dark fabric belt with a circular buckle, and a long dark cloak fastened with bronze clasps."
+  }
+ ],
+ "parts": [
+  {
+   "n": 1,
+   "summary": "يصل سالم وياسمين إلى قمة جبل شاهق حيث يطفو قصر السحاب المعلق، بحثاً عن نصل الرياح الأسطوري. يظهر الجنرال رعد فجأة ويسد الطريق، محاصراً إياهم فوق جسر خشبي معلق في الهواء. يطلب الجنرال المصباح ويطرح عليهم لغزاً: ما هو الشيء الذي يمتلك عيوناً كثيرة لكنه لا يرى شيئاً؟",
+   "ending": "تتحرك الألواح الخشبية تحت أقدامهم ويهدد الجنرال بقطع الحبال، فهل يجد سالم الإجابة قبل سقوط الجسر؟"
+  },
+  {
+   "n": 2,
+   "summary": "يصرخ سالم بأن الإجابة هي البطاطس، فيفتح الجسر مساراً سرياً داخل قصر السحاب. يطارد الجنرال رعد الأبطال داخل ممرات القصر التي تتغير أشكالها باستمرار. يصلون إلى غرفة النصل حيث يحرس التنين الحديدي الكنز، ويقوم الجنرال بسد المخرج الوحيد.",
+   "ending": "يخرج الجنرال رعد سيفه المسحور ويقطع طريق الهروب، فكيف سيواجه سالم التنين والجنرال في آن واحد؟"
+  },
+  {
+   "n": 3,
+   "summary": "يستخدم سالم ذكاءه ويشير إلى التنين بأن الجنرال هو من سرق مفتاح قفصه، مما يجعل التنين يهاجم الجنرال. يغتنم سالم الفرصة ويستعيد نصل الرياح الذي يمنح حامله قوة التحكم في العواصف. يستخدم سالم قوة النصل لدفع الجنرال بعيداً عن القصر.",
+   "ending": "يتحرر التنين ويطير بعيداً، بينما يختفي القصر بين السحب، ويعود الأبطال إلى الأرض بسلام ومعهم النصل العظيم."
+  }
+ ],
+ "final_resolution": "تلاشى الجنرال رعد في عمق السحب، وتمكن سالم وياسمين من تأمين نصل الرياح، ليعودا إلى وطنهما كأبطال حقيقيين، بينما يودعهما المارد الصغير بابتسامة بعد مهمة شاقة.",
+ "done": [
+  1
+ ],
+ "recaps": [
+  "Part 2"
+ ]
+}
