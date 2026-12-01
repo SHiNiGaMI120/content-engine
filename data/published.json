@@ -73,5 +73,16 @@
    "prev_updated": "KeyError('items')"
   },
   "at": "2026-12-01T12:38:10+00:00"
+ },
+ "animal_fables-1796027191/3": {
+  "platform": "youtube",
+  "id": "I-EA7eNQLGw",
+  "privacy": "public",
+  "comment_status": "403 insufficient scopes",
+  "links": {
+   "playlist": "403 insufficient scopes"
+  },
+  "at": "2026-12-01T14:39:14+02:00",
+  "note": "recorded manually; the control run published it but its state commit hit a merge conflict"
  }
 }
