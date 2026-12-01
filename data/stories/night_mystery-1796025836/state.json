@@ -1,1 +1,63 @@
-{"id":"night_mystery-1796025836","niche":"night_mystery","style":"Stylized 3D animated feature-film look with semi-realistic adult characters (the same adults as the reference images), dark moody night setting, vertical 9:16, deep blue and amber light, mild suspense, never gore","voice":"ar-SA-HamedNeural","rate":"0%","title":"سرّ الساعة المتوقفة","total_parts":3,"characters":[{"id":"girl","name":"ليلى","look":"brave young Egyptian woman in her late twenties, long black hair, wearing a yellow raincoat over dark clothes and holding a flashlight","voice":"female2","role":"hero","grounded":"Young adult female with a slender build and long wavy black hair wearing a bright yellow hooded raincoat over a grey sweater, dark grey jeans, and dark brown lace-up combat boots, carrying a backpack and holding a lit flashlight."},{"id":"boy","name":"عمر","look":"nervous man around 30, clean-shaven, with big round glasses, a beige scarf and a dark green jacket","voice":"male1","role":"ally","grounded":"Young adult man of slim build with short dark hair wears round black-rimmed glasses, a beige fringed scarf over a dark green jacket, blue jeans, and brown leather shoes."},{"id":"caretaker","name":"العم حسّان","look":"old caretaker around 70 with a long grey beard, wearing an olive coat and holding a lantern","voice":"deep","role":"ally","grounded":"An elderly male with a thick grey beard and short grey hair wears a long olive-green overcoat over a tan collared shirt and brown trousers, holding a glowing vintage lantern in his right hand."}],"parts":[{"n":1,"summary":"ليلى وعمر يصلان إلى بيت مهجور في أطراف القاهرة القديمة للبحث عن إرث عائلي، لكنهما يجدان العم حسّان ينتظرهما بباب موصد.","ending":"لماذا يصر العم حسّان على أن الساعة داخل الغرفة الرئيسية لا تزال تدق رغم أنها مكسورة منذ عشرات السنين؟"},{"n":2,"summary":"بإصرار من ليلى، يفتح العم حسّان الباب، وتدخل المجموعة للبيت حيث تتصاعد أصوات دقات ساعة قوية تهز جدران الغرفة الخشبية.","ending":"عندما اقترب عمر من الساعة، وجد انعكاساً في زجاجها لا يظهر في الغرفة، فمن الذي يقف خلفهما في المرآة؟"},{"n":3,"summary":"تكتشف ليلى أن الساعة ليست مجرد آلة، بل هي خزانة لرسائل قديمة لأجدادهم، ويساعدهم العم حسّان في فك لغز الشيفرة التي توقف الزمن داخل البيت.","ending":"بعد أن توقفت الدقات، اختفى العم حسّان تاركاً خلفه مفتاحاً ذهبياً يعيد الأمل للعائلة ويغلق الباب على سرهم للأبد."}],"final_resolution":"اتضح أن العم حسّان هو حارس للذكريات، وقد ساعد ليلى وعمر على استعادة ملكية أرض العائلة بعد أن أثبتت الرسائل داخل الساعة حقهم التاريخي، وغادر الحارس البيت بعد أن اطمأن أن الإرث عاد لأصحابه.","done":[1,2],"recaps":["الجزء الثاني: العم حسان يفتح الباب للمجموعة ويكتشف عمر انعكاساً غامضاً داخل زجاج الساعة.","الجزء الثالث: كشف سر الرسائل المختبئة خلف دقات الساعة."]}
+{
+ "id": "night_mystery-1796025836",
+ "niche": "night_mystery",
+ "style": "Stylized 3D animated feature-film look with semi-realistic adult characters (the same adults as the reference images), dark moody night setting, vertical 9:16, deep blue and amber light, mild suspense, never gore",
+ "voice": "ar-SA-HamedNeural",
+ "rate": "0%",
+ "title": "سرّ الساعة المتوقفة",
+ "total_parts": 3,
+ "characters": [
+  {
+   "id": "girl",
+   "name": "ليلى",
+   "look": "brave young Egyptian woman in her late twenties, long black hair, wearing a yellow raincoat over dark clothes and holding a flashlight",
+   "voice": "female2",
+   "role": "hero",
+   "grounded": "Young adult female with a slender build and long wavy black hair wearing a bright yellow hooded raincoat over a grey sweater, dark grey jeans, and dark brown lace-up combat boots, carrying a backpack and holding a lit flashlight."
+  },
+  {
+   "id": "boy",
+   "name": "عمر",
+   "look": "nervous man around 30, clean-shaven, with big round glasses, a beige scarf and a dark green jacket",
+   "voice": "male1",
+   "role": "ally",
+   "grounded": "Young adult man of slim build with short dark hair wears round black-rimmed glasses, a beige fringed scarf over a dark green jacket, blue jeans, and brown leather shoes."
+  },
+  {
+   "id": "caretaker",
+   "name": "العم حسّان",
+   "look": "old caretaker around 70 with a long grey beard, wearing an olive coat and holding a lantern",
+   "voice": "deep",
+   "role": "ally",
+   "grounded": "An elderly male with a thick grey beard and short grey hair wears a long olive-green overcoat over a tan collared shirt and brown trousers, holding a glowing vintage lantern in his right hand."
+  }
+ ],
+ "parts": [
+  {
+   "n": 1,
+   "summary": "ليلى وعمر يصلان إلى بيت مهجور في أطراف القاهرة القديمة للبحث عن إرث عائلي، لكنهما يجدان العم حسّان ينتظرهما بباب موصد.",
+   "ending": "لماذا يصر العم حسّان على أن الساعة داخل الغرفة الرئيسية لا تزال تدق رغم أنها مكسورة منذ عشرات السنين؟"
+  },
+  {
+   "n": 2,
+   "summary": "بإصرار من ليلى، يفتح العم حسّان الباب، وتدخل المجموعة للبيت حيث تتصاعد أصوات دقات ساعة قوية تهز جدران الغرفة الخشبية.",
+   "ending": "عندما اقترب عمر من الساعة، وجد انعكاساً في زجاجها لا يظهر في الغرفة، فمن الذي يقف خلفهما في المرآة؟"
+  },
+  {
+   "n": 3,
+   "summary": "تكتشف ليلى أن الساعة ليست مجرد آلة، بل هي خزانة لرسائل قديمة لأجدادهم، ويساعدهم العم حسّان في فك لغز الشيفرة التي توقف الزمن داخل البيت.",
+   "ending": "بعد أن توقفت الدقات، اختفى العم حسّان تاركاً خلفه مفتاحاً ذهبياً يعيد الأمل للعائلة ويغلق الباب على سرهم للأبد."
+  }
+ ],
+ "final_resolution": "اتضح أن العم حسّان هو حارس للذكريات، وقد ساعد ليلى وعمر على استعادة ملكية أرض العائلة بعد أن أثبتت الرسائل داخل الساعة حقهم التاريخي، وغادر الحارس البيت بعد أن اطمأن أن الإرث عاد لأصحابه.",
+ "done": [
+  1,
+  2,
+  3
+ ],
+ "recaps": [
+  "الجزء الثاني: العم حسان يفتح الباب للمجموعة ويكتشف عمر انعكاساً غامضاً داخل زجاج الساعة.",
+  "الجزء الثالث: كشف سر الرسائل المختبئة خلف دقات الساعة.",
+  "حين اقترب عمر من الساعة، ظهر في زجاجها انعكاسٌ لا يخص الغرفة، فما الذي كان يقف خلفهما؟"
+ ]
+}

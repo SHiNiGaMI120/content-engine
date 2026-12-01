@@ -1,13 +1,13 @@
 {
- "minutes": 10.1,
+ "minutes": 9.7,
  "results": [
   {
-   "niche": "veg_market",
-   "story": "veg_market-1795966024",
-   "title": "سر البذور المتوهجة",
+   "niche": "night_mystery",
+   "story": "night_mystery-1796025836",
+   "title": "سرّ الساعة المتوقفة",
    "part": 3,
    "of": 3,
-   "video": "data/stories/veg_market-1795966024/part3/part3.mp4"
+   "video": "data/stories/night_mystery-1796025836/part3/part3.mp4"
   }
  ],
  "errors": []
