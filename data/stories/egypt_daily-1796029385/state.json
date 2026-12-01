@@ -35,7 +35,10 @@
    "look": "young microbus driver with cap and bright flowered shirt",
    "voice": "egy_child",
    "role": "ally",
-   "grounded": "Child boy with a small build and dark hair, wearing a blue baseball cap with a gold crown emblem, a vibrant green short-sleeved button-up shirt with a colorful floral pattern, dark blue pants, and black sneakers."
+   "grounded": "Child boy with a small build and dark hair, wearing a blue baseball cap with a gold crown emblem, a vibrant green short-sleeved button-up shirt with a colorful floral pattern, dark blue pants, and black sneakers.",
+   "gv": "Fenrir",
+   "gstyle": "natural, expressive",
+   "gender": "male"
   }
  ],
  "parts": [
@@ -58,10 +61,12 @@
  "final_resolution": "الدرس المستفاد هو أن الأشياء البسيطة مثل الطائرة الورقية قد تعيد إلينا ذكريات غالية وتجمع الناس على المحبة.",
  "done": [
   1,
-  2
+  2,
+  3
  ],
  "recaps": [
   "الرسالة الغامضة تظهر فجأة فوق المئذنة وتغير مجرى الأحداث.",
-  "الرسالة الغامضة تظهر فجأة فوق المئذنة وتغير مجرى الأحداث."
+  "الرسالة الغامضة تظهر فجأة فوق المئذنة وتغير مجرى الأحداث.",
+  "رحلة البحث عن الطائرة الورقية انتهت باكتشاف كنز من ذكريات الطفولة الجميلة."
  ]
 }

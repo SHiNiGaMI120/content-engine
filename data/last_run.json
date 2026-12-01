@@ -1,13 +1,13 @@
 {
- "minutes": 19.0,
+ "minutes": 9.2,
  "results": [
   {
-   "niche": "animal_fables",
-   "story": "animal_fables-1796027191",
-   "title": "مهمة الصدى الغامض",
+   "niche": "egypt_daily",
+   "story": "egypt_daily-1796029385",
+   "title": "مغامرة الطائرة الورقية العجيبة",
    "part": 3,
    "of": 3,
-   "video": "data/stories/animal_fables-1796027191/part3/part3.mp4"
+   "video": "data/stories/egypt_daily-1796029385/part3/part3.mp4"
   }
  ],
  "errors": []

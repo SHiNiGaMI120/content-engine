@@ -1,0 +1,163 @@
+{
+ "recap_line": "رحلة البحث عن الطائرة الورقية انتهت باكتشاف كنز من ذكريات الطفولة الجميلة.",
+ "caption": "قصة الطائرة الورقية مش بس لعبة، دي حكاية ذكريات بتربطنا ببعض! شوفوا إزاي تيتة نعمة وعم سيد رجعوا لأيام زمان. 🪁✨",
+ "hashtags": [
+  "مغامرة",
+  "طائرة_ورقية",
+  "ذكريات",
+  "حارة_مصرية",
+  "قصص_أطفال",
+  "تيتة_نعمة",
+  "حكايات"
+ ],
+ "thumbnail_concept": "Vertical frame showing the old letter and the kite, with Arabic text: طائرة الأسرار والذكريات",
+ "call_to_action": "شاركونا في التعليقات، إيه أكتر لعبة كانت بتفرحكم وأنتوا صغيرين؟",
+ "best_post_time": "18:00-20:00 Cairo time, because families gather to watch content after dinner.",
+ "alt_hooks": [
+  "الرسالة دي مخبية سر بقاله ٤٠ سنة!",
+  "مش ممكن، الطائرة دي مش مجرد لعبة!"
+ ],
+ "teaser": "ذكريات الطفولة هي أغلى كنز نملكه.",
+ "vote": "إيه أكتر مشهد عجبكم في مغامرة الطائرة؟",
+ "hook": "سر الـ ٤٠ سنة اتكشف!",
+ "scenes": [
+  {
+   "narration": "خيوط القدر بتتكشف أخيراً لما فتحوا الظرف القديم فوق مئذنة الحارة العالية.",
+   "speaker": "narrator",
+   "characters": [
+    "owner",
+    "grandma",
+    "driver"
+   ],
+   "image_prompt": "Extreme close-up on the weathered, yellowed paper of a map being unfolded by shaking hands, high atop the mosque tower, sunlight streaming through, dust motes dancing, dramatic angle.",
+   "location": "mosque_square",
+   "tts": "خيوط القدر بتتكشف أخيراً لما فتحوا الظرف القديم فوق مئذنة الحارة العالية."
+  },
+  {
+   "narration": "يا جماعة، الخريطة دي مرسومة بخط إيد طفلة صغيرة، بصوا التوقيع ده مكتوب عليه 'نعمة'!",
+   "speaker": "driver",
+   "characters": [
+    "owner",
+    "grandma",
+    "driver"
+   ],
+   "same_place": true,
+   "place_reason": "Still on the roof of the mosque tower.",
+   "location": "mosque_square",
+   "image_prompt": "the characters speaking in a detailed, atmospheric location that fits the story: يا جماعة، الخريطة دي مرسومة بخط إيد طفلة صغيرة، بصوا التوقيع ده مكتوب عليه 'نعمة'!",
+   "tts": "يا جماعة، الخريطة دي مرسومة بخط إيد طفلة صغيرة، بصوا التوقيع ده مكتوب عليه 'نعمة'!"
+  },
+  {
+   "narration": "يا خبر أبيض! دي خريطتي أنا اللي رسمتها لما كان عندي ٨ سنين، كنت مخبية 'دبدوب' قديم تحت بلاطة في المقهى!",
+   "speaker": "grandma",
+   "characters": [
+    "owner",
+    "grandma",
+    "driver"
+   ],
+   "same_place": true,
+   "place_reason": "Still on the roof of the mosque tower.",
+   "location": "mosque_square",
+   "image_prompt": "the characters speaking in a detailed, atmospheric location that fits the story: يا خبر أبيض! دي خريطتي أنا اللي رسمتها لما كان عندي ٨ سنين، كنت مخبية 'دبدوب' قديم تحت بلاطة في المقهى!",
+   "tts": "يا خبر أبيض! دي خريطتي أنا اللي رسمتها لما كان عندي ٨ سنين، كنت مخبية 'دبدوب' قديم تحت بلاطة في المقهى!"
+  },
+  {
+   "narration": "ده معناه إن الطائرة دي طارت من ٤٠ سنة واستقرت هنا عشان تفكرنا بالكنز اللي نسيناه!",
+   "speaker": "owner",
+   "characters": [
+    "owner",
+    "grandma",
+    "driver"
+   ],
+   "same_place": false,
+   "place_reason": "They climb down the ladder to reach the street.",
+   "location": "cairo_street",
+   "image_prompt": "the characters speaking in a detailed, atmospheric location that fits the story: ده معناه إن الطائرة دي طارت من ٤٠ سنة واستقرت هنا عشان تفكرنا بالكنز اللي نسيناه!",
+   "tts": "ده معناه إن الطائرة دي طارت من ٤٠ سنة واستقرت هنا عشان تفكرنا بالكنز اللي نسيناه!"
+  },
+  {
+   "narration": "يلا بينا بسرعة على القهوة، أنا فاكرة البلاطة المكسورة اللي جنب العمود الخشبي بالظبط!",
+   "speaker": "grandma",
+   "characters": [
+    "owner",
+    "grandma",
+    "driver"
+   ],
+   "same_place": false,
+   "place_reason": "Walking towards the nearby coffeehouse.",
+   "location": "ahwa_coffeehouse",
+   "image_prompt": "the characters speaking in a detailed, atmospheric location that fits the story: يلا بينا بسرعة على القهوة، أنا فاكرة البلاطة المكسورة اللي جنب العمود الخشبي بالظبط!",
+   "tts": "يلا بينا بسرعة على القهوة، أنا فاكرة البلاطة المكسورة اللي جنب العمود الخشبي بالظبط!"
+  },
+  {
+   "narration": "أهو، لقيت البلاطة يا تيتة نعمة، فعلاً في حاجة مدفونة تحتها!",
+   "speaker": "driver",
+   "characters": [
+    "owner",
+    "grandma",
+    "driver"
+   ],
+   "same_place": true,
+   "place_reason": "Digging under the coffeehouse floor tile.",
+   "location": "ahwa_coffeehouse",
+   "image_prompt": "the characters speaking in a detailed, atmospheric location that fits the story: أهو، لقيت البلاطة يا تيتة نعمة، فعلاً في حاجة مدفونة تحتها!",
+   "tts": "أهو، لقيت البلاطة يا تيتة نعمة، فعلاً في حاجة مدفونة تحتها!"
+  },
+  {
+   "narration": "يا الله، ده الدبدوب بتاعي! لسه ريحته زي ما هي، ذكريات الطفولة دي أجمل حاجة في الدنيا.",
+   "speaker": "grandma",
+   "characters": [
+    "owner",
+    "grandma",
+    "driver"
+   ],
+   "same_place": true,
+   "place_reason": "Holding the toy at the coffeehouse.",
+   "location": "ahwa_coffeehouse",
+   "image_prompt": "the characters speaking in a detailed, atmospheric location that fits the story: يا الله، ده الدبدوب بتاعي! لسه ريحته زي ما هي، ذكريات الطفولة دي أجمل حاجة في الدنيا.",
+   "tts": "يا الله، ده الدبدوب بتاعي! لسه ريحته زي ما هي، ذكريات الطفولة دي أجمل حاجة في الدنيا."
+  },
+  {
+   "narration": "أنا فرحان جداً إني كنت جزء من الرحلة دي يا عم سيد، الطائرة دي رجعتلنا كلنا مش بس تيتة.",
+   "speaker": "driver",
+   "characters": [
+    "owner",
+    "grandma",
+    "driver"
+   ],
+   "same_place": true,
+   "place_reason": "Standing together at the coffeehouse.",
+   "location": "ahwa_coffeehouse",
+   "image_prompt": "the characters speaking in a detailed, atmospheric location that fits the story: أنا فرحان جداً إني كنت جزء من الرحلة دي يا عم سيد، الطائرة دي رجعتلنا كلنا مش بس تيتة.",
+   "tts": "أنا فرحان جداً إني كنت جزء من الرحلة دي يا عم سيد، الطائرة دي رجعتلنا كلنا مش بس تيتة."
+  },
+  {
+   "narration": "فعلاً يا ولاد، الأشياء البسيطة زي الطائرة الورقية دي هي اللي بتجمعنا وبتحفظ ذكرياتنا الغالية.",
+   "speaker": "owner",
+   "characters": [
+    "owner",
+    "grandma",
+    "driver"
+   ],
+   "same_place": true,
+   "place_reason": "Closing the moment at the coffeehouse.",
+   "location": "ahwa_coffeehouse",
+   "image_prompt": "the characters speaking in a detailed, atmospheric location that fits the story: فعلاً يا ولاد، الأشياء البسيطة زي الطائرة الورقية دي هي اللي بتجمعنا وبتحفظ ذكرياتنا الغالية.",
+   "tts": "فعلاً يا ولاد، الأشياء البسيطة زي الطائرة الورقية دي هي اللي بتجمعنا وبتحفظ ذكرياتنا الغالية."
+  },
+  {
+   "narration": "اتفقنا، هنعلق الطائرة دي في صدر القهوة عشان كل اللي يدخل الحارة يفتكر دايماً إن الصداقة هي الكنز الحقيقي.",
+   "speaker": "grandma",
+   "characters": [
+    "owner",
+    "grandma",
+    "driver"
+   ],
+   "same_place": true,
+   "place_reason": "Hanging the kite on the wall.",
+   "location": "ahwa_coffeehouse",
+   "image_prompt": "the characters speaking in a detailed, atmospheric location that fits the story: اتفقنا، هنعلق الطائرة دي في صدر القهوة عشان كل اللي يدخل الحارة يفتكر دايماً إن الصداقة هي الكنز الحقيقي.",
+   "tts": "اتفقنا، هنعلق الطائرة دي في صدر القهوة عشان كل اللي يدخل الحارة يفتكر دايماً إن الصداقة هي الكنز الحقيقي."
+  }
+ ]
+}
