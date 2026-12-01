@@ -7,9 +7,10 @@ ScaledBorderAndShadow: yes
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
-Style: Default,Noto Sans Arabic,84,&H0000FFFF,&H00FFFFFF,&H00000000,&H96000000,1,0,0,0,100,100,0,0,1,6,2,2,50,50,330,178
+Style: Default,Noto Sans Arabic,96,&H0000FFFF,&H00FFFFFF,&H00000000,&H96000000,1,0,0,0,100,100,0,0,1,6,2,2,50,50,330,178
 Style: Header,Noto Sans Arabic,50,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,1,0,0,0,100,100,1,0,1,4,0,8,20,20,110,178
 Style: Title,Noto Sans Arabic,120,&H0000FFFF,&H00FFFFFF,&H00000000,&H96000000,1,0,0,0,100,100,0,0,1,8,3,5,60,60,0,178
+Style: Hook,Noto Sans Arabic,100,&H0000FFFF,&H00FFFFFF,&H90000000,&HC8000000,1,0,0,0,100,100,0,0,3,10,0,5,60,60,0,178
 Style: Sub,Noto Sans Arabic,70,&H00FFFFFF,&H00FFFFFF,&H00000000,&H96000000,1,0,0,0,100,100,0,0,1,6,2,5,60,60,0,178
 
 [Events]
