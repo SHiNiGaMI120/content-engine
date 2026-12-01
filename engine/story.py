@@ -226,7 +226,7 @@ def _gen(s,i,sc,ids,refs,byid,looks,img,progress):
     _sty=s['style'].split(',')[0]
     prompt=(f"{_who[0].upper()+_who[1:] if ids else 'A scene'} from the reference images, exactly the same characters. {_ip}. {shot}. A rich detailed lived-in background with props and visible light sources. {_sty}, vertical 9:16, no text."
             +(" Natural adult proportions." if _ad else ""))
-    for attempt in (1,2,3):
+    for attempt in (1,2,3,4,5):
         _lp=locs_of(s["niche"]).get(sc.get("location"))
         _rl=[refs[x] for x in ids][:3]+([_lp] if _lp else [])
         _pr=prompt+(f" The scene takes place in the place shown in the LAST reference image ({sc['location'].replace('_',' ')}): keep its architecture, colors, props and lighting, but pick a NEW camera angle inside it. Do not copy any person from that image." if _lp else "")
@@ -241,7 +241,7 @@ def _gen(s,i,sc,ids,refs,byid,looks,img,progress):
         if not v or v.get("match",True): return
         progress(f"scene {i} rejected ({v.get('problem')}), retry"); budget.record(0,ok=False)
         prompt+=" Fix: "+str(v.get("problem"))
-        if attempt==3: raise RuntimeError(f"scene {i}: characters still do not match their references after 3 tries ({v.get('problem')}); refusing to ship a mismatch")
+        if attempt==5: raise RuntimeError(f"scene {i}: characters still do not match their references after 3 tries ({v.get('problem')}); refusing to ship a mismatch")
 
 def _cid(s,x):
     """Resolve a script reference (character id OR Arabic name, with/without titles/diacritics) to a character id."""
