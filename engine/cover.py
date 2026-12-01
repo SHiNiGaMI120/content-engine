@@ -15,7 +15,7 @@ def _wrap(d,t,f,maxw):
         if d.textlength(x,font=f,direction="rtl",language="ar")<=maxw: line=x
         else: out.append(line);line=w
     return out+[line]
-def make(niche,part,total,title,img,out):
+def make(niche,part,total,title,img,out,hook=None):
     acc,dark,tag=BRAND.get(niche,((255,200,0),(20,20,20),"قصص"))
     im=Image.open(img).convert("RGB");r=max(W/im.width,H/im.height);im=im.resize((int(im.width*r),int(im.height*r)))
     im=im.crop(((im.width-W)//2,max(0,(im.height-H)//2-60),(im.width-W)//2+W,max(0,(im.height-H)//2-60)+H))
@@ -39,4 +39,10 @@ def make(niche,part,total,title,img,out):
     ft=font(76);lines=_wrap(d,title,ft,W-90);y=H-110-len(lines)*98
     for ln in lines:
         d.text((W/2,y),ln,font=ft,fill=(255,255,255),anchor="mm",direction="rtl",language="ar",stroke_width=5,stroke_fill=dark);y+=98
+    if hook:   # video first frame only: hook text together with the designed cover
+        fh=font(86);hl=_wrap(d,hook,fh,W-120);hh=len(hl)*104+36;y0=int(H*0.40)
+        d.rounded_rectangle([40,y0-hh/2,W-40,y0+hh/2],30,fill=(0,0,0,170))
+        yy=y0-hh/2+18+52
+        for ln in hl:
+            d.text((W/2,yy),ln,font=fh,fill=(255,235,60),anchor="mm",direction="rtl",language="ar",stroke_width=4,stroke_fill=(0,0,0));yy+=104
     im.convert("RGB").save(out,quality=92);return out

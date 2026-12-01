@@ -448,7 +448,7 @@ def build_part(s,n,script,progress=print):
             txt=" ".join(f"{{\\c&H00FFFF&}}{x}{{\\c&HFFFFFF&}}" if j==k else x for j,(_,_,x) in enumerate(grp))
             lines.append(f"Dialogue: 0,{_t(a+INTRO)},{_t(end+INTRO)},Default,,0,0,0,,{{\\fscx118\\fscy118\\t(0,140,\\fscx100\\fscy100)}}{txt}")
     hk=(script.get("hook") or "").strip()
-    if hk: lines.append(f"Dialogue: 2,{_t(INTRO)},{_t(INTRO+3.0)},Hook,,0,0,0,,{{\\fad(150,300)\\pos(540,430)\\fscx130\\fscy130\\t(0,250,\\fscx100\\fscy100)}}{hk}")
+    if hk: lines.append(f"Dialogue: 2,{_t(INTRO+0.4)},{_t(INTRO+3.4)},Hook,,0,0,0,,{{\\fad(150,300)\\pos(540,430)\\fscx130\\fscy130\\t(0,250,\\fscx100\\fscy100)}}{hk}")
     last=n>=s["total_parts"]
     o0=INTRO+body;e0=max(INTRO,o0-2.2)
     lines.append(f"Dialogue: 3,{_t(0)},{_t(total-0.6)},Header,,0,0,0,,{{\\pos(540,150)}}الجزء {n} من {s['total_parts']}")
@@ -464,14 +464,17 @@ def build_part(s,n,script,progress=print):
     from . import cover as _cv
     simg=next((p for p in (f"{d}/s1.png",) if os.path.exists(p)),None) or next(iter(sorted(glob.glob(os.path.join(sdir(s["id"]),"refs","*.png")))))
     cvp=_cv.make(s["niche"],n,s["total_parts"],s["title"],simg,f"{d}/cover.jpg")
+    cvh=_cv.make(s["niche"],n,s["total_parts"],s["title"],simg,f"{d}/cover_hook.jpg",hook=(script.get("hook") or "").strip() or None)
     cmd=["ffmpeg","-y","-loglevel","error","-i",f"{d}/raw.mp4","-i",f"{d}/voice.wav"]
     af=f"[1:a]adelay={dl}|{dl},apad=whole_dur={total}[v]"
     if os.path.exists(music): cmd+=["-stream_loop","-1","-i",music]
     _w,_h=subprocess.check_output(["ffprobe","-v","error","-select_streams","v:0","-show_entries","stream=width,height","-of","csv=p=0:s=x",f"{d}/raw.mp4"],text=True).strip().split("x")
+    cmd+=["-loop","1","-framerate","25","-i",cvh]
+    ci=3 if os.path.exists(music) else 2
     if os.path.exists(music): af+=f";[2:a]volume=0.12[m];[v][m]amix=inputs=2:duration=first:normalize=0,afade=t=in:d=0.4,afade=t=out:st={total-0.9}:d=0.9[a]"
     else: af=af.replace("[v]","[a]")
     vf=(f"[0:v]tpad=start_duration={INTRO}:start_mode=clone:stop_duration={OUTRO}:stop_mode=clone,drawbox=x=0:y=0:w=iw:h=ih:color=black@0.55:t=fill:enable='gt(t,{o0})',ass={d}/subs.ass[b];"
-        f"[b]fade=t=out:st={total-0.4}:d=0.4,format=yuv420p[vo]")
+        f"[{ci}:v]scale={_w}:{_h},format=yuva420p,fade=t=out:st=0.4:d=0.15:alpha=1[cv];[b][cv]overlay=0:0:enable='lt(t,0.6)':shortest=0,fade=t=out:st={total-0.4}:d=0.4,format=yuv420p[vo]")
     cmd+=["-filter_complex",af+";"+vf,"-map","[vo]","-map","[a]","-c:v","libx264","-preset","veryfast","-crf","24","-c:a","aac","-t",f"{total}",out]
     subprocess.run(cmd,check=True)
     s["done"].append(n);s["recaps"].append(script.get("recap_line",""));save(s)
