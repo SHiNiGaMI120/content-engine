@@ -1,1 +1,69 @@
-{"id":"legends_adventure-1796028420","niche":"legends_adventure","style":"Pixar-style 3D animated characters (same look as the reference images), epic fantasy world, vertical 9:16, golden desert, ancient Egyptian and Arabian Nights settings, dramatic lighting","voice":"ar-SA-HamedNeural","rate":"+2%","title":"نصل الرياح في قصر السحاب المعلق","total_parts":3,"characters":[{"id":"hero","name":"سالم","look":"young hero with a turban and a curved sword","voice":"male1","role":"hero","grounded":"cute chibi boy with a tan turban, tan wrap tunic over a green undergarment, brown shoes, holding an ornate curved silver sword"},{"id":"girl","name":"ياسمين","look":"clever girl with purple veil holding a magic lamp","voice":"female1","role":"ally","grounded":"cute chibi girl in a purple hijab veil and a long purple dress, holding a small golden magic lamp"},{"id":"genie","name":"المارد صغير","look":"small friendly blue genie with a big smile","voice":"child","role":"ally","grounded":"small cute chibi genie with light blue skin, big pointed ears, a white cloth sash around the waist, no turban, no robe"},{"id":"villain","name":"الجنرال رعد","look":"tall warrior with menacing expression, sharp angry features, wearing iron armor and a dark cape","voice":"deep","role":"villain","grounded":"menacing chibi general with a big bald head, thick angry black eyebrows, a dark grin, dark iron armor with bronze trim and a long dark cloak"}],"parts":[{"n":1,"summary":"يصل سالم وياسمين إلى قمة جبل شاهق حيث يطفو قصر السحاب المعلق، بحثاً عن نصل الرياح الأسطوري. يظهر الجنرال رعد فجأة ويسد الطريق، محاصراً إياهم فوق جسر خشبي معلق في الهواء. يطلب الجنرال المصباح ويطرح عليهم لغزاً: ما هو الشيء الذي يمتلك عيوناً كثيرة لكنه لا يرى شيئاً؟","ending":"تتحرك الألواح الخشبية تحت أقدامهم ويهدد الجنرال بقطع الحبال، فهل يجد سالم الإجابة قبل سقوط الجسر؟"},{"n":2,"summary":"يصرخ سالم بأن الإجابة هي البطاطس، فيفتح الجسر مساراً سرياً داخل قصر السحاب. يطارد الجنرال رعد الأبطال داخل ممرات القصر التي تتغير أشكالها باستمرار. يصلون إلى غرفة النصل حيث يحرس التنين الحديدي الكنز، ويقوم الجنرال بسد المخرج الوحيد.","ending":"يخرج الجنرال رعد سيفه المسحور ويقطع طريق الهروب، فكيف سيواجه سالم التنين والجنرال في آن واحد؟"},{"n":3,"summary":"يستخدم سالم ذكاءه ويشير إلى التنين بأن الجنرال هو من سرق مفتاح قفصه، مما يجعل التنين يهاجم الجنرال. يغتنم سالم الفرصة ويستعيد نصل الرياح الذي يمنح حامله قوة التحكم في العواصف. يستخدم سالم قوة النصل لدفع الجنرال بعيداً عن القصر.","ending":"يتحرر التنين ويطير بعيداً، بينما يختفي القصر بين السحب، ويعود الأبطال إلى الأرض بسلام ومعهم النصل العظيم."}],"final_resolution":"تلاشى الجنرال رعد في عمق السحب، وتمكن سالم وياسمين من تأمين نصل الرياح، ليعودا إلى وطنهما كأبطال حقيقيين، بينما يودعهما المارد الصغير بابتسامة بعد مهمة شاقة.","done":[1],"recaps":["Part 2"]}
+{
+ "id": "legends_adventure-1796028420",
+ "niche": "legends_adventure",
+ "style": "Pixar-style 3D animated characters (same look as the reference images), epic fantasy world, vertical 9:16, golden desert, ancient Egyptian and Arabian Nights settings, dramatic lighting",
+ "voice": "ar-SA-HamedNeural",
+ "rate": "+2%",
+ "title": "نصل الرياح في قصر السحاب المعلق",
+ "total_parts": 3,
+ "characters": [
+  {
+   "id": "hero",
+   "name": "سالم",
+   "look": "young hero with a turban and a curved sword",
+   "voice": "male1",
+   "role": "hero",
+   "grounded": "cute chibi boy with a tan turban, tan wrap tunic over a green undergarment, brown shoes, holding an ornate curved silver sword"
+  },
+  {
+   "id": "girl",
+   "name": "ياسمين",
+   "look": "clever girl with purple veil holding a magic lamp",
+   "voice": "female1",
+   "role": "ally",
+   "grounded": "cute chibi girl in a purple hijab veil and a long purple dress, holding a small golden magic lamp"
+  },
+  {
+   "id": "genie",
+   "name": "المارد صغير",
+   "look": "small friendly blue genie with a big smile",
+   "voice": "child",
+   "role": "ally",
+   "grounded": "small cute chibi genie with light blue skin, big pointed ears, a white cloth sash around the waist, no turban, no robe"
+  },
+  {
+   "id": "villain",
+   "name": "الجنرال رعد",
+   "look": "tall warrior with menacing expression, sharp angry features, wearing iron armor and a dark cape",
+   "voice": "deep",
+   "role": "villain",
+   "grounded": "menacing chibi general with a big bald head, thick angry black eyebrows, a dark grin, dark iron armor with bronze trim and a long dark cloak"
+  }
+ ],
+ "parts": [
+  {
+   "n": 1,
+   "summary": "يصل سالم وياسمين إلى قمة جبل شاهق حيث يطفو قصر السحاب المعلق، بحثاً عن نصل الرياح الأسطوري. يظهر الجنرال رعد فجأة ويسد الطريق، محاصراً إياهم فوق جسر خشبي معلق في الهواء. يطلب الجنرال المصباح ويطرح عليهم لغزاً: ما هو الشيء الذي يمتلك عيوناً كثيرة لكنه لا يرى شيئاً؟",
+   "ending": "تتحرك الألواح الخشبية تحت أقدامهم ويهدد الجنرال بقطع الحبال، فهل يجد سالم الإجابة قبل سقوط الجسر؟"
+  },
+  {
+   "n": 2,
+   "summary": "يصرخ سالم بأن الإجابة هي البطاطس، فيفتح الجسر مساراً سرياً داخل قصر السحاب. يطارد الجنرال رعد الأبطال داخل ممرات القصر التي تتغير أشكالها باستمرار. يصلون إلى غرفة النصل حيث يحرس التنين الحديدي الكنز، ويقوم الجنرال بسد المخرج الوحيد.",
+   "ending": "يخرج الجنرال رعد سيفه المسحور ويقطع طريق الهروب، فكيف سيواجه سالم التنين والجنرال في آن واحد؟"
+  },
+  {
+   "n": 3,
+   "summary": "يستخدم سالم ذكاءه ويشير إلى التنين بأن الجنرال هو من سرق مفتاح قفصه، مما يجعل التنين يهاجم الجنرال. يغتنم سالم الفرصة ويستعيد نصل الرياح الذي يمنح حامله قوة التحكم في العواصف. يستخدم سالم قوة النصل لدفع الجنرال بعيداً عن القصر.",
+   "ending": "يتحرر التنين ويطير بعيداً، بينما يختفي القصر بين السحب، ويعود الأبطال إلى الأرض بسلام ومعهم النصل العظيم."
+  }
+ ],
+ "final_resolution": "تلاشى الجنرال رعد في عمق السحب، وتمكن سالم وياسمين من تأمين نصل الرياح، ليعودا إلى وطنهما كأبطال حقيقيين، بينما يودعهما المارد الصغير بابتسامة بعد مهمة شاقة.",
+ "done": [
+  1,
+  2
+ ],
+ "recaps": [
+  "Part 2",
+  "قطع سالم الطريق عندما صرخ بالإجابة، فانفتح مسار سري داخل قصر السحاب المعلق، لكن الجنرال رعد لحقهم داخل الممرات المتغيرة."
+ ]
+}
