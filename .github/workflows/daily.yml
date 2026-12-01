@@ -6,6 +6,7 @@ on:
     inputs:
       story_id: {description: "continue this story id (blank = auto)", required: false}
       niche: {description: "start a new story in this niche (blank = rotation)", required: false}
+      no_release: {description: "true = do NOT copy mp4 to GitHub releases (artifact only)", required: false}
       skip_niches: {description: "comma list of niches to skip in the rotation (already done today)", required: false}
 permissions:
   contents: write
@@ -62,7 +63,7 @@ jobs:
             data/stories/*/part*/cover.jpg
           retention-days: 7
       - name: keep videos in private releases (never fails the run)
-        if: always()
+        if: ${{ always() && inputs.no_release != 'true' }}
         continue-on-error: true
         env:
           GH_TOKEN: ${{ github.token }}
