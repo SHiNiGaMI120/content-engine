@@ -56,7 +56,7 @@ def apply_cameos(s):
         out=os.path.join(sdir(s["id"]),"refs",c["id"]+".png");os.makedirs(os.path.dirname(out),exist_ok=True)
         if lib_ref(s["niche"],c["id"],out):
             c.update({k:l[k] for k in("name","look","role")});c["lib"]=True
-            c["vspec"]=[VOICES[l["voice"]][0],l["rate"],l["pitch"]];n+=1
+            c["vspec"]=[VOICES[l["voice"]][0],l["rate"],l["pitch"]];c["gv"]=l.get("gv");c["gstyle"]=l.get("gstyle");c["gender"]=l.get("gender");n+=1
     return s
 RULES_EG="Language: Egyptian colloquial Arabic (Masri) in dialogue, simple and natural, Family friendly. Funny and warm, strong hook in the first sentence, rising tension, end on the stated ending."
 RULES="Language: simplified Modern Standard Arabic (Fusha), short clear sentences, no dialect. Family friendly. Gripping: strong hook in the first sentence, rising tension, end on the stated ending."
@@ -85,7 +85,7 @@ def plan(niche,idea=None,cast=None):
     p=f"""You are the head writer of a serialized short-video story channel. Niche: {n['brief']}
 {('User idea: '+idea) if idea else 'Invent an original, gripping story.'}
 {castnote}{variety}{cameonote}\nDecide up front how many parts the story needs (1 to 5; a short tale can be one part), based on how much story there is. Lock the cast now.
-Return JSON: {{"title":str,"total_parts":int,"characters":[{{"id":str(ascii),"name":str(arabic),"look":str(english, exact fixed visual description: species/head, colors, clothes, props; reused verbatim in every image),"role":one of hero|ally|villain (a villain's look MUST include a menacing expression and sharp angry features),"voice":one of {vopts} (distinct per character)}}],"parts":[{{"n":int,"summary":str,"ending":str}}],"final_resolution":str}}.
+Return JSON: {{"title":str,"total_parts":int,"characters":[{{"id":str(ascii),"name":str(arabic),"look":str(english, exact fixed visual description: species/head, colors, clothes, props; reused verbatim in every image),"gender":one of male|female (the character's gender as drawn; a girl/woman/female character MUST be female),"role":one of hero|ally|villain (a villain's look MUST include a menacing expression and sharp angry features),"voice":one of {vopts} (distinct per character)}}],"parts":[{{"n":int,"summary":str,"ending":str}}],"final_resolution":str}}.
 Every part except the last must end on a cliffhanger question; the last part resolves everything. {RULES_EG if niche=='egypt_daily' else RULES}"""
     _tt=[]
     for _i in list_stories():
@@ -171,16 +171,81 @@ DIALOGUE ONLY (the "narration" field IS the exact words the character says aloud
 
 _DIA=re.compile('[\u0610-\u061A\u064B-\u065F\u0670\u06D6-\u06ED\u0640]')
 def strip_dia(t): return _DIA.sub('',t)
+def _nw(t): return re.sub(r'[.,!?;:"«»()؟،؛…\-]','',strip_dia(t)).split()
+def _cov(t):
+    ws=[w for w in t.split() if len(strip_dia(w))>=2];return sum(1 for w in ws if _DIA.search(w))/max(1,len(ws))
 def tashkeel(text):
-    """Full diacritics for the VOICE text only (Fusha niches). Words must stay identical; else retry, then fall back to clean text."""
-    base=strip_dia(text)
+    """Full diacritics for the VOICE text (Fusha niches): vocalize, then a separate strict proofreading pass, then a coverage check. Letters/words must stay identical."""
+    base=strip_dia(text);best=None
     for _ in range(3):
         try:
             r=providers.llm_json('Add full Arabic tashkeel to every word of this Modern Standard Arabic sentence for a text-to-speech voice: fatha, damma, kasra, sukun, shadda, tanween, and the CORRECT grammatical case ending (i3rab) of each word (e.g. a word after a preposition ends with kasra, a direct object with fatha). Do NOT change, add, remove or reorder any letter or word; keep punctuation. Return JSON {"t":str}. Text: '+base)
             t=r["t"] if isinstance(r,dict) else None
-            if t and strip_dia(t).split()==base.split(): return t
+            if not(t and _nw(t)==_nw(base)): continue
+            try:
+                q=providers.llm_json('You are a strict Arabic pronunciation proofreader. Check this fully vocalized sentence word by word: fix wrong or missing vowel marks, wrong i3rab case endings, missing shadda or tanween, and any word whose vowels would make a speech engine mispronounce it (names, foreign or rare words get the vowels a native speaker says). Every word with 2+ letters MUST carry diacritics. Do NOT change, add, remove or reorder any letter or word. Return JSON {"t":str}. Text: '+t)
+                t2=q["t"] if isinstance(q,dict) else None
+                if t2 and _nw(t2)==_nw(base) and _cov(t2)>=_cov(t)-0.02: t=t2
+            except Exception: pass
+            if _cov(t)>=0.9: return t
+            best=best or t
         except Exception: pass
-    return text
+    return best or text
+GF=["Kore","Leda","Aoede","Zephyr","Callirrhoe","Autonoe","Despina","Erinome","Laomedeia","Achernar","Gacrux","Pulcherrima","Vindemiatrix","Sulafat"]
+GM=["Puck","Charon","Fenrir","Orus","Enceladus","Iapetus","Umbriel","Algieba","Algenib","Rasalgethi","Alnilam","Schedar","Achird","Zubenelgenubi","Sadachbia","Sadaltager"]
+def _gender(c):
+    g=c.get("gender")
+    if g in("male","female","m","f"): return g[0]
+    return "f" if c.get("voice") in("female1","female2","egy_f") else "m"
+def gvoice_for(s,cid):
+    """(gemini voice name, style) with the character's gender matched. Saved permanently on the character (library characters carry theirs)."""
+    if not cid or cid=="narrator":
+        f=os.path.join(ROOT,"library",s.get("niche",""),"characters.json");d=json.load(open(f)) if os.path.exists(f) else {}
+        return tuple(d.get("gnarr") or ["Charon","a gripping anime-style cold-open storyteller, dramatic"])
+    c=next((x for x in s["characters"] if x["id"]==cid),None)
+    if c is None: return ("Charon","neutral")
+    if c.get("gv"): return (c["gv"],c.get("gstyle") or "natural")
+    g=_gender(c);pool=GF if g=="f" else GM;used={x.get("gv") for x in s["characters"]}
+    L=[v for v in pool if v not in used] or pool
+    c["gv"]=L[len([x for x in s["characters"] if x.get("gv") and _gender(x)==g])%len(L)];c["gstyle"]=c.get("gstyle") or ("a villain, menacing" if c.get("role")=="villain" else "natural, expressive");c["gender"]="female" if g=="f" else "male"
+    save(s);return (c["gv"],c["gstyle"])
+_GST={"last":0.0,"off":False}
+def _gtts(text,voice,style,mp3,dia):
+    """Gemini TTS (free tier ~3 requests/min). Returns word timings estimated from the speech span, or raises."""
+    import base64,requests,array
+    k=os.getenv("GEMINI_API_KEY")
+    if not k or _GST["off"]: raise RuntimeError("gemini tts off")
+    dial="in Egyptian Arabic (Cairo dialect), natural spoken colloquial" if not dia else "in clear Modern Standard Arabic, exactly following the written vowel marks (tashkeel) for pronunciation"
+    prompt=f"Read this Arabic line aloud {dial}, in the voice of {style}. Say only the line, do not add anything:\n\n{text}"
+    body={"contents":[{"parts":[{"text":prompt}]}],"generationConfig":{"responseModalities":["AUDIO"],"speechConfig":{"voiceConfig":{"prebuiltVoiceConfig":{"voiceName":voice}}}}}
+    for att in range(4):
+        w=21-(time.time()-_GST["last"])
+        if w>0: time.sleep(w)
+        _GST["last"]=time.time()
+        r=requests.post("https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-preview-tts:generateContent",headers={"x-goog-api-key":k},json=body,timeout=120)
+        if r.status_code==429:
+            if "PerDay" in r.text or "per_day" in r.text.lower(): _GST["off"]=True;raise RuntimeError("gemini tts daily quota")
+            time.sleep(25);continue
+        if r.status_code!=200: raise RuntimeError(f"gemini tts {r.status_code}")
+        try: pcm=base64.b64decode(r.json()["candidates"][0]["content"]["parts"][0]["inlineData"]["data"])
+        except Exception: continue
+        if len(pcm)<24000: continue
+        a=array.array("h");a.frombytes(pcm[:len(pcm)//2*2])
+        thr=max(abs(x) for x in a)*0.04;idx=[i for i,x in enumerate(a) if abs(x)>thr]
+        t0,t1=(idx[0]/24000,idx[-1]/24000) if idx else (0,len(a)/24000)
+        open(mp3+".pcm","wb").write(pcm)
+        subprocess.run(["ffmpeg","-y","-loglevel","error","-f","s16le","-ar","24000","-ac","1","-i",mp3+".pcm","-b:a","96k",mp3],check=True);os.remove(mp3+".pcm")
+        ws=text.split();wt=[max(1,len(strip_dia(x))) for x in ws];tot=sum(wt);t=t0;out=[]
+        for x,l in zip(ws,wt):
+            d=(t1-t0)*l/tot;out.append((t,t+d,x));t+=d
+        return out
+    raise RuntimeError("gemini tts failed")
+def speak(s,sc,spoken,mp3,vn,vr,vp,dia,log=print):
+    """Gemini voice first; edge-tts only if Gemini fails (quota)."""
+    gv,st=gvoice_for(s,sc.get("speaker"))
+    try: return _gtts(spoken,gv,st,mp3,dia)
+    except Exception as e: log(f"tts fallback to edge ({e})")
+    return asyncio.run(_tts(spoken,vn,vr,mp3,vp))
 async def _tts(text,voice,rate,mp3,pitch="+0Hz"):
     com=edge_tts.Communicate(text,voice,rate=rate,pitch=pitch,boundary="WordBoundary")
     words=[]
@@ -296,7 +361,7 @@ def build_part(s,n,script,progress=print):
         mp3=f"{d}/a{i}.mp3";vn,vr,vp=voice_for(s,sc.get("speaker"));cf_=f"{d}/a{i}.json"
         if os.path.exists(cf_) and os.path.exists(mp3): words=[tuple(x) for x in json.load(open(cf_))]
         else:
-            spoken=sc.get("tts") or (sc["narration"] if s["niche"]=="egypt_daily" else tashkeel(sc["narration"]));sc["tts"]=spoken;keep_dia=s["niche"]!="egypt_daily";words=[(a,b,w if keep_dia else strip_dia(w)) for a,b,w in asyncio.run(_tts(spoken,vn,vr,mp3,vp))];json.dump(words,open(cf_,"w"))
+            spoken=sc.get("tts") or (sc["narration"] if s["niche"]=="egypt_daily" else tashkeel(sc["narration"]));sc["tts"]=spoken;keep_dia=s["niche"]!="egypt_daily";words=[(a,b,w if keep_dia else strip_dia(w)) for a,b,w in speak(s,sc,spoken,mp3,vn,vr,vp,keep_dia,progress)];json.dump(words,open(cf_,"w"))
         ad=dur(mp3)+0.25
         img=f"{d}/s{i}.png";ids=[x for x in sc.get("characters",[]) if x in byid]
         looks=" ".join(f"[{byid[x]['name']}: {byid[x].get('grounded') or byid[x]['look']}]" for x in ids)

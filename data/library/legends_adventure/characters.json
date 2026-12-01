@@ -8,7 +8,10 @@
    "role": "ally",
    "voice": "male1",
    "rate": "+0%",
-   "pitch": "+0Hz"
+   "pitch": "+0Hz",
+   "gender": "m",
+   "gv": "Alnilam",
+   "gstyle": "a kind warm royal voice, deep"
   },
   {
    "id": "vizier",
@@ -17,7 +20,10 @@
    "role": "villain",
    "voice": "male1",
    "rate": "+4%",
-   "pitch": "-14Hz"
+   "pitch": "-14Hz",
+   "gender": "m",
+   "gv": "Umbriel",
+   "gstyle": "a scheming smooth thin voice"
   },
   {
    "id": "merchant",
@@ -26,7 +32,10 @@
    "role": "ally",
    "voice": "male1",
    "rate": "-4%",
-   "pitch": "+16Hz"
+   "pitch": "+16Hz",
+   "gender": "m",
+   "gv": "Achird",
+   "gstyle": "a cheerful fast merchant"
   },
   {
    "id": "thief",
@@ -35,7 +44,10 @@
    "role": "ally",
    "voice": "child",
    "rate": "+6%",
-   "pitch": "+12Hz"
+   "pitch": "+12Hz",
+   "gender": "m",
+   "gv": "Puck",
+   "gstyle": "a cunning young street voice"
   },
   {
    "id": "sorceress",
@@ -44,7 +56,10 @@
    "role": "villain",
    "voice": "female1",
    "rate": "-6%",
-   "pitch": "+20Hz"
+   "pitch": "+20Hz",
+   "gender": "f",
+   "gv": "Gacrux",
+   "gstyle": "a mysterious low sorceress"
   },
   {
    "id": "camel",
@@ -53,7 +68,10 @@
    "role": "ally",
    "voice": "male1",
    "rate": "+2%",
-   "pitch": "+8Hz"
+   "pitch": "+8Hz",
+   "gender": "m",
+   "gv": "Sadachbia",
+   "gstyle": "a funny goofy voice"
   },
   {
    "id": "guard",
@@ -62,7 +80,10 @@
    "role": "ally",
    "voice": "male1",
    "rate": "-2%",
-   "pitch": "-8Hz"
+   "pitch": "-8Hz",
+   "gender": "m",
+   "gv": "Fenrir",
+   "gstyle": "a stern gruff guard"
   },
   {
    "id": "dervish",
@@ -71,7 +92,14 @@
    "role": "ally",
    "voice": "male1",
    "rate": "+8%",
-   "pitch": "+30Hz"
+   "pitch": "+30Hz",
+   "gender": "m",
+   "gv": "Algenib",
+   "gstyle": "a wise old slow dervish"
   }
+ ],
+ "gnarr": [
+  "Rasalgethi",
+  "a gripping anime-style cold-open storyteller, dramatic"
  ]
 }

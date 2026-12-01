@@ -8,7 +8,10 @@
    "role": "ally",
    "voice": "male1",
    "rate": "+0%",
-   "pitch": "+0Hz"
+   "pitch": "+0Hz",
+   "gender": "m",
+   "gv": "Alnilam",
+   "gstyle": "a proud commanding king, deep"
   },
   {
    "id": "owl",
@@ -17,7 +20,10 @@
    "role": "ally",
    "voice": "male1",
    "rate": "+4%",
-   "pitch": "-14Hz"
+   "pitch": "-14Hz",
+   "gender": "m",
+   "gv": "Iapetus",
+   "gstyle": "a wise calm teacher"
   },
   {
    "id": "tortoise",
@@ -26,7 +32,10 @@
    "role": "ally",
    "voice": "male1",
    "rate": "-4%",
-   "pitch": "+16Hz"
+   "pitch": "+16Hz",
+   "gender": "m",
+   "gv": "Algenib",
+   "gstyle": "a very slow patient old voice"
   },
   {
    "id": "monkey",
@@ -35,7 +44,10 @@
    "role": "ally",
    "voice": "male1",
    "rate": "+6%",
-   "pitch": "-24Hz"
+   "pitch": "-24Hz",
+   "gender": "m",
+   "gv": "Puck",
+   "gstyle": "a cheeky playful young voice, fast"
   },
   {
    "id": "wolf",
@@ -44,7 +56,10 @@
    "role": "villain",
    "voice": "male1",
    "rate": "-6%",
-   "pitch": "+24Hz"
+   "pitch": "+24Hz",
+   "gender": "m",
+   "gv": "Fenrir",
+   "gstyle": "a sly threatening voice"
   },
   {
    "id": "donkey",
@@ -53,7 +68,10 @@
    "role": "ally",
    "voice": "male1",
    "rate": "+2%",
-   "pitch": "+8Hz"
+   "pitch": "+8Hz",
+   "gender": "m",
+   "gv": "Achird",
+   "gstyle": "a gentle sleepy friendly voice"
   },
   {
    "id": "peacock",
@@ -62,7 +80,10 @@
    "role": "ally",
    "voice": "male1",
    "rate": "-2%",
-   "pitch": "-8Hz"
+   "pitch": "-8Hz",
+   "gender": "m",
+   "gv": "Zubenelgenubi",
+   "gstyle": "a vain show-off, theatrical"
   },
   {
    "id": "hare",
@@ -71,7 +92,14 @@
    "role": "ally",
    "voice": "child",
    "rate": "+8%",
-   "pitch": "+15Hz"
+   "pitch": "+15Hz",
+   "gender": "m",
+   "gv": "Sadachbia",
+   "gstyle": "a quick excited young voice"
   }
+ ],
+ "gnarr": [
+  "Orus",
+  "a gripping anime-style cold-open storyteller, dramatic"
  ]
 }

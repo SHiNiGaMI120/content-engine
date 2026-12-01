@@ -8,7 +8,10 @@
    "role": "hero",
    "voice": "male1",
    "rate": "+0%",
-   "pitch": "+0Hz"
+   "pitch": "+0Hz",
+   "gender": "m",
+   "gv": "Charon",
+   "gstyle": "a tired deep-voiced detective, calm"
   },
   {
    "id": "librarian",
@@ -17,7 +20,10 @@
    "role": "ally",
    "voice": "female1",
    "rate": "+4%",
-   "pitch": "+15Hz"
+   "pitch": "+15Hz",
+   "gender": "f",
+   "gv": "Vindemiatrix",
+   "gstyle": "an elderly gentle librarian, soft"
   },
   {
    "id": "guard",
@@ -26,7 +32,10 @@
    "role": "ally",
    "voice": "male1",
    "rate": "-4%",
-   "pitch": "+16Hz"
+   "pitch": "+16Hz",
+   "gender": "m",
+   "gv": "Alnilam",
+   "gstyle": "a gruff burly night watchman"
   },
   {
    "id": "doctor",
@@ -35,7 +44,10 @@
    "role": "ally",
    "voice": "male1",
    "rate": "+6%",
-   "pitch": "-24Hz"
+   "pitch": "-24Hz",
+   "gender": "m",
+   "gv": "Iapetus",
+   "gstyle": "a precise nervous doctor"
   },
   {
    "id": "priest",
@@ -44,7 +56,10 @@
    "role": "ally",
    "voice": "male1",
    "rate": "-6%",
-   "pitch": "+24Hz"
+   "pitch": "+24Hz",
+   "gender": "m",
+   "gv": "Algenib",
+   "gstyle": "an old gaunt scholar, raspy and slow"
   },
   {
    "id": "journalist",
@@ -53,7 +68,10 @@
    "role": "hero",
    "voice": "female1",
    "rate": "+2%",
-   "pitch": "+12Hz"
+   "pitch": "+12Hz",
+   "gender": "f",
+   "gv": "Kore",
+   "gstyle": "a sharp curious young reporter"
   },
   {
    "id": "stranger",
@@ -62,7 +80,10 @@
    "role": "villain",
    "voice": "male1",
    "rate": "-2%",
-   "pitch": "-8Hz"
+   "pitch": "-8Hz",
+   "gender": "m",
+   "gv": "Umbriel",
+   "gstyle": "a cold menacing stranger, low and slow"
   },
   {
    "id": "child",
@@ -71,7 +92,14 @@
    "role": "ally",
    "voice": "child",
    "rate": "+8%",
-   "pitch": "+15Hz"
+   "pitch": "+15Hz",
+   "gender": "m",
+   "gv": "Puck",
+   "gstyle": "a scared small boy, high and soft"
   }
+ ],
+ "gnarr": [
+  "Rasalgethi",
+  "a gripping anime-style cold-open storyteller, dramatic"
  ]
 }
