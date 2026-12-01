@@ -286,13 +286,19 @@ def speak(s,sc,spoken,mp3,vn,vr,vp,dia,log=print):
     except Exception as e: log(f"tts fallback to edge ({e})")
     return asyncio.run(_tts(spoken,vn,vr,mp3,vp))
 async def _tts(text,voice,rate,mp3,pitch="+0Hz"):
-    com=edge_tts.Communicate(text,voice,rate=rate,pitch=pitch,boundary="WordBoundary")
-    words=[]
-    with open(mp3,"wb") as f:
-        async for ch in com.stream():
-            if ch["type"]=="audio": f.write(ch["data"])
-            elif ch["type"]=="WordBoundary": words.append((ch["offset"]/1e7,(ch["offset"]+ch["duration"])/1e7,ch["text"]))
-    return words
+    last=None
+    for att in range(5):
+        try:
+            com=edge_tts.Communicate(text,voice,rate=rate,pitch=pitch,boundary="WordBoundary")
+            words=[]
+            with open(mp3,"wb") as f:
+                async for ch in com.stream():
+                    if ch["type"]=="audio": f.write(ch["data"])
+                    elif ch["type"]=="WordBoundary": words.append((ch["offset"]/1e7,(ch["offset"]+ch["duration"])/1e7,ch["text"]))
+            return words
+        except Exception as e:
+            last=e;await asyncio.sleep(3+att*4)
+    raise last
 def dur(path): return float(subprocess.check_output(["ffprobe","-v","error","-show_entries","format=duration","-of","csv=p=0",path]).decode())
 def _t(x): h=int(x//3600);m=int(x%3600//60);return f"{h}:{m:02d}:{x%60:05.2f}"
 from . import budget
