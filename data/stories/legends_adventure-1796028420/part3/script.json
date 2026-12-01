@@ -1,0 +1,164 @@
+{
+ "recap_line": "كيف نجا سالم من قطع طريق الهروب، حين دفع الجنرال بعيداً وفقد التنين المفتاح المسروق؟",
+ "caption": "اختفى الجنرال رعد في عمق السحب! لكن نصل الرياح لم يكتمل بعد… هل سيعودان إلى الأرض قبل أن تفلت قوة العاصفة؟",
+ "hashtags": [
+  "#نصل_الرياح",
+  "#قصر_السحاب_المعلق",
+  "#مغامرة",
+  "#بطولة",
+  "#أبطال_صغار",
+  "#خيال_عربي",
+  "#تشويق"
+ ],
+ "thumbnail_concept": "Vertical frame: stormy cloud palace collapsing behind a blue-glowing wind-sword. 3-word Arabic cover text: “نصل! ينجز!”",
+ "call_to_action": "اكتب تعليقك: من تعتقد أنه سرق مفتاح قفص التنين في البداية؟",
+ "best_post_time": "19:00-21:00 Cairo time، لأن وقت المساء يزيد التفاعل مع القصص القصيرة المشوقة.",
+ "alt_hooks": [
+  "صرخة سالم أطلقت عاصفة داخل قصر السحاب… والآن انكشف سرّ خطير!",
+  "قرب التنين من الهجوم فجأة… لكن الحقيقة كانت أدهى!"
+ ],
+ "scenes": [
+  {
+   "narration": "يا سالم! الجنرال رعد بقي داخل الممر! هل سيغلق علينا القصر مرة أخرى؟",
+   "speaker": "girl",
+   "characters": [
+    "hero",
+    "girl"
+   ],
+   "image_prompt": "Inside a shifting palace corridor with moving stone panels and hanging bronze lanterns, blue stormlight leaking from cracks, wind swirling; background shows stairs fading into fog, wooden debris on the floor, dramatic lightning illumination.",
+   "location": "garden_palace",
+   "tts": "يَا سَالِمْ! الْجِنْرَالْ رَعْدْ بَقِيَ دَاخِلَ الْمَمَرّ! هَلْ سَيُغْلِقُ عَلَيْنَا الْقَصْرَ مَرَّةً أُخْرَى؟"
+  },
+  {
+   "narration": "يا ياسمين، اسمعي… التنين لا يهاجم إلا من سرق مفتاح قفصه، والجنرال رعد هو الذي أخذه!",
+   "speaker": "hero",
+   "characters": [
+    "hero",
+    "girl"
+   ],
+   "image_prompt": "In a narrow marble corridor with rotating floor patterns and a collapsed bronze gate, the ornate carved ceiling arches, a glowing wind trace circling سالم’s silver curved sword, cold blue light with sharp shadows.",
+   "location": "garden_palace",
+   "tts": "يَا يَاسَمِينْ، اسْمَعِي… التِّنِّينُ لَا يُهَاجِمُ إِلَّا مَنْ سَرَقَ مِفْتَاحَ قَفَصِهْ، وَالْجِنِرَالْ رَعْدْ هُوَ الَّذِي أَخَذَهْ!"
+  },
+  {
+   "narration": "المفتاح كان مع الجنرال؟ إذن… سالم أنت على حق! تنفّس التنين يقترب، أوقفوه بسرعة!",
+   "speaker": "genie",
+   "characters": [
+    "genie",
+    "hero"
+   ],
+   "image_prompt": "Near a barred dragon cage area with iron bars and torn ropes on stone tiles, the small genie with a big excited smile, blue eyes wide; background shows a heavy keyhole door and flickering golden lamp remnants, flickering warm light.",
+   "location": "magic_lamp_room",
+   "tts": "اَلْمِفْتَاحُ كَانَ مَعَ اَلْجِنِرَالْ؟ إِذَنْ… سَالِمْ أَنْتَ عَلَى حَقّ! تَنَفُّسُ اَلتِّنِّينِ يَقْتَرِبْ، أَوْقِفُوهُ بِسُرْعَةْ!"
+  },
+  {
+   "narration": "لا تقولوا ذلك! سآخذ القصر وأطفئ الريح! سأقطع الربط قبل أن يحمِكم نصل الرياح!",
+   "speaker": "villain",
+   "characters": [
+    "villain",
+    "hero"
+   ],
+   "image_prompt": "A confrontation on a suspended stone platform inside the palace, dark metallic armor with bronze accents, a long cloak billowing, bronze clasps glinting; background shows storm clouds pressing against windows, swirling blue wind.",
+   "location": "garden_palace",
+   "tts": "لا تقولوا ذلكْ! سآخذ القصر وأطفئ الريحْ! سأقطع الربط قبل أن يحمِكم نصل الرياحْ!"
+  },
+  {
+   "narration": "الآن! يا تنين الحديد، خذ ثأرك من الجنرال رعد!",
+   "speaker": "hero",
+   "characters": [
+    "hero",
+    "villain"
+   ],
+   "image_prompt": "In front of an iron dragon cage door with a glowing latch, chains hanging and sparking, wind sparks spreading from سالم’s sword hilt with blue gem; background shows the cage interior lit by electric blue, tense atmosphere.",
+   "location": "garden_palace",
+   "tts": "الْآنْ! يَا تِنِّينَ الْحَدِيدْ، خُذْ ثَأْرَكَ مِنَ الْجِنِرَالْ رَعْدْ!"
+  },
+  {
+   "narration": "اهدأ يا تنين—لا، يا سالم! المفتاح ليس في يد رعد وحده… إنه يرن داخل قفص التنين الآن!",
+   "speaker": "girl",
+   "characters": [
+    "girl"
+   ],
+   "image_prompt": "The dragon cage area with a blue-glowing key tumbling on a floor plate, metal reflections, and iron hinges trembling; golden lamp light flickers beside rubble, cool stormlight dominates.",
+   "location": "magic_lamp_room",
+   "tts": "اِهْدَأْ يَا تِنِّينُ—لَا، يَا سَالِمْ! الْمِفْتَاحُ لَيْسَ فِي يَدِ رَعْدْ وَحْدَهْ… إِنَّهُ يَرِنُّ دَاخِلَ قَفَصِ التِّنِّينِ الْآنْ!"
+  },
+  {
+   "narration": "هذا يعني أن التنين أُطلق جزئياً… والجنرال حاول اللحاق باللحظة الأخيرة!",
+   "speaker": "genie",
+   "characters": [
+    "genie"
+   ],
+   "image_prompt": "A close viewpoint within the same cage room: bronze mechanisms, a partly opened gate, the small blue creature raising its arms; background shows a collapsing corridor arch, blue light pulsing like a heartbeat.",
+   "location": "magic_lamp_room",
+   "tts": "هَذَا يَعْنِي أَنَّ التِّنِّينَ أَطْلَقَ جُزْئِيّا... وَالْجِنْرَالْ حَاوَلَ اللَّحَاقَ بِاللَّحْظَةِ الْأَخِيرَةْ!"
+  },
+  {
+   "narration": "عاصفة الريح—انطلق!",
+   "speaker": "hero",
+   "characters": [
+    "hero",
+    "villain"
+   ],
+   "image_prompt": "A burst of wind from the sword’s blue gem, surrounding the corridor with swirling sand-like mist; the general stumbling back, cloak whipping; background shows stair rails bending with the gust, lightning flash.",
+   "location": "magic_lamp_room",
+   "tts": "عَاصِفَةُ الرِّيحِ—انْطَلِقْ!"
+  },
+  {
+   "narration": "سأهرب… لكن… أين الطريق؟ سحب… سحب تبتلعني!",
+   "speaker": "villain",
+   "characters": [
+    "villain"
+   ],
+   "image_prompt": "At the edge of a cloud opening inside the palace, the general’s armor catching lightning while he is pulled into thick white-blue clouds; background shows floating wooden beams and hanging ropes, dramatic sky-gray glow.",
+   "location": "garden_palace",
+   "tts": "سَأَهْرُبْ… لٰكِنّ… أَيْنَ الطَّرِيقْ؟ سُحُبْ… سُحُبٌ تَبْتَلِعُنِي!"
+  },
+  {
+   "narration": "سالم! تأمّن نصل الرياح الآن—القصر يختنق بالغيوم!",
+   "speaker": "girl",
+   "characters": [
+    "hero",
+    "girl"
+   ],
+   "image_prompt": "The wind-sword resting on a carved pedestal inside the room, ropes and beams vibrating, clouds swirling overhead like a ceiling tearing; background shows a faint circular exit arch, warm golden lamp flicker.",
+   "location": "magic_lamp_room",
+   "tts": "سَالِمْ! تَأْمَنُ نَصْلَ الرِّيَاحِ الْآنَ—الْقَصْرُ يَخْتَنِقُ بِالْغُيُومْ!"
+  },
+  {
+   "narration": "تم—النصل بين يدي! يا قصر السحاب، اختفِ بلا عودة!",
+   "speaker": "hero",
+   "characters": [
+    "hero"
+   ],
+   "image_prompt": "A final room within the palace with a cloud-tinted opening, falling wooden planks, and the blue wind trail wrapping around the sword; background shows stars through gaps, cool blue and gold contrast.",
+   "location": "garden_palace",
+   "tts": "تم—النصل بين يدي! يا قصر السحابْ، اختفِ بلا عودةْ!"
+  },
+  {
+   "narration": "وصلنا للأرض… أتعلمين يا ياسمين؟ الجنرال اختفى، والدروس بقيت في النصل!",
+   "speaker": "genie",
+   "characters": [
+    "genie",
+    "girl"
+   ],
+   "image_prompt": "Night on a mountain plain with scattered hay and stones, wind still swirling softly around the children, the palace fading into clouds in the far background; blue moonlight and faint streetlike lantern glow from far away.",
+   "location": "garden_palace",
+   "tts": "وَصَلْنَا لِلْأَرْضْ… أَتَعْلَمِينَ يَا يَاسَمِينْ؟ الْجِنْرَالْ اخْتَفَى، وَالدُّرُوسُ بَقِيَتْ فِي النَّصْلْ!"
+  },
+  {
+   "narration": "سأحمل نصل الرياح إلى وطننا… لكن أخبريني يا سالم: هل ستعود العاصفة إن طفت شرارة واحدة من قوتها؟",
+   "speaker": "girl",
+   "characters": [
+    "hero",
+    "girl"
+   ],
+   "image_prompt": "Dawn breeze on a grassy cliff near the mountain trail, the sword glowing faint blue in سالم’s hand, ياسمين looking worried; background shows the last wisps of the cloud palace dissolving, soft sunrise warm light.",
+   "location": "garden_palace",
+   "tts": "سَأَحْمِلُ نَصْلَ الرِّيَاحِ إِلَى وَطَنِنَا… لَكِنْ أَخْبِرِينِي يَا سَالِمْ: هَلْ سَتَعُودُ الْعَاصِفَةُ إِنْ طَفَتْ شَرَارَةٌ وَاحِدَةٌ مِنْ قُوَّتِهَا؟"
+  }
+ ],
+ "hook": "هل ينجو القصر من الجنرال رعد؟",
+ "teaser": "نهاية الحكاية: هل ينتصر الأبطال؟",
+ "vote": "أي لحظة في الحكاية أعجبتكم أكثر؟ اكتبوا في التعليقات"
+}
