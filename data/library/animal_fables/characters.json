@@ -1,0 +1,77 @@
+{
+ "world": "animal_fables",
+ "characters": [
+  {
+   "id": "lion",
+   "name": "الأسد",
+   "look": "proud lion king with golden mane and crown",
+   "role": "ally",
+   "voice": "male1",
+   "rate": "+0%",
+   "pitch": "+0Hz"
+  },
+  {
+   "id": "owl",
+   "name": "البومة",
+   "look": "wise owl with round spectacles and graduation cap",
+   "role": "ally",
+   "voice": "male1",
+   "rate": "+4%",
+   "pitch": "-14Hz"
+  },
+  {
+   "id": "tortoise",
+   "name": "السلحفاة",
+   "look": "patient old tortoise with walking stick",
+   "role": "ally",
+   "voice": "male1",
+   "rate": "-4%",
+   "pitch": "+16Hz"
+  },
+  {
+   "id": "monkey",
+   "name": "القرد",
+   "look": "cheeky young monkey in a small vest",
+   "role": "ally",
+   "voice": "male1",
+   "rate": "+6%",
+   "pitch": "-24Hz"
+  },
+  {
+   "id": "wolf",
+   "name": "الذئب",
+   "look": "sly grey wolf in a ragged cloak",
+   "role": "villain",
+   "voice": "male1",
+   "rate": "-6%",
+   "pitch": "+24Hz"
+  },
+  {
+   "id": "donkey",
+   "name": "الحمار",
+   "look": "gentle donkey with straw hat and saddlebags",
+   "role": "ally",
+   "voice": "male1",
+   "rate": "+2%",
+   "pitch": "+8Hz"
+  },
+  {
+   "id": "peacock",
+   "name": "الطاووس",
+   "look": "vain peacock with fanned tail and bow tie",
+   "role": "ally",
+   "voice": "male1",
+   "rate": "-2%",
+   "pitch": "-8Hz"
+  },
+  {
+   "id": "hare",
+   "name": "الأرنب",
+   "look": "fast young hare in sporty scarf and running shoes",
+   "role": "ally",
+   "voice": "child",
+   "rate": "+8%",
+   "pitch": "+15Hz"
+  }
+ ]
+}

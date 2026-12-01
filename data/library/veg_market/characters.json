@@ -1,0 +1,95 @@
+{
+ "world": "veg_market",
+ "characters": [
+  {
+   "id": "carrot",
+   "name": "جزر",
+   "look": "tapered carrot head with green leaves, blue tunic, small wooden sword",
+   "role": "hero",
+   "voice": "male1",
+   "rate": "+0%",
+   "pitch": "+0Hz"
+  },
+  {
+   "id": "potato",
+   "name": "بطاطس",
+   "look": "round brown potato head, farmer overalls and straw hat",
+   "role": "ally",
+   "voice": "male1",
+   "rate": "+4%",
+   "pitch": "-14Hz"
+  },
+  {
+   "id": "eggplant",
+   "name": "باذنجان",
+   "look": "glossy purple eggplant head, wizard robe with silver stars and a staff",
+   "role": "ally",
+   "voice": "male1",
+   "rate": "-4%",
+   "pitch": "+16Hz"
+  },
+  {
+   "id": "garlic",
+   "name": "ثوم",
+   "look": "white garlic bulb head, grandmother with round glasses, lilac shawl and cane",
+   "role": "ally",
+   "voice": "female1",
+   "rate": "+6%",
+   "pitch": "+20Hz"
+  },
+  {
+   "id": "pepper",
+   "name": "فلفل",
+   "look": "red chili head attached to a normal body, black vest, red bandana",
+   "role": "hero",
+   "voice": "male1",
+   "rate": "-6%",
+   "pitch": "+24Hz"
+  },
+  {
+   "id": "lemon",
+   "name": "ليمون",
+   "look": "yellow lemon head, chef hat and white apron, wooden spoon",
+   "role": "ally",
+   "voice": "female1",
+   "rate": "+2%",
+   "pitch": "+12Hz"
+  },
+  {
+   "id": "corn",
+   "name": "ذرة",
+   "look": "golden corn cob head, teal jacket, lute",
+   "role": "ally",
+   "voice": "male1",
+   "rate": "-2%",
+   "pitch": "-8Hz"
+  },
+  {
+   "id": "broccoli",
+   "name": "بروكلي",
+   "look": "green broccoli head, steel armor and shield",
+   "role": "ally",
+   "voice": "male1",
+   "rate": "+8%",
+   "pitch": "+30Hz"
+  },
+  {
+   "id": "pumpkin",
+   "name": "يقطين",
+   "look": "orange pumpkin head, brown waistcoat innkeeper",
+   "role": "ally",
+   "voice": "male1",
+   "rate": "-8%",
+   "pitch": "-18Hz"
+  },
+  {
+   "id": "beet",
+   "name": "شمندر",
+   "look": "magenta beetroot head, dark red robe with gold trim, scheming minister",
+   "role": "villain",
+   "voice": "male1",
+   "rate": "+0%",
+   "pitch": "+12Hz"
+  }
+ ]
+}

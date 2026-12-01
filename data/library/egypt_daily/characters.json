@@ -1,0 +1,77 @@
+{
+ "world": "egypt_daily",
+ "characters": [
+  {
+   "id": "teacher",
+   "name": "الأستاذة",
+   "look": "Egyptian schoolteacher woman in headscarf, glasses, ruler and books",
+   "role": "ally",
+   "voice": "egy_f",
+   "rate": "+0%",
+   "pitch": "+8Hz"
+  },
+  {
+   "id": "butcher",
+   "name": "الجزار",
+   "look": "jovial heavy Egyptian butcher with mustache, white shirt and apron",
+   "role": "ally",
+   "voice": "egy_m",
+   "rate": "+4%",
+   "pitch": "-14Hz"
+  },
+  {
+   "id": "student",
+   "name": "الطالب",
+   "look": "12 year old Egyptian schoolboy in uniform with backpack",
+   "role": "ally",
+   "voice": "egy_child",
+   "rate": "-4%",
+   "pitch": "+8Hz"
+  },
+  {
+   "id": "baker",
+   "name": "الخباز",
+   "look": "cheerful Egyptian baker with flour on his face and a tray of bread",
+   "role": "ally",
+   "voice": "egy_m",
+   "rate": "+6%",
+   "pitch": "-24Hz"
+  },
+  {
+   "id": "doorman",
+   "name": "البواب",
+   "look": "elderly Egyptian doorman in galabeya and white cap",
+   "role": "ally",
+   "voice": "egy_m",
+   "rate": "-6%",
+   "pitch": "+24Hz"
+  },
+  {
+   "id": "neighbor",
+   "name": "الجارة",
+   "look": "gossiping Egyptian neighbor woman in colorful headscarf and housedress",
+   "role": "ally",
+   "voice": "egy_f",
+   "rate": "+2%",
+   "pitch": "+12Hz"
+  },
+  {
+   "id": "taxi",
+   "name": "السائق",
+   "look": "talkative Cairo taxi driver with short beard and checkered shirt",
+   "role": "ally",
+   "voice": "egy_m",
+   "rate": "-2%",
+   "pitch": "-8Hz"
+  },
+  {
+   "id": "cafe",
+   "name": "صاحب القهوة",
+   "look": "Egyptian coffeehouse owner in vest and tarboosh holding a tea glass",
+   "role": "ally",
+   "voice": "egy_m",
+   "rate": "+8%",
+   "pitch": "+30Hz"
+  }
+ ]
+}

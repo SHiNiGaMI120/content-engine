@@ -1,0 +1,77 @@
+{
+ "world": "night_mystery",
+ "characters": [
+  {
+   "id": "detective",
+   "name": "المحقق",
+   "look": "male detective in his 50s, trench coat, fedora, magnifying glass",
+   "role": "hero",
+   "voice": "male1",
+   "rate": "+0%",
+   "pitch": "+0Hz"
+  },
+  {
+   "id": "librarian",
+   "name": "أمينة المكتبة",
+   "look": "elderly woman librarian, grey bun, round glasses, cardigan",
+   "role": "ally",
+   "voice": "female1",
+   "rate": "+4%",
+   "pitch": "+15Hz"
+  },
+  {
+   "id": "guard",
+   "name": "الحارس",
+   "look": "burly night watchman in dark uniform cap with flashlight and keys",
+   "role": "ally",
+   "voice": "male1",
+   "rate": "-4%",
+   "pitch": "+16Hz"
+  },
+  {
+   "id": "doctor",
+   "name": "الدكتور",
+   "look": "thin doctor in white coat, round spectacles, black bag",
+   "role": "ally",
+   "voice": "male1",
+   "rate": "+6%",
+   "pitch": "-24Hz"
+  },
+  {
+   "id": "priest",
+   "name": "الشيخ",
+   "look": "gaunt old scholar in long dark robes with a lantern and journal",
+   "role": "ally",
+   "voice": "male1",
+   "rate": "-6%",
+   "pitch": "+24Hz"
+  },
+  {
+   "id": "journalist",
+   "name": "الصحفية",
+   "look": "young woman journalist, short bob hair, raincoat, camera",
+   "role": "hero",
+   "voice": "female1",
+   "rate": "+2%",
+   "pitch": "+12Hz"
+  },
+  {
+   "id": "stranger",
+   "name": "الغريب",
+   "look": "tall man in a long dark hooded coat",
+   "role": "villain",
+   "voice": "male1",
+   "rate": "-2%",
+   "pitch": "-8Hz"
+  },
+  {
+   "id": "child",
+   "name": "الطفل",
+   "look": "10 year old boy in pajamas and scarf holding a teddy bear and candle",
+   "role": "ally",
+   "voice": "child",
+   "rate": "+8%",
+   "pitch": "+15Hz"
+  }
+ ]
+}

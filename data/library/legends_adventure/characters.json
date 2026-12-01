@@ -1,0 +1,77 @@
+{
+ "world": "legends_adventure",
+ "characters": [
+  {
+   "id": "sultan",
+   "name": "السلطان",
+   "look": "kind plump sultan with big white jeweled turban and curly beard",
+   "role": "ally",
+   "voice": "male1",
+   "rate": "+0%",
+   "pitch": "+0Hz"
+  },
+  {
+   "id": "vizier",
+   "name": "الوزير",
+   "look": "scheming thin vizier with tall teal hat and pointed beard",
+   "role": "villain",
+   "voice": "male1",
+   "rate": "+4%",
+   "pitch": "-14Hz"
+  },
+  {
+   "id": "merchant",
+   "name": "التاجر",
+   "look": "cheerful merchant with striped robe and bag of coins",
+   "role": "ally",
+   "voice": "male1",
+   "rate": "-4%",
+   "pitch": "+16Hz"
+  },
+  {
+   "id": "thief",
+   "name": "اللص",
+   "look": "cunning young street thief with masked scarf and tiny dagger",
+   "role": "ally",
+   "voice": "child",
+   "rate": "+6%",
+   "pitch": "+12Hz"
+  },
+  {
+   "id": "sorceress",
+   "name": "الساحرة",
+   "look": "mysterious sorceress with long dark hair, violet star cloak and crystal staff",
+   "role": "villain",
+   "voice": "female1",
+   "rate": "-6%",
+   "pitch": "+20Hz"
+  },
+  {
+   "id": "camel",
+   "name": "الجمل",
+   "look": "funny talking camel with colorful saddle blanket and bell",
+   "role": "ally",
+   "voice": "male1",
+   "rate": "+2%",
+   "pitch": "+8Hz"
+  },
+  {
+   "id": "guard",
+   "name": "الحارس",
+   "look": "stern palace guard in golden armor with plumed helmet and spear",
+   "role": "ally",
+   "voice": "male1",
+   "rate": "-2%",
+   "pitch": "-8Hz"
+  },
+  {
+   "id": "dervish",
+   "name": "الدرويش",
+   "look": "wise old dervish in patched green robe and tall felt hat",
+   "role": "ally",
+   "voice": "male1",
+   "rate": "+8%",
+   "pitch": "+30Hz"
+  }
+ ]
+}

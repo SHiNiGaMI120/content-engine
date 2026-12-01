@@ -12,9 +12,52 @@ def list_stories():
 VOICES={"narrator":("ar-SA-HamedNeural","+4%","+0Hz"),"male1":("ar-AE-HamdanNeural","+0%","+0Hz"),"male2":("ar-SA-HamedNeural","+6%","+22Hz"),
  "female1":("ar-SA-ZariyahNeural","+0%","+0Hz"),"female2":("ar-SA-ZariyahNeural","+3%","+18Hz"),"child":("ar-SA-ZariyahNeural","+10%","+40Hz"),"deep":("ar-SA-HamedNeural","-6%","-25Hz"),
  "egy_m":("ar-EG-ShakirNeural","+0%","+0Hz"),"egy_f":("ar-EG-SalmaNeural","+0%","+0Hz"),"egy_child":("ar-EG-SalmaNeural","+8%","+30Hz")}
+NARR={"veg_market":("ar-SA-HamedNeural","+4%","+0Hz"),"night_mystery":("ar-SA-HamedNeural","-8%","-30Hz"),"animal_fables":("ar-AE-HamdanNeural","+2%","+0Hz"),
+ "egypt_daily":("ar-EG-ShakirNeural","+0%","-12Hz"),"legends_adventure":("ar-SA-HamedNeural","-4%","-14Hz")}
 def voice_for(s,cid):
-    c=next((x for x in s["characters"] if x["id"]==cid),None)
-    return VOICES.get((c or {}).get("voice","narrator"),VOICES["narrator"]) if cid and cid!="narrator" else VOICES["narrator"]
+    """Narrator: one fixed voice per world (opening only). Characters: a saved per-character spec (library cameos keep their voice in every story), else the voice tag."""
+    if not cid or cid=="narrator": return NARR.get(s.get("niche"),VOICES["narrator"])
+    c=next((x for x in s["characters"] if x["id"]==cid),None) or {}
+    if c.get("vspec"): return tuple(c["vspec"])
+    return VOICES.get(c.get("voice","narrator"),VOICES["narrator"])
+def lib_chars(niche):
+    f=os.path.join(ROOT,"library",niche,"characters.json")
+    return {c["id"]:c for c in json.load(open(f))["characters"]} if os.path.exists(f) else {}
+def lib_ref(niche,cid,out):
+    """Clean front-view reference cropped from the character's turnaround sheet."""
+    from PIL import Image,ImageChops
+    sh=os.path.join(ROOT,"library",niche,cid+"_sheet.jpg")
+    if not os.path.exists(sh): return False
+    im=Image.open(sh).convert("RGB");w,h=im.size
+    cr=im.crop((0,0,int(w*0.28),int(h*0.72)))
+    bg=Image.new("RGB",cr.size,cr.getpixel((2,2)));diff=ImageChops.difference(cr,bg).convert("L").point(lambda v:255 if v>28 else 0)
+    W_,H_=diff.size;px=diff.load()
+    rows=[any(px[x,y] for x in range(W_)) for y in range(H_)]
+    cut=H_;y=int(H_*0.4);run=0
+    while y<H_:
+        run=run+1 if not rows[y] else 0
+        if run>=4: cut=y-run+1;break
+        y+=1
+    diff=diff.crop((0,0,W_,cut));cr=cr.crop((0,0,W_,cut))
+    cols=[any(px[x,y] for y in range(cut)) for x in range(W_)];x0=next((x for x,v in enumerate(cols) if v),0);x1=W_;run=0
+    for x in range(x0,W_):
+        run=run+1 if not cols[x] else 0
+        if run>=6: x1=x-run+1;break
+    diff=diff.crop((0,0,x1,cut));cr=cr.crop((0,0,x1,cut))
+    bb=diff.getbbox() or (0,0)+cr.size
+    bb=(max(bb[0]-14,0),max(bb[1]-14,0),min(bb[2]+14,cr.width),min(bb[3]+14,cr.height))
+    c=cr.crop(bb);c=c.resize((c.width*2,c.height*2),Image.LANCZOS);c.save(out);return True
+def apply_cameos(s):
+    """Characters whose id is in the world library become real library cameos: library name/look/voice and a clean ref cropped from the sheet."""
+    L=lib_chars(s["niche"]);n=0
+    for c in s["characters"]:
+        l=L.get(c["id"])
+        if not l or n>=2: continue
+        out=os.path.join(sdir(s["id"]),"refs",c["id"]+".png");os.makedirs(os.path.dirname(out),exist_ok=True)
+        if lib_ref(s["niche"],c["id"],out):
+            c.update({k:l[k] for k in("name","look","role")});c["lib"]=True
+            c["vspec"]=[VOICES[l["voice"]][0],l["rate"],l["pitch"]];n+=1
+    return s
 RULES_EG="Language: Egyptian colloquial Arabic (Masri) in dialogue, simple and natural, Family friendly. Funny and warm, strong hook in the first sentence, rising tension, end on the stated ending."
 RULES="Language: simplified Modern Standard Arabic (Fusha), short clear sentences, no dialect. Family friendly. Gripping: strong hook in the first sentence, rising tension, end on the stated ending."
 
@@ -36,10 +79,12 @@ def plan(niche,idea=None,cast=None):
             if _s["niche"]==niche: prev.append(_s["title"]+": "+" / ".join(p["summary"] for p in _s["parts"]))
         except Exception: pass
     prevnote=("\nPREVIOUS STORIES of this channel (do NOT repeat these plots; write a NEW adventure with the same core cast, 3 parts; you may add 1-2 guest characters with new ids, same voice options):\n"+"\n".join(prev[-8:])) if (cast and prev) else ("\nWrite exactly 3 parts. Guest characters allowed (new ids)." if cast else "")
+    _lc=lib_chars(niche)
+    cameonote=("\nCAMEO LIBRARY (optional, up to 2): existing recurring characters of this world; you may include them as guests when they fit the plot naturally, using their EXACT id, name and look from this list (ids that are not here must be new characters): "+json.dumps([{k:c[k] for k in("id","name","look","role")} for c in _lc.values()],ensure_ascii=False)) if _lc else ""
     castnote=prevnote+('\nUse this FIXED core cast (same ids, names, looks, voices for these characters):\n'+json.dumps([{k:c.get(k) for k in('id','name','look','voice','role')} for c in cast],ensure_ascii=False)) if cast else ''
     p=f"""You are the head writer of a serialized short-video story channel. Niche: {n['brief']}
 {('User idea: '+idea) if idea else 'Invent an original, gripping story.'}
-{castnote}{variety}\nDecide up front how many parts the story needs (1 to 5; a short tale can be one part), based on how much story there is. Lock the cast now.
+{castnote}{variety}{cameonote}\nDecide up front how many parts the story needs (1 to 5; a short tale can be one part), based on how much story there is. Lock the cast now.
 Return JSON: {{"title":str,"total_parts":int,"characters":[{{"id":str(ascii),"name":str(arabic),"look":str(english, exact fixed visual description: species/head, colors, clothes, props; reused verbatim in every image),"role":one of hero|ally|villain (a villain's look MUST include a menacing expression and sharp angry features),"voice":one of {vopts} (distinct per character)}}],"parts":[{{"n":int,"summary":str,"ending":str}}],"final_resolution":str}}.
 Every part except the last must end on a cliffhanger question; the last part resolves everything. {RULES_EG if niche=='egypt_daily' else RULES}"""
     _tt=[]
@@ -59,6 +104,7 @@ Every part except the last must end on a cliffhanger question; the last part res
         ids={c['id'] for c in core}
         b['characters']=core+[g for g in b.get('characters',[]) if g.get('id') not in ids and g.get('id')!='narrator']
     s={"id":sid,"niche":niche,"style":n["style"],"voice":n["voice"],"rate":n["rate"],**b,"done":[],"recaps":[]}
+    apply_cameos(s)
     save(s);return s
 
 def _expr(c):
@@ -112,13 +158,13 @@ Full plan:
 {'Open with a character line that recalls the previous part, then continue exactly from its ending.' if n>1 else 'Start with a strong hook.'}
 MAKE IT THRILLING: the first line is a shocking hook that grabs in 3 seconds (a danger, a discovery or a sudden twist, in the middle of the action, not a calm recap). Build tension scene by scene: each scene raises the stakes or reveals a surprising clue, characters face real danger, a ticking clock or a betrayal, short punchy lines, emotional reactions (fear, shock, urgency). Include one mid-part twist that changes what the characters believed, and finish on a strong gripping cliffhanger question. Never flat, never slow, no filler chatter.
 Target 80 seconds spoken: 170-210 Arabic words in total. {RULES_EG if s['niche']=='egypt_daily' else RULES}
-DIALOGUE ONLY (the "narration" field IS the exact words the character says aloud, direct speech in first person, addressing another character by name, e.g. {{"speaker":"tomato","narration":"خيار! تعال بسرعة، انظر إلى البذور، إنها تتوهج!"}} then {{"speaker":"cucumber","narration":"ماذا؟ هذا مستحيل، يجب أن نعرف من أين جاء هذا الضوء!"}}; NEVER write third-person description such as 'تلاحظ طماطم' or 'يقترح خيار'; the final line is a character asking the cliffhanger question aloud): there is NO narrator or storyteller. Every scene is one character speaking one line in the first person, and the characters answer and react to each other in turn (a line replies to the previous line). Alternate speakers so at least two characters talk in every part; each line must be a spoken sentence, never a description of what happens. Every scene must take place in a vivid, specific, lived-in location with visible props and background detail (e.g. a crowded market stall with crates and hanging lanterns, a narrow alley under balconies at dusk, a mosque courtyard at dawn), never a vague or empty space. Split into 10-13 scenes. Return JSON: {{"recap_line":str(one Arabic sentence for the next part),"caption":str(Arabic, platform-ready, engaging, no spoilers of the final twist),"hashtags":[5-8 hashtags],"thumbnail_concept":str(english: one vertical frame + 3-word Arabic cover text),"call_to_action":str(Arabic comment prompt),"best_post_time":str(e.g. 19:00-21:00 Cairo time, with a short reason),"alt_hooks":[2 Arabic opening lines],"scenes":[{{"narration":str,"speaker":str(id of the character who speaks this line; never "narrator"),"characters":[ids in the scene],"image_prompt":str(english: what is happening AND the exact place: a specific setting with concrete props around the characters, what is visible in the far background, and the light source, color and mood; do NOT redescribe characters)}}]}}"""
+DIALOGUE ONLY (the "narration" field IS the exact words the character says aloud, direct speech in first person, addressing another character by name, e.g. {{"speaker":"tomato","narration":"خيار! تعال بسرعة، انظر إلى البذور، إنها تتوهج!"}} then {{"speaker":"cucumber","narration":"ماذا؟ هذا مستحيل، يجب أن نعرف من أين جاء هذا الضوء!"}}; NEVER write third-person description such as 'تلاحظ طماطم' or 'يقترح خيار'; the final line is a character asking the cliffhanger question aloud): there is NO narrator after scene 1. SCENE 1 ONLY is an anime-style cold open spoken by speaker "narrator": 1-2 short gripping sentences (max 25 words) that introduce the world and the event of this part (part 1: the world and the danger; later parts: one sentence on what is happening now), over an establishing image; it is the ONLY narrator line and the narrator never speaks again, never between or over the dialogue. From scene 2 on, every scene is one character speaking one line in the first person, and the characters answer and react to each other in turn (a line replies to the previous line). Alternate speakers so at least two characters talk in every part; each line must be a spoken sentence, never a description of what happens. Every scene must take place in a vivid, specific, lived-in location with visible props and background detail (e.g. a crowded market stall with crates and hanging lanterns, a narrow alley under balconies at dusk, a mosque courtyard at dawn), never a vague or empty space. Split into 10-13 scenes. Return JSON: {{"recap_line":str(one Arabic sentence for the next part),"caption":str(Arabic, platform-ready, engaging, no spoilers of the final twist),"hashtags":[5-8 hashtags],"thumbnail_concept":str(english: one vertical frame + 3-word Arabic cover text),"call_to_action":str(Arabic comment prompt),"best_post_time":str(e.g. 19:00-21:00 Cairo time, with a short reason),"alt_hooks":[2 Arabic opening lines],"scenes":[{{"narration":str,"speaker":str(id of the character who speaks this line; "narrator" ONLY in scene 1),"characters":[ids in the scene],"image_prompt":str(english: what is happening AND the exact place: a specific setting with concrete props around the characters, what is visible in the far background, and the light source, color and mood; do NOT redescribe characters)}}]}}"""
     if note:
         p+="\n\nOWNER CHANGE REQUEST (apply it faithfully, keep everything else consistent, same JSON format and same dialogue-only rules): "+note
         if base: p+="\nCurrent version of this part to modify:\n"+json.dumps(base,ensure_ascii=False)[:6000]
     def bad(r):
         sc=r.get("scenes") or [];names={c["id"]:c["name"] for c in s["characters"]}
-        return sum(1 for x in sc if x.get("speaker") in names and names[x["speaker"]] in x.get("narration","")) > max(2,len(sc)//4) or any(x.get("speaker")=="narrator" for x in sc)
+        return sum(1 for x in sc if x.get("speaker") in names and names[x["speaker"]] in x.get("narration","")) > max(2,len(sc)//4) or any(x.get("speaker")=="narrator" for x in sc[1:])
     r=providers.llm_json(p)
     if bad(r): r=providers.llm_json(p+"\nYour last answer used third-person narration. Rewrite every scene as DIRECT SPEECH by the speaking character, no narration at all.")
     return r
