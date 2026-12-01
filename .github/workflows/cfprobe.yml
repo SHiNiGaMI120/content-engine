@@ -1,0 +1,15 @@
+name: cf-probe
+on: workflow_dispatch
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - name: one tiny image request
+        env:
+          CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
+          CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
+        run: |
+          code=$(curl -s -o /tmp/r.json -D /tmp/h.txt -w "%{http_code}" -X POST "https://api.cloudflare.com/client/v4/accounts/$CF_ACCOUNT_ID/ai/run/@cf/black-forest-labs/flux-2-klein-4b" -H "Authorization: Bearer $CF_API_TOKEN" -F prompt="a small red apple on a table" -F width=256 -F height=256)
+          echo "PROBE_STATUS=$code"
+          grep -i "cf-ai-neurons" /tmp/h.txt || true
+          python3 -c "import json;j=json.load(open('/tmp/r.json'));print('PROBE_IMAGE', bool((j.get('result') or {}).get('image')), str(j.get('errors'))[:200])"
