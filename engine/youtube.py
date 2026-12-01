@@ -29,16 +29,24 @@ def upload_story(s,part,path,meta=None,privacy="private",schedule=False):
     """Auto-writes title/description/hashtags (publish_meta) and uploads. Call only after the user approved this video."""
     from . import publish_meta
     m=publish_meta.build(s,part,meta)
+    pf0=os.path.join(os.getenv("ENGINE_DATA","data"),"published.json");pub0=json.load(open(pf0)) if os.path.exists(pf0) else {}
+    prev=pub0.get(f"{s['id']}/{part-1}",{}).get("id") if part>1 else None
+    extra=""
+    if prev: extra+=f"\n\n▶ الجزء السابق: https://youtu.be/{prev}"
+    if (meta or {}).get("vote"): m["pinned_comment"]=(meta["vote"]+" 👇")[:200];extra+="\n\n💬 "+meta["vote"]
+    if part<s["total_parts"]: extra+="\n\n⏭ الجزء القادم قريباً، اشتركوا وفعّلوا الجرس 🔔"
+    m["description"]=(m["description"]+extra)[:4900]
     pa=next_slot(s["niche"]) if schedule else None
     vid=upload(path,m["title"],m["description"],m["tags"],privacy,publish_at=pa)
     m["publish_at"]=pa
     m["comment"]=comment(vid,m["pinned_comment"]) if m.get("pinned_comment") else "none"
+    m["links"]=link_parts(s,part,vid,pub0)
     cv=os.path.join(os.path.dirname(path),"cover.jpg")
     m["thumbnail"]=set_thumbnail(vid,cv) if os.path.exists(cv) else "no cover"
     try:
         import datetime
         pf=os.path.join(os.getenv("ENGINE_DATA","data"),"published.json");d=json.load(open(pf)) if os.path.exists(pf) else {}
-        d[f"{s['id']}/{part}"]={"platform":"youtube","id":vid,"privacy":("scheduled "+pa if pa else privacy),"pinned_comment":m.get("pinned_comment"),"comment_status":m.get("comment"),"at":datetime.datetime.now().astimezone().isoformat(timespec="seconds")};json.dump(d,open(pf,"w"),indent=1)
+        d[f"{s['id']}/{part}"]={"platform":"youtube","id":vid,"privacy":("scheduled "+pa if pa else privacy),"pinned_comment":m.get("pinned_comment"),"comment_status":m.get("comment"),"playlist_id":m.get("links",{}).get("playlist_id"),"links":{k:v for k,v in m.get("links",{}).items() if k!="playlist_id"},"at":datetime.datetime.now().astimezone().isoformat(timespec="seconds")};json.dump(d,open(pf,"w"),indent=1)
     except Exception: pass
     return vid,m
 def set_thumbnail(vid,cover):
@@ -47,3 +55,32 @@ def set_thumbnail(vid,cover):
         r=requests.post("https://www.googleapis.com/upload/youtube/v3/thumbnails/set",params={"videoId":vid},headers={"Authorization":"Bearer "+token(),"Content-Type":"image/jpeg"},data=open(cover,"rb"),timeout=60)
         return "ok" if r.status_code==200 else f"{r.status_code} {r.text[:120]}"
     except Exception as e: return repr(e)[:120]
+
+def _api(method,url,**kw):
+    h={"Authorization":"Bearer "+token(),"Content-Type":"application/json"}
+    return requests.request(method,url,headers=h,timeout=60,**kw)
+def link_parts(s,part,vid,pub):
+    """Best effort (needs a token with the full youtube scope): add the video to a per-story playlist (Studio can then turn it into a Series) and append the new link to the previous part's description. Never fails the upload."""
+    out={}
+    try:
+        pl=next((v.get("playlist_id") for k,v in pub.items() if k.startswith(s["id"]+"/") and isinstance(v,dict) and v.get("playlist_id")),None)
+        if not pl:
+            r=_api("POST","https://www.googleapis.com/youtube/v3/playlists?part=snippet,status",data=json.dumps({"snippet":{"title":s["title"][:100],"description":"سلسلة: "+s["title"]},"status":{"privacyStatus":"public"}}))
+            if r.status_code!=200: out["playlist"]=f"{r.status_code} {r.text[:100]}"
+            else: pl=r.json()["id"]
+        if pl:
+            r=_api("POST","https://www.googleapis.com/youtube/v3/playlistItems?part=snippet",data=json.dumps({"snippet":{"playlistId":pl,"resourceId":{"kind":"youtube#video","videoId":vid}}}))
+            out["playlist"]="ok" if r.status_code==200 else f"{r.status_code} {r.text[:100]}"
+            out["playlist_id"]=pl
+    except Exception as e: out["playlist"]=repr(e)[:100]
+    try:
+        pv=pub.get(f"{s['id']}/{part-1}",{}).get("id") if part>1 else None
+        if pv:
+            r=_api("GET",f"https://www.googleapis.com/youtube/v3/videos?part=snippet&id={pv}")
+            sn=r.json()["items"][0]["snippet"]
+            if "الجزء التالي" not in sn["description"]:
+                sn["description"]=(sn["description"]+f"\n\n⏭ الجزء التالي: https://youtu.be/{vid}")[:4900]
+                r=_api("PUT","https://www.googleapis.com/youtube/v3/videos?part=snippet",data=json.dumps({"id":pv,"snippet":sn}))
+                out["prev_updated"]="ok" if r.status_code==200 else f"{r.status_code} {r.text[:100]}"
+    except Exception as e: out["prev_updated"]=repr(e)[:100]
+    return out
