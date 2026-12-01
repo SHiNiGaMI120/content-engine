@@ -1,43 +1,14 @@
 {
- "minutes": 35.8,
+ "minutes": 8.9,
  "results": [
   {
-   "niche": "night_mystery",
-   "story": "night_mystery-1796025836",
-   "title": "سرّ الساعة المتوقفة",
+   "niche": "veg_market",
+   "story": "veg_market-1795966024",
+   "title": "سر البذور المتوهجة",
    "part": 3,
    "of": 3,
-   "video": "data/stories/night_mystery-1796025836/part3/part3.mp4"
-  },
-  {
-   "niche": "animal_fables",
-   "story": "animal_fables-1796027191",
-   "title": "مهمة الصدى الغامض",
-   "part": 3,
-   "of": 3,
-   "video": "data/stories/animal_fables-1796027191/part3/part3.mp4"
-  },
-  {
-   "niche": "legends_adventure",
-   "story": "legends_adventure-1796028420",
-   "title": "نصل الرياح في قصر السحاب المعلق",
-   "part": 3,
-   "of": 3,
-   "video": "data/stories/legends_adventure-1796028420/part3/part3.mp4"
-  },
-  {
-   "niche": "egypt_daily",
-   "story": "egypt_daily-1796029385",
-   "title": "مغامرة الطائرة الورقية العجيبة",
-   "part": 3,
-   "of": 3,
-   "video": "data/stories/egypt_daily-1796029385/part3/part3.mp4"
+   "video": "data/stories/veg_market-1795966024/part3/part3.mp4"
   }
  ],
- "errors": [
-  [
-   "veg_market",
-   "HTTPError('402 Client Error: Payment Required for url: https://gen.pollinations.ai/v1/chat/completions')"
-  ]
- ]
+ "errors": []
 }
