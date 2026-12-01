@@ -20,111 +20,111 @@
  "scenes": [
   {
    "narration": "توقف يا ملك البصل، لماذا تبكي هذه البذور المتوهجة بينما يذبل السوق بأكمله أمام أعيننا؟",
-   "speaker": "طماطم",
+   "speaker": "tomato",
    "characters": [
-    "طماطم",
-    "ملك البصل"
+    "tomato",
+    "onionking"
    ],
    "image_prompt": "Tomato child holding a glowing lantern, confronting OnionKing in a dark stone-walled basement with glowing blue seeds scattered on the damp floor, dramatic low-angle lighting.",
    "tts": "تَوَقَّفْ يَا مَلِكَ الْبَصَلِ، لِمَاذَا تَبْكِي هَذِهِ الْبُذُورُ الْمُتَوَهِّجَةُ بَيْنَمَا يَذْبُلُ السُّوقُ بِأَكْمَلِهِ أَمَامَ أَعْيُنِنَا؟"
   },
   {
    "narration": "أيتها الطماطم الصغيرة، دموعي ليست للدمار، بل هي محاولة يائسة لكسر لعنة الجفاف التي تنهش جذور أرضنا منذ قرون!",
-   "speaker": "ملك البصل",
+   "speaker": "onionking",
    "characters": [
-    "طماطم",
-    "ملك البصل"
+    "tomato",
+    "onionking"
    ],
    "image_prompt": "OnionKing with a crown, weeping glowing blue tears onto the floor, dusty cellar atmosphere, intense emotional expression.",
    "tts": "أَيَّتُهَا الطَّمَاطِمُ الصَّغِيرَةُ، دُمُوعِي لَيْسَتْ لِلدَّمَارِ، بَلْ هِيَ مُحَاوَلَةٌ يَائِسَةٌ لِكَسْرِ لَعْنَةِ الْجَفَافِ الَّتِي تَنْهَشُ جُذُورَ أَرْضِنَا مُنْذُ قُرُونٍ!"
   },
   {
    "narration": "يا للهول، هذا يعني أننا لم نكن نحارب عدواً، بل نحارب حارساً يحاول التضحية بنفسه لإنقاذنا!",
-   "speaker": "خيار",
+   "speaker": "cucumber",
    "characters": [
-    "خيار",
-    "ملك البصل"
+    "cucumber",
+    "onionking"
    ],
    "image_prompt": "Cucumber character wearing gold-rimmed glasses, looking shocked at the glowing floor, dusty crates in the background.",
    "tts": "يَا لَلْهَوْلِ، هَذَا يَعْنِي أَنَّنَا لَمْ نَكُنْ نُحَارِبُ عَدُوًّا، بَلْ نُحَارِبُ حَارِسًا يُحَاوِلُ التَّضْحِيَةَ بِنَفْسِهِ لِإِنْقَاذِنَا!"
   },
   {
    "narration": "لقد فقدت الأمل في استعادة رطوبة التربة، لكن وجودكما يعني أن هناك بصيصاً من النور لم يمت بعد!",
-   "speaker": "ملك البصل",
+   "speaker": "onionking",
    "characters": [
-    "خيار",
-    "ملك البصل"
+    "cucumber",
+    "onionking"
    ],
    "image_prompt": "OnionKing pointing towards the exit, his fur-trimmed cape flowing, dim magical blue light illuminating his face.",
    "tts": "لَقَدْ فَقَدْتُ الْأَمَلَ فِي اسْتِعَادَةِ رُطُوبَةِ التُّرْبَةِ، لَكِنَّ وُجُودَكُمَا يَعْنِي أَنَّ هُنَاكَ بَصِيصًا مِنَ النُّورِ لَمْ يَمُتْ بَعْدُ!"
   },
   {
    "narration": "اسمعوني جيداً، إذا زرعنا هذه البذور في قلب الساحة المركزية تحت ضوء القمر، فقد نكسر اللعنة للأبد!",
-   "speaker": "طماطم",
+   "speaker": "tomato",
    "characters": [
-    "طماطم",
-    "خيار"
+    "tomato",
+    "cucumber"
    ],
    "image_prompt": "Tomato child holding a handful of glowing seeds, her green cape fluttering, dark basement stairs leading up.",
    "tts": "اِسْمَعُونِي جَيِّدًا، إِذَا زَرَعْنَا هَذِهِ الْبُذُورَ فِي قَلْبِ السَّاحَةِ الْمَرْكَزِيَّةِ تَحْتَ ضَوْءِ الْقَمَرِ، فَقَدْ نَكْسِرُ اللَّعْنَةَ لِلْأَبَدِ!"
   },
   {
    "narration": "أنا مستعد يا طماطم، سأحمل البذور في حقيبتي القماشية، لنصعد بسرعة قبل أن ينهار القبو فوق رؤوسنا!",
-   "speaker": "خيار",
+   "speaker": "cucumber",
    "characters": [
-    "خيار",
-    "طماطم"
+    "cucumber",
+    "tomato"
    ],
    "image_prompt": "Cucumber character stuffing glowing seeds into a canvas tote bag, urgent movement, dusty stone tunnel surroundings.",
    "tts": "أَنَا مُسْتَعِدٌّ يَا طَمَاطِمُ، سَأَحْمِلُ الْبُذُورَ فِي حَقِيبَتِي الْقُمَاشِيَّةِ، لِنَصْعَدْ بِسُرْعَةٍ قَبْلَ أَنْ يَنْهَارَ الْقَبْوُ فَوْقَ رُؤُوسِنَا!"
   },
   {
    "narration": "انظروا، الأرض في السوق الخارجي تتشقق وتتحول للرماد، الوقت يداهمنا، علينا الزراعة فوراً!",
-   "speaker": "ملك البصل",
+   "speaker": "onionking",
    "characters": [
-    "ملك البصل",
-    "طماطم"
+    "onionking",
+    "tomato"
    ],
    "image_prompt": "The market square at night, cracked dry earth, crates lying empty and withered, blue moon shining above.",
    "tts": "انْظُرُوا، الأَرْضُ فِي السُّوقِ الْخَارِجِيِّ تَتَشَقَّقُ وَتَتَحَوَّلُ لِلرَّمَادِ، الْوَقْتُ يُدَاهِمُنَا، عَلَيْنَا الزِّرَاعَةُ فَوْرًا!"
   },
   {
    "narration": "بفانوسي هذا سأضيء الطريق، ازرع البذرة الأولى في المركز، بسرعة يا خيار، فالأرض تنادينا!",
-   "speaker": "طماطم",
+   "speaker": "tomato",
    "characters": [
-    "طماطم",
-    "خيار"
+    "tomato",
+    "cucumber"
    ],
    "image_prompt": "Tomato holding a lit lantern high, illuminating the dry center of the market square, dramatic shadows.",
    "tts": "بِفَانُوسِي هَذَا سَأُضِيءُ الطَّرِيقَ، اِزْرَعِ الْبَذْرَةَ الْأُولَى فِي الْمَرْكَزِ، بِسُرْعَةٍ يَا خِيَارُ، فَالْأَرْضُ تُنَادِينَا!"
   },
   {
    "narration": "لقد غرسنا البذور، انظروا إلى الضوء الأزرق، إنه ينتشر في كل شق، الحياة تعود للأرض بلمحة بصر!",
-   "speaker": "خيار",
+   "speaker": "cucumber",
    "characters": [
-    "خيار",
-    "طماطم"
+    "cucumber",
+    "tomato"
    ],
    "image_prompt": "Glowing blue veins of light spreading across the dry cracked ground, plants sprouting instantly, vibrant magical atmosphere.",
    "tts": "لَقَدْ غَرَسْنَا الْبُذُورَ، انْظُرُوا إِلَى الضَّوْءِ الْأَزْرَقِ، إِنَّهُ يَنْتَشِرُ فِي كُلِّ شَقٍّ، الْحَيَاةُ تَعُودُ لِلْأَرْضِ بِلَمْحَةِ بَصَرٍ!"
   },
   {
    "narration": "لقد نجحنا، السوق يزدهر من جديد، وأنا سأعود لرعيتي كحامٍ شرعي لهذا المكان كما كنت دائماً!",
-   "speaker": "ملك البصل",
+   "speaker": "onionking",
    "characters": [
-    "ملك البصل",
-    "طماطم",
-    "خيار"
+    "onionking",
+    "tomato",
+    "cucumber"
    ],
    "image_prompt": "The market square filled with fresh green vegetables, OnionKing standing tall with his cape, Tomato and Cucumber smiling.",
    "tts": "لَقَدْ نَجَحْنَا، اَلسُّوقُ يَزْدَهِرُ مِنْ جَدِيدٍ، وَأَنَا سَأَعُودُ لِرَعِيَّتِي كَحَامٍ شَرْعِيٍّ لِهَذَا اَلْمَكَانِ كَمَا كُنْتُ دَائِمًا!"
   },
   {
    "narration": "هل تعتقدون أن هذا النور سيبقى للأبد، أم أننا بحاجة لحراسة هذه الأرض بطريقة جديدة؟",
-   "speaker": "طماطم",
+   "speaker": "tomato",
    "characters": [
-    "طماطم",
-    "خيار"
+    "tomato",
+    "cucumber"
    ],
    "image_prompt": "Close up on Tomato looking at the glowing plants, thoughtful expression, warm magical glow reflecting on her face.",
    "tts": "هَلْ تَعْتَقِدُونَ أَنَّ هَذَا النُّورَ سَيَبْقَى لِلْأَبَدِ، أَمْ أَنَّنَا بِحَاجَةٍ لِحِرَاسَةِ هَذِهِ الْأَرْضِ بِطَرِيقَةٍ جَدِيدَةٍ؟"
