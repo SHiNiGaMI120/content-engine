@@ -13,7 +13,10 @@
    "look": "Egyptian tea-shop owner man with a moustache and striped galabeya",
    "voice": "egy_m",
    "role": "hero",
-   "grounded": "Adult male with a slim, cartoonish build, short black hair, and a thick black mustache wears a white long-sleeved tunic underneath a sleeveless, vertically striped vest in shades of orange, teal, and blue, featuring intricate decorative borders and a small emblem on the chest, paired with dark brown shoes."
+   "grounded": "Adult male with a slim, cartoonish build, short black hair, and a thick black mustache wears a white long-sleeved tunic underneath a sleeveless, vertically striped vest in shades of orange, teal, and blue, featuring intricate decorative borders and a small emblem on the chest, paired with dark brown shoes.",
+   "gv": "Puck",
+   "gstyle": "natural, expressive",
+   "gender": "male"
   },
   {
    "id": "grandma",
@@ -21,7 +24,10 @@
    "look": "kind grandmother in headscarf and floral dress",
    "voice": "egy_f",
    "role": "ally",
-   "grounded": "Child with a petite, rounded build wearing a light gray hijab over a long-sleeved, cream-colored dress patterned with orange and pink floral prints, finished with brown shoes."
+   "grounded": "Child with a petite, rounded build wearing a light gray hijab over a long-sleeved, cream-colored dress patterned with orange and pink floral prints, finished with brown shoes.",
+   "gv": "Kore",
+   "gstyle": "natural, expressive",
+   "gender": "female"
   },
   {
    "id": "driver",
