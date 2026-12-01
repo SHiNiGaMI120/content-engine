@@ -184,10 +184,36 @@ def waqf(text):
             elif core and core[-1]=="\u0651": pass
         out.append(core+tail)
     return " ".join(out)
+def name_words(s):
+    """Every word of every character name (story cast + the niche library), undiacritized, without the leading ال."""
+    out=set()
+    cs=list(s.get("characters",[]))+list(lib_chars(s.get("niche")).values())
+    for c in cs:
+        for w in strip_dia(str(c.get("name",""))).split():
+            w=re.sub("^ال","",w)
+            if len(w)>=3: out.add(w)
+    return out
+def close_names(text,names):
+    """User rule: a proper name is always read with a closed ending (sukun), never i3rab or tanween, anywhere in the sentence (رعدْ not رعدُ)."""
+    if not names: return text
+    out=[]
+    for w in text.split(" "):
+        m=_PAUSE.search(w);core=w[:m.start()] if m else w;tail=m.group(1) if m else ""
+        b=re.sub("^ال","",strip_dia(core))
+        b=re.sub("^[وفبلك](?=..)","",b) if b not in names else b
+        b2=re.sub("^ال","",b)
+        if re.search("(\u064B\u0627|\u0627\u064B)$",core): b=b[:-1];b2=b2[:-1]
+        if core and (b in names or b2 in names):
+            c=re.sub("(\u064B\u0627|\u0627\u064B)$","",core).replace("\u064B","")
+            c=re.sub("[\u064C\u064D\u064E\u064F\u0650]+$","",c)
+            if c and c[-1] not in "\u0648\u064A\u0649\u0652\u0651" and "\u0600"<=c[-1]<="\u06FF": c+="\u0652"
+            core=c
+        out.append(core+tail)
+    return " ".join(out)
 def _nw(t): return re.sub(r'[.,!?;:"«»()؟،؛…\-]','',strip_dia(t)).split()
 def _cov(t):
     ws=[w for w in t.split() if len(strip_dia(w))>=2];return sum(1 for w in ws if _DIA.search(w))/max(1,len(ws))
-def tashkeel(text):
+def tashkeel(text,names=()):
     """Full diacritics for the VOICE text (Fusha niches): vocalize, then a separate strict proofreading pass, then a coverage check. Letters/words must stay identical."""
     base=strip_dia(text);best=None
     for _ in range(3):
@@ -200,10 +226,10 @@ def tashkeel(text):
                 t2=q["t"] if isinstance(q,dict) else None
                 if t2 and _nw(t2)==_nw(base) and _cov(t2)>=_cov(t)-0.02: t=t2
             except Exception: pass
-            if _cov(t)>=0.9: return waqf(t)
+            if _cov(t)>=0.9: return waqf(close_names(t,names))
             best=best or t
         except Exception: pass
-    return waqf(best) if best else text
+    return waqf(close_names(best,names)) if best else text
 GF=["Kore","Leda","Aoede","Zephyr","Callirrhoe","Autonoe","Despina","Erinome","Laomedeia","Achernar","Gacrux","Pulcherrima","Vindemiatrix","Sulafat"]
 GM=["Puck","Charon","Fenrir","Orus","Enceladus","Iapetus","Umbriel","Algieba","Algenib","Rasalgethi","Alnilam","Schedar","Achird","Zubenelgenubi","Sadachbia","Sadaltager"]
 def _gender(c):
@@ -374,7 +400,7 @@ def build_part(s,n,script,progress=print):
         mp3=f"{d}/a{i}.mp3";vn,vr,vp=voice_for(s,sc.get("speaker"));cf_=f"{d}/a{i}.json"
         if os.path.exists(cf_) and os.path.exists(mp3): words=[tuple(x) for x in json.load(open(cf_))]
         else:
-            spoken=sc.get("tts") or (sc["narration"] if s["niche"]=="egypt_daily" else tashkeel(sc["narration"]));spoken=spoken if s["niche"]=="egypt_daily" else waqf(spoken);sc["tts"]=spoken;keep_dia=s["niche"]!="egypt_daily";words=[(a,b,w if keep_dia else strip_dia(w)) for a,b,w in speak(s,sc,spoken,mp3,vn,vr,vp,keep_dia,progress)];json.dump(words,open(cf_,"w"))
+            spoken=sc.get("tts") or (sc["narration"] if s["niche"]=="egypt_daily" else tashkeel(sc["narration"],name_words(s)));spoken=spoken if s["niche"]=="egypt_daily" else waqf(spoken);sc["tts"]=spoken;keep_dia=s["niche"]!="egypt_daily";words=[(a,b,w if keep_dia else strip_dia(w)) for a,b,w in speak(s,sc,spoken,mp3,vn,vr,vp,keep_dia,progress)];json.dump(words,open(cf_,"w"))
         ad=dur(mp3)+0.25
         img=f"{d}/s{i}.png";ids=[x for x in sc.get("characters",[]) if x in byid]
         looks=" ".join(f"[{byid[x]['name']}: {byid[x].get('grounded') or byid[x]['look']}]" for x in ids)
