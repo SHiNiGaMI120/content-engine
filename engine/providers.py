@@ -101,3 +101,14 @@ def image(prompt,refs,out):
         d=p.get("inlineData") or p.get("inline_data")
         if d: open(out,"wb").write(base64.b64decode(d["data"]));return out
     raise RuntimeError("no image returned")
+
+def vision_strict(prompt,image_path,tries=6,wait=65):
+    """Identity checks must never be skipped: retry Gemini (resetting the storm counter after a pause), then
+    Pollinations; raise if no verdict at all after all tries."""
+    import time
+    for t in range(tries):
+        if _storm[0]>=6 and t>0: _storm[0]=0
+        v=vision_json(prompt,image_path)
+        if v is not None: return v
+        print(f"vision check unavailable (try {t+1}/{tries}), waiting {wait}s",flush=True);time.sleep(wait)
+    raise RuntimeError("identity vision check unavailable: refusing to ship unverified characters")

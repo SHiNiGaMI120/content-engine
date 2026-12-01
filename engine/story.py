@@ -155,23 +155,33 @@ def _flat_bg(img):
         lum=[.299*r+.587*g+.114*b for r,g,b in border];sat=[max(c)-min(c) for c in border]
         return statistics.pstdev(lum)<28 and statistics.pstdev(sat)<18
     except Exception: return False
+def _sheet(s,refs):
+    """One combined reference sheet per story (all characters side by side), extra identity anchor."""
+    out=os.path.join(sdir(s["id"]),"refs","_sheet.png")
+    if not os.path.exists(out):
+        from PIL import Image
+        ims=[Image.open(refs[c["id"]]).convert("RGB") for c in s["characters"] if os.path.exists(refs[c["id"]])]
+        h=768;ims=[im.resize((int(im.width*h/im.height),h)) for im in ims]
+        sh=Image.new("RGB",(sum(i.width for i in ims),h));x=0
+        for im in ims: sh.paste(im,(x,0));x+=im.width
+        sh.save(out)
+    return out
 def _gen(s,i,sc,ids,refs,byid,looks,img,progress):
     _ad="adult" in s['style'].lower()
     shot=_SHOTS[(i-1)%len(_SHOTS)]
     prompt=f"{s['style']}. Use the attached reference images: keep these characters EXACTLY identical (same face, age, colors, clothes). Scene: {sc['image_prompt']}. Environment: a rich, specific, lived-in place that fits the scene, filling the whole frame: detailed background with recognizable props, clear depth (foreground, middle ground, far background) and atmospheric lighting from visible sources with shadows. NEVER a plain, blank, solid-color, white, beige or empty background, never an abstract void or gradient backdrop. Camera: {shot}; every character's face is visible, clear and recognizable (two eyes, mouth, expression); never faceless, never turned fully away; in wide shots faces are smaller but still clearly drawn and identifiable, never tiny dots. Eyes are always natural (white with dark pupils), never glowing, never blue-lit. Characters: {looks}. Vertical 9:16. Absolutely no text, letters, words, numbers, logos or signage anywhere in the image; every signboard, label and surface stays blank. "+("Characters keep natural adult proportions and expressive adult faces." if _ad else "Characters keep big expressive eyes and a mouth.")
     for attempt in (1,2,3):
-        providers.image(prompt,[refs[x] for x in ids],img)
+        providers.image(prompt,[refs[x] for x in ids]+([_sheet(s,refs)] if 0<len(ids)<4 and len(refs)>1 else []),img)
         if _flat_bg(img):
             progress(f"scene {i} rejected (plain empty background), retry");budget.record(0,ok=False)
             prompt+=" Fix: the background came out plain and empty - fill the ENTIRE frame with a rich detailed environment: props, depth layers, visible light sources."
             continue
-        if providers._storm[0]>=6 and not os.getenv('FORCE_VISION'): return  # Gemini down: Pollinations vision is slow and strict, accept the image (flat-background check already ran)
         if not ids: return  # no characters in this scene: nothing to match, skip the check (saves regenerations)
-        try: v=providers.vision_json('Compare ONLY the characters in this scene with the character descriptions: '+looks+'. The descriptions come from plain reference sheets: completely IGNORE the background, setting, props, other people and camera angle of the scene (its environment is intentional and always correct, and background details in the descriptions do not apply). Return JSON {"match":true|false,"problem":str}. match=false if ANY character has no visible face (blank, faceless or hidden face, missing eyes or mouth), if a villain looks friendly or smiling instead of menacing, if a character head/color/outfit differs, has human face instead of the described head, extra limbs, or readable text or letters appear anywhere.',img)
-        except Exception: v=None
+        v=providers.vision_strict('Compare ONLY the characters in this scene with the character descriptions: '+looks+'. The descriptions come from plain reference sheets: completely IGNORE the background, setting, props, other people and camera angle of the scene (its environment is intentional and always correct, and background details in the descriptions do not apply). Return JSON {"match":true|false,"problem":str}. match=false if ANY character has no visible face (blank, faceless or hidden face, missing eyes or mouth), if a villain looks friendly or smiling instead of menacing, if a character head/color/outfit differs, has human face instead of the described head, extra limbs, or readable text or letters appear anywhere.',img)
         if not v or v.get("match",True): return
         progress(f"scene {i} rejected ({v.get('problem')}), retry"); budget.record(0,ok=False)
         prompt+=" Fix: "+str(v.get("problem"))
+        if attempt==3: raise RuntimeError(f"scene {i}: characters still do not match their references after 3 tries ({v.get('problem')}); refusing to ship a mismatch")
 
 def build_part(s,n,script,progress=print):
     d=os.path.join(sdir(s["id"]),f"part{n}");os.makedirs(d,exist_ok=True)
