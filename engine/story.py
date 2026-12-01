@@ -171,6 +171,19 @@ DIALOGUE ONLY (the "narration" field IS the exact words the character says aloud
 
 _DIA=re.compile('[\u0610-\u061A\u064B-\u065F\u0670\u06D6-\u06ED\u0640]')
 def strip_dia(t): return _DIA.sub('',t)
+_PAUSE=re.compile(r'([.,!?;:؟،؛…\-]+)$')
+def waqf(text):
+    """Arabic pause rule for the voice text: a word before any pause (comma, full stop, ?, !, end of line) is read with a closed ending: no final i3rab vowel or tanween (fathatan becomes a plain alif). Mid-sentence words keep full i3rab."""
+    toks=text.split(" ");out=[]
+    for i,w in enumerate(toks):
+        m=_PAUSE.search(w);core=w[:m.start()] if m else w;tail=m.group(1) if m else ""
+        if (m or i==len(toks)-1) and core:
+            core=core.replace("\u064B\u0627","\u0627").replace("\u0627\u064B","\u0627").replace("\u064B","")
+            core=re.sub("[\u064C\u064D\u064E\u064F\u0650]+$","",core)
+            if core and core[-1] not in "\u0627\u0648\u064A\u0649\u0652" and "\u0600"<=core[-1]<="\u06FF" and not core[-1] in "\u0651": core+="\u0652"
+            elif core and core[-1]=="\u0651": pass
+        out.append(core+tail)
+    return " ".join(out)
 def _nw(t): return re.sub(r'[.,!?;:"«»()؟،؛…\-]','',strip_dia(t)).split()
 def _cov(t):
     ws=[w for w in t.split() if len(strip_dia(w))>=2];return sum(1 for w in ws if _DIA.search(w))/max(1,len(ws))
@@ -187,10 +200,10 @@ def tashkeel(text):
                 t2=q["t"] if isinstance(q,dict) else None
                 if t2 and _nw(t2)==_nw(base) and _cov(t2)>=_cov(t)-0.02: t=t2
             except Exception: pass
-            if _cov(t)>=0.9: return t
+            if _cov(t)>=0.9: return waqf(t)
             best=best or t
         except Exception: pass
-    return best or text
+    return waqf(best) if best else text
 GF=["Kore","Leda","Aoede","Zephyr","Callirrhoe","Autonoe","Despina","Erinome","Laomedeia","Achernar","Gacrux","Pulcherrima","Vindemiatrix","Sulafat"]
 GM=["Puck","Charon","Fenrir","Orus","Enceladus","Iapetus","Umbriel","Algieba","Algenib","Rasalgethi","Alnilam","Schedar","Achird","Zubenelgenubi","Sadachbia","Sadaltager"]
 def _gender(c):
@@ -361,7 +374,7 @@ def build_part(s,n,script,progress=print):
         mp3=f"{d}/a{i}.mp3";vn,vr,vp=voice_for(s,sc.get("speaker"));cf_=f"{d}/a{i}.json"
         if os.path.exists(cf_) and os.path.exists(mp3): words=[tuple(x) for x in json.load(open(cf_))]
         else:
-            spoken=sc.get("tts") or (sc["narration"] if s["niche"]=="egypt_daily" else tashkeel(sc["narration"]));sc["tts"]=spoken;keep_dia=s["niche"]!="egypt_daily";words=[(a,b,w if keep_dia else strip_dia(w)) for a,b,w in speak(s,sc,spoken,mp3,vn,vr,vp,keep_dia,progress)];json.dump(words,open(cf_,"w"))
+            spoken=sc.get("tts") or (sc["narration"] if s["niche"]=="egypt_daily" else tashkeel(sc["narration"]));spoken=spoken if s["niche"]=="egypt_daily" else waqf(spoken);sc["tts"]=spoken;keep_dia=s["niche"]!="egypt_daily";words=[(a,b,w if keep_dia else strip_dia(w)) for a,b,w in speak(s,sc,spoken,mp3,vn,vr,vp,keep_dia,progress)];json.dump(words,open(cf_,"w"))
         ad=dur(mp3)+0.25
         img=f"{d}/s{i}.png";ids=[x for x in sc.get("characters",[]) if x in byid]
         looks=" ".join(f"[{byid[x]['name']}: {byid[x].get('grounded') or byid[x]['look']}]" for x in ids)

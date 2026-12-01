@@ -5,6 +5,11 @@ from scipy.ndimage import map_coordinates
 import os
 FPS=int(os.getenv("MOTION_FPS","15"));W,H=432,768
 DEFAULT={"heads":[[.5,.33,.22]],"lamps":[],"shadows":[],"embers":None,"z0":1.0,"z1":1.08,"amp":1.0}
+def mouth_refine(img_path,mx,my,mw):
+    """Snap the detected mouth centre to the darkest horizontal line near it (the closed mouth line)."""
+    im=np.asarray(Image.open(img_path).convert("L").resize((W,H))).astype(np.float32)
+    x0,x1=int((mx-mw*0.3)*W),int((mx+mw*0.3)*W);ys=range(int((my-0.03)*H),int((my+0.012)*H))
+    prof=[im[y,x0:x1].mean() for y in ys];return (list(ys)[int(np.argmin(prof))])/H
 def render(img_path,dur,cfg,out):
     c={**DEFAULT,**(cfg or {})}
     def _cl(v,n):
@@ -44,6 +49,22 @@ def render(img_path,dur,cfg,out):
         if c["lamps"]:
             g=sum(sg(fx*W,fy*H,.16*W,.10*H,2) for fx,fy in c["lamps"])
             o+=g[...,None]*np.array([50,30,5],np.float32)*(.5+.5*np.sin(t*7+np.sin(t*13)))*.9
+        if c.get("mouth") and c.get("env") is not None:
+            e=c["env"];ao=float(e[min(n,len(e)-1)])
+            if ao>0.08:
+                for (mx,my,mw) in c["mouth"]:
+                    cx_,cy_=mx*W,my*H+A*3*np.sin(t*3);rx=mw*W/2*(0.78+0.3*ao);ry=max(1.5,mw*W/2*(0.10+0.62*ao))
+                    sk=o[int(min(H-8,cy_+0.028*H)):int(min(H-2,cy_+0.028*H+6)),int(cx_-6):int(cx_+6)].reshape(-1,3).mean(0)
+                    dc=np.sqrt(((xx-cx_)/(mw*W*0.7))**2+((yy-cy_)/(mw*W*0.28))**2)
+                    cover=np.clip((1.0-dc)*3,0,1)[...,None]*min(1.0,(ao-0.08)*10)
+                    o=o*(1-cover)+sk*cover
+                    d=np.sqrt(((xx-cx_)/rx)**2+((yy-cy_)/ry)**2)
+                    al=np.clip((1.0-d)*6,0,1)[...,None]*min(1.0,(ao-0.08)*8)
+                    inner=np.array([48,10,20],np.float32);rim=np.array([140,45,55],np.float32);tg=np.array([200,80,92],np.float32)
+                    col=np.where(d[...,None]>0.78,rim,inner)
+                    tm=((yy>cy_+ry*0.15)&(d<0.7)&(ao>0.35))[...,None]
+                    col=np.where(tm,tg,col)
+                    o=o*(1-al)+col*al
         for j in range(P):
             if emb:
                 x0=int((emb[0]+(px[j]-.5)*emb[2]*2)*W);y0=int((emb[1]-((t*.25*ps[j]+py[j])%.6))*H);al=1.0
