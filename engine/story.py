@@ -144,7 +144,7 @@ async def _tts(text,voice,rate,mp3,pitch="+0Hz"):
 def dur(path): return float(subprocess.check_output(["ffprobe","-v","error","-show_entries","format=duration","-of","csv=p=0",path]).decode())
 def _t(x): h=int(x//3600);m=int(x%3600//60);return f"{h}:{m:02d}:{x%60:05.2f}"
 from . import budget
-_SHOTS=["wide establishing shot, camera far back, the whole environment visible with characters small-to-medium in frame","medium-wide shot, characters seen from head to knees with lots of scenery around them","over-the-shoulder shot from behind the character who listens, camera a few meters back","wide shot from a low angle showing the setting's scale","medium shot from the waist up with the background clearly visible","wide side shot with foreground props and a deep background"]
+_SHOTS=["medium shot from the knees up, large clear heads, a rich detailed background visible behind and around them","medium close-up from the chest up, face large and well lit, background clearly visible and detailed","medium shot from the waist up with the background clearly visible","medium-wide shot, characters head to toe but still LARGE in frame (each head at least one eighth of the image height), detailed scenery around them"]
 def _flat_bg(img):
     """True when the border band of the frame is nearly one flat color (blank/beige studio void). Free local check, calibrated on past scenes."""
     try:
@@ -169,21 +169,50 @@ def _sheet(s,refs):
 def _gen(s,i,sc,ids,refs,byid,looks,img,progress):
     _ad="adult" in s['style'].lower()
     shot=_SHOTS[(i-1)%len(_SHOTS)]
-    prompt=f"{s['style']}. Use the attached reference images: keep these characters EXACTLY identical (same face, age, colors, clothes). Scene: {sc['image_prompt']}. Environment: a rich, specific, lived-in place that fits the scene, filling the whole frame: detailed background with recognizable props, clear depth (foreground, middle ground, far background) and atmospheric lighting from visible sources with shadows. NEVER a plain, blank, solid-color, white, beige or empty background, never an abstract void or gradient backdrop. Camera: {shot}; every character's face is visible, clear and recognizable (two eyes, mouth, expression); never faceless, never turned fully away; in wide shots faces are smaller but still clearly drawn and identifiable, never tiny dots. Eyes are always natural (white with dark pupils), never glowing, never blue-lit. Characters: {looks}. Vertical 9:16. Absolutely no text, letters, words, numbers, logos or signage anywhere in the image; every signboard, label and surface stays blank. "+("Characters keep natural adult proportions and expressive adult faces." if _ad else "Characters keep big expressive eyes and a mouth.")
+    _ip=sc['image_prompt']
+    for _x in ids:
+        _lab="the "+re.split(r',| with | wearing ',byid[_x]['look'])[0]
+        for _v in {_x,_x.replace('king',' king'),_x.replace('queen',' queen')}:
+            _ip=re.sub(r'\b'+re.escape(_v)+r'\b( child| character| man| girl| boy)?',_lab,_ip,flags=re.I)
+    _who=" and ".join("the "+re.split(r',| with | wearing ',byid[x]['look'])[0] for x in ids)
+    _sty=s['style'].split(',')[0]
+    prompt=(f"{_who[0].upper()+_who[1:] if ids else 'A scene'} from the reference images, exactly the same characters. {_ip}. {shot}. A rich detailed lived-in background with props and visible light sources. {_sty}, vertical 9:16, no text."
+            +(" Natural adult proportions." if _ad else ""))
     for attempt in (1,2,3):
-        providers.image(prompt,[refs[x] for x in ids]+([_sheet(s,refs)] if 0<len(ids)<4 and len(refs)>1 else []),img)
+        providers.image(prompt,[refs[x] for x in ids],img)
         if _flat_bg(img):
             progress(f"scene {i} rejected (plain empty background), retry");budget.record(0,ok=False)
             prompt+=" Fix: the background came out plain and empty - fill the ENTIRE frame with a rich detailed environment: props, depth layers, visible light sources."
             continue
         if not ids: return  # no characters in this scene: nothing to match, skip the check (saves regenerations)
-        v=providers.vision_strict('Compare ONLY the characters in this scene with the character descriptions: '+looks+'. The descriptions come from plain reference sheets: completely IGNORE the background, setting, props, other people and camera angle of the scene (its environment is intentional and always correct, and background details in the descriptions do not apply). Return JSON {"match":true|false,"problem":str}. match=false if ANY character has no visible face (blank, faceless or hidden face, missing eyes or mouth), if a villain looks friendly or smiling instead of menacing, if a character head/color/outfit differs, has human face instead of the described head, extra limbs, or readable text or letters appear anywhere.',img)
+        v=providers.vision_strict('The LAST image is a generated scene; the earlier images are the reference sheets of its characters. Compare ONLY the characters in the scene with their reference images and with the descriptions: '+looks+'. A character must have the same head type, head proportion, colors, outfit and body proportions as in its reference (same design, not a cuter, smaller or different version). The descriptions come from plain reference sheets: completely IGNORE the background, setting, props, other people and camera angle of the scene (its environment is intentional and always correct, and background details in the descriptions do not apply). Return JSON {"match":true|false,"problem":str}. match=false if ANY character has no visible face (blank, faceless or hidden face, missing eyes or mouth), if a villain looks friendly or smiling instead of menacing, if a character head/color/outfit differs, has human face instead of the described head, extra limbs, or readable text or letters appear anywhere.',img,extra=[refs[x] for x in ids])
+        if isinstance(v,list): v=next((x for x in v if isinstance(x,dict)),{})
         if not v or v.get("match",True): return
         progress(f"scene {i} rejected ({v.get('problem')}), retry"); budget.record(0,ok=False)
         prompt+=" Fix: "+str(v.get("problem"))
         if attempt==3: raise RuntimeError(f"scene {i}: characters still do not match their references after 3 tries ({v.get('problem')}); refusing to ship a mismatch")
 
+def _cid(s,x):
+    """Resolve a script reference (character id OR Arabic name, with/without titles/diacritics) to a character id."""
+    if not x or x=="narrator": return x
+    ids={c["id"] for c in s["characters"]}
+    if x in ids: return x
+    def n(t): return re.sub(r"^(العم|عم|الملك|ملك|الأستاذ|الدكتور|ال)\s*","",strip_dia(str(t)).strip().replace("أ","ا").replace("إ","ا").replace("ّ",""))
+    nx=n(x)
+    for c in s["characters"]:
+        if n(c["name"])==nx or strip_dia(c["name"]).strip()==strip_dia(x).strip(): return c["id"]
+    for c in s["characters"]:
+        nc=n(c["name"])
+        if nc and nx and (nc in nx or nx in nc): return c["id"]
+    return x
+def norm_script(s,script):
+    """The LLM often answers with Arabic names instead of ids: map speaker/characters to ids so reference images and voices apply."""
+    for sc in script.get("scenes",[]):
+        if sc.get("speaker"): sc["speaker"]=_cid(s,sc["speaker"])
+        if sc.get("characters"): sc["characters"]=[_cid(s,x) for x in sc["characters"]]
+    return script
 def build_part(s,n,script,progress=print):
+    norm_script(s,script)
     d=os.path.join(sdir(s["id"]),f"part{n}");os.makedirs(d,exist_ok=True)
     refs=ensure_refs(s);byid={c["id"]:c for c in s["characters"]}
     clips=[];events=[];t0=0.0;ml=[]

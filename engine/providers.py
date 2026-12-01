@@ -66,15 +66,17 @@ def llm_json(prompt,schema_hint=""):
     except Exception as e:
         print("Gemini text failed:",repr(e)[:160],"-> Pollinations text fallback",flush=True)
         return _poll_chat([{"text":prompt}])
-def vision_json(prompt,image_path):
+def vision_json(prompt,image_path,extra=None):
     if os.getenv("PROVIDER")=="mock" or os.getenv("TEXT_MOCK") or (not os.getenv("GEMINI_API_KEY") and not os.getenv("POLLINATIONS_API_KEY")): return None
     try:
-        b=base64.b64encode(open(image_path,"rb").read()).decode()
-        j=_post(TEXT_MODEL,{"contents":[{"parts":[{"text":prompt},{"inline_data":{"mime_type":"image/png","data":b}}]}],"generationConfig":{"responseMimeType":"application/json"}})
+        parts=[{"text":prompt}]
+        for pth in list(extra or [])+[image_path]:
+            parts.append({"inline_data":{"mime_type":"image/png","data":base64.b64encode(open(pth,"rb").read()).decode()}})
+        j=_post(TEXT_MODEL,{"contents":[{"parts":parts}],"generationConfig":{"responseMimeType":"application/json"}})
         return json.loads(j["candidates"][0]["content"]["parts"][0]["text"])
     except Exception as e:
         print("Gemini vision failed:",repr(e)[:160],"-> Pollinations vision fallback",flush=True)
-        try: return _poll_chat([{"text":prompt},{"image_b64":_jpeg_b64(image_path)}],temperature=0.2)
+        try: return _poll_chat([{"text":prompt}]+[{"image_b64":_jpeg_b64(x)} for x in list(extra or [])+[image_path]],temperature=0.2)
         except Exception as e2: print("Pollinations vision failed:",repr(e2)[:160],flush=True); return None
 def image(prompt,refs,out):
     if os.getenv("IMAGE_PROVIDER","cloudflare")=="cloudflare" and os.getenv("PROVIDER")!="mock":
@@ -102,13 +104,13 @@ def image(prompt,refs,out):
         if d: open(out,"wb").write(base64.b64decode(d["data"]));return out
     raise RuntimeError("no image returned")
 
-def vision_strict(prompt,image_path,tries=6,wait=65):
+def vision_strict(prompt,image_path,tries=6,wait=65,extra=None):
     """Identity checks must never be skipped: retry Gemini (resetting the storm counter after a pause), then
     Pollinations; raise if no verdict at all after all tries."""
     import time
     for t in range(tries):
         if _storm[0]>=6 and t>0: _storm[0]=0
-        v=vision_json(prompt,image_path)
+        v=vision_json(prompt,image_path,extra)
         if v is not None: return v
         print(f"vision check unavailable (try {t+1}/{tries}), waiting {wait}s",flush=True);time.sleep(wait)
     raise RuntimeError("identity vision check unavailable: refusing to ship unverified characters")
