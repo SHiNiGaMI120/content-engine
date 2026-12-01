@@ -21,5 +21,12 @@
   "facebook": false
  },
  "videos_per_day": 5,
- "budget_guard": "skip surplus, never pay"
+ "budget_guard": "skip surplus, never pay",
+ "post_slots": {
+  "veg_market": "17:00",
+  "night_mystery": "21:00",
+  "animal_fables": "15:30",
+  "legends_adventure": "19:00",
+  "egypt_daily": "20:00"
+ }
 }

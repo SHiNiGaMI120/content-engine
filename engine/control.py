@@ -11,12 +11,12 @@ def fetch_video(sid,n):
     return f
 def published(sid,n):
     pf=f"{ROOT}/published.json";return (json.load(open(pf)) if os.path.exists(pf) else {}).get(f"{sid}/{n}")
-def approve(sid,n):
+def approve(sid,n,sched=False):
     from . import youtube
     if published(sid,n): return f"already published: {published(sid,n)['id']}"
     s=story.load(sid);assert n in s["done"],"part not built"
     f=fetch_video(sid,n);mp=f"{pdir(sid,n)}/meta.json";meta=json.load(open(mp)) if os.path.exists(mp) else None
-    vid,m=youtube.upload_story(s,n,f,meta,"public");return f"published https://www.youtube.com/watch?v={vid}"
+    vid,m=youtube.upload_story(s,n,f,meta,"public",schedule=sched);return f"published https://www.youtube.com/watch?v={vid}"
 def regen(sid,n,note=None):
     s=story.load(sid)
     if published(sid,n): raise SystemExit("part already published on YouTube; delete it in Studio first")
@@ -68,7 +68,7 @@ def idea_edit(sid,text):
 if __name__=="__main__":
     a=sys.argv[1];e=os.environ;sid=e.get("C_STORY") or None;n=int(e.get("C_PART") or 0);txt=(e.get("C_TEXT") or "").strip()[:1500] or None
     try:
-        msg={"approve":lambda:approve(sid,n),"reject":lambda:regen(sid,n,None),"edit":lambda:regen(sid,n,txt),"generate":lambda:generate(e.get("C_NICHE"),txt),"propose":lambda:propose(e.get("C_NICHE"),3),"topup":topup,"idea_approve":lambda:idea_set(sid,"approved"),"idea_reject":lambda:idea_set(sid,"rejected"),"idea_edit":lambda:idea_edit(sid,txt)}[a]()
+        msg={"approve":lambda:approve(sid,n,(txt or "")=="slot"),"reject":lambda:regen(sid,n,None),"edit":lambda:regen(sid,n,txt),"generate":lambda:generate(e.get("C_NICHE"),txt),"propose":lambda:propose(e.get("C_NICHE"),3),"topup":topup,"idea_approve":lambda:idea_set(sid,"approved"),"idea_reject":lambda:idea_set(sid,"rejected"),"idea_edit":lambda:idea_edit(sid,txt)}[a]()
         ok=True
     except SystemExit as x: msg=str(x);ok=False
     json.dump({"action":a,"story":sid,"part":n,"ok":ok,"msg":msg,"at":datetime.datetime.now().astimezone().isoformat(timespec="seconds")},open(f"{ROOT}/last_control.json","w"),ensure_ascii=False)
