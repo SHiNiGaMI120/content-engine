@@ -13,7 +13,10 @@
    "look": "clever fox with a red scarf",
    "voice": "male2",
    "role": "hero",
-   "grounded": "Child-like anthropomorphic fox with a slender build, vibrant orange fur, a fluffy white-tipped tail, and large expressive eyes, wearing a solid red scarf around its neck against a plain beige background."
+   "grounded": "Child-like anthropomorphic fox with a slender build, vibrant orange fur, a fluffy white-tipped tail, and large expressive eyes, wearing a solid red scarf around its neck against a plain beige background.",
+   "gv": "Puck",
+   "gstyle": "natural, expressive",
+   "gender": "male"
   },
   {
    "id": "camel",
@@ -21,7 +24,10 @@
    "look": "wise old camel with round glasses",
    "voice": "deep",
    "role": "ally",
-   "grounded": "Young adult camel with smooth tan fur and a textured mane, wearing thin-rimmed round glasses against a solid off-white background."
+   "grounded": "Young adult camel with smooth tan fur and a textured mane, wearing thin-rimmed round glasses against a solid off-white background.",
+   "gv": "Fenrir",
+   "gstyle": "natural, expressive",
+   "gender": "male"
   },
   {
    "id": "rooster",
@@ -29,7 +35,10 @@
    "look": "proud rooster with colorful feathers",
    "voice": "male1",
    "role": "ally",
-   "grounded": "Adult male rooster with a vibrant red and yellow plumage, a bright red comb, distinct black-eyed gaze, and slender yellow legs, presented in a clean, high-quality 3D digital art style against a solid light gray background."
+   "grounded": "Adult male rooster with a vibrant red and yellow plumage, a bright red comb, distinct black-eyed gaze, and slender yellow legs, presented in a clean, high-quality 3D digital art style against a solid light gray background.",
+   "gv": "Enceladus",
+   "gstyle": "natural, expressive",
+   "gender": "male"
   },
   {
    "id": "bat",
@@ -37,7 +46,10 @@
    "look": "menacing bat with sharp angry features and glowing yellow eyes",
    "role": "villain",
    "voice": "female1",
-   "grounded": "Young adult anthropomorphic male bat with grey fur and glowing yellow eyes stands wearing a formal black three-piece suit, a white collared shirt with a black tie, and a black cape with a high collar over a dark grey background."
+   "grounded": "Young adult anthropomorphic male bat with grey fur and glowing yellow eyes stands wearing a formal black three-piece suit, a white collared shirt with a black tie, and a black cape with a high collar over a dark grey background.",
+   "gv": "Kore",
+   "gstyle": "a villain, menacing",
+   "gender": "female"
   }
  ],
  "parts": [
@@ -60,10 +72,12 @@
  "final_resolution": "تدرك الحيوانات أن الجمال الحقيقي لا يمكن امتلاكه أو حبسه، بل يزدهر عندما يشارك الجميع ألحان الحياة مع بعضهم البعض.",
  "done": [
   1,
-  2
+  2,
+  3
  ],
  "recaps": [
   "سيقوم حكيم وفخور بالبحث عن مكار في الكهف المظلم لإنقاذه.",
-  "سيقوم حكيم وفخور باستخدام ذكائهما ومعرفتهما لإسقاط صدى واستعادة البلورات."
+  "سيقوم حكيم وفخور باستخدام ذكائهما ومعرفتهما لإسقاط صدى واستعادة البلورات.",
+  "عادت الحياة إلى طبيعتها بفضل شجاعة الأصدقاء."
  ]
 }
