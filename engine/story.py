@@ -99,12 +99,14 @@ def write_part(s,n,note=None,base=None):
     assert n==len(s["done"])+1, f"next part is {len(s['done'])+1}"
     last=n==s["total_parts"]
     cast="\n".join(f"- {c['id']}: {c['name']}: {c.get('grounded') or c['look']}" for c in s["characters"])
+    _L=locs_of(s["niche"])
+    locline=("\nFIXED LOCATIONS of this world (give EVERY scene a \"location\" field with exactly ONE of these ids, the one that fits that moment of the story; use at least 4 different locations across the part, stay in one only while the action stays there, and move to a new place when the story moves): "+", ".join(k.replace("_"," ")+" ["+k+"]" for k in _L)) if _L else ""
     prev="\n".join(f"Part {i+1} recap: {r}" for i,r in enumerate(s["recaps"]))
     outline="\n".join(f"Part {p['n']}: {p['summary']} | ending: {p['ending']}" for p in s["parts"])
     p=f"""Write part {n} of {s['total_parts']} of the story "{s['title']}". Cast (never change their look or names):
 {cast}
 Full plan:
-{outline}
+{outline}{locline}
 {prev}
 {'This is the FINAL part: resolve everything: '+s['final_resolution'] if last else 'End on the cliffhanger: '+s['parts'][n-1]['ending']+' and say the next part number.'}
 {'Open with a character line that recalls the previous part, then continue exactly from its ending.' if n>1 else 'Start with a strong hook.'}
@@ -179,7 +181,10 @@ def _gen(s,i,sc,ids,refs,byid,looks,img,progress):
     prompt=(f"{_who[0].upper()+_who[1:] if ids else 'A scene'} from the reference images, exactly the same characters. {_ip}. {shot}. A rich detailed lived-in background with props and visible light sources. {_sty}, vertical 9:16, no text."
             +(" Natural adult proportions." if _ad else ""))
     for attempt in (1,2,3):
-        providers.image(prompt,[refs[x] for x in ids],img)
+        _lp=locs_of(s["niche"]).get(sc.get("location"))
+        _rl=[refs[x] for x in ids][:3]+([_lp] if _lp else [])
+        _pr=prompt+(f" The scene takes place in the place shown in the LAST reference image ({sc['location'].replace('_',' ')}): keep its architecture, colors, props and lighting, but pick a NEW camera angle inside it. Do not copy any person from that image." if _lp else "")
+        providers.image(_pr,_rl,img)
         if _flat_bg(img):
             progress(f"scene {i} rejected (plain empty background), retry");budget.record(0,ok=False)
             prompt+=" Fix: the background came out plain and empty - fill the ENTIRE frame with a rich detailed environment: props, depth layers, visible light sources."
@@ -205,12 +210,33 @@ def _cid(s,x):
         nc=n(c["name"])
         if nc and nx and (nc in nx or nx in nc): return c["id"]
     return x
+
+def locs_of(niche):
+    """Fixed location library of a world: id -> image path (data/library/<niche>/locations/*.jpg)."""
+    return {os.path.basename(f)[:-4]:f for f in sorted(glob.glob(os.path.join(ROOT,"library",niche,"locations","*.jpg")))}
+def assign_locations(s,script):
+    """Make sure every scene has a valid fixed location, spread across the world's library (no single repeated background)."""
+    L=locs_of(s["niche"])
+    if not L: return script
+    recent=[]
+    for sc in script.get("scenes",[]):
+        loc=sc.get("location")
+        if loc not in L:
+            txt=(sc.get("image_prompt","")+" "+sc.get("narration","")).lower()
+            sc_best=max(L,key=lambda k:sum(1 for w in k.split("_") if len(w)>3 and w in txt)-(2 if k in recent[-2:] else 0))
+            hit=sum(1 for w in sc_best.split("_") if len(w)>3 and w in txt)
+            if hit==0 or sc_best in recent[-2:]:
+                fresh=[k for k in L if k not in recent[-3:]]
+                sc_best=fresh[len(recent)%len(fresh)] if fresh else sc_best
+            loc=sc_best
+        sc["location"]=loc;recent.append(loc)
+    return script
 def norm_script(s,script):
     """The LLM often answers with Arabic names instead of ids: map speaker/characters to ids so reference images and voices apply."""
     for sc in script.get("scenes",[]):
         if sc.get("speaker"): sc["speaker"]=_cid(s,sc["speaker"])
         if sc.get("characters"): sc["characters"]=[_cid(s,x) for x in sc["characters"]]
-    return script
+    return assign_locations(s,script)
 def build_part(s,n,script,progress=print):
     norm_script(s,script)
     d=os.path.join(sdir(s["id"]),f"part{n}");os.makedirs(d,exist_ok=True)
