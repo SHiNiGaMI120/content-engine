@@ -13,7 +13,10 @@
    "look": "young hero with a turban and a curved sword",
    "voice": "male1",
    "role": "hero",
-   "grounded": "cute chibi boy with a tan turban, tan wrap tunic over a green undergarment, brown shoes, holding an ornate curved silver sword"
+   "grounded": "cute chibi boy with a tan turban, tan wrap tunic over a green undergarment, brown shoes, holding an ornate curved silver sword",
+   "gv": "Puck",
+   "gstyle": "natural, expressive",
+   "gender": "male"
   },
   {
    "id": "girl",
@@ -21,7 +24,10 @@
    "look": "clever girl with purple veil holding a magic lamp",
    "voice": "female1",
    "role": "ally",
-   "grounded": "cute chibi girl in a purple hijab veil and a long purple dress, holding a small golden magic lamp"
+   "grounded": "cute chibi girl in a purple hijab veil and a long purple dress, holding a small golden magic lamp",
+   "gv": "Kore",
+   "gstyle": "natural, expressive",
+   "gender": "female"
   },
   {
    "id": "genie",
@@ -29,7 +35,10 @@
    "look": "small friendly blue genie with a big smile",
    "voice": "child",
    "role": "ally",
-   "grounded": "small cute chibi genie with light blue skin, big pointed ears, a white cloth sash around the waist, no turban, no robe"
+   "grounded": "small cute chibi genie with light blue skin, big pointed ears, a white cloth sash around the waist, no turban, no robe",
+   "gv": "Fenrir",
+   "gstyle": "natural, expressive",
+   "gender": "male"
   },
   {
    "id": "villain",
