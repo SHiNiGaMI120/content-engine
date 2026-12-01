@@ -100,7 +100,7 @@ def write_part(s,n,note=None,base=None):
     last=n==s["total_parts"]
     cast="\n".join(f"- {c['id']}: {c['name']}: {c.get('grounded') or c['look']}" for c in s["characters"])
     _L=locs_of(s["niche"])
-    locline=("\nFIXED LOCATIONS of this world (give EVERY scene a \"location\" field with exactly ONE of these ids, the one that fits that moment of the story; use at least 4 different locations across the part, stay in one only while the action stays there, and move to a new place when the story moves): "+", ".join(k.replace("_"," ")+" ["+k+"]" for k in _L)) if _L else ""
+    locline=("\nFIXED LOCATIONS of this world: "+", ".join(k.replace("_"," ")+" ["+k+"]" for k in _L)+". For EVERY scene add three fields: \"same_place\" (true if this scene's dialogue simply continues in the same place as the previous scene, false only if the story or the lines make the characters MOVE or the scene jumps somewhere else), \"place_reason\" (one short phrase explaining why they stay or move, e.g. 'still arguing at the stall' or 'they run to the cellar'), and \"location\" (exactly ONE id from the list that fits where the characters are in that scene; if same_place is true it must equal the previous scene's location). Characters must NOT teleport without a reason, and long conversations stay in one place; but when the story genuinely travels or time passes, use a new place from the list. Variety across a part is good when the plot allows it, never forced.") if _L else ""
     prev="\n".join(f"Part {i+1} recap: {r}" for i,r in enumerate(s["recaps"]))
     outline="\n".join(f"Part {p['n']}: {p['summary']} | ending: {p['ending']}" for p in s["parts"])
     p=f"""Write part {n} of {s['total_parts']} of the story "{s['title']}". Cast (never change their look or names):
@@ -215,22 +215,24 @@ def locs_of(niche):
     """Fixed location library of a world: id -> image path (data/library/<niche>/locations/*.jpg)."""
     return {os.path.basename(f)[:-4]:f for f in sorted(glob.glob(os.path.join(ROOT,"library",niche,"locations","*.jpg")))}
 def assign_locations(s,script):
-    """Make sure every scene has a valid fixed location, spread across the world's library (no single repeated background)."""
+    """Every scene gets a valid fixed location. Follows the writer's same_place/location; for scripts without them it stays in the previous
+    place unless the scene text clearly names another one, so characters never move without a reason."""
     L=locs_of(s["niche"])
     if not L: return script
     recent=[]
     for sc in script.get("scenes",[]):
         loc=sc.get("location")
+        if recent and sc.get("same_place") is True: loc=recent[-1]
         if loc not in L:
             txt=(sc.get("image_prompt","")+" "+sc.get("narration","")).lower()
-            sc_best=max(L,key=lambda k:sum(1 for w in k.split("_") if len(w)>3 and w in txt)-(2 if k in recent[-2:] else 0))
+            sc_best=max(L,key=lambda k:sum(1 for w in k.split("_") if len(w)>3 and w in txt))
             hit=sum(1 for w in sc_best.split("_") if len(w)>3 and w in txt)
-            if hit==0 or sc_best in recent[-2:]:
-                fresh=[k for k in L if k not in recent[-3:]]
-                sc_best=fresh[len(recent)%len(fresh)] if fresh else sc_best
-            loc=sc_best
+            if hit>0: loc=sc_best
+            elif recent: loc=recent[-1]
+            else: loc=sc_best if hit else list(L)[0]
         sc["location"]=loc;recent.append(loc)
     return script
+
 def norm_script(s,script):
     """The LLM often answers with Arabic names instead of ids: map speaker/characters to ids so reference images and voices apply."""
     for sc in script.get("scenes",[]):
