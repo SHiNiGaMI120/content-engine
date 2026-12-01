@@ -20,136 +20,145 @@
  "scenes": [
   {
    "narration": "يا سالم! الجنرال رعد بقي داخل الممر! هل سيغلق علينا القصر مرة أخرى؟",
-   "speaker": "ياسمين",
+   "speaker": "girl",
    "characters": [
-    "سالم",
-    "ياسمين"
+    "hero",
+    "girl"
    ],
    "image_prompt": "Inside a shifting palace corridor with moving stone panels and hanging bronze lanterns, blue stormlight leaking from cracks, wind swirling; background shows stairs fading into fog, wooden debris on the floor, dramatic lightning illumination.",
-   "tts": "يَا سَالِم! الْجِنْرَالُ رَعْدٌ بَقِيَ دَاخِلَ الْمَمَرِّ! هَلْ سَيُغْلِقُ عَلَيْنَا الْقَصْرَ مَرَّةً أُخْرَى؟"
+   "tts": "يَا سَالِمْ! الْجِنْرَالُ رَعْدٌ بَقِيَ دَاخِلَ الْمَمَرّ! هَلْ سَيُغْلِقُ عَلَيْنَا الْقَصْرَ مَرَّةً أُخْرَى؟",
+   "location": "garden_palace"
   },
   {
    "narration": "يا ياسمين، اسمعي… التنين لا يهاجم إلا من سرق مفتاح قفصه، والجنرال رعد هو الذي أخذه!",
-   "speaker": "سالم",
+   "speaker": "hero",
    "characters": [
-    "سالم",
-    "ياسمين"
+    "hero",
+    "girl"
    ],
    "image_prompt": "In a narrow marble corridor with rotating floor patterns and a collapsed bronze gate, the ornate carved ceiling arches, a glowing wind trace circling سالم’s silver curved sword, cold blue light with sharp shadows.",
-   "tts": "يَا يَاسَمِينُ، اسْمَعِي… التِّنِينُ لَا يَهَاجِمُ إِلَّا مَنْ سَرَقَ مِفْتَاحَ قَفَصِهِ، وَالْجِنْرَالُ رَعْدُ هُوَ الَّذِي أَخَذَهُ!"
+   "tts": "يَا يَاسَمِينْ، اسْمَعِي… التِّنِينُ لَا يَهَاجِمُ إِلَّا مَنْ سَرَقَ مِفْتَاحَ قَفَصِهْ، وَالْجِنْرَالُ رَعْدُ هُوَ الَّذِي أَخَذَهْ!",
+   "location": "garden_palace"
   },
   {
    "narration": "المفتاح كان مع الجنرال؟ إذن… سالم أنت على حق! تنفّس التنين يقترب، أوقفوه بسرعة!",
-   "speaker": "المارد صغير",
+   "speaker": "genie",
    "characters": [
-    "سالم",
-    "ياسمين",
-    "المارد صغير"
+    "genie",
+    "hero"
    ],
-   "image_prompt": "Near a barred dragon cage area with iron bars and torn ropes on stone tiles, the small genie holding a light blue sword, blue eyes wide; background shows a heavy keyhole door and flickering golden lamp remnants, flickering warm light.",
-   "tts": "المفتاح كان مع الجنرال؟ إذن… سالم أنت على حق! تنفّس التنين يقترب، أوقفوه بسرعة!"
+   "image_prompt": "Near a barred dragon cage area with iron bars and torn ropes on stone tiles, the small genie with a big excited smile, blue eyes wide; background shows a heavy keyhole door and flickering golden lamp remnants, flickering warm light.",
+   "tts": "المفتاح كان مع الجنرالْ؟ إذنْ… سالم أنت على حقْ! تنفّس التنين يقتربْ، أوقفوه بسرعةْ!",
+   "location": "magic_lamp_room"
   },
   {
    "narration": "لا تقولوا ذلك! سآخذ القصر وأطفئ الريح! سأقطع الربط قبل أن يحمِكم نصل الرياح!",
-   "speaker": "الجنرال رعد",
+   "speaker": "villain",
    "characters": [
-    "الجنرال رعد",
-    "سالم",
-    "ياسمين"
+    "villain",
+    "hero"
    ],
    "image_prompt": "A confrontation on a suspended stone platform inside the palace, dark metallic armor with bronze accents, a long cloak billowing, bronze clasps glinting; background shows storm clouds pressing against windows, swirling blue wind.",
-   "tts": "لا تقولوا ذلك! سآخذ القصر وأطفئ الريح! سأقطع الربط قبل أن يحمِكم نصل الرياح!"
+   "tts": "لا تقولوا ذلكْ! سآخذ القصر وأطفئ الريحْ! سأقطع الربط قبل أن يحمِكم نصل الرياحْ!",
+   "location": "garden_palace"
   },
   {
    "narration": "الآن! يا تنين الحديد، خذ ثأرك من الجنرال رعد!",
-   "speaker": "سالم",
+   "speaker": "hero",
    "characters": [
-    "سالم",
-    "الجنرال رعد"
+    "hero",
+    "villain"
    ],
    "image_prompt": "In front of an iron dragon cage door with a glowing latch, chains hanging and sparking, wind sparks spreading from سالم’s sword hilt with blue gem; background shows the cage interior lit by electric blue, tense atmosphere.",
-   "tts": "الْآنَ! يَا تِنِّينَ الْحَدِيدِ، خُذْ ثَأْرَكَ مِنَ الْجِنْرَالِ رَعْدٍ!"
+   "tts": "الْآنْ! يَا تِنِّينَ الْحَدِيدْ، خُذْ ثَأْرَكَ مِنَ الْجِنْرَالِ رَعْدْ!",
+   "location": "garden_palace"
   },
   {
    "narration": "اهدأ يا تنين—لا، يا سالم! المفتاح ليس في يد رعد وحده… إنه يرن داخل قفص التنين الآن!",
-   "speaker": "ياسمين",
+   "speaker": "girl",
    "characters": [
-    "ياسمين",
-    "سالم",
-    "المارد صغير"
+    "girl",
+    "hero"
    ],
    "image_prompt": "The dragon cage area with a blue-glowing key tumbling on a floor plate, metal reflections, and iron hinges trembling; golden lamp light flickers beside rubble, cool stormlight dominates.",
-   "tts": "اهدأ يا تنين—لا، يا سالم! المفتاح ليس في يد رعد وحده… إنه يرن داخل قفص التنين الآن!"
+   "tts": "اهدأ يا تنين—لا، يا سالمْ! المفتاح ليس في يد رعد وحدهْ… إنه يرن داخل قفص التنين الآنْ!",
+   "location": "magic_lamp_room"
   },
   {
    "narration": "هذا يعني أن التنين أُطلق جزئياً… والجنرال حاول اللحاق باللحظة الأخيرة!",
-   "speaker": "المارد صغير",
+   "speaker": "genie",
    "characters": [
-    "المارد صغير",
-    "سالم"
+    "genie",
+    "hero"
    ],
-   "image_prompt": "A close viewpoint within the same cage room: bronze mechanisms, a partly opened gate, the small blue creature raising its sword; background shows a collapsing corridor arch, blue light pulsing like a heartbeat.",
-   "tts": "هذا يعني أن التنين أُطلق جزئياً… والجنرال حاول اللحاق باللحظة الأخيرة!"
+   "image_prompt": "A close viewpoint within the same cage room: bronze mechanisms, a partly opened gate, the small blue creature raising its arms; background shows a collapsing corridor arch, blue light pulsing like a heartbeat.",
+   "tts": "هذا يعني أن التنين أُطلق جزئيا… والجنرال حاول اللحاق باللحظة الأخيرةْ!",
+   "location": "magic_lamp_room"
   },
   {
    "narration": "عاصفة الريح—انطلق!",
-   "speaker": "سالم",
+   "speaker": "hero",
    "characters": [
-    "سالم",
-    "الجنرال رعد"
+    "hero",
+    "villain"
    ],
    "image_prompt": "A burst of wind from the sword’s blue gem, surrounding the corridor with swirling sand-like mist; the general stumbling back, cloak whipping; background shows stair rails bending with the gust, lightning flash.",
-   "tts": "عاصفة الريح—انطلق!"
+   "tts": "عاصفة الريح—انطلقْ!",
+   "location": "magic_lamp_room"
   },
   {
    "narration": "سأهرب… لكن… أين الطريق؟ سحب… سحب تبتلعني!",
-   "speaker": "الجنرال رعد",
+   "speaker": "villain",
    "characters": [
-    "الجنرال رعد"
+    "villain"
    ],
    "image_prompt": "At the edge of a cloud opening inside the palace, the general’s armor catching lightning while he is pulled into thick white-blue clouds; background shows floating wooden beams and hanging ropes, dramatic sky-gray glow.",
-   "tts": "سأهرب… لكن… أين الطريق؟ سحب… سحب تبتلعني!"
+   "tts": "سأهربْ… لكنْ… أين الطريقْ؟ سحبْ… سحب تبتلعني!",
+   "location": "garden_palace"
   },
   {
    "narration": "سالم! تأمّن نصل الرياح الآن—القصر يختنق بالغيوم!",
-   "speaker": "ياسمين",
+   "speaker": "girl",
    "characters": [
-    "سالم",
-    "ياسمين"
+    "hero",
+    "girl"
    ],
    "image_prompt": "The wind-sword resting on a carved pedestal inside the room, ropes and beams vibrating, clouds swirling overhead like a ceiling tearing; background shows a faint circular exit arch, warm golden lamp flicker.",
-   "tts": "سالم! تأمّن نصل الرياح الآن—القصر يختنق بالغيوم!"
+   "tts": "سالمْ! تأمّن نصل الرياح الآن—القصر يختنق بالغيومْ!",
+   "location": "magic_lamp_room"
   },
   {
    "narration": "تم—النصل بين يدي! يا قصر السحاب، اختفِ بلا عودة!",
-   "speaker": "سالم",
+   "speaker": "hero",
    "characters": [
-    "سالم",
-    "ياسمين",
-    "المارد صغير"
+    "hero",
+    "girl"
    ],
    "image_prompt": "A final room within the palace with a cloud-tinted opening, falling wooden planks, and the blue wind trail wrapping around the sword; background shows stars through gaps, cool blue and gold contrast.",
-   "tts": "تم—النصل بين يدي! يا قصر السحاب، اختفِ بلا عودة!"
+   "tts": "تم—النصل بين يدي! يا قصر السحابْ، اختفِ بلا عودةْ!",
+   "location": "garden_palace"
   },
   {
    "narration": "وصلنا للأرض… أتعلمين يا ياسمين؟ الجنرال اختفى، والدروس بقيت في النصل!",
-   "speaker": "المارد صغير",
+   "speaker": "genie",
    "characters": [
-    "المارد صغير",
-    "ياسمين"
+    "genie",
+    "girl"
    ],
    "image_prompt": "Night on a mountain plain with scattered hay and stones, wind still swirling softly around the children, the palace fading into clouds in the far background; blue moonlight and faint streetlike lantern glow from far away.",
-   "tts": "وصلنا للأرض… أتعلمين يا ياسمين؟ الجنرال اختفى، والدروس بقيت في النصل!"
+   "tts": "وصلنا للأرضْ… أتعلمين يا ياسمينْ؟ الجنرال اختفى، والدروس بقيت في النصلْ!",
+   "location": "garden_palace"
   },
   {
    "narration": "سأحمل نصل الرياح إلى وطننا… لكن أخبريني يا سالم: هل ستعود العاصفة إن طفت شرارة واحدة من قوتها؟",
-   "speaker": "ياسمين",
+   "speaker": "girl",
    "characters": [
-    "سالم",
-    "ياسمين"
+    "hero",
+    "girl"
    ],
    "image_prompt": "Dawn breeze on a grassy cliff near the mountain trail, the sword glowing faint blue in سالم’s hand, ياسمين looking worried; background shows the last wisps of the cloud palace dissolving, soft sunrise warm light.",
-   "tts": "سأحمل نصل الرياح إلى وطننا… لكن أخبريني يا سالم: هل ستعود العاصفة إن طفت شرارة واحدة من قوتها؟"
+   "tts": "سأحمل نصل الرياح إلى وطننا… لكن أخبريني يا سالمْ: هل ستعود العاصفة إن طفت شرارة واحدة من قوتها؟",
+   "location": "garden_palace"
   }
  ]
 }
