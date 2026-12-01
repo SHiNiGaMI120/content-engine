@@ -52,5 +52,18 @@
   "id": "yk4rRP9hKR8",
   "privacy": "public",
   "at": "2026-12-01T02:51:45+00:00"
+ },
+ "veg_market-1795966024/3": {
+  "platform": "youtube",
+  "id": "ApXpNmUZj2I",
+  "privacy": "public",
+  "pinned_comment": "\u0644\u0648 \u0643\u0646\u062a \u0645\u0643\u0627\u0646 \u0637\u0645\u0627\u0637\u0645\u060c \u0647\u0644 \u0643\u0646\u062a \u0633\u062a\u0633\u0627\u0645\u062d \u0645\u0644\u0643 \u0627\u0644\u0628\u0635\u0644 \u0639\u0644\u0649 \u0645\u0627 \u0641\u0639\u0644\u0647 \u0628\u0627\u0644\u0633\u0648\u0642\u061f \u0634\u0627\u0631\u0643\u0648\u0646\u0627 \u0622\u0631\u0627\u0621\u0643\u0645!",
+  "comment_status": "403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"Request had insufficient authentication scopes.\",\n    \"errors\": [\n      ",
+  "playlist_id": null,
+  "links": {
+   "playlist": "403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"Request had insufficient authentication scopes.\",\n  ",
+   "prev_updated": "KeyError('items')"
+  },
+  "at": "2026-12-01T15:11:04+00:00"
  }
 }
