@@ -1,0 +1,155 @@
+{
+ "recap_line": "عادت الحياة إلى طبيعتها بفضل شجاعة الأصدقاء.",
+ "caption": "شاهدوا كيف أنقذ الأصدقاء أصوات الغابة من قبضة الظلام في الخاتمة المثيرة!",
+ "hashtags": [
+  "#قصص_أطفال",
+  "#مغامرات",
+  "#حكايات",
+  "#الصدى_الغامض",
+  "#قصة_قصيرة",
+  "#قيم_تربوية"
+ ],
+ "thumbnail_concept": "Vertical shot of the four friends celebrating in the forest with glowing musical notes floating around; 'عودة الأصوات الجميلة'.",
+ "call_to_action": "ما هي أكثر لحظة أعجبتكم في هذه المغامرة؟ أخبرونا في التعليقات!",
+ "best_post_time": "18:00-20:00 Cairo time, as it is the ideal time for children's bedtime stories.",
+ "alt_hooks": [
+  "الخطر يحيط بالأصدقاء، هل سينجحون في استعادة الأصوات؟",
+  "صدى يسرق كل شيء، هل انتهى أمل الغابة؟"
+ ],
+ "teaser": "عادت الألحان والأصوات إلى الواحة بفضل الأصدقاء.",
+ "vote": "ما هي أكثر شخصية أثارت إعجابكم في هذه القصة؟ أخبرونا في التعليقات!",
+ "hook": "الظلام ينهار، الأصوات تعود!",
+ "scenes": [
+  {
+   "narration": "تتجمع قوى الضوء لمواجهة ظلام الكهف الأبدي واستعادة لحن الحياة المفقود.",
+   "speaker": "narrator",
+   "characters": [
+    "rooster",
+    "bat"
+   ],
+   "image_prompt": "Close-up of the rooster reflecting light with his wings towards the bat, inside a dark crystal-filled cave, dramatic lighting, sharp focus on faces.",
+   "location": "cave",
+   "tts": "تَتَجَمَّعُ قُوَى الضَّوْءِ لِمُوَاجَهَةِ ظَلَامِ الْكَهْفِ الْأَبَدِيِّ وَاسْتِعَادَةِ لَحْنِ الْحَيَاةِ الْمَفْقُودْ."
+  },
+  {
+   "narration": "يا حكيم، صوب نظارتك بدقة نحو تلك البلورة السوداء المتوهجة في يد صدى!",
+   "speaker": "fox",
+   "same_place": true,
+   "place_reason": "they are fighting in the cave",
+   "location": "cave",
+   "characters": [
+    "fox",
+    "camel"
+   ],
+   "image_prompt": "The fox pointing towards the central crystal held by the bat, cave interior with dark crystals and stalactites.",
+   "tts": "يَا حَكِيمْ، صَوِّبْ نَظَّارَتَكَ بِدِقَّةٍ نَحْوَ تِلْكَ الْبَلُّورَةِ السَّوْدَاءِ الْمُتَوَهِّجَةِ فِي يَدِ صَدى!"
+  },
+  {
+   "narration": "سأفعل ذلك يا مكّار، سأركز شعاع الضوء في بؤرة واحدة لتعمية هذا الخفاش الشرير!",
+   "speaker": "camel",
+   "same_place": true,
+   "place_reason": "still fighting in the cave",
+   "location": "cave",
+   "characters": [
+    "camel",
+    "fox"
+   ],
+   "image_prompt": "The camel adjusting his round glasses to focus a beam of light, rocks and shadows in the background.",
+   "tts": "سَأَفْعَلُ ذَلِكَ يَا مَكَّارْ، سَأُرَكِّزُ شُعَاعَ الضَّوْءِ فِي بُؤْرَةٍ وَاحِدَةٍ لِتَعْمِيَةِ هَذَا الْخُفَّاشْ الشِّرِّيرْ!"
+  },
+  {
+   "narration": "انظر يا صدى، لن تستطيع حبس الجمال في ظلامك بعد الآن، استعد لانعكاس الحقيقة!",
+   "speaker": "rooster",
+   "same_place": true,
+   "place_reason": "the rooster joins the fight",
+   "location": "cave",
+   "characters": [
+    "rooster",
+    "bat"
+   ],
+   "image_prompt": "The rooster spreading his colorful feathers to catch the light beam, the bat shielding his eyes with his cape.",
+   "tts": "انْظُرْ يَا صَدَى، لَنْ تَسْتَطِيعَ حَبْسَ الْجَمَالِ فِي ظَلَامِكَ بَعْدَ الْآنْ، اسْتَعِدَّ لِانْعِكَاسِ الْحَقِيقَةْ!"
+  },
+  {
+   "narration": "لا، الضوء قوي جداً! لا يمكنني تحمل هذا البريق الذي يكشف مخبئي!",
+   "speaker": "bat",
+   "same_place": true,
+   "place_reason": "the bat is recoiling from the light",
+   "location": "cave",
+   "characters": [
+    "bat",
+    "rooster"
+   ],
+   "image_prompt": "The bat retreating in fear, dropping the black crystals, the cave floor covered in dark jagged rocks.",
+   "tts": "لَا، الضَّوْءُ قَوِيٌّ جِدّا! لَا يُمْكِنُنِي تَحَمُّلُ هَذَا الْبَرِيقِ الَّذِي يَكْشِفُ مَخْبَئِي!"
+  },
+  {
+   "narration": "انظروا، البلورات بدأت تتحطم والأصوات تتحرر، اسمعوا صوت العصافير يعود مرة أخرى!",
+   "speaker": "fox",
+   "same_place": true,
+   "place_reason": "the crystals are breaking",
+   "location": "cave",
+   "characters": [
+    "fox",
+    "camel"
+   ],
+   "image_prompt": "Shards of black glass exploding into light particles, the fox looking up with joy.",
+   "tts": "اُنْظُرُوا، الْبَلُّورَاتُ بَدَأَتْ تَتَحَطَّمُ وَالْأَصْوَاتُ تَتَحَرَّرْ، اِسْمَعُوا صَوْتَ الْعَصَافِيرِ يَعُودُ مَرَّةً أُخْرَى!"
+  },
+  {
+   "narration": "لقد هرب الخفاش صدى، لقد أدرك أخيراً أن الجمال لا يمتلك بل يُشارك مع الجميع.",
+   "speaker": "camel",
+   "same_place": true,
+   "place_reason": "the bat flies away",
+   "location": "cave",
+   "characters": [
+    "camel",
+    "rooster"
+   ],
+   "image_prompt": "The cave ceiling opening slightly to let in sunlight, the silhouette of the bat disappearing.",
+   "tts": "لَقَدْ هَرَبَ الْخُفَّاشْ صَدى، لَقَدْ أَدْرَكَ أَخِيرًا أَنَّ الْجَمَالَ لَا يُمْتَلَكُ بَلْ يُشَارَكُ مَعَ الْجَمِيعْ."
+  },
+  {
+   "narration": "الآن وقد عادت الألحان، دعونا نخرج من هذا الكهف المظلم لنحتفل في واحتنا الجميلة.",
+   "speaker": "rooster",
+   "same_place": false,
+   "place_reason": "they leave the cave to go to the oasis",
+   "location": "desert_oasis",
+   "characters": [
+    "rooster",
+    "fox",
+    "camel"
+   ],
+   "image_prompt": "The three friends walking out towards a vibrant green oasis, desert dunes in the distance under a blue sky.",
+   "tts": "الْآنَ وَقَدْ عَادَتِ الْأَلْحَانْ، دَعُونَا نَخْرُجْ مِنْ هَذَا الْكَهْفِ الْمُظْلِمِ لِنَحْتَفِلَ فِي وَاحَتِنَا الْجَمِيلَةْ."
+  },
+  {
+   "narration": "يا أصدقائي، تعلمت اليوم أن التعاون هو أقوى سلاح في وجه الظلام والأنانية.",
+   "speaker": "fox",
+   "same_place": true,
+   "place_reason": "they are standing together in the oasis",
+   "location": "desert_oasis",
+   "characters": [
+    "fox",
+    "camel",
+    "rooster"
+   ],
+   "image_prompt": "Wide shot of the oasis with palm trees and sparkling water, the friends standing together happily.",
+   "tts": "يَا أَصْدِقَائِي، تَعَلَّمْتُ الْيَوْمَ أَنَّ التَّعَاوُنَ هُوَ أَقْوَى سِلَاحٍ فِي وَجْهِ الظَّلَامِ وَالْأَنَانِيَّةْ."
+  },
+  {
+   "narration": "بالفعل يا مكّار، ألحان الحياة ستظل تعزف أجمل الأغاني لأنها أصبحت ملكاً للجميع.",
+   "speaker": "camel",
+   "same_place": true,
+   "place_reason": "final peaceful moment in the oasis",
+   "location": "desert_oasis",
+   "characters": [
+    "camel",
+    "fox",
+    "rooster"
+   ],
+   "image_prompt": "Close-up of the friends smiling, with musical notes shimmering in the air around them.",
+   "tts": "بِالْفِعْلِ يَا مَكَّارْ، أَلْحَانُ الْحَيَاةِ سَتَظَلُّ تَعْزِفُ أَجْمَلَ الْأَغَانِي لِأَنَّهَا أَصْبَحَتْ مِلْكًا لِلْجَمِيعْ."
+  }
+ ]
+}
