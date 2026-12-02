@@ -1,13 +1,13 @@
 {
- "minutes": 12.6,
+ "minutes": 14.3,
  "results": [
   {
-   "niche": "egypt_daily",
-   "story": "egypt_daily-1796029385",
-   "title": "مغامرة الطائرة الورقية العجيبة",
-   "part": 3,
+   "niche": "legends_adventure",
+   "story": "legends_adventure-1796028420",
+   "title": "نصل الرياح في قصر السحاب المعلق",
+   "part": 2,
    "of": 3,
-   "video": "data/stories/egypt_daily-1796029385/part3/part3.mp4"
+   "video": "data/stories/legends_adventure-1796028420/part2/part2.mp4"
   }
  ],
  "errors": []
