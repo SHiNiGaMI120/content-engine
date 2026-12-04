@@ -4,8 +4,9 @@ run-name: daily reel (queue) ${{ github.event_name }}
 # 1-day artifact and advances the queue. NOTHING is posted anywhere: no YouTube, no
 # Facebook, no public link. Posting needs the user's explicit go-ahead.
 on:
-  schedule:
-    - cron: "0 2 * * *"   # 04:00 Cairo (UTC+2). GitHub may delay scheduled runs.
+  # schedule paused by the user (religious reels on hold): re-enable by restoring the cron line
+  # schedule:
+  #   - cron: "0 2 * * *"   # 04:00 Cairo (UTC+2)
   workflow_dispatch:
     inputs:
       spec_index: {description: "force a queue index (blank = next)", required: false}
