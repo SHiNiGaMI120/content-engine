@@ -1,0 +1,170 @@
+{
+ "note": "الجزء الأول من قصة لغز الساعة المتوقفة عند ١١:١١ — سيناريو مشهد بمشهد: المتحدث، الجملة الحرفية، ووصف إنجليزي للمكان والحركة والضوء (من غير وصف شكل الشخصيات، لأن الريفيرنس بيحددها).",
+ "publishing": "النشر مقفول لحد ما صاحب الحساب يكتب \"انشر تلقائي\" بنفسه.",
+ "story_id": "night_mystery-1796409680",
+ "niche": "night_mystery",
+ "title": "لغز الساعة المتوقفة عند ١١:١١",
+ "total_parts": 3,
+ "style": "Stylized 3D animated feature-film look with semi-realistic adult characters (the same adults as the reference images), dark moody night setting, vertical 9:16, deep blue and amber light, mild suspense, never gore",
+ "characters": [
+  {
+   "id": "detective",
+   "name": "المحقق",
+   "look": "male detective in his 50s, trench coat, fedora, magnifying glass",
+   "voice": "male1",
+   "role": "hero",
+   "ref": "data/stories/night_mystery-1796409680/refs/detective.png"
+  },
+  {
+   "id": "librarian",
+   "name": "أمينة المكتبة",
+   "look": "elderly woman librarian, grey bun, round glasses, cardigan",
+   "voice": "female1",
+   "role": "ally",
+   "ref": "data/stories/night_mystery-1796409680/refs/librarian.png"
+  },
+  {
+   "id": "stranger",
+   "name": "الغريب",
+   "look": "tall man in a long dark hooded coat",
+   "voice": "male1",
+   "role": "villain",
+   "ref": "data/stories/night_mystery-1796409680/refs/stranger.png"
+  },
+  {
+   "id": "guard",
+   "name": "الحارس",
+   "look": "burly night watchman in dark uniform cap with flashlight and keys",
+   "voice": "male1",
+   "role": "ally",
+   "ref": "data/stories/night_mystery-1796409680/refs/guard.png"
+  }
+ ],
+ "part": {
+  "n": 1,
+  "summary": "في ليلة مطيرة بمدينة قديمة، تتوقف عقارب برج الساعة العتيق تماماً عند الساعة ١١:١١. لاحظت أمينة المكتبة أثناء جردها للمخطوطات أن كتاباً قديماً بجلد أسود قد اختفى من الرف، بينما شوهد الغريب يغادر المكان مسرعاً تحت المطر.",
+  "ending": "لماذا توقفت الساعة في هذه اللحظة بالذات، وهل سرقة الكتاب مرتبطة بوقف الزمن في المدينة؟",
+  "caption": "ساعة المدينة توقفت عند ١١:١١ وكتاب أثري اختفى! هل هذه صدفة أم نذير شؤم؟ انضموا للمحقق في رحلة حل اللغز.",
+  "hashtags": [
+   "#لغز_الساعة",
+   "#تحقيق",
+   "#غموض",
+   "#قصص_قصيرة",
+   "#أدب_بوليسي",
+   "#١١_١١"
+  ],
+  "hook": "الساعة توقفت فجأة!",
+  "teaser": "هل سرقة الكتاب مرتبطة بوقف الزمن؟",
+  "call_to_action": "ماذا تتوقعون أن يكون في الكتاب المفقود؟ شاركونا توقعاتكم!",
+  "best_post_time": "20:00 Cairo time, as it is the ideal hour for mystery stories.",
+  "scenes": [
+   {
+    "n": 1,
+    "speaker": "narrator",
+    "speaker_name": "narrator",
+    "line": "في ليلة مطيرة بمدينة قديمة، توقف الزمن فجأة عند الساعة الحادية عشرة وإحدى عشرة دقيقة.",
+    "characters_in_scene": [],
+    "visual_prompt": "Close-up of an old, intricate clock tower face frozen at 11:11, heavy rain streaks visible against the glass, dark moody atmosphere, cold blue lighting, clock_tower"
+   },
+   {
+    "n": 2,
+    "speaker": "librarian",
+    "speaker_name": "أمينة المكتبة",
+    "line": "يا إلهي، لقد توقفت كل الساعات في وقت واحد، وهذا الرف فارغ تماماً من الكتاب الأسود!",
+    "characters_in_scene": [
+     "أمينة المكتبة"
+    ],
+    "visual_prompt": "An elderly librarian with a grey bun and round glasses standing in a dim, dusty library with mahogany shelves, clutching her cardigan in fear, library"
+   },
+   {
+    "n": 3,
+    "speaker": "guard",
+    "speaker_name": "الحارس",
+    "line": "سيدتي، رأيت رجلاً يرتدي معطفاً طويلاً مقنعاً يركض نحو البوابة الخارجية قبل لحظات تحت المطر الغزير.",
+    "characters_in_scene": [
+     "أمينة المكتبة",
+     "الحارس"
+    ],
+    "visual_prompt": "A burly night watchman in a dark uniform holding a bright flashlight, his face etched with worry, standing near the library entrance, library"
+   },
+   {
+    "n": 4,
+    "speaker": "detective",
+    "speaker_name": "المحقق",
+    "line": "ابقيا هنا ولا تلمسا شيئاً؛ سأخرج لأقتفي أثر هذا الغريب في الشارع قبل أن يختفي في الضباب.",
+    "characters_in_scene": [
+     "أمينة المكتبة",
+     "الحارس",
+     "المحقق"
+    ],
+    "visual_prompt": "Detective in his 50s, wearing a trench coat and fedora, holding a magnifying glass in his gloved hand, looking intently at the wet floor, library"
+   },
+   {
+    "n": 5,
+    "speaker": "librarian",
+    "speaker_name": "أمينة المكتبة",
+    "line": "المحقق، انظر إلى الأرض، أليست هذه آثار أقدام موحلة تتجه نحو مخرج الطوارئ خلف برج الساعة؟",
+    "characters_in_scene": [
+     "أمينة المكتبة",
+     "المحقق"
+    ],
+    "visual_prompt": "The librarian pointing towards a dark doorway in the library, illuminated by the detective's flashlight, dusty floor with visible footprints, library"
+   },
+   {
+    "n": 6,
+    "speaker": "detective",
+    "speaker_name": "المحقق",
+    "line": "إنها أقدام واسعة وكبيرة، هذا الشخص ليس مجرد سارق عادي، إنه يعرف مداخل ومخارج هذا المبنى جيداً.",
+    "characters_in_scene": [
+     "أمينة المكتبة",
+     "المحقق"
+    ],
+    "visual_prompt": "The detective crouching to examine the muddy footprints, his expression stern, shadow of his fedora casting over his face, library"
+   },
+   {
+    "n": 7,
+    "speaker": "guard",
+    "speaker_name": "الحارس",
+    "line": "أنا من يحرس هذه المداخل ليل نهار، لم أرَ أحداً يملك مفاتيح القبو السري غيري، كيف دخل؟",
+    "characters_in_scene": [
+     "الحارس",
+     "المحقق"
+    ],
+    "visual_prompt": "The guard holding his heavy keychain, looking confused and nervous, standing near the library's heavy stone wall, library"
+   },
+   {
+    "n": 8,
+    "speaker": "detective",
+    "speaker_name": "المحقق",
+    "line": "الحارس، خذ مصباحك ورافقني، سنلحق به نحو برج الساعة قبل أن تزداد حدة العاصفة وتغسل كل الأدلة.",
+    "characters_in_scene": [
+     "الحارس",
+     "المحقق"
+    ],
+    "visual_prompt": "The detective gesturing toward the dark exit, rain lashing against the glass windows in the background, library"
+   },
+   {
+    "n": 9,
+    "speaker": "librarian",
+    "speaker_name": "أمينة المكتبة",
+    "line": "انتظروا! الغريب يركض الآن في الشارع الضيق تحت البرج، انظروا إلى لمعان الكتاب الأسود في يده!",
+    "characters_in_scene": [
+     "أمينة المكتبة",
+     "المحقق",
+     "الحارس"
+    ],
+    "visual_prompt": "The librarian peering through a window towards the dark rain-drenched street, pointing at a tall shadowed figure running outside, night_street"
+   },
+   {
+    "n": 10,
+    "speaker": "detective",
+    "speaker_name": "المحقق",
+    "line": "لماذا توقفت الساعة في هذه اللحظة بالذات، وهل سرقة الكتاب مرتبطة بوقف الزمن في المدينة؟",
+    "characters_in_scene": [
+     "المحقق"
+    ],
+    "visual_prompt": "Detective standing in the middle of a dark, wet cobblestone street, looking up at the looming clock tower, the silhouette of a hooded man disappearing in the distance, night_street"
+   }
+  ]
+ }
+}

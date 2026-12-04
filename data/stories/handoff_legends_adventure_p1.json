@@ -1,0 +1,177 @@
+{
+ "note": "الجزء الأول من قصة مؤامرة خريطة الصحراء الملعونة — سيناريو مشهد بمشهد: المتحدث، الجملة الحرفية، ووصف إنجليزي للمكان والحركة والضوء (من غير وصف شكل الشخصيات، لأن الريفيرنس بيحددها).",
+ "publishing": "النشر مقفول لحد ما صاحب الحساب يكتب \"انشر تلقائي\" بنفسه.",
+ "story_id": "legends_adventure-1796409674",
+ "niche": "legends_adventure",
+ "title": "مؤامرة خريطة الصحراء الملعونة",
+ "total_parts": 3,
+ "style": "Pixar-style 3D animated characters (same look as the reference images), epic fantasy world, vertical 9:16, golden desert, ancient Egyptian and Arabian Nights settings, dramatic lighting",
+ "characters": [
+  {
+   "id": "sultan",
+   "name": "السلطان",
+   "look": "kind plump sultan with big white jeweled turban and curly beard",
+   "voice": "male1",
+   "role": "ally",
+   "ref": "data/stories/legends_adventure-1796409674/refs/sultan.png"
+  },
+  {
+   "id": "vizier",
+   "name": "الوزير",
+   "look": "scheming thin vizier with tall teal hat and pointed beard",
+   "voice": "male1",
+   "role": "villain",
+   "ref": "data/stories/legends_adventure-1796409674/refs/vizier.png"
+  },
+  {
+   "id": "thief",
+   "name": "اللص",
+   "look": "cunning young street thief with masked scarf and tiny dagger",
+   "voice": "child",
+   "role": "ally",
+   "ref": "data/stories/legends_adventure-1796409674/refs/thief.png"
+  },
+  {
+   "id": "merchant",
+   "name": "التاجر",
+   "look": "cheerful merchant with striped robe and bag of coins",
+   "voice": "male1",
+   "role": "ally",
+   "ref": "data/stories/legends_adventure-1796409674/refs/merchant.png"
+  }
+ ],
+ "part": {
+  "n": 1,
+  "summary": "يقدم الوزير خريطة قديمة للسلطان مدعياً أنها تقود إلى كنز أسطوري في قلب الصحراء القاحلة، بينما يراقب اللص المشهد من خلف الستائر. يقرر اللص سرقة الخريطة ليلاً لحماية السلطان من مجهول لا يطمئن له.",
+  "ending": "بينما يفر اللص بالخريطة، يلاحظ وجود رموز غريبة على حواف الورق، فهل الخريطة مجرد فخ مميت؟",
+  "caption": "خريطة الصحراء الملعونة ليست مجرد ورق قديم، بل هي بداية لمؤامرة تهدد حياة السلطان! هل سيتمكن اللص من كشف الوزير قبل فوات الأوان؟",
+  "hashtags": [
+   "#مؤامرة",
+   "#السلطان",
+   "#صحراء",
+   "#غموض",
+   "#قصة_قصيرة",
+   "#خيال",
+   "#مغامرة"
+  ],
+  "hook": "خريطة الموت تنتظر السلطان!",
+  "teaser": "هل الخريطة مجرد فخ مميت؟",
+  "call_to_action": "هل تعتقد أن الوزير يخطط لشر؟ أخبرنا في التعليقات!",
+  "best_post_time": null,
+  "scenes": [
+   {
+    "n": 1,
+    "speaker": "narrator",
+    "speaker_name": "narrator",
+    "line": "خريطة غامضة تظهر في القصر، والوزير ينسج خيوط مؤامرته في الظلام.",
+    "characters_in_scene": [
+     "سلطان",
+     "وزير"
+    ],
+    "visual_prompt": "Extreme close-up on the weathered, glowing edges of an ancient map held by a scheming vizier with a tall teal hat inside the opulent, candlelit palace hall."
+   },
+   {
+    "n": 2,
+    "speaker": "vizier",
+    "speaker_name": "الوزير",
+    "line": null,
+    "characters_in_scene": [
+     "سلطان",
+     "وزير"
+    ],
+    "visual_prompt": "The thin vizier with a pointed beard gestures towards a parchment map spread on a low wooden table before the kind, plump Sultan in his large white jeweled turban."
+   },
+   {
+    "n": 3,
+    "speaker": "sultan",
+    "speaker_name": "السلطان",
+    "line": null,
+    "characters_in_scene": [
+     "سلطان",
+     "وزير"
+    ],
+    "visual_prompt": "The Sultan looks with wide, curious eyes at the map, his curly beard touching his chest, while gold ornaments glow in the warm palace light."
+   },
+   {
+    "n": 4,
+    "speaker": "thief",
+    "speaker_name": "اللص",
+    "line": null,
+    "characters_in_scene": [
+     "لص"
+    ],
+    "visual_prompt": "A cunning thief with a masked scarf hiding in the velvet curtains of the palace hall, clutching a tiny dagger, eyes fixed on the map."
+   },
+   {
+    "n": 5,
+    "speaker": "vizier",
+    "speaker_name": "الوزير",
+    "line": null,
+    "characters_in_scene": [
+     "وزير"
+    ],
+    "visual_prompt": "The thin vizier walks away with a sinister smirk, his tall teal hat casting a long, sharp shadow against the palace floor."
+   },
+   {
+    "n": 6,
+    "speaker": "thief",
+    "speaker_name": "اللص",
+    "line": null,
+    "characters_in_scene": [
+     "لص"
+    ],
+    "visual_prompt": "The moonlight enters the empty palace hall through high windows, illuminating the thief as he sneaks toward the table to grab the map."
+   },
+   {
+    "n": 7,
+    "speaker": "thief",
+    "speaker_name": "اللص",
+    "line": null,
+    "characters_in_scene": [
+     "لص"
+    ],
+    "visual_prompt": "The thief's hand trembling slightly as it touches the rough paper of the map, his tiny dagger tucked firmly into his belt."
+   },
+   {
+    "n": 8,
+    "speaker": "thief",
+    "speaker_name": "اللص",
+    "line": null,
+    "characters_in_scene": [
+     "لص"
+    ],
+    "visual_prompt": "The thief running across rooftops under the moonlight, the city lights flickering far below, clutching the map tightly."
+   },
+   {
+    "n": 9,
+    "speaker": "thief",
+    "speaker_name": "اللص",
+    "line": null,
+    "characters_in_scene": [
+     "لص"
+    ],
+    "visual_prompt": "Close-up of the thief looking at the edges of the map where strange, glowing, dark symbols are swirling on the paper fibers."
+   },
+   {
+    "n": 10,
+    "speaker": "thief",
+    "speaker_name": "اللص",
+    "line": null,
+    "characters_in_scene": [
+     "لص"
+    ],
+    "visual_prompt": "The thief's eyes widen with fear as the glowing symbols on the map seem to pulse with a dark, magical light."
+   },
+   {
+    "n": 11,
+    "speaker": "thief",
+    "speaker_name": "اللص",
+    "line": null,
+    "characters_in_scene": [
+     "لص"
+    ],
+    "visual_prompt": "The thief staring into the dark horizon, the map burning slightly in his hand, a look of realization and dread on his face."
+   }
+  ]
+ }
+}

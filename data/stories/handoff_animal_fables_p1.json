@@ -1,0 +1,165 @@
+{
+ "note": "الجزء الأول من قصة عهد النهر المخادع — سيناريو مشهد بمشهد: المتحدث، الجملة الحرفية، ووصف إنجليزي للمكان والحركة والضوء (من غير وصف شكل الشخصيات، لأن الريفيرنس بيحددها).",
+ "publishing": "النشر مقفول لحد ما صاحب الحساب يكتب \"انشر تلقائي\" بنفسه.",
+ "story_id": "animal_fables-1796409670",
+ "niche": "animal_fables",
+ "title": "عهد النهر المخادع",
+ "total_parts": 3,
+ "style": "warm storybook 3D animation, vertical 9:16, expressive animals with clothes, soft daylight",
+ "characters": [
+  {
+   "id": "wolf",
+   "name": "الذئب",
+   "look": "sly grey wolf in a ragged cloak",
+   "voice": "male1",
+   "role": "villain",
+   "ref": "data/stories/animal_fables-1796409670/refs/wolf.png"
+  },
+  {
+   "id": "lion",
+   "name": "الأسد",
+   "look": "proud lion king with golden mane and crown",
+   "voice": "male1",
+   "role": "ally",
+   "ref": "data/stories/animal_fables-1796409670/refs/lion.png"
+  },
+  {
+   "id": "tortoise",
+   "name": "السلحفاة",
+   "look": "patient old tortoise with walking stick",
+   "voice": "male1",
+   "role": "ally",
+   "ref": "data/stories/animal_fables-1796409670/refs/tortoise.png"
+  },
+  {
+   "id": "owl",
+   "name": "البومة",
+   "look": "wise owl with round spectacles and graduation cap",
+   "voice": "male1",
+   "role": "ally",
+   "ref": "data/stories/animal_fables-1796409670/refs/owl.png"
+  }
+ ],
+ "part": {
+  "n": 1,
+  "summary": "توسل الذئب إلى سكان الغابة ليسمحوا له بالشرب من النهر، واعداً إياهم بأنه لن يصطاد في الغابة أبداً. وافقت الحيوانات على مضض، لكن البومة والسلحفاة راقبتاه من بعيد وشككتا في صدقه. بعد ساعات، رأت البومة الذئب يتربص بأرنب صغير عند حافة الغابة.",
+  "ending": "كيف ستتمكن البومة والسلحفاة من إيقاف الذئب دون أن يكتشف مراقبتهما له؟",
+  "caption": "خيانة تحت ضوء القمر! هل سينجو الأرنب الصغير من مخالب الذئب الغادر؟ اكتشفوا كيف يراقب حكماء الغابة التحركات المشبوهة في هذا الجزء المثير من 'عهد النهر المخادع'.",
+  "hashtags": [
+   "#قصص_أطفال",
+   "#حكايات_الغابة",
+   "#عهد_النهر_المخادع",
+   "#حكايات_قبل_النوم",
+   "#الذئب_المكار",
+   "#قصص_تربوية",
+   "#مغامرة"
+  ],
+  "hook": "وعدٌ كاذبٌ يهدد الغابة!",
+  "teaser": "كيف ستوقف البومة والسلحفاة الذئب خفية؟",
+  "call_to_action": "هل تعتقد أن الذئب سيفي بوعده؟ شاركونا آراءكم في التعليقات!",
+  "best_post_time": "18:00-20:00 Cairo time, as it is the ideal time for family bedtime stories.",
+  "scenes": [
+   {
+    "n": 1,
+    "speaker": "narrator",
+    "speaker_name": "narrator",
+    "line": "في غابةٍ يملؤها الشك، قطع ذئبٌ عهداً كاذباً ليغدر بسكانها الضعفاء.",
+    "characters_in_scene": [
+     "wolf"
+    ],
+    "visual_prompt": "Close-up of the sly grey wolf with a ragged cloak, his yellow eyes glowing with malice in the dark forest, forest clearing background with moonlight filtering through twisted branches, high contrast, dramatic atmosphere."
+   },
+   {
+    "n": 2,
+    "speaker": "wolf",
+    "speaker_name": "الذئب",
+    "line": "أيها الجمع الكريم، أرجوكم اسمحوا لي بالشرب من النهر، وأقسم لكم أنني لن أصطاد في هذه الغابة أبداً بعد اليوم.",
+    "characters_in_scene": [
+     "wolf",
+     "lion",
+     "tortoise",
+     "owl"
+    ],
+    "visual_prompt": "The sly wolf standing humbly by the riverbank in a ragged cloak, facing the proud lion king and other animals, river flowing in background with mossy rocks, soft sunset lighting."
+   },
+   {
+    "n": 3,
+    "speaker": "lion",
+    "speaker_name": "الأسد",
+    "line": "سنقبل وعدك يا ذئب، ولكن اعلم أن غدرك سيكلفك الكثير في مملكتي.",
+    "characters_in_scene": [
+     "lion",
+     "wolf"
+    ],
+    "visual_prompt": "The golden-maned lion king standing tall with his crown, looking down at the wolf, riverbank setting, calm but tense atmosphere, golden hour light."
+   },
+   {
+    "n": 4,
+    "speaker": "owl",
+    "speaker_name": "البومة",
+    "line": "هل تصدق وعود هذا الذئب يا صديقي؟ لا يبدو لي أن ذئباً يتغير بهذه السهولة.",
+    "characters_in_scene": [
+     "owl",
+     "tortoise"
+    ],
+    "visual_prompt": "The owl with round spectacles and a graduation cap looking sideways, tortoise with a walking stick standing nearby, riverbank grass in focus, dusk setting."
+   },
+   {
+    "n": 5,
+    "speaker": "tortoise",
+    "speaker_name": "السلحفاة",
+    "line": "الحكمة تدعونا للحذر يا صديقتي البومة، فالطباع لا تتبدل بمجرد كلماتٍ جوفاء.",
+    "characters_in_scene": [
+     "tortoise",
+     "owl"
+    ],
+    "visual_prompt": "Old tortoise holding a wooden walking stick, looking sagely at the owl, background shows the river reflecting the darkening sky, quiet and observant mood."
+   },
+   {
+    "n": 6,
+    "speaker": "owl",
+    "speaker_name": "البومة",
+    "line": "انظر هناك يا سلحفاة، إنه يتربص بأرنب صغير عند حافة الغابة رغم وعوده البراقة!",
+    "characters_in_scene": [
+     "owl",
+     "tortoise",
+     "wolf"
+    ],
+    "visual_prompt": "The owl perched on a tree branch, the tortoise looking through bushes, in the distance the wolf is crouching near a rabbit, forest clearing, silhouettes under moonlight."
+   },
+   {
+    "n": 7,
+    "speaker": "tortoise",
+    "speaker_name": "السلحفاة",
+    "line": "يا للهول، لقد نكث بوعده بسرعة أكبر مما توقعت، يجب أن نضع حداً لهذا الغدر فوراً.",
+    "characters_in_scene": [
+     "tortoise",
+     "owl"
+    ],
+    "visual_prompt": "Tortoise pointing with his stick towards the distance where the wolf is hiding, forest clearing, dark moody tones, sharp focus on the tortoise's concerned face."
+   },
+   {
+    "n": 8,
+    "speaker": "owl",
+    "speaker_name": "البومة",
+    "line": "لا يمكننا مواجهته علانية وإلا سيهرب، يجب أن نجعله يقع في فخ يفضحه أمام الجميع.",
+    "characters_in_scene": [
+     "owl",
+     "tortoise"
+    ],
+    "visual_prompt": "The owl with her round spectacles reflecting the moon, talking quietly to the tortoise, deep forest shadows, cinematic lighting."
+   },
+   {
+    "n": 9,
+    "speaker": "tortoise",
+    "speaker_name": "السلحفاة",
+    "line": "ولكن كيف سنتمكن من إيقاف الذئب دون أن يكتشف مراقبتهما له؟",
+    "characters_in_scene": [
+     "tortoise",
+     "owl"
+    ],
+    "visual_prompt": "Close-up of the old tortoise looking worried, in the background the wolf is still lurking, forest clearing, suspenseful atmosphere."
+   }
+  ]
+ }
+}

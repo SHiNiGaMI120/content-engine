@@ -1,0 +1,162 @@
+{
+ "note": "الجزء الأول من قصة مهمة البحث الضائع — سيناريو مشهد بمشهد: المتحدث، الجملة الحرفية، ووصف إنجليزي للمكان والحركة والضوء (من غير وصف شكل الشخصيات، لأن الريفيرنس بيحددها).",
+ "publishing": "النشر مقفول لحد ما صاحب الحساب يكتب \"انشر تلقائي\" بنفسه.",
+ "story_id": "egypt_daily-1796408981",
+ "niche": "egypt_daily",
+ "title": "مهمة البحث الضائع",
+ "total_parts": 3,
+ "style": "3D animated Pixar-style cartoon humans, vertical 9:16, warm realistic Cairo alley (hara), tea shop, microbus, balconies with laundry, golden evening light",
+ "characters": [
+  {
+   "id": "student",
+   "name": "الطالب",
+   "look": "12 year old Egyptian schoolboy in uniform with backpack",
+   "voice": "egy_child",
+   "role": "ally",
+   "ref": "data/stories/egypt_daily-1796408981/refs/student.png"
+  },
+  {
+   "id": "teacher",
+   "name": "الأستاذة",
+   "look": "Egyptian schoolteacher woman in headscarf, glasses, ruler and books",
+   "voice": "egy_f",
+   "role": "ally",
+   "ref": "data/stories/egypt_daily-1796408981/refs/teacher.png"
+  },
+  {
+   "id": "doorman",
+   "name": "البواب",
+   "look": "elderly Egyptian doorman in galabeya and white cap",
+   "voice": "egy_m",
+   "role": "ally",
+   "ref": "data/stories/egypt_daily-1796408981/refs/doorman.png"
+  },
+  {
+   "id": "baker",
+   "name": "الخباز",
+   "look": "cheerful Egyptian baker with flour on his face and a tray of bread",
+   "voice": "egy_m",
+   "role": "ally",
+   "ref": "data/stories/egypt_daily-1796408981/refs/baker.png"
+  }
+ ],
+ "part": {
+  "n": 1,
+  "summary": "يصل الطالب إلى بيته مجهداً ليجد شنطته خاوية من كشكول البحث المدرسي الهام الذي يجب تسليمه غداً. يصرخ الطالب في الحارة: 'ضاع مستقبلي!'، بينما يسمعه البواب وهو يمسح مدخل العمارة.",
+  "ending": "هل رأى البواب الشنطة قبل أن يأخذها أحد عمال النظافة؟",
+  "caption": "كارثة في الحارة! الطالب فقد أهم بحث مدرسي له. هل ضاع مستقبله بسبب كشكول؟ تابعوا القصة.",
+  "hashtags": [
+   "#مهمة_البحث_الضائع",
+   "#قصص_أطفال",
+   "#مغامرات",
+   "#مصر",
+   "#حكايات",
+   "#مدرسة",
+   "#طلاب"
+  ],
+  "hook": "مستقبلي ضاع في الشارع!",
+  "teaser": "هل رأى البواب الشنطة قبل عمال النظافة؟",
+  "call_to_action": "لو كنت مكان الطالب، ماذا ستفعل أولاً؟",
+  "best_post_time": "18:00-20:00 Cairo time, when students are back from school.",
+  "scenes": [
+   {
+    "n": 1,
+    "speaker": "narrator",
+    "speaker_name": "narrator",
+    "line": "في لمح البصر، تبخر أهم بحث مدرسي من حقيبة الطالب في قلب الحارة.",
+    "characters_in_scene": [
+     "student"
+    ],
+    "visual_prompt": "Close-up of a boy's horrified face, wide brown eyes, blue backpack open and empty, Cairo street at dusk with golden warm light, blurry background of balconies."
+   },
+   {
+    "n": 2,
+    "speaker": "student",
+    "speaker_name": "الطالب",
+    "line": "يا نهار أسود! فين الكشكول؟ شنطتي فاضية تماماً، مستقبلي ضاع يا ناس!",
+    "characters_in_scene": [
+     "student",
+     "doorman"
+    ],
+    "visual_prompt": "The student standing in the middle of a Cairo street, swinging his blue empty backpack, looking desperate, with the elderly doorman watching from the entrance of the building nearby."
+   },
+   {
+    "n": 3,
+    "speaker": "doorman",
+    "speaker_name": "البواب",
+    "line": "اهدأ يا بني، ما هذا الصراخ في مدخل العمارة، ما الذي ضاع منك بالضبط؟",
+    "characters_in_scene": [
+     "doorman",
+     "student"
+    ],
+    "visual_prompt": "The elderly doorman holding a broom, leaning towards the distressed student, olive-green thobe visible, building entrance background with iron gate."
+   },
+   {
+    "n": 4,
+    "speaker": "student",
+    "speaker_name": "الطالب",
+    "line": "كشكول البحث المدرسي يا عمي! لو ما سلمتوش بكرة، المدرسين هيضيعوني، كنت حاطه هنا في الشنطة!",
+    "characters_in_scene": [
+     "student",
+     "doorman"
+    ],
+    "visual_prompt": "The student pointing at his empty blue backpack, crying, the doorman looking concerned, afternoon sun casting long shadows."
+   },
+   {
+    "n": 5,
+    "speaker": "doorman",
+    "speaker_name": "البواب",
+    "line": "أنا كنت بمسح المدخل هنا من ساعة، وشفت حاجات كتير مرمية، أنت كنت فين قبل ما توصل؟",
+    "characters_in_scene": [
+     "doorman",
+     "student"
+    ],
+    "visual_prompt": "The doorman wiping his forehead with his hand, looking at the ground near the apartment entrance where dust and street debris are visible."
+   },
+   {
+    "n": 6,
+    "speaker": "student",
+    "speaker_name": "الطالب",
+    "line": "كنت عند المخبز بشتري عيش، هل ممكن أكون نسيته هناك يا عمي؟",
+    "characters_in_scene": [
+     "student",
+     "doorman"
+    ],
+    "visual_prompt": "The student looking towards the direction of the bakery, a distant sign of a bakery visible down the street, sunset colors."
+   },
+   {
+    "n": 7,
+    "speaker": "doorman",
+    "speaker_name": "البواب",
+    "line": "ممكن، بس أنا شفت شنطة زرقاء قريبة من رصيف الشارع قبل ما عربية النظافة تيجي.",
+    "characters_in_scene": [
+     "doorman",
+     "student"
+    ],
+    "visual_prompt": "The doorman pointing a shaky finger towards the corner of the street, the student looking panicked."
+   },
+   {
+    "n": 8,
+    "speaker": "student",
+    "speaker_name": "الطالب",
+    "line": "شنطة زرقاء؟ دي شنطتي فعلاً، أرجوك يا عمي قولي إنك شفتها قبل ما العمال ياخدوها!",
+    "characters_in_scene": [
+     "student",
+     "doorman"
+    ],
+    "visual_prompt": "Close up of the student grabbing the doorman's sleeve in fear, desperation in his eyes."
+   },
+   {
+    "n": 9,
+    "speaker": "doorman",
+    "speaker_name": "البواب",
+    "line": "لا أدري، هل رأى البواب الشنطة قبل أن يأخذها أحد عمال النظافة؟",
+    "characters_in_scene": [
+     "doorman",
+     "student"
+    ],
+    "visual_prompt": "The doorman looking down the street where a garbage truck is dimly visible in the far background, the sun setting completely."
+   }
+  ]
+ }
+}
