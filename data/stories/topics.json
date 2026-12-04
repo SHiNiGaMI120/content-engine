@@ -1,0 +1,33 @@
+{
+ "note": "مواضيع مقترحة لأنواع القصص الدينية. اللي مكتوب عليه quran_ready قصته كلها من آيات القرآن، فالنص القرآني بيتجاب لايف من AlQuran Cloud ومفيش رواية بشرية تدخل فيه. اللي مكتوب عليه needs_script محتاج نص مكتوب ومراجَع على المصادر المذكورة قبل أي تصوير.",
+ "families": {
+  "past_nations": {
+   "label_ar": "الأمم السابقة",
+   "items": [
+    {"id": "kahf", "title_ar": "أصحاب الكهف", "ayat": "18:9-26", "sources": ["سورة الكهف"], "state": "built"},
+    {"id": "ukhdud", "title_ar": "أصحاب الأخدود", "ayat": "85:4-8", "sources": ["سورة البروج"], "state": "quran_ready"},
+    {"id": "jannah", "title_ar": "أصحاب الجنة", "ayat": "68:17-33", "sources": ["سورة القلم"], "state": "quran_ready"},
+    {"id": "saba", "title_ar": "سبأ وسيل العرم", "ayat": "34:15-19", "sources": ["سورة سبأ"], "state": "quran_ready"},
+    {"id": "qarun", "title_ar": "قارون", "ayat": "28:76-82", "sources": ["سورة القصص"], "state": "quran_ready"},
+    {"id": "qaryah", "title_ar": "أصحاب القرية", "ayat": "36:13-29", "sources": ["سورة يس"], "state": "quran_ready"}
+   ]
+  },
+  "companions": {
+   "label_ar": "الصحابة",
+   "note": "مفيش تصوير لوجوه أو أشخاص خالص، والرواية تُكتب وتُراجع على المصادر المذكورة قبل التصوير.",
+   "items": [
+    {"id": "bilal", "title_ar": "بلال بن رباح", "angle_ar": "الصبر على العذاب وأول أذان", "sources": ["صحيح البخاري - كتاب المناقب", "سير أعلام النبلاء"], "state": "needs_script"},
+    {"id": "musab", "title_ar": "مصعب بن عمير", "angle_ar": "أول سفير في الإسلام", "sources": ["سير أعلام النبلاء", "الطبقات الكبرى لابن سعد"], "state": "needs_script"},
+    {"id": "salman", "title_ar": "سلمان الفارسي", "angle_ar": "رحلة البحث عن الحق", "sources": ["مسند أحمد - حديث سلمان", "سير أعلام النبلاء"], "state": "needs_script"}
+   ]
+  },
+  "general": {
+   "label_ar": "محتوى عام",
+   "items": [
+    {"id": "parents", "title_ar": "بر الوالدين", "ayat": "17:23-24", "sources": ["سورة الإسراء"], "state": "quran_ready"},
+    {"id": "amanah", "title_ar": "الأمانة", "ayat": "4:58", "sources": ["سورة النساء"], "state": "quran_ready"},
+    {"id": "sidq", "title_ar": "الصدق", "sources": ["صحيح البخاري", "صحيح مسلم"], "state": "needs_script"}
+   ]
+  }
+ }
+}
