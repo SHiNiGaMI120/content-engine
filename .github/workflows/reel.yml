@@ -1,0 +1,132 @@
+name: quran-reel
+run-name: reel surah ${{ inputs.surah }} ayahs ${{ inputs.ayahs }} (${{ inputs.reciter }})
+# Free render pipeline for Quran reels. Called by the n8n workflow (or by hand).
+# Nothing is uploaded to YouTube unless upload_youtube=true (and that needs the user's explicit go-ahead).
+on:
+  workflow_dispatch:
+    inputs:
+      surah:          {description: "surah number 1-114", required: true, default: "105"}
+      ayahs:          {description: "ayah range, e.g. 1-5 (blank = whole surah)", required: false, default: "1-5"}
+      reciter:        {description: "ar.alafasy | ar.husary | ar.minshawi | ar.hudhaify | ar.shaatree | ar.muhammadayyoub", required: false, default: "ar.alafasy"}
+      title:          {description: "video title (blank = built from the surah)", required: false}
+      description:    {description: "video description (blank = built from the ayahs)", required: false}
+      tags:           {description: "comma separated tags (blank = default set)", required: false}
+      ass_b64:        {description: "ASS subtitles built upstream by n8n (base64, optional)", required: false}
+      end_title:      {description: "end card line", required: false, default: "تابعنا للمزيد"}
+      upload_youtube: {description: "true = upload to YouTube as PRIVATE (only after the user approves)", required: false, default: "false"}
+      host_mp4:       {description: "true = also publish a temporary release asset a downstream tool can fetch", required: false, default: "false"}
+permissions:
+  contents: write
+  actions: read
+concurrency:
+  group: quran-reel
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: install
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg fonts-noto-core
+          pip install -r requirements.txt
+
+      - name: build reel
+        env:
+          PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          IN_SURAH: ${{ inputs.surah }}
+          IN_AYAHS: ${{ inputs.ayahs }}
+          IN_RECITER: ${{ inputs.reciter }}
+          IN_TITLE: ${{ inputs.title }}
+          IN_DESC: ${{ inputs.description }}
+          IN_TAGS: ${{ inputs.tags }}
+          IN_ASS: ${{ inputs.ass_b64 }}
+          IN_END: ${{ inputs.end_title }}
+        run: |
+          mkdir -p out/work
+          python - <<'PY'
+          import os, sys
+          sys.path.insert(0, os.getcwd())
+          from engine import reel
+          a = ["--surah", os.environ.get("IN_SURAH") or "105",
+               "--ayahs", os.environ.get("IN_AYAHS") or "",
+               "--reciter", os.environ.get("IN_RECITER") or "ar.alafasy",
+               "--work", "out/work", "--out", "out/reel.mp4",
+               "--end-title", os.environ.get("IN_END") or "تابعنا للمزيد"]
+          for env, flag in (("IN_TITLE", "--title"), ("IN_DESC", "--desc"),
+                            ("IN_TAGS", "--tags"), ("IN_ASS", "--ass-b64")):
+              if os.environ.get(env):
+                  a += [flag, os.environ[env]]
+          reel.main(a)
+          PY
+
+      - name: report
+        run: |
+          d=$(ffprobe -v error -show_entries format=duration -of csv=p=0 out/reel.mp4)
+          s=$(stat -c%s out/reel.mp4)
+          echo "duration=${d}s size=$((s/1024))KB" | tee -a "$GITHUB_STEP_SUMMARY"
+          cat out/reel.json >> "$GITHUB_STEP_SUMMARY" || true
+
+      - name: encrypt the reel (this repo is public: no plain video is ever stored)
+        if: always()
+        env:
+          ARTIFACT_KEY: ${{ secrets.ARTIFACT_KEY }}
+        run: |
+          mkdir -p enc
+          [ -f out/reel.mp4 ] && openssl enc -aes-256-cbc -pbkdf2 -salt -pass env:ARTIFACT_KEY \
+            -in out/reel.mp4 -out enc/reel.mp4.enc || true
+          ls -la enc || true
+
+      - name: upload encrypted reel (kept 1 day)
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: quran-reel
+          path: enc/*.enc
+          if-no-files-found: ignore
+          retention-days: 1
+
+      - name: temporary release asset (opt-in, for a downstream tool to fetch)
+        if: ${{ inputs.host_mp4 == 'true' }}
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          tag="reel-tmp-${{ github.run_id }}"
+          gh release create "$tag" --title "$tag" --notes "temporary: delete after fetch" || true
+          gh release upload "$tag" out/reel.mp4 --clobber
+          gh release view "$tag" --json assets --jq '.assets[0].url' > out/asset_url.txt || true
+          echo "temporary asset: $(cat out/asset_url.txt 2>/dev/null)" >> "$GITHUB_STEP_SUMMARY"
+
+      - name: upload to YouTube (only when asked)
+        if: ${{ inputs.upload_youtube == 'true' }}
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: |
+          python - <<'PY'
+          import json, os
+          from engine import youtube
+          m = json.load(open("out/reel.json", encoding="utf-8"))
+          vid = youtube.upload("out/reel.mp4", m["title"], m["description"], m["tags"], privacy="private")
+          print("uploaded:", vid)
+          open("out/uploaded.txt", "w").write(vid)
+          PY
+          echo "youtube: https://youtu.be/$(cat out/uploaded.txt)" >> "$GITHUB_STEP_SUMMARY"
+
+      - name: keep the metadata (never the video)
+        if: always()
+        run: |
+          mkdir -p data/reels
+          [ -f out/reel.json ] && cp out/reel.json "data/reels/$(date -u +%Y%m%dT%H%M%SZ).json" || true
+          [ -f out/uploaded.txt ] && echo "{\"video\":\"$(cat out/uploaded.txt)\"}" > "data/reels/$(date -u +%Y%m%dT%H%M%SZ).upload.json" || true
+          git config user.name bot; git config user.email bot@users.noreply.github.com
+          git add data/reels || true
+          git commit -m "reel: surah ${{ inputs.surah }} ${{ inputs.ayahs }}" || true
+          for i in 1 2 3; do git pull --rebase --autostash && git push && break || sleep 5; done
