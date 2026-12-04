@@ -1,0 +1,72 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="manifest" href="/manifest.webmanifest"><meta name="theme-color" content="#14110f"><link rel="icon" href="/icon-192.png"><link rel="apple-touch-icon" href="/icon-192.png"><title>محرك المحتوى</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#14110f;color:#f3ece6;font-family:system-ui,"Noto Sans Arabic",sans-serif}
+header{padding:18px 16px 10px;position:sticky;top:0;background:#14110f;z-index:2;border-bottom:1px solid #2a2420}h1{margin:0;font-size:20px}
+.stats{display:flex;gap:8px;margin-top:10px;overflow-x:auto}.stat{background:#201a16;border-radius:12px;padding:8px 12px;min-width:110px;white-space:nowrap}.stat b{display:block;font-size:18px}.stat span{font-size:11px;color:#b9aca1}
+section{padding:14px 16px}h2{margin:0 0 10px;font-size:17px;display:flex;align-items:center;gap:8px}.dot{width:12px;height:12px;border-radius:50%}
+.story{background:#1b1612;border-radius:16px;padding:12px;margin-bottom:12px}.story h3{margin:0 0 4px;font-size:15px}.sub{font-size:12px;color:#b9aca1;margin-bottom:10px}
+.parts{display:flex;gap:10px;overflow-x:auto;padding-bottom:4px}.part{flex:0 0 120px}.cv{width:120px;aspect-ratio:9/16;border-radius:12px;background:#2a2420;object-fit:cover;display:flex;align-items:center;justify-content:center;color:#7d7168;font-size:12px}
+.badge{display:inline-block;margin-top:6px;padding:3px 9px;border-radius:99px;font-size:11px;font-weight:600}
+.public{background:#1f6b3a}.private{background:#6b5a1f}.review{background:#1f4a6b}.todo{background:#3a332e;color:#b9aca1}
+a{color:#7fb7ff;font-size:12px;text-decoration:none}.sc{margin-top:8px;background:#221c17;border-radius:12px;padding:8px 10px}.sc summary{font-size:13px;cursor:pointer}.ln{font-size:13px;line-height:1.7;margin:6px 0}.ln b{color:#ffb199;margin-inline-end:6px}.cap{font-size:12px;color:#b9aca1;margin-top:8px;white-space:pre-wrap}.pn{font-size:12px;margin-top:5px}.nums{font-size:12px;margin-top:4px;color:#f3ece6}.nums i{font-style:normal;color:#b9aca1;margin-inline-end:8px}
+
+button{font:inherit}.btn{border:0;border-radius:10px;padding:9px 14px;font-size:13px;font-weight:700;color:#fff;background:#3a332e}.ok{background:#1f8a4c}.bad{background:#a03a2a}.go{background:#ff5c38}
+.acts{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}textarea{width:100%;margin-top:8px;background:#2a2420;color:#fff;border:0;border-radius:10px;padding:9px;font:inherit;font-size:13px;min-height:60px}
+video{width:100%;max-width:260px;border-radius:12px;margin-top:8px;background:#000;display:block}.jobs{padding:6px 16px;font-size:12px;color:#b9aca1}.job{display:flex;justify-content:space-between;gap:8px;padding:3px 0}
+.run{color:#ffd166}.fail{color:#ff8a70}.done{color:#6bd48f}#toast{position:fixed;bottom:16px;left:50%;transform:translateX(-50%);background:#ff5c38;color:#fff;border-radius:12px;padding:10px 16px;font-size:13px;display:none;z-index:9;max-width:90vw}
+.gen{margin:0 0 10px}.hd{display:flex;justify-content:space-between;align-items:center}
+</style></head><body><header><div class="hd"><h1>محرك المحتوى</h1><button class="btn" onclick="jobs()">تحديث</button></div><div class="stats" id="stats"></div></header>
+<div class="jobs" id="jobs"></div><main id="q"></main><main id="m"></main><div id="toast"></div>
+<script>
+const L={public:"منشور",private:"خاص",review:"جاهز للمراجعة",todo:"لم يُنتج بعد"};
+const $=id=>document.getElementById(id),esc=s=>String(s??"").replace(/[&<>]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;"}[c]));
+function toast(t){const e=$("toast");e.textContent=t;e.style.display="block";setTimeout(()=>e.style.display="none",4500)}
+async function act(body){const r=await fetch("/api/act",{method:"POST",body:JSON.stringify(body)});if(r.status==401){location.href="/login";return}toast(r.ok?"اتبعت للتنفيذ. تابع الحالة فوق.":"فشل الإرسال ("+r.status+")");setTimeout(jobs,3000)}
+function approve(sid,n){if(confirm("نشر الجزء "+n+" علني على يوتيوب الآن؟"))act({action:"approve",story:sid,part:n,confirm:true})}
+function reject(sid,n){if(confirm("رفض الجزء "+n+" وإعادة توليده من الصفر؟ (بياخد من 5 لـ 20 دقيقة)"))act({action:"reject",story:sid,part:n})}
+function edit(sid,n){const v=$("e_"+sid+n).value.trim();if(!v)return toast("اكتب التعديل أولًا");if(confirm("تنفيذ التعديل على الجزء "+n+"؟"))act({action:"edit",story:sid,part:n,text:v})}
+function gen(k){const v=$("g_"+k).value.trim();if(confirm(v?"إنشاء قصة جديدة بالفكرة دي؟":"إنشاء الجزء التالي/قصة جديدة لهذا القسم؟"))act({action:"generate",niche:k,text:v})}
+function ia(a,sid){if(a=="idea_reject"&&!confirm("رفض الفكرة دي؟"))return;const b=event&&event.target;if(b){b.disabled=true;b.textContent="اتبعت... (الحالة بتتحدث بعد دقيقة)"}act({action:a,story:sid})}
+function ie(sid){const v=$("i_"+sid).value.trim();if(!v)return toast("اكتب التعديل أولًا");act({action:"idea_edit",story:sid,text:v})}
+function pr(k){act({action:"propose",niche:k})}
+function vid(sid,n,el){el.outerHTML=`<video controls playsinline preload="metadata" src="/api/video?sid=${sid}&n=${n}"></video>`}
+async function jobs(){try{const r=await fetch("/api/jobs");if(!r.ok)return;const a=await r.json();const S={queued:"في الانتظار",in_progress:"شغّال",completed:"خلص"};
+ $("jobs").innerHTML=a.slice(0,5).map(x=>`<div class="job"><span>${x.wf=="daily"?"التشغيل الليلي":esc(x.title)}</span><span class="${x.status!="completed"?"run":x.conclusion=="success"?"done":"fail"}">${x.status!="completed"?S[x.status]||x.status:x.conclusion=="success"?"تم":"فشل"}</span></div>`).join("");
+ if(a.some(x=>x.status!="completed"))setTimeout(jobs,20000)}catch(e){}}
+fetch("data.json").then(r=>r.json()).then(d=>{
+ const s=$("stats"),lr=d.last_run;const stat=(v,l)=>`<div class="stat"><b>${v}</b><span>${l}</span></div>`;
+ let pub=0,rev=0,V=0,Lk=0,C=0;for(const k in d.niches)for(const st of d.niches[k].stories)for(const p of st.parts){if(p.status=="public")pub++;if(p.status=="review")rev++;if(p.stats){V+=p.stats.views;Lk+=p.stats.likes;C+=p.stats.comments}}
+ s.innerHTML=stat(pub,"منشور")+stat(rev,"بانتظار موافقتك")+(d.stats_at?stat(V,"مشاهدات")+stat(Lk,"إعجابات")+stat(C,"تعليقات"):"")+stat(lr?lr.minutes+" د":"-","آخر تشغيل")+stat(d.neurons_used!=null?d.neurons_used+" / 10000":"-","نيوترون اليوم");
+
+ let qh="";for(const k in d.niches){const N=d.niches[k];for(const st of N.stories){const last=Math.max(0,...st.parts.filter(p=>p.status!="todo").map(p=>p.n));for(const p of st.parts){if(p.status!="review")continue;
+  qh+=`<div class="story"><div style="display:flex;gap:12px"><img class="cv" style="width:90px;flex:none" src="${p.cover||""}"><div><div class="sub" style="margin:0"><span class="dot" style="display:inline-block;background:${N.color}"></span> ${N.name}</div><h3>${esc(st.title)}: الجزء ${p.n} من ${st.total}</h3>
+  <div class="cap" style="margin-top:2px">المنصة: يوتيوب (Shorts) علني${p.when?"\nالوقت المقترح: "+esc(p.when):"\nالوقت: فور موافقتك"}</div></div></div>
+  ${p.caption?`<div class="cap">${esc(p.caption)}\n${esc((p.hashtags||[]).join(" "))}</div>`:""}
+  <details class="sc"><summary>قراءة السكريبت (${(p.script||[]).length} سطر)</summary><button class="btn" onclick="vid('${st.id}',${p.n},this)">▶ مشاهدة الفيديو</button>${(p.script||[]).map(x=>`<div class="ln"><b>${esc(x.who)}:</b>${esc(x.text)}</div>`).join("")}</details>
+  <div class="acts"><button class="btn ok" onclick="approve('${st.id}',${p.n})">✔ موافقة ونشر</button>${p.n==last?`<button class="btn bad" onclick="reject('${st.id}',${p.n})">✖ رفض وإعادة توليد</button>`:""}</div></div>`}}}
+ $("q").innerHTML=`<section><h2>سينشر: بانتظار موافقتك (${rev})</h2>${qh||'<div class="sub">مفيش حاجة بانتظار الموافقة. أي فيديو جديد هيظهر هنا قبل ما يتنشر، ومفيش نشر علني من غير ضغطتك.</div>'}</section>`;
+
+ let ih="";for(const i of d.ideas||[]){ih+=`<div class="story"><div class="sub" style="margin:0"><span class="dot" style="display:inline-block;background:${i.color}"></span> ${esc(i.nname)} · ${i.status=="approved"?"✔ موافق عليها (هتتنتج بالدور)":"مقترحة"}</div><h3>${esc(i.title)} (${i.total} أجزاء)</h3>
+  <details class="sc"><summary>الخطة والشخصيات</summary>${i.parts.map(p=>`<div class="ln"><b>الجزء ${p.n}:</b>${esc(p.summary)}<div class="cap" style="margin:2px 0">النهاية: ${esc(p.ending)}</div></div>`).join("")}<div class="ln"><b>الخاتمة:</b>${esc(i.final||"")}</div><div class="cap">الشخصيات: ${esc(i.chars.join("، "))}</div></details>
+  <div class="acts">${i.status!="approved"?`<button class="btn ok" onclick="ia('idea_approve','${i.id}')">✔ موافقة</button>`:""}<button class="btn bad" onclick="ia('idea_reject','${i.id}')">✖ رفض</button></div>
+  <textarea id="i_${i.id}" placeholder="تعديل على الفكرة (مثال: خلي الجزء 2 أغمق وغيّر الشرير)"></textarea><div class="acts"><button class="btn go" onclick="ie('${i.id}')">تنفيذ التعديل</button></div></div>`}
+ $("q").innerHTML+=`<section><h2>الأفكار (${(d.ideas||[]).length})</h2><div class="sub">الفكرة المقبولة بتتنتج بالدور. لو مفيش فكرة مقبولة لقسم، المحرك بيخترع واحدة عشان الإنتاج ميقفش. الأفكار الجديدة بتنزل يوميًا الصبح.</div>${ih}<div class="acts">${Object.keys(d.niches).map(k=>`<button class="btn" onclick="pr('${k}')">+ أفكار ${esc(d.niches[k].name)}</button>`).join("")}</div></section>`;
+ let h="";for(const k in d.niches){const N=d.niches[k];h+=`<section><h2><span class="dot" style="background:${N.color}"></span>${N.name}</h2>
+  <details class="sc gen"><summary>+ فيديو جديد في هذا القسم</summary><textarea id="g_${k}" placeholder="فكرة اختيارية لقصة جديدة (اتركها فاضية ليكمل القصة المفتوحة أو يبدأ قصة جديدة)"></textarea><div class="acts"><button class="btn go" onclick="gen('${k}')">إنشاء</button></div></details>`;
+  for(const st of N.stories){h+=`<div class="story"><h3>${esc(st.title)}</h3><div class="sub">${st.done} من ${st.total} أجزاء جاهزة</div><div class="parts">`;
+   for(const p of st.parts){h+=`<div class="part">${p.cover?`<img class="cv" src="${p.cover}">`:`<div class="cv">الجزء ${p.n}</div>`}<div class="pn">الجزء ${p.n}</div><span class="badge ${p.status}">${L[p.status]}</span>${p.stats?`<div class="nums"><i>👁 ${p.stats.views}${p.stats.d?` (+${p.stats.d})`:""}</i><i>👍 ${p.stats.likes}</i><i>💬 ${p.stats.comments}</i></div>`:""}${p.yt?`<div><a href="https://www.youtube.com/watch?v=${p.yt}" target="_blank">فتح على يوتيوب</a></div>`:""}</div>`}
+   h+=`</div>`;
+   const last=Math.max(0,...st.parts.filter(p=>p.status!="todo").map(p=>p.n));
+   for(const p of st.parts){if(p.status=="todo")continue;h+=`<details class="sc"><summary>الجزء ${p.n} (${L[p.status]}): السكريبت والتحكم</summary>
+    ${p.status!="todo"?`<button class="btn" onclick="vid('${st.id}',${p.n},this)">▶ مشاهدة الفيديو</button>`:""}
+    ${p.script?p.script.map(x=>`<div class="ln"><b>${esc(x.who)}:</b>${esc(x.text)}</div>`).join(""):`<div class="cap">السكريبت لم يُحفظ لهذا الجزء.</div>`}
+    ${p.caption?`<div class="cap">${esc(p.caption)}\n${esc((p.hashtags||[]).join(" "))}</div><div class="acts"><button class="btn" onclick="navigator.clipboard.writeText(this.dataset.t);toast('تم النسخ')" data-t="${esc((p.caption||"")+"\n"+(p.hashtags||[]).join(" "))}">نسخ الوصف</button></div>`:""}
+    ${p.status=="review"?`<div class="acts"><button class="btn ok" onclick="approve('${st.id}',${p.n})">✔ موافقة ونشر علني</button>${p.n==last?`<button class="btn bad" onclick="reject('${st.id}',${p.n})">✖ رفض وإعادة توليد</button>`:""}</div>`:""}
+    ${p.status=="review"&&p.n==last?`<textarea id="e_${st.id}${p.n}" placeholder="اكتب تعديلًا (مثال: خلي النهاية أهدأ وأضف نكتة من خيار)"></textarea><div class="acts"><button class="btn go" onclick="edit('${st.id}',${p.n})">تنفيذ التعديل</button></div>`:""}
+    </details>`}
+   h+=`</div>`}
+  h+=`</section>`}
+ if(lr&&lr.errors&&lr.errors.length)h+=`<section><h2>أخطاء آخر تشغيل</h2>${lr.errors.map(e=>`<div class="story">${esc(e[0])}: ${esc(e[1])}</div>`).join("")}</section>`;
+ $("m").innerHTML=h;jobs()});
+if("serviceWorker"in navigator)navigator.serviceWorker.register("/sw.js");
+</script></body></html>

@@ -1,0 +1,99 @@
+name: reel-daily
+run-name: daily reel (queue) ${{ github.event_name }}
+# Picks the next spec from data/reels/index.json, renders one reel, keeps the mp4 as a
+# 1-day artifact and advances the queue. NOTHING is posted anywhere: no YouTube, no
+# Facebook, no public link. Posting needs the user's explicit go-ahead.
+on:
+  schedule:
+    - cron: "0 2 * * *"   # 04:00 Cairo (UTC+2). GitHub may delay scheduled runs.
+  workflow_dispatch:
+    inputs:
+      spec_index: {description: "force a queue index (blank = next)", required: false}
+permissions:
+  contents: write
+concurrency:
+  group: reel-daily
+  cancel-in-progress: false
+jobs:
+  make:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: install
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg fonts-noto-core
+          pip install -r requirements.txt
+
+      - name: pick the next spec
+        env:
+          FORCE_INDEX: ${{ inputs.spec_index }}
+        run: |
+          mkdir -p out/work
+          python - <<'PY'
+          import json, os
+          d = json.load(open("data/reels/index.json", encoding="utf-8"))
+          n = len(d["reels"])
+          i = int(os.environ["FORCE_INDEX"]) if os.environ.get("FORCE_INDEX") else d.get("next", 0)
+          i %= n
+          it = d["reels"][i]
+          spec = {"index": i, "surah": it["surah"], "ayahs": it.get("ayahs", ""),
+                  "reciter": it.get("reciter", "ar.alafasy")}
+          json.dump(spec, open("out/spec.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+          with open(os.environ["GITHUB_ENV"], "a") as f:
+              f.write(f"SU={spec['surah']}\nAY={spec['ayahs']}\nRE={spec['reciter']}\nIX={i}\n")
+          print("spec:", spec)
+          PY
+
+      - name: render the reel
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: |
+          python - <<'PY'
+          import os, sys
+          sys.path.insert(0, os.getcwd())
+          from engine import reel
+          reel.main(["--surah", os.environ["SU"], "--ayahs", os.environ["AY"],
+                     "--reciter", os.environ["RE"], "--work", "out/work",
+                     "--out", "out/reel.mp4", "--end-title", "تابعنا للمزيد"])
+          PY
+
+      - name: report
+        run: |
+          d=$(ffprobe -v error -show_entries format=duration -of csv=p=0 out/reel.mp4)
+          s=$(stat -c%s out/reel.mp4)
+          echo "duration=${d}s size=$((s/1024))KB" | tee -a "$GITHUB_STEP_SUMMARY"
+          cat out/reel.json >> "$GITHUB_STEP_SUMMARY" || true
+
+      - name: keep the mp4 as a 1-day artifact (nothing is published)
+        uses: actions/upload-artifact@v4
+        with:
+          name: daily-reel
+          path: |
+            out/reel.mp4
+            out/reel.json
+            out/spec.json
+          retention-days: 1
+
+      - name: advance the queue + keep the metadata
+        env:
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          python - <<'PY'
+          import json, os
+          d = json.load(open("data/reels/index.json", encoding="utf-8"))
+          spec = json.load(open("out/spec.json", encoding="utf-8"))
+          d["next"] = (spec["index"] + 1) % len(d["reels"])
+          json.dump(d, open("data/reels/index.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+          meta = json.load(open("out/reel.json", encoding="utf-8")) if os.path.exists("out/reel.json") else {}
+          meta.update({"spec": spec, "run_url": os.environ.get("RUN_URL", ""),
+                       "artifact": "daily-reel (kept 1 day)", "posted": False})
+          json.dump(meta, open("data/reels/latest.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+          print("next ->", d["next"])
+          PY
+          git config user.name bot; git config user.email bot@users.noreply.github.com
+          git add data/reels
+          git commit -m "reel-daily: surah ${SU} ${AY} (${RE})" || true
+          for i in 1 2 3; do git pull --rebase --autostash && git push && break || sleep 5; done
