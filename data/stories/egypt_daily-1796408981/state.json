@@ -47,7 +47,10 @@
    "look": "elderly Egyptian doorman in galabeya and white cap",
    "voice": "egy_m",
    "role": "ally",
-   "grounded": "Elderly man with a medium build, a short grey beard, and a white kufi cap, wearing a long-sleeved, loose-fitting olive-green thobe and dark brown sandals."
+   "grounded": "Elderly man with a medium build, a short grey beard, and a white kufi cap, wearing a long-sleeved, loose-fitting olive-green thobe and dark brown sandals.",
+   "gv": "Fenrir",
+   "gstyle": "natural, expressive",
+   "gender": "male"
   },
   {
    "id": "baker",
@@ -76,6 +79,10 @@
   }
  ],
  "final_resolution": "تقبل الأستاذة البحث بابتسامة بعد أن عرفت قصة تعاون أهل الحارة. يدرك الطالب أن الحفاظ على الأمانة هو مسؤولية جماعية، وأن الصدق مع الأستاذة هو أول طريق النجاح. الدرس المستفاد: 'في التعاون، نجد ما ضاع منا، وبالمسؤولية نحافظ على ما نملك'.",
- "done": [],
- "recaps": []
+ "done": [
+  1
+ ],
+ "recaps": [
+  "الجزء الثاني: رحلة الطالب للبحث عن الكشكول المفقود عند فرن الخباز."
+ ]
 }
