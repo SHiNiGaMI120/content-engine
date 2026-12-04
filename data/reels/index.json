@@ -1,0 +1,21 @@
+{
+ "next": 0,
+ "note": "the daily reel job takes reels[next % len] and increments next",
+ "reels": [
+  {"surah": 105, "ayahs": "1-5",  "reciter": "ar.alafasy"},
+  {"surah": 103, "ayahs": "1-3",  "reciter": "ar.husary"},
+  {"surah": 108, "ayahs": "1-3",  "reciter": "ar.alafasy"},
+  {"surah": 112, "ayahs": "1-4",  "reciter": "ar.minshawi"},
+  {"surah": 113, "ayahs": "1-5",  "reciter": "ar.alafasy"},
+  {"surah": 114, "ayahs": "1-6",  "reciter": "ar.husary"},
+  {"surah": 99,  "ayahs": "1-8",  "reciter": "ar.alafasy"},
+  {"surah": 97,  "ayahs": "1-5",  "reciter": "ar.minshawi"},
+  {"surah": 95,  "ayahs": "1-8",  "reciter": "ar.alafasy"},
+  {"surah": 94,  "ayahs": "1-8",  "reciter": "ar.husary"},
+  {"surah": 93,  "ayahs": "1-8",  "reciter": "ar.alafasy"},
+  {"surah": 87,  "ayahs": "1-8",  "reciter": "ar.minshawi"},
+  {"surah": 88,  "ayahs": "1-10", "reciter": "ar.alafasy"},
+  {"surah": 100, "ayahs": "1-8",  "reciter": "ar.husary"},
+  {"surah": 101, "ayahs": "1-8",  "reciter": "ar.alafasy"}
+ ]
+}
