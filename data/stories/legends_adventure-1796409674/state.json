@@ -1,0 +1,77 @@
+{
+ "id": "legends_adventure-1796409674",
+ "niche": "legends_adventure",
+ "style": "Pixar-style 3D animated characters (same look as the reference images), epic fantasy world, vertical 9:16, golden desert, ancient Egyptian and Arabian Nights settings, dramatic lighting",
+ "voice": "ar-SA-HamedNeural",
+ "rate": "+2%",
+ "title": "مؤامرة خريطة الصحراء الملعونة",
+ "total_parts": 3,
+ "characters": [
+  {
+   "id": "sultan",
+   "name": "السلطان",
+   "look": "kind plump sultan with big white jeweled turban and curly beard",
+   "voice": "male1",
+   "role": "ally",
+   "lib": true,
+   "vspec": [
+    "ar-AE-HamdanNeural",
+    "+0%",
+    "+0Hz"
+   ],
+   "gv": "Alnilam",
+   "gstyle": "a kind warm royal voice, deep",
+   "gender": "m"
+  },
+  {
+   "id": "vizier",
+   "name": "الوزير",
+   "look": "scheming thin vizier with tall teal hat and pointed beard",
+   "voice": "male1",
+   "role": "villain",
+   "lib": true,
+   "vspec": [
+    "ar-AE-HamdanNeural",
+    "+4%",
+    "-14Hz"
+   ],
+   "gv": "Umbriel",
+   "gstyle": "a scheming smooth thin voice",
+   "gender": "m"
+  },
+  {
+   "id": "thief",
+   "name": "اللص",
+   "look": "cunning young street thief with masked scarf and tiny dagger",
+   "voice": "child",
+   "role": "ally"
+  },
+  {
+   "id": "merchant",
+   "name": "التاجر",
+   "look": "cheerful merchant with striped robe and bag of coins",
+   "voice": "male1",
+   "role": "ally"
+  }
+ ],
+ "parts": [
+  {
+   "n": 1,
+   "summary": "يقدم الوزير خريطة قديمة للسلطان مدعياً أنها تقود إلى كنز أسطوري في قلب الصحراء القاحلة، بينما يراقب اللص المشهد من خلف الستائر. يقرر اللص سرقة الخريطة ليلاً لحماية السلطان من مجهول لا يطمئن له.",
+   "ending": "بينما يفر اللص بالخريطة، يلاحظ وجود رموز غريبة على حواف الورق، فهل الخريطة مجرد فخ مميت؟"
+  },
+  {
+   "n": 2,
+   "summary": "يذهب اللص إلى السوق ليبيع الخريطة أو يعرف سرها، فيلتقي بالتاجر الذي يمسك الخريطة بيده، ويشحب وجهه فور رؤية خط اليد المكتوب بها. يهمس التاجر للفتى بأن هذا الخط هو خط الوزير نفسه، مما يعني أن الخريطة ليست قديمة بل مزورة.",
+   "ending": "يظهر حراس الوزير فجأة ويحاصرون السوق، فكيف سيخرج اللص والتاجر من هذا المأزق؟"
+  },
+  {
+   "n": 3,
+   "summary": "يقتحم اللص والتاجر قصر السلطان قبل انطلاق الرحلة، ويقدمان الأدلة على تزوير الخريطة ومخطط الوزير لإيصال السلطان لمصيدة الرمال المتحركة. يغضب السلطان ويأمر بالقبض على الوزير، ويتم كشف الحقيقة للجميع.",
+   "ending": "هل يسامح السلطان اللص على سرقته للخريطة أم يعاقبه على اقتحام القصر؟"
+  }
+ ],
+ "final_resolution": "يقرر السلطان العفو عن اللص ويكافئه بالذهب والوسام الملكي لشجاعته، ويعين التاجر مستشاراً أميناً في بلاطه، بينما يُنفى الوزير بعيداً جزاءً لخيانته.",
+ "done": [],
+ "recaps": []
+}

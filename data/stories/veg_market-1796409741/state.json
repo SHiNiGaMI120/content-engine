@@ -1,0 +1,77 @@
+{
+ "id": "veg_market-1796409741",
+ "niche": "veg_market",
+ "style": "3D animated Pixar-style, vertical 9:16, warm cinematic lighting, cute vegetable/fruit-headed characters on small human bodies",
+ "voice": "ar-SA-HamedNeural",
+ "rate": "+4%",
+ "title": "مؤامرة المخزن السفلي",
+ "total_parts": 3,
+ "characters": [
+  {
+   "id": "carrot",
+   "name": "جزر",
+   "look": "tapered carrot head with green leaves, blue tunic, small wooden sword",
+   "voice": "male1",
+   "role": "hero",
+   "lib": true,
+   "vspec": [
+    "ar-AE-HamdanNeural",
+    "+0%",
+    "+0Hz"
+   ],
+   "gv": "Puck",
+   "gstyle": "a brave young hero, energetic",
+   "gender": "m"
+  },
+  {
+   "id": "pepper",
+   "name": "فلفل",
+   "look": "red chili head attached to a normal body, black vest, red bandana",
+   "voice": "male1",
+   "role": "hero",
+   "lib": true,
+   "vspec": [
+    "ar-AE-HamdanNeural",
+    "-6%",
+    "+24Hz"
+   ],
+   "gv": "Kore",
+   "gstyle": "a fiery bold girl, confident and quick",
+   "gender": "f"
+  },
+  {
+   "id": "beet",
+   "name": "شمندر",
+   "look": "magenta beetroot head, dark red robe with gold trim, scheming minister",
+   "voice": "male1",
+   "role": "villain"
+  },
+  {
+   "id": "garlic",
+   "name": "ثوم",
+   "look": "white garlic bulb head, grandmother with round glasses, lilac shawl and cane",
+   "voice": "female1",
+   "role": "ally"
+  }
+ ],
+ "parts": [
+  {
+   "n": 1,
+   "summary": "يلاحظ جزر وفلفل اختفاء بذور المحاصيل النادرة من السوق كل ليلة، ويشاهدان ظلاً غامضاً يرتدي رداءً داكناً يسلل قرب خزانة السوق الكبيرة.",
+   "ending": "هل يكتشف البطلان أن الشمندر هو من كان يسرق البذور تحت جنح الظلام؟"
+  },
+  {
+   "n": 2,
+   "summary": "يواجه جزر وفلفل الشمندر، لكنه يهرب بسرعة نحو دهليز مظلم، تاركاً وراءه أثراً من الغبار الأرجواني. تلتقي بهم العجوز ثوم وتكشف لهم أنها شهدت أحداثاً مماثلة في شبابها وتعرف الطريق لمخبأ سري تحت الخزانة.",
+   "ending": "هل ستنجح العجوز ثوم في توجيههما للمخبأ قبل أن يختفي الشمندر بالبذور للأبد؟"
+  },
+  {
+   "n": 3,
+   "summary": "يدخل الأبطال المخبأ السري تحت الخزانة ليجدوا الشمندر يحاول زرع البذور في تربة مظلمة للسيطرة على السوق. تستخدم ثوم عصاها لفتح ضوء كاشف يضعف تأثير سحر الشمندر، ويقوم جزر وفلفل باستعادة كيس البذور.",
+   "ending": "تتم استعادة البذور لأهل السوق، ويتم نفي الشمندر بعيداً عن أراضي الخضروات."
+  }
+ ],
+ "final_resolution": "تُزرع البذور المسروقة في ساحة السوق المركزية، وتزدهر المحاصيل من جديد، مما يعيد الأمل والحياة لكل سكان السوق.",
+ "done": [],
+ "recaps": []
+}

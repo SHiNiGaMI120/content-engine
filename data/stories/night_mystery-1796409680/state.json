@@ -1,0 +1,77 @@
+{
+ "id": "night_mystery-1796409680",
+ "niche": "night_mystery",
+ "style": "Stylized 3D animated feature-film look with semi-realistic adult characters (the same adults as the reference images), dark moody night setting, vertical 9:16, deep blue and amber light, mild suspense, never gore",
+ "voice": "ar-SA-HamedNeural",
+ "rate": "0%",
+ "title": "لغز الساعة المتوقفة عند ١١:١١",
+ "total_parts": 3,
+ "characters": [
+  {
+   "id": "detective",
+   "name": "المحقق",
+   "look": "male detective in his 50s, trench coat, fedora, magnifying glass",
+   "voice": "male1",
+   "role": "hero",
+   "lib": true,
+   "vspec": [
+    "ar-AE-HamdanNeural",
+    "+0%",
+    "+0Hz"
+   ],
+   "gv": "Charon",
+   "gstyle": "a tired deep-voiced detective, calm",
+   "gender": "m"
+  },
+  {
+   "id": "librarian",
+   "name": "أمينة المكتبة",
+   "look": "elderly woman librarian, grey bun, round glasses, cardigan",
+   "voice": "female1",
+   "role": "ally",
+   "lib": true,
+   "vspec": [
+    "ar-SA-ZariyahNeural",
+    "+4%",
+    "+15Hz"
+   ],
+   "gv": "Vindemiatrix",
+   "gstyle": "an elderly gentle librarian, soft",
+   "gender": "f"
+  },
+  {
+   "id": "stranger",
+   "name": "الغريب",
+   "look": "tall man in a long dark hooded coat",
+   "voice": "male1",
+   "role": "villain"
+  },
+  {
+   "id": "guard",
+   "name": "الحارس",
+   "look": "burly night watchman in dark uniform cap with flashlight and keys",
+   "voice": "male1",
+   "role": "ally"
+  }
+ ],
+ "parts": [
+  {
+   "n": 1,
+   "summary": "في ليلة مطيرة بمدينة قديمة، تتوقف عقارب برج الساعة العتيق تماماً عند الساعة ١١:١١. لاحظت أمينة المكتبة أثناء جردها للمخطوطات أن كتاباً قديماً بجلد أسود قد اختفى من الرف، بينما شوهد الغريب يغادر المكان مسرعاً تحت المطر.",
+   "ending": "لماذا توقفت الساعة في هذه اللحظة بالذات، وهل سرقة الكتاب مرتبطة بوقف الزمن في المدينة؟"
+  },
+  {
+   "n": 2,
+   "summary": "يستدعي المحقق الحارس لمساعدته في تتبع أثر الغريب وسط الأزقة المظلمة. يصلون إلى قبو سري أسفل برج الساعة، حيث يكتشفون أن الغريب ليس ساحراً، بل شخص يحاول إصلاح ميكانيزم معطل يربط بين حركة الساعة وأرشيف المكتبة.",
+   "ending": "عندما يفتح المحقق الكتاب المفقود الذي تركه الغريب، يجد جواباً مخفياً داخل الغلاف، لكن من هو الشخص الذي كتب هذه الرسالة ومنذ متى؟"
+  },
+  {
+   "n": 3,
+   "summary": "يقرأ المحقق الجواب الذي يكشف أن الساعة كانت تعمل كقفل لباب خلفي يمنع دخول الرطوبة والزمن التالف إلى المخطوطات. يقوم الحارس بمساعدة المحقق في استبدال الترس المكسور، بينما تعيد أمينة المكتبة الكتاب إلى مكانه لتبدأ الساعة بالدوران مجدداً.",
+   "ending": "عادت الساعة للعمل، فهل سيظل التاريخ محفوظاً بداخلها إلى الأبد، أم أن الزمن سيتوقف مرة أخرى؟"
+  }
+ ],
+ "final_resolution": "تم إصلاح التروس الداخلية لبرج الساعة، وعاد الزمن لمساره الطبيعي. تبين أن الغريب كان حفيداً لأمين مكتبة سابق يحاول حماية الكتب من التلف السحري الذي تسببه الساعة المتوقفة، وانتهت الأزمة بسلام.",
+ "done": [],
+ "recaps": []
+}
