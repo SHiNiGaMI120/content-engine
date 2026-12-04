@@ -168,117 +168,128 @@
      "n": 2,
      "summary": "يخبر البواب الطالب أنه وجد شنطة بالفعل ووضعها بجانب فرن الخباز ليحميها من المطر. يهرول الطالب إلى المخبز، لكن الخباز يخبره أنه رأى كشكولاً كبيراً، لكنه لا يعرف أين ذهب وسط زحمة الزبائن.",
      "ending": "هل وقع الكشكول في يد شخص غريب أم أخذه الخباز ليخبئه في مكان آمن؟",
-     "caption": "مهمة البحث الضائع: الطالب في سباق مع الزمن! هل سيجد كشكوله قبل تسليم البحث؟ تابعوا المغامرة المثيرة.",
+     "caption": "مغامرة البحث عن الكشكول لا تنتهي! هل ضاع أمل الطالب للأبد في فرن الخباز؟ تابعوا القصة.",
      "hashtags": [
-      "#مهمة_البحث_الضائع",
       "#قصص_أطفال",
       "#مغامرات",
+      "#مهمة_البحث_الضائع",
+      "#قصص_مصرية",
       "#مدرسة",
-      "#تحدي",
-      "#قصص_مصرية"
+      "#تشويق"
      ],
-     "hook": "مستقبلي بيضيع! فين الكشكول؟",
-     "teaser": "هل وقع الكشكول في يد غريب؟",
-     "call_to_action": "تفتكروا الخباز صادق ولا بيخبي حاجة؟ اكتبوا توقعاتكم في التعليقات!",
-     "best_post_time": "18:00-20:00 توقيت القاهرة، وقت ذروة تصفح الأطفال والآباء بعد العودة من المدارس.",
+     "hook": "أين ضاع كشكول البحث؟",
+     "teaser": "هل سرقه غريب أم خبأه الخباز؟",
+     "call_to_action": "توقعوا معي، هل الخباز صادق أم يخفي شيئاً؟",
+     "best_post_time": "19:00-21:00 Cairo time, because families are home and kids are relaxing.",
      "scenes": [
       {
        "n": 1,
        "speaker": "narrator",
        "speaker_name": "narrator",
-       "line": "في لمح البصر، تحولت آمال الطالب إلى كابوس مرعب في قلب الحارة الضيقة.",
+       "line": "في زحام القاهرة، يهرول طالب يبحث عن مستقبله المفقود بين أفران الخبازين.",
        "characters_in_scene": [
-        "student",
-        "doorman"
+        "student"
        ],
-       "visual_prompt": "Close-up of the student's wide, panicked eyes and the doorman pointing towards a corner in a narrow Cairo street, warm sunset light, dusty air."
+       "visual_prompt": "Extreme close-up of the student's face, eyes wide with fear and sweat, blurred background of a busy street in Cairo, dramatic cinematic lighting."
       },
       {
        "n": 2,
        "speaker": "student",
        "speaker_name": "الطالب",
-       "line": "يا عمي البواب، أنا ضايع من غير الكشكول، هل شفته بجد زي ما بتقول؟",
+       "line": "يا عم البواب، هل أنت متأكد أنك وضعت شنطتي بجانب فرن الخباز؟",
        "characters_in_scene": [
         "student",
         "doorman"
        ],
-       "visual_prompt": null
+       "visual_prompt": "The student panting, standing in front of a rustic bakery with wooden shelves of bread, the elderly doorman pointing with his finger towards the oven."
       },
       {
        "n": 3,
        "speaker": "doorman",
        "speaker_name": "البواب",
-       "line": "اطمن يا ابني، أنا لقيتها مرمية وحطيتها بأمان جنب فرن الخباز عشان المطر ميبوظهاش.",
+       "line": "أقسم لك يا بني أنني وضعتها هناك بعيداً عن المطر لكي تجدها فور عودتك.",
        "characters_in_scene": [
         "student",
         "doorman"
        ],
-       "visual_prompt": null
+       "visual_prompt": "The doorman in his olive-green thobe, gesturing reassuringly to the student, shelves with fresh bread visible in the background."
       },
       {
        "n": 4,
        "speaker": "student",
        "speaker_name": "الطالب",
-       "line": "شكراً يا عمي، لازم ألحقها قبل ما حد تاني ياخدها!",
+       "line": "يا عم الخباز، أرجوك، شنطتي التي كانت هنا أين ذهبت؟",
        "characters_in_scene": [
-        "student"
+        "student",
+        "baker"
        ],
-       "visual_prompt": null
+       "visual_prompt": "The student addressing the baker who is holding a circular metal tray of bread, warm flour-dusted atmosphere inside the bakery."
       },
       {
        "n": 5,
-       "speaker": "student",
-       "speaker_name": "الطالب",
-       "line": "يا عم الخباز، شنطتي الزرقاء كانت هنا، هل شفت كشكول الأبحاث بتاعي؟",
+       "speaker": "baker",
+       "speaker_name": "الخباز",
+       "line": "لقد رأيت كشكولاً كبيراً هنا منذ قليل، لكن الزحام كان شديداً ولم ألاحظ من أخذه.",
        "characters_in_scene": [
         "student",
         "baker"
        ],
-       "visual_prompt": null
+       "visual_prompt": "The baker wearing a beige apron with some flour stains, looking confused while holding the tray, background shows sacks of flour."
       },
       {
        "n": 6,
-       "speaker": "baker",
-       "speaker_name": "الخباز",
-       "line": "أهلاً يا بطل، أنا فعلاً شفت كشكول كبير هنا من شوية وسط زحمة الزبائن اللي اشتروا العيش.",
+       "speaker": "student",
+       "speaker_name": "الطالب",
+       "line": "كيف لم تنتبه؟ هذا الكشكول هو كل حياتي الدراسية!",
        "characters_in_scene": [
         "student",
         "baker"
        ],
-       "visual_prompt": null
+       "visual_prompt": "Close-up of the student looking devastated, hands on head, the baker looking concerned behind the counter."
       },
       {
        "n": 7,
-       "speaker": "student",
-       "speaker_name": "الطالب",
-       "line": "أرجوك يا عمي، ده بحث مدرسي مهم جداً، فين هو دلوقتي؟",
+       "speaker": "baker",
+       "speaker_name": "الخباز",
+       "line": "لا تغضب يا صغيري، الزبائن كثيرون والكل يضع يده على الطاولات هنا.",
        "characters_in_scene": [
         "student",
         "baker"
        ],
-       "visual_prompt": null
+       "visual_prompt": "The baker setting down the metal tray on a wooden table, looking at the student with a sympathetic face."
       },
       {
        "n": 8,
-       "speaker": "baker",
-       "speaker_name": "الخباز",
-       "line": "والله يا ابني، الناس كانت كتير والفرن كان زحمة، مش فاكر الكشكول راح فين بالظبط!",
+       "speaker": "student",
+       "speaker_name": "الطالب",
+       "line": "هل رأيت رجلاً غريباً يقترب من الفرن وهو يحمل شيئاً؟",
        "characters_in_scene": [
         "student",
         "baker"
        ],
-       "visual_prompt": null
+       "visual_prompt": "The student looking around the crowded bakery floor, searching under the tables, while the baker pauses."
       },
       {
        "n": 9,
-       "speaker": "student",
-       "speaker_name": "الطالب",
-       "line": "مش معقول! هل وقع الكشكول في يد شخص غريب أم أخذه الخباز ليخبئه في مكان آمن؟",
+       "speaker": "baker",
+       "speaker_name": "الخباز",
+       "line": "ربما، كان هناك زبون يرتدي معطفاً طويلاً، لكنني كنت مشغولاً بإخراج الخبز من الفرن.",
        "characters_in_scene": [
         "student",
         "baker"
        ],
-       "visual_prompt": null
+       "visual_prompt": "A close-up of the baker's face, thinking hard, with the glowing embers of the bread oven reflecting in his eyes."
+      },
+      {
+       "n": 10,
+       "speaker": "student",
+       "speaker_name": "الطالب",
+       "line": "يجب أن أجد هذا الشخص قبل أن يبتعد أكثر، هل تعتقد أنه سرقه أم خُبئ في مكان آمن؟",
+       "characters_in_scene": [
+        "student",
+        "baker"
+       ],
+       "visual_prompt": "The student looking towards the street exit, looking determined and fearful, with the baker standing by the hot oven, ending the scene."
       }
      ]
     },
@@ -286,130 +297,128 @@
      "n": 3,
      "summary": "يظهر الخباز الكشكول وهو مغلف بورق نظيف لحمايته من الدقيق، ويشرح أنه ظنه كتاب طبخ ضائع. يركض الطالب إلى المدرسة ليجد الأستاذة تقف أمام الباب تنتظر الطلبات.",
      "ending": "هل ستقبل الأستاذة البحث رغم تأخره، وما هو الدرس الذي تعلمه الطالب عن ترتيب أولوياته؟",
-     "caption": "قصة الطالب والبحث المفقود تصل لنهايتها! هل سينجح في تسليم بحثه؟ شاهدوا كيف غيرت الأمانة والتعاون مجرى يومه. #مهمة_البحث_الضائع #أمانة #مدرسة #تعاون #قصص_اطفال #النجاح_بالصدق",
+     "caption": "لماذا الكشكول ملفوف بورق غريب؟ شاهدوا كيف أنقذ أهل الحارة مستقبل الطالب في اللحظة الأخيرة!",
      "hashtags": [
       "#مهمة_البحث_الضائع",
-      "#أمانة",
-      "#مدرسة",
-      "#تعاون",
-      "#قصص_مصرية",
-      "#نجاح",
-      "#قيم"
+      "#قصص_أطفال",
+      "#التعاون",
+      "#دروس_الحياة",
+      "#مصر",
+      "#قصة_قصيرة"
      ],
-     "hook": "هل ضاع البحث للأبد؟",
-     "teaser": "في التعاون نجد ما ضاع منا.",
-     "call_to_action": "ما هو الدرس الذي تعلمته اليوم من هذه القصة؟ شاركونا في التعليقات!",
-     "best_post_time": "18:00-20:00 Cairo time, as families are gathered and children are active on social media.",
+     "hook": "مفاجأة داخل فرن الخباز!",
+     "teaser": "في التعاون، نجد ما ضاع منا.",
+     "call_to_action": "ما هو أغلى شيء ضاع منك وكيف استعدته؟ شاركنا قصتك في التعليقات!",
+     "best_post_time": "18:00-20:00 Cairo time, as kids and parents are usually relaxing after school and work.",
      "scenes": [
       {
        "n": 1,
        "speaker": "narrator",
        "speaker_name": "narrator",
-       "line": "بينما يلف الغموض مصير البحث، يخرج الخباز الكشكول من تحت كومة من الدقيق!",
+       "line": "بينما كان اليأس ينهش قلبه، ظهر الخباز فجأة ملوحاً بشيء غريب ومغلف!",
        "characters_in_scene": [
-        "الخباز",
-        "الطالب"
+        "baker",
+        "student"
        ],
-       "visual_prompt": "Close-up of the baker's hands revealing a clean, wrapped notebook from under a flour-dusted surface in the bakery, dramatic lighting, golden hour, flour particles in the air, intense emotional expression on the baker's face."
+       "visual_prompt": "Close-up of the baker's hands holding a flour-dusted notebook wrapped in clean white paper, the student's wide brown eyes reflecting relief and shock, inside a dimly lit bakery filled with sacks of flour and warm light."
       },
       {
        "n": 2,
-       "speaker": "الخباز",
+       "speaker": "baker",
        "speaker_name": "الخباز",
-       "line": "يا ابني، أنا آسف جداً، افتكرت الكشكول ده كتاب طبخ قديم فغلفته عشان أحميه من الدقيق!",
+       "line": "يا ابني، لا تقلق، لقد ظننت هذا الكشكول كتاب طبخ سقط منك، فغلفته بورق نظيف لأحميه من الدقيق!",
        "characters_in_scene": [
-        "الخباز",
-        "الطالب"
+        "baker",
+        "student"
        ],
-       "visual_prompt": null
+       "visual_prompt": "The baker in his beige apron stands behind the wooden counter of the bakery, showing the wrapped notebook to the student, warm orange sunlight streaming through the window."
       },
       {
        "n": 3,
-       "speaker": "الطالب",
+       "speaker": "student",
        "speaker_name": "الطالب",
-       "line": "أنت أنقذتني يا عمي! سأركض الآن للمدرسة قبل أن تغلق الأستاذة باب الفصل!",
+       "line": "شكراً يا عمي، لقد كدت أفقد صوابي، فهذا الكشكول هو مستقبلي الدراسي بالكامل!",
        "characters_in_scene": [
-        "الخباز",
-        "الطالب"
+        "student",
+        "baker"
        ],
-       "visual_prompt": null
+       "visual_prompt": "The student grabs the notebook with both hands, looking up at the baker with intense gratitude, the bakery counter is filled with metal trays of bread rolls in the background."
       },
       {
        "n": 4,
-       "speaker": "الخباز",
+       "speaker": "baker",
        "speaker_name": "الخباز",
-       "line": "أسرع يا بني، ولا تنسَ أن الأمانة هي التي أعادت لك هذا الكشكول اليوم.",
+       "line": "أسرع الآن يا بطل، لا تضيع دقيقة أخرى، المدرسة تنتظرك ولن يسامحك الوقت إذا تأخرت!",
        "characters_in_scene": [
-        "الخباز",
-        "الطالب"
+        "baker",
+        "student"
        ],
-       "visual_prompt": null
+       "visual_prompt": "The baker gestures towards the door with his wooden ruler, his expression encouraging, while flour dust dances in the air."
       },
       {
        "n": 5,
-       "speaker": "الطالب",
+       "speaker": "student",
        "speaker_name": "الطالب",
-       "line": "أستاذة! لحظة من فضلك، لقد وجدت البحث أخيراً بفضل مساعدة الجيران في الحارة!",
+       "line": "سأركض بكل قوتي، سأصل قبل أن تغلق الأستاذة الباب، شكراً لكل من ساعدني اليوم!",
        "characters_in_scene": [
-        "الطالب",
-        "الأستاذة"
+        "student"
        ],
-       "visual_prompt": null
+       "visual_prompt": "The student running out of the bakery into the bright street, the blue backpack bouncing on his back, the bustling Cairo street in the background."
       },
       {
        "n": 6,
-       "speaker": "الأستاذة",
-       "speaker_name": "الأستاذة",
-       "line": "لقد تأخرت كثيراً يا بني، لكن قصتك عن تعاون أهل الحارة تستحق أن أسمعها.",
+       "speaker": "student",
+       "speaker_name": "الطالب",
+       "line": "انتظري يا أستاذة، أنا آسف جداً على التأخير، لم يكن الأمر بيدي!",
        "characters_in_scene": [
-        "الطالب",
-        "الأستاذة"
+        "student",
+        "teacher"
        ],
-       "visual_prompt": null
+       "visual_prompt": "The student breathless in front of the school entrance, the teacher standing there with a stack of books and her ruler, checking her watch."
       },
       {
        "n": 7,
-       "speaker": "الطالب",
-       "speaker_name": "الطالب",
-       "line": "أعتذر عن التقصير، لقد تعلمت اليوم أن الحفاظ على الأمانة مسؤولية جماعية لا تقع على عاتقي وحدي.",
+       "speaker": "teacher",
+       "speaker_name": "الأستاذة",
+       "line": "لماذا أنت متعب هكذا يا بني، وهل هذا هو كشكول البحث الذي كنت تبحث عنه؟",
        "characters_in_scene": [
-        "الطالب",
-        "الأستاذة"
+        "teacher",
+        "student"
        ],
-       "visual_prompt": null
+       "visual_prompt": "The teacher looking down over her round glasses at the student, her expression stern but softening as she notices the notebook."
       },
       {
        "n": 8,
-       "speaker": "الأستاذة",
-       "speaker_name": "الأستاذة",
-       "line": "الصدق مع النفس ومعلمك هو أول خطوة في طريق النجاح الحقيقي، سأقبل بحثك اليوم يا بطل.",
+       "speaker": "student",
+       "speaker_name": "الطالب",
+       "line": "نعم يا أستاذة، لقد ضاع في الحارة، لكن البواب والخباز ساعداني في العثور عليه، أهل الحارة هم من أنقذوني!",
        "characters_in_scene": [
-        "الطالب",
-        "الأستاذة"
+        "student",
+        "teacher"
        ],
-       "visual_prompt": null
+       "visual_prompt": "The student holding the notebook out towards the teacher, standing at the school entrance, the school building visible in the background."
       },
       {
        "n": 9,
-       "speaker": "الطالب",
-       "speaker_name": "الطالب",
-       "line": "شكراً لكِ يا أستاذة، سأحرص من الآن فصاعداً على ترتيب أولوياتي بشكل أفضل.",
+       "speaker": "teacher",
+       "speaker_name": "الأستاذة",
+       "line": "هذا رائع يا بني، فالأمانة مسؤولية جماعية، وأنا أقبل بحثك لأنك كنت صادقاً معي في حكايتك.",
        "characters_in_scene": [
-        "الطالب",
-        "الأستاذة"
+        "teacher",
+        "student"
        ],
-       "visual_prompt": null
+       "visual_prompt": "The teacher smiling warmly at the student, taking the notebook from his hands, the morning light illuminating her beige cardigan."
       },
       {
        "n": 10,
-       "speaker": "الأستاذة",
-       "speaker_name": "الأستاذة",
-       "line": "لقد تعلمنا اليوم درساً ثميناً: في التعاون نجد ما ضاع منا، وبالمسؤولية نحافظ على ما نملك.",
+       "speaker": "student",
+       "speaker_name": "الطالب",
+       "line": "لقد تعلمت اليوم أن التعاون هو سر النجاح، وأن التنظيم هو الذي يحمينا من الضياع مستقبلاً.",
        "characters_in_scene": [
-        "الطالب",
-        "الأستاذة"
+        "student",
+        "teacher"
        ],
-       "visual_prompt": null
+       "visual_prompt": "The student smiling brightly, relieved and enlightened, standing next to the teacher at the entrance of the school."
       }
      ]
     }
@@ -714,145 +723,149 @@
      "n": 3,
      "summary": "عندما وصل الذئب إلى العرين، وجد الأسد بانتظاره مع البومة والسلحفاة. كشفت البومة للأسد أن الذئب كان يتربص بالصغار عند النهر، بينما قدمت السلحفاة شهادتها بأنها رأته يخرق وعده. أدرك الأسد خيانة الذئب وأمره بمغادرة الغابة فوراً وعدم العودة أبداً.",
      "ending": "فهمت الحيوانات أن الوعد لا قيمة له إذا لم يكن نابعاً من قلب صادق.",
-     "caption": "عندما يواجه الذئب خيانته أمام ملك الغابة، لا مكان للأكاذيب! شاهدوا كيف استردت حيوانات الغابة أمنها بحكمة البومة وذكاء السلحفاة.",
+     "caption": "هل يمكن للوعود أن تظل قائمة دون صدق؟ شاهدوا كيف استردت الغابة أمانها بعد رحيل الذئب المخادع.",
      "hashtags": [
       "#قصص_أطفال",
       "#حكمة",
-      "#عهد_الذئب",
       "#قصص_عبرة",
-      "#الأسد",
-      "#البومة",
-      "#السلحفاة",
-      "#الذكاء"
+      "#الذئب_والخراف",
+      "#الغابة_السعيدة",
+      "#حكايات_ما_قبل_النوم",
+      "#الصدق_منجاة"
      ],
-     "hook": "الذئب يقع في فخه!",
-     "teaser": "الصدق هو أساس كل عهد نبيل.",
-     "call_to_action": "ما هي الحكمة التي تعلمتها اليوم؟ شاركنا في التعليقات!",
-     "best_post_time": "18:00-20:00 بتوقيت القاهرة، حيث يفضل الآباء والأطفال القصص قبل النوم.",
+     "hook": "الذئب يواجه مصيره المحتوم!",
+     "teaser": "الصدق وحده يبني جسور الثقة الدائمة.",
+     "call_to_action": "ما هو الدرس الذي تعلمته من هذه القصة؟ شاركونا في التعليقات.",
+     "best_post_time": "18:00-20:00 Cairo time, when families gather for storytelling before sleep.",
      "scenes": [
       {
        "n": 1,
        "speaker": "narrator",
        "speaker_name": "narrator",
-       "line": "في قلب عرين الأسد المظلم، تقف لحظة الحساب التي لا مفر منها.",
+       "line": "في عرين الأسد، يواجه الذئب المخادع غضب الملك وحكمة حلفائه المخلصين.",
        "characters_in_scene": [
-        "lion",
         "wolf",
+        "lion",
         "owl",
         "tortoise"
        ],
-       "visual_prompt": "Dramatic close-up of the lion's angry eyes meeting the wolf's fearful eyes inside a dark stone cave, flickering torchlight casting long shadows on the cave walls."
+       "visual_prompt": "Close-up of the wolf's panicked face with a ragged cloak, reflected in the lion's angry golden eyes inside the dimly lit cave, flickering torchlight casting long shadows on the stone walls."
       },
       {
        "n": 2,
-       "speaker": "lion",
-       "speaker_name": "الأسد",
-       "line": "أيها الذئب المخادع، ظننت أنك أذكى من الجميع، لكنك الآن تواجه نهايتك في عريني!",
+       "speaker": "owl",
+       "speaker_name": "البومة",
+       "line": "أيها الملك، ها قد سقط القناع وظهر خائن العهد أمامنا جميعاً!",
        "characters_in_scene": [
+        "owl",
         "lion",
         "wolf"
        ],
-       "visual_prompt": null
+       "visual_prompt": "The wise owl wearing graduation cap and spectacles stands tall on a stone ledge pointing a wing at the trembling wolf, inside the lion den with mossy walls."
       },
       {
        "n": 3,
-       "speaker": "wolf",
-       "speaker_name": "الذئب",
-       "line": "مولاي الأسد، أنا مظلوم، لقد جئت فقط لأرى عرينك العظيم من باب الفضول!",
+       "speaker": "tortoise",
+       "speaker_name": "السلحفاة",
+       "line": "لقد رأيته بعيني يتربص بصغير الأرنب عند ضفة النهر، لقد نكث وعوده يا مولاي.",
        "characters_in_scene": [
-        "wolf",
-        "lion"
+        "tortoise",
+        "lion",
+        "wolf"
        ],
-       "visual_prompt": null
+       "visual_prompt": "The old tortoise leaning on a wooden walking stick, looking sternly at the wolf, the lion's massive paws are visible in the foreground."
       },
       {
        "n": 4,
-       "speaker": "owl",
-       "speaker_name": "البومة",
-       "line": "أيها الذئب، توقف عن الكذب، فقد رأيتك بعينيّ تتربص بالأرنب الصغير عند النهر!",
-       "characters_in_scene": [
-        "owl",
-        "wolf"
-       ],
-       "visual_prompt": null
-      },
-      {
-       "n": 5,
-       "speaker": "tortoise",
-       "speaker_name": "السلحفاة",
-       "line": "البومة محقة، لقد كنت أراقبك بصمت، ورأيتك تنقض على وعدك أمام الجميع!",
-       "characters_in_scene": [
-        "tortoise",
-        "wolf"
-       ],
-       "visual_prompt": null
-      },
-      {
-       "n": 6,
-       "speaker": "lion",
-       "speaker_name": "الأسد",
-       "line": "لا فائدة من الإنكار يا ذئب، فالشهود كثر والحقيقة واضحة كالشمس!",
-       "characters_in_scene": [
-        "lion",
-        "wolf"
-       ],
-       "visual_prompt": null
-      },
-      {
-       "n": 7,
        "speaker": "wolf",
        "speaker_name": "الذئب",
-       "line": "أرجوكم، أعطوني فرصة أخرى، لن أكرر ما فعلته أبداً!",
+       "line": "أيها الأسد، إنها مجرد وشايات من هؤلاء الذين يغارون من ذكائي وقوتي!",
        "characters_in_scene": [
         "wolf",
         "lion"
        ],
-       "visual_prompt": null
+       "visual_prompt": "The wolf pulling his ragged cloak tighter around his frame, sweating, with the lion looming over him with a fierce golden mane."
       },
       {
-       "n": 8,
+       "n": 5,
        "speaker": "lion",
        "speaker_name": "الأسد",
-       "line": "الوعود التي لا تنبع من قلب صادق لا قيمة لها، ارحل عن غابتنا فوراً!",
+       "line": "الصمت! لقد أثبتت البومة والسلحفاة صدقهما، بينما أثبتَّ أنت أن غدرك لا حدود له.",
        "characters_in_scene": [
         "lion",
         "wolf"
        ],
-       "visual_prompt": null
+       "visual_prompt": "The lion king with his crown glistening in the torchlight, looking down at the wolf with absolute authority."
+      },
+      {
+       "n": 6,
+       "speaker": "wolf",
+       "speaker_name": "الذئب",
+       "line": "أرجوك يا جلالة الملك، امنحني فرصة أخيرة لأثبت أنني تغيرت حقاً.",
+       "characters_in_scene": [
+        "wolf",
+        "lion"
+       ],
+       "visual_prompt": "The wolf kneeling on the stone floor of the den, his eyes wide with fake desperation, the lion remains unmoved."
+      },
+      {
+       "n": 7,
+       "speaker": "lion",
+       "speaker_name": "الأسد",
+       "line": "لا مكان للغادرين في غابتي، غادر الآن ولا تجرؤ على العودة أبداً!",
+       "characters_in_scene": [
+        "lion",
+        "wolf"
+       ],
+       "visual_prompt": "The lion roaring slightly, pointing with his claw towards the dark entrance of the den, the wolf looking defeated."
+      },
+      {
+       "n": 8,
+       "speaker": "owl",
+       "speaker_name": "البومة",
+       "line": "لقد رحل الذئب، والآن عادت الطمأنينة لتسكن أرجاء الغابة بفضل حكمتكم.",
+       "characters_in_scene": [
+        "owl",
+        "tortoise",
+        "lion"
+       ],
+       "visual_prompt": "The owl, tortoise, and lion standing in the bright forest clearing, sunbeams filtering through the trees, atmosphere is peaceful."
       },
       {
        "n": 9,
-       "speaker": "owl",
-       "speaker_name": "البومة",
-       "line": "لقد خسر الذئب كل شيء بسبب طمعه، والآن تعود السكينة لغابتنا.",
+       "speaker": "tortoise",
+       "speaker_name": "السلحفاة",
+       "line": "لقد تعلمنا اليوم أن القوة الحقيقية تكمن في العقل والصبر، لا في القوة العنيفة.",
        "characters_in_scene": [
+        "tortoise",
         "owl",
-        "tortoise"
+        "lion"
        ],
-       "visual_prompt": null
+       "visual_prompt": "The tortoise smiling, leaning on his stick, with the golden-maned lion nodding in agreement beside the owl."
       },
       {
        "n": 10,
-       "speaker": "tortoise",
-       "speaker_name": "السلحفاة",
-       "line": "نعم يا صديقتي البومة، لقد أثبتنا أن الصبر والذكاء أقوى من أي قوة غاشمة.",
-       "characters_in_scene": [
-        "tortoise",
-        "owl"
-       ],
-       "visual_prompt": null
-      },
-      {
-       "n": 11,
        "speaker": "lion",
        "speaker_name": "الأسد",
-       "line": "ليتعلم الجميع أن العهد أمانة، ومن يخون الأمانة لا مكان له بيننا.",
+       "line": "أجل، فكل عهد يقطعه المرء بلا صدق، يذوب كالثلج أمام شمس الحقيقة.",
        "characters_in_scene": [
         "lion",
         "owl",
         "tortoise"
        ],
-       "visual_prompt": null
+       "visual_prompt": "Wide shot of the forest clearing, vibrant colors, birds starting to return to the trees, the trio standing together in unity."
+      },
+      {
+       "n": 11,
+       "speaker": "owl",
+       "speaker_name": "البومة",
+       "line": "لقد فهمنا الآن أن الوعد لا قيمة له إذا لم يكن نابعاً من قلب صادق.",
+       "characters_in_scene": [
+        "owl",
+        "lion",
+        "tortoise"
+       ],
+       "visual_prompt": "Close-up of the trio looking towards the sunset, expressing relief and happiness, a perfect ending scene."
       }
      ]
     }
@@ -1040,130 +1053,129 @@
      "n": 2,
      "summary": "يذهب اللص إلى السوق ليبيع الخريطة أو يعرف سرها، فيلتقي بالتاجر الذي يمسك الخريطة بيده، ويشحب وجهه فور رؤية خط اليد المكتوب بها. يهمس التاجر للفتى بأن هذا الخط هو خط الوزير نفسه، مما يعني أن الخريطة ليست قديمة بل مزورة.",
      "ending": "يظهر حراس الوزير فجأة ويحاصرون السوق، فكيف سيخرج اللص والتاجر من هذا المأزق؟",
-     "caption": "خيانة في وضح النهار! اللص يكتشف سر الخريطة الملعونة بمساعدة التاجر، لكن الوزير يغلق الأبواب. هل سينجوان من حصار الحراس؟",
+     "caption": "مؤامرة خريطة الصحراء الملعونة تصل إلى ذروتها في السوق! هل ينجو اللص والتاجر من حراس الوزير؟",
      "hashtags": [
+      "#مؤامرة_الصحراء",
+      "#قصص_تشويق",
       "#مغامرات",
-      "#خريطة_الصحراء",
-      "#قصص_عربية",
-      "#تشويق",
-      "#الوزير_الخائن",
-      "#قصص_قصيرة",
+      "#اللص_والوزير",
+      "#حكايات_عربية",
       "#غموض"
      ],
-     "hook": "الخريطة مزيفة، والحراس قادمون!",
+     "hook": "الخريطة مزورة وفخ للموت!",
      "teaser": "كيف سيخرج اللص والتاجر من هذا المأزق؟",
-     "call_to_action": "ماذا يجب أن يفعل اللص والتاجر للهروب؟ شاركونا آراءكم في التعليقات!",
-     "best_post_time": "19:00-21:00 بتوقيت القاهرة، حيث يزداد تفاعل الجمهور مع القصص في وقت المساء.",
+     "call_to_action": "ماذا يجب أن يفعل اللص والتاجر للهروب؟ شاركونا آراءكم!",
+     "best_post_time": "20:00 Cairo time, as it is the peak hour for viewers to enjoy dramatic stories.",
      "scenes": [
       {
        "n": 1,
        "speaker": "narrator",
        "speaker_name": "narrator",
-       "line": "تتحول الرموز الغريبة على الخريطة إلى نذير شؤم يلاحق اللص في قلب السوق.",
+       "line": "تلك الرموز على الخريطة ليست لغة قديمة، بل هي نداء للموت المحتوم.",
        "characters_in_scene": [
-        "اللص",
-        "التاجر"
+        "thief",
+        "merchant"
        ],
-       "visual_prompt": "Extreme close-up on the thief's eyes looking at a parchment with glowing strange symbols, inside a busy bazaar, sunlight filtering through hanging fabrics, intense atmosphere."
+       "visual_prompt": "Close-up of the thief's trembling hands holding an ancient parchment map with glowing red ink symbols, a merchant with a striped robe peering over his shoulder, dusty market stall background, golden hour lighting."
       },
       {
        "n": 2,
-       "speaker": "اللص",
+       "speaker": "thief",
        "speaker_name": "اللص",
-       "line": "يا سيد السوق، هل يمكنك إخباري لماذا ترتجف يداك حين تنظر إلى هذه الرموز المرسومة على الورق؟",
+       "line": "أيها التاجر، لقد سرقت هذه الخريطة من القصر، أخبرني، هل تعرف ما سر هذه الرموز المريبة؟",
        "characters_in_scene": [
-        "اللص",
-        "التاجر"
+        "thief",
+        "merchant"
        ],
-       "visual_prompt": "The thief holds a parchment near the merchant's face in a crowded bazaar filled with colorful silk fabrics and copper pots, dusty air, sunlight streaming through overhead wooden beams."
+       "visual_prompt": "Thief standing at a merchant stall filled with colorful spices and brass lamps, a merchant looking at the map with wide, fearful eyes, bustling market alley setting."
       },
       {
        "n": 3,
-       "speaker": "التاجر",
+       "speaker": "merchant",
        "speaker_name": "التاجر",
-       "line": "هذا الخط ليس قديماً يا بني، إنه خط يد الوزير الماكر الذي يكتب به مراسيم القصر كل يوم!",
+       "line": "يا إلهي، أبعدها عني! هذه ليست خريطة كنز، هذا خط الوزير المشؤوم بيده الخاصة!",
        "characters_in_scene": [
-        "اللص",
-        "التاجر"
+        "thief",
+        "merchant"
        ],
-       "visual_prompt": "The merchant points at the ink on the map with a trembling finger, his striped robe visible, background shows stacks of gold coins and ceramic jars, worried facial expression, market alley setting."
+       "visual_prompt": "Merchant recoiling from the map in horror, shaking hands, the market alley bustling with shoppers in the blurry background, sun filtering through wooden roof slats."
       },
       {
        "n": 4,
-       "speaker": "اللص",
+       "speaker": "thief",
        "speaker_name": "اللص",
-       "line": "هل تعني أن هذه الخريطة ليست سوى طعم لاستدراج السلطان إلى حتفه في الصحراء؟",
+       "line": "الوزير؟ هل تعني أن خريطة الكنز الأسطوري ما هي إلا خدعة قذرة منه؟",
        "characters_in_scene": [
-        "اللص",
-        "التاجر"
+        "thief",
+        "merchant"
        ],
-       "visual_prompt": "The thief looks shocked, gripping the map, standing in the busy market alley with merchants and shoppers in the background, warm sunset light hitting the stone floor."
+       "visual_prompt": "Thief whispering intensely, glancing over his shoulder, the merchant clutching his striped robe in panic, market stalls and woven baskets in the background."
       },
       {
        "n": 5,
-       "speaker": "التاجر",
+       "speaker": "merchant",
        "speaker_name": "التاجر",
-       "line": "بالضبط، لقد خطط الوزير لكل شيء ليخلو له العرش، وهذه الخريطة هي مفتاح الفخ القاتل.",
+       "line": "نعم، هذه الحروف الملتوية هي توقيعه السري، إنها خطة لإرسال السلطان إلى الرمال المتحركة ليختفي للأبد!",
        "characters_in_scene": [
-        "اللص",
-        "التاجر"
+        "thief",
+        "merchant"
        ],
-       "visual_prompt": "The merchant whispers intensely, looking over his shoulder, surrounded by hanging lanterns and baskets of spices in the market, shadows stretching long on the walls."
+       "visual_prompt": "Merchant pointing at a specific ink stain on the map, his face pale, market alley with hanging lanterns and clay pots, tense atmosphere."
       },
       {
        "n": 6,
-       "speaker": "اللص",
+       "speaker": "thief",
        "speaker_name": "اللص",
-       "line": "لا يمكننا السماح له بذلك، يجب أن نحذر السلطان قبل أن يخطو خطوة واحدة خارج أسوار القصر.",
+       "line": "الوزير يغدر بالسلطان الطيب! يجب أن نصل للقصر فوراً ونكشف هذا المخطط قبل الرحلة.",
        "characters_in_scene": [
-        "اللص",
-        "التاجر"
+        "thief",
+        "merchant"
        ],
-       "visual_prompt": "The thief looks determined, tucking the map into his tunic, inside the market, crowds passing by in the blurred background, dusty stone alleyway."
+       "visual_prompt": "Thief gripping his small dagger hidden under his scarf, determination in his eyes, market alley with crates stacked high, shadows lengthening."
       },
       {
        "n": 7,
-       "speaker": "التاجر",
+       "speaker": "merchant",
        "speaker_name": "التاجر",
-       "line": "انتظر، انظر هناك عند مدخل السوق، إنهم حراس الوزير بملابسهم السوداء وشعاراتهم الفضية!",
+       "line": "انتظر! اسمع صوت الخيول المعدني، إنه ليس صوتاً عادياً، إنه صوت حراس القصر!",
        "characters_in_scene": [
-        "اللص",
-        "التاجر"
+        "thief",
+        "merchant"
        ],
-       "visual_prompt": "The merchant points toward the market entrance where armed guards with spears are blocking the path, stalls and wooden crates around them, panic on the merchant's face."
+       "visual_prompt": "Merchant grabbing the thief's arm, listening to a distant sound of armor, market alley entrance with dust swirling, tense lighting."
       },
       {
        "n": 8,
-       "speaker": "اللص",
+       "speaker": "thief",
        "speaker_name": "اللص",
-       "line": "لقد طوقوا المكان تماماً، لا يوجد مخرج من الجهة الأمامية يا تاجر، هل تعرف طريقاً خلفياً؟",
+       "line": "لقد تتبعونا! انظر، جنود الوزير يغلقون مداخل السوق من كل جانب يا تاجر!",
        "characters_in_scene": [
-        "اللص",
-        "التاجر"
+        "thief",
+        "merchant"
        ],
-       "visual_prompt": "The thief crouches behind a wooden cart piled with textiles, looking at the guards, the market alley is becoming tense and silent, bright shafts of light hitting the dust."
+       "visual_prompt": "Thief pulling down his masked scarf, looking at the market entrance, soldiers in uniforms appearing through the crowd, market alley scene, dramatic tension."
       },
       {
        "n": 9,
-       "speaker": "التاجر",
+       "speaker": "merchant",
        "speaker_name": "التاجر",
-       "line": "لا مخرج، لقد أغلقوا كل الأزقة، نحن محاصرون بين الحراس وجدران السوق العالية!",
+       "line": "لقد وقعنا في الفخ، السيوف مسلولة نحونا، ماذا سنفعل والخريطة في أيدينا؟",
        "characters_in_scene": [
-        "اللص",
-        "التاجر"
+        "thief",
+        "merchant"
        ],
-       "visual_prompt": "The merchant leans against a stone wall, looking desperate, guards are visible in the distance closing in, flickering market lanterns starting to glow as day fades."
+       "visual_prompt": "Merchant looking terrified at the surrounding guards, the thief holding the map tightly, market alley, soldiers encircling them, sunset casting orange light."
       },
       {
        "n": 10,
-       "speaker": "اللص",
+       "speaker": "thief",
        "speaker_name": "اللص",
-       "line": "يظهر حراس الوزير فجأة ويحاصرون السوق، فكيف سيخرج اللص والتاجر من هذا المأزق؟",
+       "line": "يظهر حراس الوزير فجأة ويحاصرون السوق، فكيف سنخرج يا تاجر من هذا المأزق؟",
        "characters_in_scene": [
-        "اللص",
-        "التاجر"
+        "thief",
+        "merchant"
        ],
-       "visual_prompt": "A wide angle shot of the market alley completely surrounded by armored guards with drawn swords, the thief and merchant standing together in the center, high stakes, dramatic lighting."
+       "visual_prompt": "The thief and merchant back-to-back in the center of the market alley, surrounded by armed guards with tall hats, the map held aloft, extreme wide shot of the trap closing in."
       }
      ]
     },
@@ -1920,149 +1932,144 @@
      "n": 2,
      "summary": "يواجه جزر وفلفل الشمندر، لكنه يهرب بسرعة نحو دهليز مظلم، تاركاً وراءه أثراً من الغبار الأرجواني. تلتقي بهم العجوز ثوم وتكشف لهم أنها شهدت أحداثاً مماثلة في شبابها وتعرف الطريق لمخبأ سري تحت الخزانة.",
      "ending": "هل ستنجح العجوز ثوم في توجيههما للمخبأ قبل أن يختفي الشمندر بالبذور للأبد؟",
-     "caption": "كشف النقاب عن خيانة الشمندر! انطلق جزر وفلفل في رحلة محفوفة بالمخاطر داخل دهاليز السوق المظلمة. هل ستكون العجوز ثوم هي طوق النجاة؟",
+     "caption": "مواجهة حاسمة في دهاليز السوق المظلمة! جزر وفلفل يواجهان خائناً غير متوقع. هل ستكشف العجوز ثوم أسرار الماضي؟",
      "hashtags": [
       "#مؤامرة_المخزن_السفلي",
       "#مغامرات_الخضروات",
       "#قصص_أطفال",
-      "#خيانة_في_السوق",
-      "#قصص_مشوقة",
-      "#حكاية_جزر_وفلفل"
+      "#غموض",
+      "#جزر_وفلفل",
+      "#خيانة"
      ],
-     "hook": "خيانة صادمة في السوق!",
+     "hook": "الخائن بيننا.. من سرق البذور؟",
      "teaser": "هل ستنجح العجوز ثوم في توجيههما للمخبأ؟",
-     "call_to_action": "ماذا تتوقعون أن تجدوا خلف باب القبو السري؟ شاركونا توقعاتكم في التعليقات!",
-     "best_post_time": null,
+     "call_to_action": "ماذا تتوقعون أن تجدوا في المخبأ السري؟ اكتبوا في التعليقات!",
+     "best_post_time": "19:00-21:00 بتوقيت القاهرة، حيث يزداد تفاعل الأطفال والعائلات بعد العشاء.",
      "scenes": [
       {
        "n": 1,
        "speaker": "narrator",
        "speaker_name": "narrator",
-       "line": "تتلاشى خيوط الأمان حين ينكشف وجه الشمندر الحقيقي خلف ستار الليل البهيم.",
+       "line": "تتلاشى الظلال وتنكشف هوية السارق في قلب السوق المظلم بينما يهرب نحو المجهول.",
        "characters_in_scene": [
-        "جزر",
-        "فلفل",
-        "شمندر"
+        "carrot",
+        "pepper",
+        "beet"
        ],
-       "visual_prompt": "Close-up of the Beetroot minister sneering, his face illuminated by a ghostly purple glow, with Carrot and Pepper looking shocked in the background of the night market, wooden stalls and crates surrounding them."
+       "visual_prompt": "Close-up of Carrot and Pepper looking shocked at Beet who is holding a glowing seed bag, purple dust trails behind him, Night Market stalls in the background, dramatic lighting."
       },
       {
        "n": 2,
-       "speaker": "جزر",
+       "speaker": "carrot",
        "speaker_name": "جزر",
-       "line": "توقف أيها الشمندر، نحن نعلم أنك من سرقت بذورنا النادرة من السوق!",
+       "line": "توقف أيها الشمندر! لقد كشفنا أمرك، سلم البذور فوراً قبل أن نضطر لاستخدام سيوفنا!",
        "characters_in_scene": [
-        "جزر",
-        "فلفل",
-        "شمندر"
+        "carrot",
+        "pepper",
+        "beet"
        ],
-       "visual_prompt": "Carrot pointing his small wooden sword at the fleeing Beetroot in the night market, empty vegetable crates knocked over, moonlight hitting the cobbled ground."
+       "visual_prompt": "Carrot pointing his wooden sword at Beet, Pepper standing beside him, Night Market street with overturned crates and flickering lanterns, tense atmosphere."
       },
       {
        "n": 3,
-       "speaker": "شمندر",
+       "speaker": "beet",
        "speaker_name": "شمندر",
-       "line": "لن تمسكا بي أبداً يا حمقى، هذه البذور ستجعلني الحاكم الأوحد لهذا السوق!",
+       "line": "لن تمسكوا بي أبداً يا حمقى، هذه البذور ستجعلني الحاكم الوحيد لهذا السوق!",
        "characters_in_scene": [
-        "جزر",
-        "فلفل",
-        "شمندر"
+        "beet"
        ],
-       "visual_prompt": "Beetroot laughing maliciously while standing near a dark cellar door, purple dust clouds swirling around his feet, night market background, flickering oil lamp."
+       "visual_prompt": "Beet smirking while running towards a dark alleyway entrance, purple smoke swirling around his feet, Night Market cobblestones, shadowy corners."
       },
       {
        "n": 4,
-       "speaker": "جزر",
-       "speaker_name": "جزر",
-       "line": "انظر يا فلفل، لقد ترك أثراً من الغبار الأرجواني المتوهج نحو ذلك الدهليز المظلم!",
+       "speaker": "pepper",
+       "speaker_name": "فلفل",
+       "line": "انظر! لقد اختفى داخل ذلك الدهليز المظلم، يجب أن نلحق به قبل أن يغلق الباب السري!",
        "characters_in_scene": [
-        "جزر",
-        "فلفل"
+        "carrot",
+        "pepper"
        ],
-       "visual_prompt": "Carrot and Pepper looking down at glowing purple footprints on the floor leading to a dark tunnel, cellar entrance, rustic wooden wall background."
+       "visual_prompt": "Pepper pointing at a narrow dark opening behind a wooden crate in the Night Market, Carrot looking hesitant but determined, dusty air."
       },
       {
        "n": 5,
-       "speaker": "فلفل",
-       "speaker_name": "فلفل",
-       "line": "يجب أن نلحق به بسرعة قبل أن يغلق الباب السري ويضيع أثر البذور للأبد!",
+       "speaker": "garlic",
+       "speaker_name": "ثوم",
+       "line": "توقفا يا صغيري! لا تندفعا نحو الظلام بلا حذر، فالشمندر أعد أفخاخاً لا تعرفانها.",
        "characters_in_scene": [
-        "جزر",
-        "فلفل"
+        "carrot",
+        "pepper",
+        "garlic"
        ],
-       "visual_prompt": "Pepper gesturing urgently toward the dark tunnel, his red bandana flapping slightly, dark cellar interior, damp stone walls."
+       "visual_prompt": "Grandmother Garlic emerging from the shadows leaning on her cane, lilac shawl visible, holding a lantern, behind her the entrance to the cellar, night scene."
       },
       {
        "n": 6,
-       "speaker": "ثوم",
-       "speaker_name": "ثوم",
-       "line": "توقفا يا صغيري، لا تندفعا نحو الظلام دون حذر، فأنا أعرف ما يخبئه هذا المكان.",
+       "speaker": "carrot",
+       "speaker_name": "جزر",
+       "line": "العجوز ثوم! هل تعرفين إلى أين يتجه هذا الشرير؟ نحن نطارد سارق بذور المحاصيل!",
        "characters_in_scene": [
-        "جزر",
-        "فلفل",
-        "ثوم"
+        "carrot",
+        "garlic"
        ],
-       "visual_prompt": "Garlic grandmother standing with her cane, wearing her lilac shawl, glasses reflecting the dim light, appearing suddenly from the corner of the cellar."
+       "visual_prompt": "Carrot looking surprised at Garlic, cellar stairs in the background, dimly lit with stone walls, mossy textures."
       },
       {
        "n": 7,
-       "speaker": "جزر",
-       "speaker_name": "جزر",
-       "line": "جدتي ثوم! كيف عرفتِ مكاننا وهل تعلمين ماذا يفعل الشمندر في الداخل؟",
+       "speaker": "garlic",
+       "speaker_name": "ثوم",
+       "line": "رأيت هذا منذ سنوات طويلة، الشمندر لا يسرق فقط، إنه يزرع الخراب في قلب الأرض.",
        "characters_in_scene": [
-        "جزر",
-        "فلفل",
-        "ثوم"
+        "garlic",
+        "pepper"
        ],
-       "visual_prompt": "Carrot looking surprised at Garlic, cellar background with cobwebs and dusty shelves, warm light focused on Garlic."
+       "visual_prompt": "Garlic looking grave, tapping her cane on the floor, Pepper listening intently in the dimly lit cellar hallway."
       },
       {
        "n": 8,
-       "speaker": "ثوم",
-       "speaker_name": "ثوم",
-       "line": "لقد رأيت هذا في شبابي، فالشمندر يطمع في قوة البذور القديمة منذ عقود.",
+       "speaker": "pepper",
+       "speaker_name": "فلفل",
+       "line": "هل تقصدين أن هناك مخبأً سرياً تحت هذه الخزانة العتيقة؟ يجب أن نعرف كيف نصل إليه!",
        "characters_in_scene": [
-        "جزر",
-        "فلفل",
-        "ثوم"
+        "pepper",
+        "garlic"
        ],
-       "visual_prompt": "Garlic pointing her cane toward a hidden lever in the wall, focused expression, cellar with old barrels in the background."
+       "visual_prompt": "Pepper looking at an old wooden cabinet against the stone wall of the cellar, Garlic nodding slowly, flickering torchlight on walls."
       },
       {
        "n": 9,
-       "speaker": "ثوم",
+       "speaker": "garlic",
        "speaker_name": "ثوم",
-       "line": "يوجد ممر سري خلف هذه الخزانة يقود مباشرة إلى قلب مخبئه تحت الأرض.",
+       "line": "نعم، اعرف المدخل الخفي، لكن الشمندر يسرع الآن لزرع البذور في التربة المظلمة.",
        "characters_in_scene": [
-        "جزر",
-        "فلفل",
-        "ثوم"
+        "garlic",
+        "carrot",
+        "pepper"
        ],
-       "visual_prompt": "Garlic pushing aside a large wooden crate revealing a hidden stone passage, tunnel darkness visible inside, cellar setting."
+       "visual_prompt": "Garlic pointing her cane towards a hidden lever behind the cabinet, Carrot and Pepper looking worried, cellar background."
       },
       {
        "n": 10,
-       "speaker": "فلفل",
-       "speaker_name": "فلفل",
-       "line": "أرجوكِ يا جدتي، أرشدينا للطريق الصحيح قبل أن يكتمل طقس الشمندر الشرير!",
+       "speaker": "carrot",
+       "speaker_name": "جزر",
+       "line": "الوقت يداهمنا يا ثوم، أرشديني إلى الطريق، لن نسمح له بتدمير سوقنا الحبيب!",
        "characters_in_scene": [
-        "جزر",
-        "فلفل",
-        "ثوم"
+        "carrot",
+        "garlic"
        ],
-       "visual_prompt": "Pepper looking into the secret tunnel with apprehension, Garlic standing firmly at the entrance, cold blue lighting from the hidden passage."
+       "visual_prompt": "Carrot standing tall with his wooden sword, looking at Garlic, urgent expression, cellar shadows."
       },
       {
        "n": 11,
-       "speaker": "ثوم",
+       "speaker": "garlic",
        "speaker_name": "ثوم",
        "line": "هل ستنجح العجوز ثوم في توجيههما للمخبأ قبل أن يختفي الشمندر بالبذور للأبد؟",
        "characters_in_scene": [
-        "جزر",
-        "فلفل",
-        "ثوم"
+        "garlic",
+        "carrot",
+        "pepper"
        ],
-       "visual_prompt": "Close-up of Garlic looking intensely at the tunnel, Carrot and Pepper ready to enter, high tension, dramatic shadows in the dark cellar."
+       "visual_prompt": "Garlic looking directly at the camera with a worried expression, Carrot and Pepper behind her waiting for instructions, dark cellar background, Part 2 cliffhanger."
       }
      ]
     },
