@@ -21,6 +21,25 @@ VOICE = os.getenv("STORY_VOICE", "ar-EG-ShakirNeural")
 GAP = 0.45
 
 STORIES = {
+    "buruj": {
+        "title": "أصحاب الأخدود",
+        "sources": ["سورة البروج: ٤-٨، ١١"],
+        "reciter": "ar.alafasy",
+        "scenes": [
+            {"n": "في زمن بعيد، حفر قومٌ أخدودًا في الأرض، وأشعلوا فيه نارًا ذات وقود.",
+             "bg": "fire"},
+            {"n": "", "v": (85, "4-5"), "bg": "fire"},
+            {"n": "قعدوا حول النار، وهم على ما يفعلون بالمؤمنين شهود.",
+             "bg": "fire"},
+            {"n": "", "v": (85, "6-7"), "bg": "fire"},
+            {"n": "وما كان ذنب المؤمنين عندهم إلا أنهم آمنوا بالله العزيز الحميد.",
+             "bg": "rays"},
+            {"n": "", "v": (85, "8"), "bg": "rays"},
+            {"n": "أما الذين آمنوا وعملوا الصالحات، فلهم جنات تجري من تحتها الأنهار.",
+             "bg": "dawn"},
+            {"n": "", "v": (85, "11"), "bg": "dawn"},
+        ],
+    },
     "kahf": {
         "title": "أصحاب الكهف",
         "sources": ["سورة الكهف: ١٠-١٧، ٢٥-٢٦", "تفسير ابن كثير"],
@@ -128,7 +147,25 @@ def bg_dawn(path):
     img = R._vignette(img, 0.45)
     R._scrim(img).save(path, quality=95); return path
 
-BGS = {"town": bg_town, "cave": bg_cave, "sleep": bg_sleep, "rays": bg_rays, "dawn": bg_dawn}
+
+def bg_fire(path):
+    img = _grad([(0.0, (10, 6, 6)), (0.45, (46, 14, 8)), (0.78, (120, 42, 10)), (1.0, (210, 96, 18))])
+    img = img.filter(ImageFilter.GaussianBlur(1.2))
+    d = ImageDraw.Draw(img, "RGBA")
+    rnd = random.Random(85)
+    for k in range(240):
+        x = rnd.uniform(0, BW); y = rnd.uniform(BH * 0.55, BH)
+        r = rnd.uniform(1.0, 3.2) * (1 + (y / BH))
+        a = int(90 + 150 * (y / BH))
+        d.ellipse([x - r, y - r, x + r, y + r], fill=(255, int(170 + 60 * rnd.random()), 60, a))
+    lay = Image.new("RGBA", (BW, BH), (0, 0, 0, 0))
+    dl = ImageDraw.Draw(lay)
+    dl.rectangle([0, BH * 0.80, BW, BH], fill=(255, 140, 40, 40))
+    img = Image.alpha_composite(img.convert("RGBA"), lay.filter(ImageFilter.GaussianBlur(28))).convert("RGB")
+    img = R._vignette(img, 0.55)
+    img.save(path); return path
+
+BGS = {"town": bg_town, "fire": bg_fire, "cave": bg_cave, "sleep": bg_sleep, "rays": bg_rays, "dawn": bg_dawn}
 
 def background(work, name):
     p = os.path.join(work, "sbg_%s.jpg" % name)
@@ -138,23 +175,39 @@ def background(work, name):
 
 
 # ---------------------------------------------------------------- voice
-def tts(text, dst, tries=4):
+_EDGE_OK = [True]
+
+
+def tts(text, dst, tries=2):
+    """Narration voice. edge-tts first (free), gTTS as the fallback: the edge service
+    started returning no audio for religious Arabic phrases, so we fall back and stop
+    retrying edge for the rest of the run."""
     if os.path.exists(dst) and os.path.getsize(dst) > 6000:
         return dst
     last = None
-    for k in range(tries):
-        try:
-            subprocess.run([sys.executable, "-m", "edge_tts", "--voice", VOICE, "--rate=-4%",
-                            "--text", text, "--write-media", dst], check=True,
-                           timeout=90, capture_output=True)
-            if os.path.getsize(dst) > 6000:
-                return dst
-            last = "tiny file"
-        except Exception as e:
-            last = e
-        time.sleep(2 + 2 * k)
-        if os.path.exists(dst) and os.path.getsize(dst) <= 6000:
-            os.remove(dst)
+    if _EDGE_OK[0]:
+        for k in range(tries):
+            try:
+                subprocess.run([sys.executable, "-m", "edge_tts", "--voice", VOICE, "--rate=-4%",
+                                "--text", text, "--write-media", dst], check=True,
+                               timeout=90, capture_output=True)
+                if os.path.getsize(dst) > 6000:
+                    return dst
+                last = "tiny file"
+            except Exception as e:
+                last = e
+            time.sleep(1 + k)
+            if os.path.exists(dst) and os.path.getsize(dst) <= 6000:
+                os.remove(dst)
+        _EDGE_OK[0] = False
+        R.log("edge-tts gave no audio; switching to gTTS for the rest of this run")
+    try:
+        from gtts import gTTS
+        gTTS(text=text, lang="ar").save(dst)
+        if os.path.getsize(dst) > 6000:
+            return dst
+    except Exception as e:
+        last = e
     raise RuntimeError("tts failed: %s" % last)
 
 
@@ -189,7 +242,30 @@ def render_story(spec, work="/tmp/story_work", out=None, log=R.log):
 
     for i, sc in enumerate(spec["scenes"]):
         bgp = background(work, sc.get("bg", "cave"))
-        # 1) narration
+        # 1) narration (a scene may carry only a verse)
+        if not sc.get("n"):
+            v0 = sc.get("v")
+            if v0:
+                s0 = R.fetch_surah(v0[0])
+                a0, a1 = R.parse_range(v0[1], s0["count"])
+                ay0 = [x for x in s0["ayahs"] if a0 <= x["i"] <= a1]
+                mp3s0 = [R.ayah_audio(spec.get("reciter", "ar.husary"), x["g"], work) for x in ay0]
+                parts0 = [R.norm_audio(m, os.path.join(work, "v%d_%d.wav" % (i, x["i"])), 0.15) for m, x in zip(mp3s0, ay0)]
+                vd0 = sum(R.dur(p) for p in parts0)
+                cat0 = os.path.join(work, "v%d.wav" % i)
+                with open(os.path.join(work, "vc%d.txt" % i), "w") as f:
+                    for p in parts0:
+                        f.write("file '%s'\n" % os.path.abspath(p))
+                R.sh(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i",
+                      os.path.join(work, "vc%d.txt" % i), "-c", "copy", cat0])
+                clips.append(seg(bgp, int(round(vd0 * FPS)), os.path.join(work, "s%d_v.mp4" % i), i % 2 == 0))
+                audios.append(cat0)
+                txt0 = "\\N".join(R.wrap_rtl(" ".join(x["text"] for x in ay0), 86, 900))
+                beats.append({"t0": t + 0.1, "t1": t + vd0 - 0.15, "style": "Verse", "text": txt0, "y": 1150, "raw": True})
+                t += vd0
+                log("scene %d/%d (verse only) %.1fs" % (i + 1, len(spec["scenes"]), t))
+                continue
+            continue
         mp3 = tts(sc["n"], os.path.join(work, "n%d.mp3" % i))
         wav = R.norm_audio(mp3, os.path.join(work, "n%d.wav" % i), GAP)
         d = R.dur(wav)
