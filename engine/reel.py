@@ -353,6 +353,11 @@ def build_ass(path, surah, ayah_segments, reciter_label, total, end_title="تا�
 
 # ---------------------------------------------------------------- render
 def segment(bg, nframes, out, zoom_in=True):
+    if str(bg).lower().endswith((".mp4", ".mov", ".webm")):
+        sh(["ffmpeg", "-y", "-loglevel", "error", "-stream_loop", "-1", "-i", bg, "-t", "%.3f" % (nframes / FPS),
+            "-vf", "scale=%d:%d:force_original_aspect_ratio=increase,crop=%d:%d,fps=%d,format=yuv420p" % (W, H, W, H, FPS),
+            "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-an", out])
+        return out
     z0, z1 = (1.0, 1.09) if zoom_in else (1.09, 1.0)
     vf = ("zoompan=z='%.3f+(%.3f)*on/%d':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)'"
           ":d=%d:s=%dx%d:fps=%d" % (z0, z1 - z0, max(1, nframes - 1), nframes, W, H, FPS))
@@ -372,7 +377,7 @@ def silence(d, dst):
     return dst
 
 def render(surah, a, b, reciter="ar.alafasy", work="/tmp/reel_work", out=None,
-           title=None, desc=None, tags=None, end_title="تابعنا للمزيد", ass_file=None, log=log):
+           title=None, desc=None, tags=None, end_title="تابعنا للمزيد", ass_file=None, bg_url=None, log=log):
     os.makedirs(work, exist_ok=True)
     out = out or os.path.join(work, "reel.mp4")
     if b - a + 1 > MAX_AYAHS:
@@ -383,7 +388,15 @@ def render(surah, a, b, reciter="ar.alafasy", work="/tmp/reel_work", out=None,
         raise RuntimeError("no ayahs in range")
 
     bgs = backgrounds(work)
-    pex = pexels_background(work)
+    if bg_url:
+        stock = os.path.join(work, "stock_bg.mp4")
+        if not os.path.exists(stock):
+            http_get(bg_url, stock)
+        bgs = [stock] * 3
+        log("background: stock footage", bg_url)
+        pex = None
+    else:
+        pex = pexels_background(work)
     if pex:
         log("background: pexels stock footage")
     else:
@@ -438,6 +451,10 @@ def render(surah, a, b, reciter="ar.alafasy", work="/tmp/reel_work", out=None,
     log("wrote %s  (%.1fs)" % (out, dur(out)))
 
     meta = make_meta(surah, ayahs, reciter, title, desc, tags)
+    try:
+        meta["ass"] = open(ass, encoding="utf-8").read()
+    except Exception:
+        pass
     json.dump(meta, open(os.path.splitext(out)[0] + ".json", "w", encoding="utf-8"),
               ensure_ascii=False, indent=1)
     return out, meta
@@ -493,6 +510,7 @@ def main(argv=None):
     ap.add_argument("--tags", default=None, help="comma separated")
     ap.add_argument("--ass", default=None, help="use this ASS file instead of building one")
     ap.add_argument("--ass-b64", default=None, help="base64 ASS from an upstream builder")
+    ap.add_argument("--bg-url", default=None, help="stock background video URL (Pexels etc.)")
     o = ap.parse_args(argv)
     s = fetch_surah(o.surah)
     a, b = parse_range(o.ayahs, s["count"])
@@ -507,7 +525,7 @@ def main(argv=None):
     out, meta = render(s, a, b, o.reciter, o.work, o.out, end_title=o.end_title,
                        title=o.title or (g or {}).get("title"),
                        desc=o.desc or (g or {}).get("description"),
-                       tags=tags, ass_file=ass_file)
+                       tags=tags, ass_file=ass_file, bg_url=o.bg_url)
     log(json.dumps(meta, ensure_ascii=False)[:400])
 
 if __name__ == "__main__":
