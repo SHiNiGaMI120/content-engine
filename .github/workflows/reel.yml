@@ -71,7 +71,7 @@ jobs:
           echo "duration=${d}s size=$((s/1024))KB" | tee -a "$GITHUB_STEP_SUMMARY"
           cat out/reel.json >> "$GITHUB_STEP_SUMMARY" || true
 
-      - name: encrypt the reel (this repo is public: no plain video is ever stored)
+      - name: "encrypt the reel (public repo: no plain video is stored)"
         if: always()
         env:
           ARTIFACT_KEY: ${{ secrets.ARTIFACT_KEY }}
