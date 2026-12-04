@@ -1,0 +1,719 @@
+{
+  "name": "Quran reels (free) — AlQuran Cloud → Gemini → GitHub render",
+  "nodes": [
+    {
+      "parameters": {
+        "content": "## Quran reels, free stack\n\n**What this flow does**\n1. daily (or manual) trigger\n2. surah text from AlQuran Cloud (free, no key)\n3. pick the ayahs\n4. background: Pexels if `PEXELS_API_KEY` is set, else the render draws its own\n5. subtitle styles (ASS)\n6. title/description/tags: Gemini if `GEMINI_API_KEY`, else a template\n7. trigger the GitHub Actions render (`reel.yml`)\n8. wait, poll until the run finishes\n9. read the result (metadata + the timed ASS the render produced)\n10. Facebook Page / YouTube nodes: **disabled by default**\n\n**Env vars needed in n8n**\n`GITHUB_TOKEN` (repo scope on content-engine), optional `PEXELS_API_KEY`, `GEMINI_API_KEY`, `FB_PAGE_ID`, `FB_PAGE_TOKEN`.\n\n**Nothing posts unless you turn it on** and the user says انشر.",
+        "height": 620,
+        "width": 480
+      },
+      "id": "n01",
+      "name": "Setup notes",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        -560,
+        -60
+      ]
+    },
+    {
+      "parameters": {
+        "content": "## Publishing is off by default\n\nBoth publish nodes are disabled:\n* **Facebook Page video** needs `FB_PAGE_ID` + `FB_PAGE_TOKEN` (Page token with `pages_manage_posts`) **and** `host_mp4 = true` in Settings, because the Graph API wants a public file url (the render's temporary release asset).\n* **YouTube upload** needs the YouTube OAuth credential in n8n.\n\nFor review only, leave both off: the render returns the metadata + the timed ASS, and the mp4 stays an encrypted artifact in the Actions run (1 day).",
+        "height": 420,
+        "width": 420
+      },
+      "id": "n02",
+      "name": "Gate notes",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        2100,
+        -60
+      ]
+    },
+    {
+      "parameters": {},
+      "id": "n03",
+      "name": "Manual test",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        -560,
+        620
+      ]
+    },
+    {
+      "parameters": {
+        "rule": {
+          "interval": [
+            {
+              "field": "days",
+              "daysInterval": 1,
+              "triggerAtHour": 9,
+              "triggerAtMinute": 0
+            }
+          ]
+        }
+      },
+      "id": "n04",
+      "name": "Daily 09:00 (off)",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.2,
+      "position": [
+        -560,
+        800
+      ],
+      "disabled": true
+    },
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "a1",
+              "name": "surah",
+              "value": "105",
+              "type": "string"
+            },
+            {
+              "id": "a2",
+              "name": "ayahs",
+              "value": "1-5",
+              "type": "string"
+            },
+            {
+              "id": "a3",
+              "name": "reciter",
+              "value": "ar.alafasy",
+              "type": "string"
+            },
+            {
+              "id": "a4",
+              "name": "end_title",
+              "value": "تابعنا للمزيد",
+              "type": "string"
+            },
+            {
+              "id": "a5",
+              "name": "bg_query",
+              "value": "night sky stars mosque",
+              "type": "string"
+            },
+            {
+              "id": "a6",
+              "name": "owner",
+              "value": "SHiNiGaMI120",
+              "type": "string"
+            },
+            {
+              "id": "a7",
+              "name": "repo",
+              "value": "content-engine",
+              "type": "string"
+            },
+            {
+              "id": "a8",
+              "name": "workflow_file",
+              "value": "reel.yml",
+              "type": "string"
+            },
+            {
+              "id": "a9",
+              "name": "ref",
+              "value": "main",
+              "type": "string"
+            },
+            {
+              "id": "a10",
+              "name": "upload_youtube",
+              "value": "false",
+              "type": "string"
+            },
+            {
+              "id": "a11",
+              "name": "post_facebook",
+              "value": "false",
+              "type": "string"
+            },
+            {
+              "id": "a12",
+              "name": "host_mp4",
+              "value": "false",
+              "type": "string"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "id": "n05",
+      "name": "Settings",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        -320,
+        700
+      ]
+    },
+    {
+      "parameters": {
+        "url": "=https://api.alquran.cloud/v1/surah/{{ $json.surah }}/quran-simple",
+        "options": {
+          "response": {
+            "response": {
+              "responseFormat": "json"
+            }
+          }
+        }
+      },
+      "id": "n06",
+      "name": "Fetch surah (AlQuran Cloud)",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        -60,
+        700
+      ]
+    },
+    {
+      "parameters": {
+        "jsCode": "// pick the ayahs for this reel from the AlQuran Cloud payload\nconst s = $('Settings').first().json;\nconst d = $json.data;\nconst all = d.ayahs.map(a => ({ i: a.numberInSurah, g: a.number, text: a.text.trim() }));\nconst spec = String(s.ayahs || '').trim();\nlet a0 = 1, a1 = all.length;\nconst m = spec.match(/^(\\d+)\\s*[-\\u2013]\\s*(\\d+)$/);\nif (m) { a0 = +m[1]; a1 = +m[2]; } else if (/^\\d+$/.test(spec)) { a0 = a1 = +spec; }\na0 = Math.max(1, Math.min(a0, all.length));\na1 = Math.max(a0, Math.min(a1, all.length));\nlet picked = all.filter(x => x.i >= a0 && x.i <= a1);\nif (picked.length > 12) picked = picked.slice(0, 12);   // one reel stays short\nreturn [{ json: {\n  surah_number: d.number, surah_name: d.name, surah_en: d.englishName,\n  ayah_range: a0 + '-' + a1, ayahs: picked, count: picked.length\n} }];"
+      },
+      "id": "n07",
+      "name": "Pick ayahs",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        200,
+        700
+      ]
+    },
+    {
+      "parameters": {
+        "jsCode": "// background: Pexels stock footage when a free key is set, otherwise the render draws its own art\nconst key = $env.PEXELS_API_KEY || '';\nconst q = $('Settings').first().json.bg_query || 'night sky stars mosque';\nlet bg_url = '';\nif (key) {\n  try {\n    const r = await this.helpers.httpRequest({\n      url: 'https://api.pexels.com/videos/search',\n      qs: { query: q, orientation: 'portrait', per_page: 8, size: 'medium' },\n      headers: { Authorization: key }, json: true\n    });\n    const files = [];\n    for (const v of (r.videos || [])) for (const f of (v.video_files || [])) if ((f.height || 0) >= 1280) files.push(f);\n    files.sort((a, b) => a.height - b.height);\n    if (files.length) bg_url = files[0].link;\n  } catch (e) { bg_url = ''; }\n}\nreturn [{ json: { ...$json, bg_url, bg_source: bg_url ? 'pexels' : 'generated' } }];"
+      },
+      "id": "n08",
+      "name": "Background (Pexels if key)",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        460,
+        700
+      ]
+    },
+    {
+      "parameters": {
+        "jsCode": "// subtitle LOOK lives here (styles). The TIMING comes back from the render,\n// because only the render knows how long each ayah's recitation actually is.\nconst head = \"[Script Info]\\nScriptType: v4.00+\\nPlayResX: 1080\\nPlayResY: 1920\\nWrapStyle: 2\\nScaledBorderAndShadow: yes\\n\\n[V4+ Styles]\\nFormat: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding\\nStyle: Ayah,Noto Sans Arabic,104,&H00FFFFFF,&H000000FF,&H00000000,&H78000000,-1,0,0,0,100,100,0,0,1,8,3,5,70,70,0,1\\nStyle: Surah,Noto Sans Arabic,60,&H0080D7FF,&H000000FF,&H00000000,&H96000000,-1,0,0,0,100,100,0,0,1,5,2,8,40,40,92,1\\nStyle: Reciter,Noto Sans Arabic,40,&H00C8D0DC,&H000000FF,&H00000000,&H96000000,0,0,0,0,100,100,0,0,1,3,0,8,40,40,172,1\\nStyle: Num,Noto Sans Arabic,54,&H0080D7FF,&H000000FF,&H00000000,&H96000000,-1,0,0,0,100,100,0,0,1,4,0,5,60,60,0,1\\nStyle: Intro,Noto Sans Arabic,108,&H0080D7FF,&H000000FF,&H00000000,&H96000000,-1,0,0,0,100,100,0,0,1,7,3,5,60,60,0,1\\nStyle: IntroSub,Noto Sans Arabic,48,&H00DCDCD2,&H000000FF,&H00000000,&H96000000,0,0,0,0,100,100,0,0,1,4,0,5,60,60,0,1\\nStyle: End,Noto Sans Arabic,92,&H00FFFFFF,&H000000FF,&H00000000,&H96000000,-1,0,0,0,100,100,0,0,1,8,3,5,60,60,0,1\\nStyle: EndSub,Noto Sans Arabic,52,&H00C8D0DC,&H000000FF,&H00000000,&H96000000,0,0,0,0,100,100,0,0,1,4,0,5,60,60,0,1\\n\\n[Events]\\nFormat: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text\\n\";\nreturn [{ json: { ...$json, ass_header_b64: Buffer.from(head, 'utf8').toString('base64') } }];"
+      },
+      "id": "n09",
+      "name": "Subtitle styles (ASS)",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        720,
+        700
+      ]
+    },
+    {
+      "parameters": {
+        "jsCode": "// title + description + tags: Gemini free tier when a key is set, otherwise a clean template\nconst s = $('Pick ayahs').first().json;\nconst key = $env.GEMINI_API_KEY || '';\nlet title = '', description = '', tags = [];\nif (key) {\n  try {\n    const prompt = 'اكتب JSON فقط بالشكل {\"title\":\"عنوان أقل من 70 حرفاً\",\"description\":\"وصف من 3 أسطر\",\"tags\":[\"هاشتاج\"]} '\n      + 'لريل قرآني من سورة ' + s.surah_en + '، الآيات ' + s.ayah_range + '، تلاوة مع نص الآيات على الشاشة.';\n    const r = await this.helpers.httpRequest({\n      method: 'POST',\n      url: 'https://generativelanguage.googleapis.com/v1beta/models/gemini-3.1-flash-lite:generateContent',\n      headers: { 'x-goog-api-key': key, 'Content-Type': 'application/json' },\n      body: { contents: [{ parts: [{ text: prompt }] }] }, json: true\n    });\n    const txt = (r.candidates?.[0]?.content?.parts?.[0]?.text || '').replace(/```json|```/g, '').trim();\n    const j = JSON.parse(txt);\n    title = j.title || ''; description = j.description || '';\n    tags = Array.isArray(j.tags) ? j.tags : [];\n  } catch (e) { /* fall through to the template */ }\n}\nif (!title) title = 'سورة ' + s.surah_en + ' | الآيات ' + s.ayah_range;\nif (!description) description = 'تلاوة ' + s.surah_name + '، الآيات ' + s.ayah_range + '.\\n\\n'\n  + s.ayahs.map(a => a.text).join('\\n') + '\\n\\n#قرآن #تلاوة #shorts';\nif (!tags.length) tags = ['قرآن', 'تلاوة', 'quran', 'recitation', 'shorts', s.surah_en];\nreturn [{ json: { ...s, title, description, tags: tags.join(','),\n  bg_url: $('Background').first().json.bg_url,\n  ass_header_b64: $('Subtitle styles (ASS)').first().json.ass_header_b64 } }];"
+      },
+      "id": "n10",
+      "name": "Gemini title/desc/tags",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        980,
+        700
+      ]
+    },
+    {
+      "parameters": {
+        "jsCode": "const s = $('Settings').first().json;\nreturn [{ json: { ...$json,\n  owner: s.owner, repo: s.repo, workflow_file: s.workflow_file, ref: s.ref,\n  end_title: s.end_title,\n  upload_youtube: String(s.upload_youtube), post_facebook: String(s.post_facebook),\n  host_mp4: String(s.host_mp4) } }];"
+      },
+      "id": "n11",
+      "name": "Prepare payload",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        1240,
+        700
+      ]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "=https://api.github.com/repos/{{ $json.owner }}/{{ $json.repo }}/actions/workflows/{{ $json.workflow_file }}/dispatches",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "Authorization",
+              "value": "=Bearer {{ $env.GITHUB_TOKEN }}"
+            },
+            {
+              "name": "Accept",
+              "value": "application/vnd.github+json"
+            },
+            {
+              "name": "X-GitHub-Api-Version",
+              "value": "2022-11-28"
+            }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify({ ref: $json.ref, inputs: { surah: String($json.surah_number), ayahs: String($json.ayah_range), reciter: String($json.reciter || 'ar.alafasy'), title: $json.title, description: $json.description, tags: $json.tags, end_title: $json.end_title, bg_url: $json.bg_url || '', ass_header_b64: $json.ass_header_b64, upload_youtube: $json.upload_youtube, post_facebook: $json.post_facebook, host_mp4: $json.host_mp4 } }) }}",
+        "options": {
+          "response": {
+            "response": {
+              "fullResponse": true,
+              "neverError": true
+            }
+          }
+        }
+      },
+      "id": "n12",
+      "name": "Trigger GitHub render",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        1500,
+        700
+      ]
+    },
+    {
+      "parameters": {
+        "amount": 4,
+        "unit": "minutes"
+      },
+      "id": "n13",
+      "name": "Wait for render",
+      "type": "n8n-nodes-base.wait",
+      "typeVersion": 1.1,
+      "position": [
+        1760,
+        700
+      ]
+    },
+    {
+      "parameters": {
+        "url": "=https://api.github.com/repos/{{ $('Prepare payload').first().json.owner }}/{{ $('Prepare payload').first().json.repo }}/actions/workflows/{{ $('Prepare payload').first().json.workflow_file }}/runs?per_page=1",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "Authorization",
+              "value": "=Bearer {{ $env.GITHUB_TOKEN }}"
+            },
+            {
+              "name": "Accept",
+              "value": "application/vnd.github+json"
+            }
+          ]
+        },
+        "options": {
+          "response": {
+            "response": {
+              "responseFormat": "json"
+            }
+          }
+        }
+      },
+      "id": "n14",
+      "name": "Check render status",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        2000,
+        700
+      ]
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "loose",
+            "version": 2
+          },
+          "conditions": [
+            {
+              "id": "c1",
+              "leftValue": "={{ $json.workflow_runs[0].status }}",
+              "rightValue": "completed",
+              "operator": {
+                "type": "string",
+                "operation": "equals"
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      },
+      "id": "n15",
+      "name": "Finished?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.2,
+      "position": [
+        2240,
+        700
+      ]
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "loose",
+            "version": 2
+          },
+          "conditions": [
+            {
+              "id": "c2",
+              "leftValue": "={{ $json.workflow_runs[0].conclusion }}",
+              "rightValue": "success",
+              "operator": {
+                "type": "string",
+                "operation": "equals"
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      },
+      "id": "n16",
+      "name": "Succeeded?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.2,
+      "position": [
+        2480,
+        700
+      ]
+    },
+    {
+      "parameters": {
+        "url": "=https://raw.githubusercontent.com/{{ $('Prepare payload').first().json.owner }}/{{ $('Prepare payload').first().json.repo }}/main/data/reels/latest.json",
+        "options": {
+          "response": {
+            "response": {
+              "responseFormat": "json"
+            }
+          }
+        }
+      },
+      "id": "n17",
+      "name": "Get result (metadata + ASS)",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        2720,
+        560
+      ]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "=https://graph.facebook.com/v21.0/{{ $env.FB_PAGE_ID }}/videos",
+        "sendQuery": true,
+        "queryParameters": {
+          "parameters": [
+            {
+              "name": "file_url",
+              "value": "=https://github.com/{{ $('Prepare payload').first().json.owner }}/{{ $('Prepare payload').first().json.repo }}/releases/download/reel-tmp-{{ $('Check render status').first().json.workflow_runs[0].id }}/reel.mp4"
+            },
+            {
+              "name": "description",
+              "value": "={{ $('Get result (metadata + ASS)').first().json.description }}"
+            },
+            {
+              "name": "access_token",
+              "value": "={{ $env.FB_PAGE_TOKEN }}"
+            }
+          ]
+        },
+        "options": {
+          "response": {
+            "response": {
+              "responseFormat": "json"
+            }
+          }
+        }
+      },
+      "id": "n18",
+      "name": "Facebook Page video (off)",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        2980,
+        560
+      ],
+      "disabled": true
+    },
+    {
+      "parameters": {
+        "resource": "video",
+        "operation": "upload",
+        "title": "={{ $('Get result (metadata + ASS)').first().json.title }}",
+        "regionCode": "EG",
+        "categoryId": "22",
+        "options": {
+          "description": "={{ $('Get result (metadata + ASS)').first().json.description }}",
+          "privacyStatus": "private"
+        }
+      },
+      "id": "n19",
+      "name": "Upload to YouTube (off)",
+      "type": "n8n-nodes-base.youTube",
+      "typeVersion": 1,
+      "position": [
+        2980,
+        760
+      ],
+      "disabled": true
+    },
+    {
+      "parameters": {
+        "chatId": "={{ $env.TELEGRAM_CHAT_ID }}",
+        "text": "=ريل جديد جاهز: {{ $('Get result (metadata + ASS)').first().json.title }}",
+        "additionalFields": {}
+      },
+      "id": "n20",
+      "name": "Notify Telegram (off)",
+      "type": "n8n-nodes-base.telegram",
+      "typeVersion": 1.2,
+      "position": [
+        3240,
+        660
+      ],
+      "disabled": true
+    },
+    {
+      "parameters": {},
+      "id": "n21",
+      "name": "Render failed",
+      "type": "n8n-nodes-base.noOp",
+      "typeVersion": 1,
+      "position": [
+        2720,
+        900
+      ]
+    }
+  ],
+  "connections": {
+    "Manual test": {
+      "main": [
+        [
+          {
+            "node": "Settings",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Daily 09:00 (off)": {
+      "main": [
+        [
+          {
+            "node": "Settings",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Settings": {
+      "main": [
+        [
+          {
+            "node": "Fetch surah (AlQuran Cloud)",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Fetch surah (AlQuran Cloud)": {
+      "main": [
+        [
+          {
+            "node": "Pick ayahs",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Pick ayahs": {
+      "main": [
+        [
+          {
+            "node": "Background (Pexels if key)",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Background (Pexels if key)": {
+      "main": [
+        [
+          {
+            "node": "Subtitle styles (ASS)",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Subtitle styles (ASS)": {
+      "main": [
+        [
+          {
+            "node": "Gemini title/desc/tags",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Gemini title/desc/tags": {
+      "main": [
+        [
+          {
+            "node": "Prepare payload",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Prepare payload": {
+      "main": [
+        [
+          {
+            "node": "Trigger GitHub render",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Trigger GitHub render": {
+      "main": [
+        [
+          {
+            "node": "Wait for render",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Wait for render": {
+      "main": [
+        [
+          {
+            "node": "Check render status",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Check render status": {
+      "main": [
+        [
+          {
+            "node": "Finished?",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Finished?": {
+      "main": [
+        [
+          {
+            "node": "Succeeded?",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Wait for render",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Succeeded?": {
+      "main": [
+        [
+          {
+            "node": "Get result (metadata + ASS)",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Render failed",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Get result (metadata + ASS)": {
+      "main": [
+        [
+          {
+            "node": "Facebook Page video (off)",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Facebook Page video (off)": {
+      "main": [
+        [
+          {
+            "node": "Upload to YouTube (off)",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Upload to YouTube (off)": {
+      "main": [
+        [
+          {
+            "node": "Notify Telegram (off)",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "pinData": {},
+  "versionId": "quran-reels-v1",
+  "meta": {
+    "templateCredsSetupCompleted": false
+  },
+  "tags": []
+}

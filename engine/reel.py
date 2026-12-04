@@ -327,7 +327,7 @@ def wrap_rtl(text, size, maxw):
 
 AR_DIGITS = str.maketrans("0123456789", "٠١٢٣٤٥٦٧٨٩")
 
-def build_ass(path, surah, ayah_segments, reciter_label, total, end_title="تابعنا للمزيد", intro=INTRO):
+def build_ass(path, surah, ayah_segments, reciter_label, total, end_title="تابعنا للمزيد", intro=INTRO, header=None):
     ev = []
     # intro title card
     ev.append("Dialogue: 3,%s,%s,Intro,,0,0,0,,{\\fad(350,320)\\pos(540,880)}%s" % (tstamp(0.15), tstamp(intro - 0.10), surah["name"]))
@@ -348,7 +348,7 @@ def build_ass(path, surah, ayah_segments, reciter_label, total, end_title="تا�
     ev.append("Dialogue: 2,%s,%s,End,,0,0,0,,{\\fad(400,400)\\pos(540,850)}%s" % (tstamp(e0), tstamp(total - 0.2), end_title))
     ev.append("Dialogue: 2,%s,%s,EndSub,,0,0,0,,{\\fad(400,400)\\pos(540,985)}%s" % (
         tstamp(e0 + 0.2), tstamp(total - 0.2), surah["name"]))
-    open(path, "w", encoding="utf-8").write(ASS_HEAD + "\n".join(ev) + "\n")
+    open(path, "w", encoding="utf-8").write((header or ASS_HEAD) + "\n".join(ev) + "\n")
     return path
 
 # ---------------------------------------------------------------- render
@@ -377,7 +377,8 @@ def silence(d, dst):
     return dst
 
 def render(surah, a, b, reciter="ar.alafasy", work="/tmp/reel_work", out=None,
-           title=None, desc=None, tags=None, end_title="تابعنا للمزيد", ass_file=None, bg_url=None, log=log):
+           title=None, desc=None, tags=None, end_title="تابعنا للمزيد", ass_file=None, bg_url=None,
+           ass_header=None, log=log):
     os.makedirs(work, exist_ok=True)
     out = out or os.path.join(work, "reel.mp4")
     if b - a + 1 > MAX_AYAHS:
@@ -443,7 +444,7 @@ def render(surah, a, b, reciter="ar.alafasy", work="/tmp/reel_work", out=None,
         ass = ass_file                      # subtitles built upstream (n8n) win
         log("subtitles: upstream ASS", ass)
     else:
-        ass = build_ass(os.path.join(work, "subs.ass"), surah, segments, rec_label, total, end_title)
+        ass = build_ass(os.path.join(work, "subs.ass"), surah, segments, rec_label, total, end_title, header=ass_header)
     sh(["ffmpeg", "-y", "-loglevel", "error", "-i", os.path.join(work, "v.mp4"),
         "-i", os.path.join(work, "a.wav"), "-vf", "ass=%s" % ass,
         "-c:v", "libx264", "-preset", "veryfast", "-crf", "22", "-pix_fmt", "yuv420p",
@@ -511,6 +512,7 @@ def main(argv=None):
     ap.add_argument("--ass", default=None, help="use this ASS file instead of building one")
     ap.add_argument("--ass-b64", default=None, help="base64 ASS from an upstream builder")
     ap.add_argument("--bg-url", default=None, help="stock background video URL (Pexels etc.)")
+    ap.add_argument("--ass-header-b64", default=None, help="ASS header/styles built upstream (base64)")
     o = ap.parse_args(argv)
     s = fetch_surah(o.surah)
     a, b = parse_range(o.ayahs, s["count"])
@@ -521,11 +523,12 @@ def main(argv=None):
     if not ass_file and o.ass_b64:
         ass_file = os.path.join(o.work, "upstream.ass")
         open(ass_file, "wb").write(base64.b64decode(o.ass_b64))
+    hdr = base64.b64decode(o.ass_header_b64).decode("utf-8") if o.ass_header_b64 else None
     tags = [t.strip() for t in o.tags.split(",") if t.strip()] if o.tags else (g or {}).get("tags")
     out, meta = render(s, a, b, o.reciter, o.work, o.out, end_title=o.end_title,
                        title=o.title or (g or {}).get("title"),
                        desc=o.desc or (g or {}).get("description"),
-                       tags=tags, ass_file=ass_file, bg_url=o.bg_url)
+                       tags=tags, ass_file=ass_file, bg_url=o.bg_url, ass_header=hdr)
     log(json.dumps(meta, ensure_ascii=False)[:400])
 
 if __name__ == "__main__":

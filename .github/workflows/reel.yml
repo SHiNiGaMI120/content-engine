@@ -13,9 +13,11 @@ on:
       tags:           {description: "comma separated tags (blank = default set)", required: false}
       ass_b64:        {description: "ASS subtitles built upstream by n8n (base64, optional)", required: false}
       bg_url:         {description: "stock background video URL (Pexels etc.), blank = generated art", required: false}
+      ass_header_b64: {description: "ASS styles/header built upstream by n8n (base64), optional", required: false}
       end_title:      {description: "end card line", required: false, default: "تابعنا للمزيد"}
       upload_youtube: {description: "true = upload to YouTube as PRIVATE (only after the user approves)", required: false, default: "false"}
       host_mp4:       {description: "true = also publish a temporary release asset a downstream tool can fetch", required: false, default: "false"}
+      post_facebook:  {description: "true = post the reel to the Facebook Page (only after the user approves)", required: false, default: "false"}
 permissions:
   contents: write
   actions: read
@@ -48,6 +50,7 @@ jobs:
           IN_ASS: ${{ inputs.ass_b64 }}
           IN_END: ${{ inputs.end_title }}
           IN_BG: ${{ inputs.bg_url }}
+          IN_ASSHDR: ${{ inputs.ass_header_b64 }}
         run: |
           mkdir -p out/work
           python - <<'PY'
@@ -61,7 +64,7 @@ jobs:
                "--end-title", os.environ.get("IN_END") or "تابعنا للمزيد"]
           for env, flag in (("IN_TITLE", "--title"), ("IN_DESC", "--desc"),
                             ("IN_TAGS", "--tags"), ("IN_ASS", "--ass-b64"),
-                            ("IN_BG", "--bg-url")):
+                            ("IN_BG", "--bg-url"), ("IN_ASSHDR", "--ass-header-b64")):
               if os.environ.get(env):
                   a += [flag, os.environ[env]]
           reel.main(a)
@@ -123,13 +126,37 @@ jobs:
           PY
           echo "youtube: https://youtu.be/$(cat out/uploaded.txt)" >> "$GITHUB_STEP_SUMMARY"
 
+      - name: post to the Facebook Page (only when asked)
+        if: ${{ inputs.post_facebook == 'true' }}
+        env:
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
+        run: |
+          python - <<'PY'
+          import json
+          from engine import facebook
+          m = json.load(open("out/reel.json", encoding="utf-8"))
+          try:
+              vid = facebook.post_reel("out/reel.mp4", m["description"])
+              print("facebook reel:", vid)
+          except Exception as e:
+              print("reels failed, falling back to a plain page video:", e)
+              vid = facebook.post_video("out/reel.mp4", m["description"])
+              print("facebook video:", vid)
+          open("out/facebook.txt", "w").write(vid)
+          link = facebook.permalink(vid) or ""
+          print("facebook link:", link)
+          PY
+          echo "facebook: $(cat out/facebook.txt)" >> "$GITHUB_STEP_SUMMARY"
+
       - name: keep the metadata (never the video)
         if: always()
         run: |
           mkdir -p data/reels
           [ -f out/reel.json ] && cp out/reel.json "data/reels/$(date -u +%Y%m%dT%H%M%SZ).json" || true
           [ -f out/reel.json ] && cp out/reel.json data/reels/latest.json || true
-          [ -f out/uploaded.txt ] && echo "{\"video\":\"$(cat out/uploaded.txt)\"}" > "data/reels/$(date -u +%Y%m%dT%H%M%SZ).upload.json" || true
+          [ -f out/uploaded.txt ] && echo "{\"youtube\":\"$(cat out/uploaded.txt)\"}" > "data/reels/$(date -u +%Y%m%dT%H%M%SZ).upload.json" || true
+          [ -f out/facebook.txt ] && echo "{\"facebook\":\"$(cat out/facebook.txt)\"}" > "data/reels/$(date -u +%Y%m%dT%H%M%SZ).fb.json" || true
           git config user.name bot; git config user.email bot@users.noreply.github.com
           git add data/reels || true
           git commit -m "reel: surah ${{ inputs.surah }} ${{ inputs.ayahs }}" || true
