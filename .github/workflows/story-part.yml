@@ -1,0 +1,74 @@
+name: story-part
+run-name: story part ${{ inputs.story_id }}
+# Builds the NEXT part of an existing story (or plans a new one) with the free providers.
+# Nothing is posted: the mp4 goes out as a short-lived artifact only.
+on:
+  workflow_dispatch:
+    inputs:
+      story_id: {description: "existing story id (blank = plan a new one)", required: false}
+      niche:    {description: "niche for a new story", required: false}
+      idea:     {description: "one-line idea for a new story", required: false}
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - name: install
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg fonts-noto-core
+          pip install -r requirements.txt
+      - name: build the part
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
+          CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
+          POLLINATIONS_API_KEY: ${{ secrets.POLLINATIONS_API_KEY }}
+          AGNES_API_KEY: ${{ secrets.AGNES_API_KEY }}
+          STORY_ID: ${{ inputs.story_id }}
+          NICHE: ${{ inputs.niche }}
+          IDEA: ${{ inputs.idea }}
+          ENGINE_DATA: data
+        run: |
+          mkdir -p out
+          python - <<'PY'
+          import os, sys, shutil
+          sys.path.insert(0, os.getcwd())
+          from engine import story
+          sid = os.environ.get("STORY_ID")
+          if sid:
+              s = story.load(sid)
+          else:
+              s = story.plan(os.environ["NICHE"], idea=os.environ.get("IDEA") or None)
+          print("story:", s["id"], s.get("title"), "parts:", s.get("total_parts"), flush=True)
+          p = story.make_next(s)
+          print("VIDEO", p, flush=True)
+          shutil.copy(p, "out/part.mp4")
+          d = os.path.dirname(p)
+          if os.path.exists(os.path.join(d, "meta.json")):
+              shutil.copy(os.path.join(d, "meta.json"), "out/meta.json")
+          open("out/story.txt", "w").write(s["id"])
+          PY
+      - name: report
+        run: |
+          d=$(ffprobe -v error -show_entries format=duration -of csv=p=0 out/part.mp4)
+          s=$(stat -c%s out/part.mp4)
+          echo "story=$(cat out/story.txt) duration=${d}s size=$((s/1024))KB" | tee -a "$GITHUB_STEP_SUMMARY"
+          head -c 1500 out/meta.json >> "$GITHUB_STEP_SUMMARY" 2>/dev/null || true
+      - name: keep the state (never the video)
+        if: always()
+        run: |
+          git config user.name bot; git config user.email bot@users.noreply.github.com
+          git add data/stories || true
+          git commit -m "story: next part" || true
+          for i in 1 2 3; do git pull --rebase --autostash && git push && break || sleep 5; done
+      - name: upload the part (artifact only, 3 days)
+        uses: actions/upload-artifact@v4
+        with:
+          name: story-part
+          path: out/*
+          if-no-files-found: ignore
+          retention-days: 3

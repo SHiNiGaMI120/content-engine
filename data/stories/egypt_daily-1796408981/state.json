@@ -1,0 +1,81 @@
+{
+ "id": "egypt_daily-1796408981",
+ "niche": "egypt_daily",
+ "style": "3D animated Pixar-style cartoon humans, vertical 9:16, warm realistic Cairo alley (hara), tea shop, microbus, balconies with laundry, golden evening light",
+ "voice": "ar-EG-ShakirNeural",
+ "rate": "+2%",
+ "title": "مهمة البحث الضائع",
+ "total_parts": 3,
+ "characters": [
+  {
+   "id": "student",
+   "name": "الطالب",
+   "look": "12 year old Egyptian schoolboy in uniform with backpack",
+   "voice": "egy_child",
+   "role": "ally",
+   "lib": true,
+   "vspec": [
+    "ar-EG-SalmaNeural",
+    "-4%",
+    "+8Hz"
+   ],
+   "gv": "Puck",
+   "gstyle": "a lively 12 year old boy",
+   "gender": "m",
+   "grounded": "Child with a slim build, short brown hair, and large brown eyes, wearing a white short-sleeved collared shirt with a red collar, dark blue trousers, black shoes, and carrying a blue backpack."
+  },
+  {
+   "id": "teacher",
+   "name": "الأستاذة",
+   "look": "Egyptian schoolteacher woman in headscarf, glasses, ruler and books",
+   "voice": "egy_f",
+   "role": "ally",
+   "lib": true,
+   "vspec": [
+    "ar-EG-SalmaNeural",
+    "+0%",
+    "+8Hz"
+   ],
+   "gv": "Sulafat",
+   "gstyle": "a strict but kind schoolteacher",
+   "gender": "f",
+   "grounded": "Adult woman of average build wearing a beige cardigan over a white blouse, a dark grey midi skirt, round glasses, and a patterned headscarf, holding a stack of books in one hand and a wooden ruler in the other, with brown loafers on her feet."
+  },
+  {
+   "id": "doorman",
+   "name": "البواب",
+   "look": "elderly Egyptian doorman in galabeya and white cap",
+   "voice": "egy_m",
+   "role": "ally",
+   "grounded": "Elderly man with a medium build, a short grey beard, and a white kufi cap, wearing a long-sleeved, loose-fitting olive-green thobe and dark brown sandals."
+  },
+  {
+   "id": "baker",
+   "name": "الخباز",
+   "look": "cheerful Egyptian baker with flour on his face and a tray of bread",
+   "voice": "egy_m",
+   "role": "ally",
+   "grounded": "Adult male baker with a medium build, short dark hair and facial stubble, wearing a white skullcap, a beige short-sleeved tunic, a matching beige apron, and beige pants, holding a circular metal tray filled with freshly baked bread rolls while wearing brown slide sandals."
+  }
+ ],
+ "parts": [
+  {
+   "n": 1,
+   "summary": "يصل الطالب إلى بيته مجهداً ليجد شنطته خاوية من كشكول البحث المدرسي الهام الذي يجب تسليمه غداً. يصرخ الطالب في الحارة: 'ضاع مستقبلي!'، بينما يسمعه البواب وهو يمسح مدخل العمارة.",
+   "ending": "هل رأى البواب الشنطة قبل أن يأخذها أحد عمال النظافة؟"
+  },
+  {
+   "n": 2,
+   "summary": "يخبر البواب الطالب أنه وجد شنطة بالفعل ووضعها بجانب فرن الخباز ليحميها من المطر. يهرول الطالب إلى المخبز، لكن الخباز يخبره أنه رأى كشكولاً كبيراً، لكنه لا يعرف أين ذهب وسط زحمة الزبائن.",
+   "ending": "هل وقع الكشكول في يد شخص غريب أم أخذه الخباز ليخبئه في مكان آمن؟"
+  },
+  {
+   "n": 3,
+   "summary": "يظهر الخباز الكشكول وهو مغلف بورق نظيف لحمايته من الدقيق، ويشرح أنه ظنه كتاب طبخ ضائع. يركض الطالب إلى المدرسة ليجد الأستاذة تقف أمام الباب تنتظر الطلبات.",
+   "ending": "هل ستقبل الأستاذة البحث رغم تأخره، وما هو الدرس الذي تعلمه الطالب عن ترتيب أولوياته؟"
+  }
+ ],
+ "final_resolution": "تقبل الأستاذة البحث بابتسامة بعد أن عرفت قصة تعاون أهل الحارة. يدرك الطالب أن الحفاظ على الأمانة هو مسؤولية جماعية، وأن الصدق مع الأستاذة هو أول طريق النجاح. الدرس المستفاد: 'في التعاون، نجد ما ضاع منا، وبالمسؤولية نحافظ على ما نملك'.",
+ "done": [],
+ "recaps": []
+}
