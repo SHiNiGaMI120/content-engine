@@ -65,10 +65,25 @@ jobs:
           git add data/stories || true
           git commit -m "story: next part" || true
           for i in 1 2 3; do git pull --rebase --autostash && git push && break || sleep 5; done
-      - name: upload the part (artifact only, 3 days)
+      - name: "encrypt the part (public repo: no plain video is ever stored, not even in an artifact)"
+        if: always()
+        env:
+          ARTIFACT_KEY: ${{ secrets.ARTIFACT_KEY }}
+        run: |
+          mkdir -p enc
+          if [ -z "$ARTIFACT_KEY" ]; then echo "ARTIFACT_KEY is not set: refusing to store a plain video"; exit 1; fi
+          [ -f out/part.mp4 ] && openssl enc -aes-256-cbc -pbkdf2 -salt -pass env:ARTIFACT_KEY \
+            -in out/part.mp4 -out enc/part.mp4.enc
+          ls -la enc
+
+      - name: upload the encrypted part (artifact only, 3 days)
+        if: always()
         uses: actions/upload-artifact@v4
         with:
           name: story-part
-          path: out/*
+          path: |
+            enc/*.enc
+            out/meta.json
+            out/story.txt
           if-no-files-found: ignore
           retention-days: 3
