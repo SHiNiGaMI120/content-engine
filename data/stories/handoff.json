@@ -2077,158 +2077,141 @@
      "n": 3,
      "summary": "يدخل الأبطال المخبأ السري تحت الخزانة ليجدوا الشمندر يحاول زرع البذور في تربة مظلمة للسيطرة على السوق. تستخدم ثوم عصاها لفتح ضوء كاشف يضعف تأثير سحر الشمندر، ويقوم جزر وفلفل باستعادة كيس البذور.",
      "ending": "تتم استعادة البذور لأهل السوق، ويتم نفي الشمندر بعيداً عن أراضي الخضروات.",
-     "caption": "خاتمة مؤامرة المخزن السفلي! هل سينجو السوق من مخطط الشمندر الشرير؟ شاهدوا كيف استعاد أبطالنا الأمل.",
+     "caption": "خاتمة مؤامرة المخزن السفلي! هل نجح جزر وفلفل في حماية السوق من شر الشمندر؟ شاهدوا كيف استعادت الخضروات أملها.",
      "hashtags": [
-      "#مغامرة",
-      "#خضروات",
+      "#مغامرات_الخضروات",
       "#قصص_أطفال",
+      "#مؤامرة_المخزن",
       "#خيال",
-      "#قصة_قصيرة",
-      "#عدالة",
-      "#مؤامرة_المخزن"
+      "#حكايات",
+      "#قصص_عربية"
      ],
-     "hook": "الشمندر يزرع الظلام!",
+     "hook": "الشمندر يغزو السوق سراً!",
      "teaser": "عادت الحياة لساحة السوق من جديد.",
-     "call_to_action": "من هو بطلك المفضل في هذه القصة؟ شاركنا في التعليقات!",
+     "call_to_action": "ما أكثر شخصية أعجبتك في هذه المغامرة؟ شاركنا رأيك في التعليقات!",
      "best_post_time": null,
      "scenes": [
       {
        "n": 1,
        "speaker": "narrator",
        "speaker_name": "narrator",
-       "line": "في أعماق المخبأ السري، يوشك الشمندر على زرع بذور الفساد للأبد.",
+       "line": "في أعماق القبو المظلم، يوشك الشمندر على زرع بذور الفوضى الأبدية.",
        "characters_in_scene": [
-        "beet",
-        "carrot",
-        "pepper",
-        "garlic"
+        "beet"
        ],
-       "visual_prompt": "Close-up of the Beetroot's glowing magenta hands hovering over a dark, pulsating soil patch inside a damp cellar, shadows dancing on stone walls, dramatic lighting from above."
+       "visual_prompt": "Close-up of Beet's face, eyes glowing with dark purple magic, holding a glowing seed in a damp, shadowy underground cellar filled with wooden crates and cobwebs, dim moonlight filtering through cracks."
       },
       {
        "n": 2,
        "speaker": "carrot",
        "speaker_name": "جزر",
-       "line": "يا شمندر، توقف عن هذا العبث فوراً، فأنا أرى بذورنا النادرة بين يديك الملطختين بالتراب!",
+       "line": "توقف يا شمندر، هذه البذور ليست ملكاً لك لتسلب حرية هذا السوق!",
        "characters_in_scene": [
         "carrot",
-        "beet",
-        "pepper",
-        "garlic"
+        "beet"
        ],
-       "visual_prompt": null
+       "visual_prompt": "Carrot pointing his small wooden sword at Beet in the center of the dark cellar, shelves with rotted produce in the background, dimly lit by a single flickering torch."
       },
       {
        "n": 3,
        "speaker": "beet",
        "speaker_name": "شمندر",
-       "line": "لقد فات الأوان يا جزر، فبمجرد لمس هذه التربة، سأمتلك السوق وأجعل الجميع خدماً لمملكتي الأرجوانية!",
+       "line": "أنتم لا تفهمون شيئاً، هذه التربة المظلمة ستمنحني القوة لحكم السوق بأكمله!",
        "characters_in_scene": [
         "beet",
-        "carrot"
+        "carrot",
+        "pepper"
        ],
-       "visual_prompt": null
+       "visual_prompt": "Beet stands over a patch of black, glowing soil on the floor, waving his robes, Pepper and Carrot look on with determination."
       },
       {
        "n": 4,
-       "speaker": "garlic",
-       "speaker_name": "ثوم",
-       "line": "لا تستهن بقوة العجوز يا شمندر، فقد رأيت الكثير من أمثالك يظنون أن الظلام يدوم!",
-       "characters_in_scene": [
-        "garlic",
-        "beet"
-       ],
-       "visual_prompt": null
-      },
-      {
-       "n": 5,
        "speaker": "pepper",
        "speaker_name": "فلفل",
-       "line": "انظروا، عصا العجوز ثوم بدأت تتوهج بضوء ساطع يمزق هذا الظلام الكئيب!",
-       "characters_in_scene": [
-        "pepper",
-        "garlic"
-       ],
-       "visual_prompt": null
-      },
-      {
-       "n": 6,
-       "speaker": "beet",
-       "speaker_name": "شمندر",
-       "line": "أوه لا، عيناي! هذا الضوء القوي يضعف سحري ويجعلني أفقد السيطرة على البذور!",
-       "characters_in_scene": [
-        "beet",
-        "garlic"
-       ],
-       "visual_prompt": null
-      },
-      {
-       "n": 7,
-       "speaker": "carrot",
-       "speaker_name": "جزر",
-       "line": "الآن يا فلفل، استعد كيس البذور قبل أن يهرب هذا المخادع إلى دهاليزه!",
-       "characters_in_scene": [
-        "carrot",
-        "pepper"
-       ],
-       "visual_prompt": null
-      },
-      {
-       "n": 8,
-       "speaker": "pepper",
-       "speaker_name": "فلفل",
-       "line": "لقد أمسكت بالكيس يا جزر، البذور في أمان ولن يلمسها الشمندر مجدداً!",
+       "line": "سأوقف هذا الجنون فوراً، يا جزر، استعد لاستعادة الحقوق لأصحابها!",
        "characters_in_scene": [
         "pepper",
         "carrot"
        ],
-       "visual_prompt": null
+       "visual_prompt": "Pepper adjusting his red bandana, stepping forward with confidence, stone walls of the cellar visible, metallic tools scattered on the ground."
+      },
+      {
+       "n": 5,
+       "speaker": "beet",
+       "speaker_name": "شمندر",
+       "line": "ابتعدوا عن طريقي أيها الأغبياء، السحر الأرجواني أقوى مما تتخيلون!",
+       "characters_in_scene": [
+        "beet",
+        "pepper"
+       ],
+       "visual_prompt": "Beet chanting, purple mist swirling around his hands, flickering shadows on the damp walls of the cellar."
+      },
+      {
+       "n": 6,
+       "speaker": "garlic",
+       "speaker_name": "ثوم",
+       "line": "قوتك ليست إلا وهماً، وسأكشف الحقيقة بهذا الضوء المقدس يا شمندر!",
+       "characters_in_scene": [
+        "garlic",
+        "beet"
+       ],
+       "visual_prompt": "Garlic standing at the cellar entrance, raising her wooden cane which emits a bright, warm golden light that cuts through the purple fog."
+      },
+      {
+       "n": 7,
+       "speaker": "beet",
+       "speaker_name": "شمندر",
+       "line": "لا! الضوء يحرق عيني، كيف تجرؤين على إفساد خطتي العظيمة؟",
+       "characters_in_scene": [
+        "beet",
+        "garlic"
+       ],
+       "visual_prompt": "Beet shrinking back, shielding his eyes from the golden light emanating from Garlic's cane, magical purple sparks fading into the air."
+      },
+      {
+       "n": 8,
+       "speaker": "carrot",
+       "speaker_name": "جزر",
+       "line": "فلفل، الآن! التقط كيس البذور قبل أن يهرب هذا المخادع مجدداً!",
+       "characters_in_scene": [
+        "carrot",
+        "pepper"
+       ],
+       "visual_prompt": "Carrot rushing towards the fallen seed bag on the floor while the golden light illuminates the entire room."
       },
       {
        "n": 9,
-       "speaker": "beet",
-       "speaker_name": "شمندر",
-       "line": "اهربوا الآن، ولكن تذكروا أنني سأعود يوماً ما لأستعيد سلطتي!",
+       "speaker": "pepper",
+       "speaker_name": "فلفل",
+       "line": "أمسكت به! لن تلمس هذه البذور مجدداً يا شمندر، لقد انتهى أمرك!",
        "characters_in_scene": [
+        "pepper",
         "beet"
        ],
-       "visual_prompt": null
+       "visual_prompt": "Pepper holding the heavy burlap bag of seeds triumphantly, Beet is cornered against the stone wall, looking defeated."
       },
       {
        "n": 10,
-       "speaker": "carrot",
-       "speaker_name": "جزر",
-       "line": "لقد رحل الشمندر أخيراً، والآن لنعد إلى ساحة السوق ونعيد البذور لمكانها الصحيح.",
-       "characters_in_scene": [
-        "carrot",
-        "pepper",
-        "garlic"
-       ],
-       "visual_prompt": null
-      },
-      {
-       "n": 11,
        "speaker": "garlic",
        "speaker_name": "ثوم",
-       "line": "انظروا إلى الأرض، البذور بدأت تزدهر فوراً بفضل عنايتكم يا أبطال السوق!",
+       "line": "انظروا إلى الساحة الآن، البذور عادت لتزدهر وتملأ المكان بالأمل والحياة!",
        "characters_in_scene": [
         "garlic",
         "carrot",
         "pepper"
        ],
-       "visual_prompt": null
+       "visual_prompt": "The group standing in the sunlit market square, lush green sprouts emerging from the ground, villagers cheering in the background."
       },
       {
-       "n": 12,
-       "speaker": "pepper",
-       "speaker_name": "فلفل",
-       "line": "لقد عاد الأمل لكل سكان السوق، ونحن نعدكم أن نظل حراساً لهذا الخير دائماً.",
+       "n": 11,
+       "speaker": "carrot",
+       "speaker_name": "جزر",
+       "line": "لقد نفينا الشمندر بعيداً، والآن يمكن لسكان السوق العيش بسلام وكرامة مرة أخرى.",
        "characters_in_scene": [
-        "pepper",
         "carrot",
-        "garlic"
+        "pepper"
        ],
-       "visual_prompt": null
+       "visual_prompt": "Carrot and Pepper standing together under the bright sun, a thriving garden behind them, peaceful market atmosphere."
       }
      ]
     }
