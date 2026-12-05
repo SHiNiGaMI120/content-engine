@@ -44,144 +44,133 @@
   "n": 1,
   "summary": "يقدم الوزير خريطة قديمة للسلطان مدعياً أنها تقود إلى كنز أسطوري في قلب الصحراء القاحلة، بينما يراقب اللص المشهد من خلف الستائر. يقرر اللص سرقة الخريطة ليلاً لحماية السلطان من مجهول لا يطمئن له.",
   "ending": "بينما يفر اللص بالخريطة، يلاحظ وجود رموز غريبة على حواف الورق، فهل الخريطة مجرد فخ مميت؟",
-  "hook": "خريطة الموت تنتظر السلطان!",
+  "hook": "خريطة تقود إلى الموت؟",
   "teaser": "هل الخريطة مجرد فخ مميت؟",
-  "caption": "خريطة الصحراء الملعونة ليست مجرد ورق قديم، بل هي بداية لمؤامرة تهدد حياة السلطان! هل سيتمكن اللص من كشف الوزير قبل فوات الأوان؟",
+  "caption": "خريطة مسمومة أم كنز ضائع؟ السلطان في خطر والوزير يخطط لشيء مريب! تابعوا مغامرة اللص الجريء لإنقاذ المملكة من مؤامرة الصحراء.",
   "hashtags": [
-   "#مؤامرة",
+   "#قصص_عربية",
+   "#مغامرات",
    "#السلطان",
-   "#صحراء",
+   "#مؤامرة",
    "#غموض",
-   "#قصة_قصيرة",
-   "#خيال",
-   "#مغامرة"
+   "#الصحراء_الملعونة",
+   "#حكايات_خيالية"
   ],
-  "call_to_action": "هل تعتقد أن الوزير يخطط لشر؟ أخبرنا في التعليقات!",
+  "call_to_action": "هل تعتقد أن الخريطة فخ؟ شاركونا توقعاتكم في التعليقات!",
   "best_post_time": null,
   "scenes": [
    {
     "n": 1,
     "speaker": "narrator",
     "speaker_name": "narrator",
-    "line": "خريطة غامضة تظهر في القصر، والوزير ينسج خيوط مؤامرته في الظلام.",
+    "line": "بينما يزين الطمع القصور، ينسج الوزير فخاً مميتاً يهدد حياة السلطان الطيب.",
     "characters_in_scene": [
-     "سلطان",
-     "وزير"
+     "sultan",
+     "vizier"
     ],
-    "visual": "Extreme close-up on the weathered, glowing edges of an ancient map held by a scheming vizier with a tall teal hat inside the opulent, candlelit palace hall.",
-    "motion": "Extreme close-up pans slowly over the glowing map edges while the vizier's fingers trace the ancient, weathered parchment surface."
+    "visual": "Close-up of the Vizier's sinister eyes watching the Sultan from the shadows in the palace hall, flickering candlelight, tense atmosphere.",
+    "motion": "Camera zooms slowly into the Vizier’s narrow eyes. Flickering candle light casts shifting shadows across the ornate, dark palace hall walls."
    },
    {
     "n": 2,
     "speaker": "vizier",
     "speaker_name": "الوزير",
-    "line": null,
+    "line": "يا مولاي السلطان، هذه الخريطة القديمة ستدلك على كنوز الصحراء التي لم يراها بشر من قبل.",
     "characters_in_scene": [
-     "سلطان",
-     "وزير"
+     "sultan",
+     "vizier"
     ],
-    "visual": "The thin vizier with a pointed beard gestures towards a parchment map spread on a low wooden table before the kind, plump Sultan in his large white jeweled turban.",
-    "motion": "Camera pulls back to show the vizier pointing at the map while the Sultan leans forward, observing the golden palace table."
+    "visual": "The Vizier holding an old, weathered parchment in front of the plump Sultan, palace hall interior with ornate carpets and golden pillars.",
+    "motion": "Camera pans right as the Vizier unfolds the parchment. The Sultan leans in, surrounded by golden pillars and intricate carpet patterns."
    },
    {
     "n": 3,
     "speaker": "sultan",
     "speaker_name": "السلطان",
-    "line": null,
+    "line": "يا للروعة! سأرسل رحلة استكشافية فوراً، فثروة بلادي تزداد بفضل حكمتك يا وزيري.",
     "characters_in_scene": [
-     "سلطان",
-     "وزير"
+     "sultan",
+     "vizier"
     ],
-    "visual": "The Sultan looks with wide, curious eyes at the map, his curly beard touching his chest, while gold ornaments glow in the warm palace light.",
-    "motion": "Camera dollies in on the Sultan's face; his eyes widen as candlelight flickers, illuminating his jeweled turban and golden ornaments."
+    "visual": "The Sultan smiling with his big white jeweled turban, looking at the map with excitement, bright palace hall light.",
+    "motion": "Camera pulls back to reveal the Sultan’s wide grin. He taps the map enthusiastically, bathed in warm, bright palace morning light."
    },
    {
     "n": 4,
     "speaker": "thief",
     "speaker_name": "اللص",
-    "line": null,
+    "line": "عيني عليك يا وزيري الماكر، سأحصل على هذه الخريطة قبل أن يخطو السلطان خطوة واحدة نحو الصحراء.",
     "characters_in_scene": [
-     "لص"
+     "thief"
     ],
-    "visual": "A cunning thief with a masked scarf hiding in the velvet curtains of the palace hall, clutching a tiny dagger, eyes fixed on the map.",
-    "motion": "Camera focuses on the thief’s masked eyes peeking through velvet curtains, his hand gripping a tiny dagger, watching the table."
+    "visual": "The thief watching from behind heavy velvet drapes, his masked scarf visible, in a dimly lit corner of the palace hall.",
+    "motion": "Camera remains static behind heavy velvet drapes. The thief’s eyes narrow as he watches the Sultan and Vizier from the shadows."
    },
    {
     "n": 5,
-    "speaker": "vizier",
-    "speaker_name": "الوزير",
-    "line": null,
+    "speaker": "thief",
+    "speaker_name": "اللص",
+    "line": "سأنتظر حلول الظلام، فالخريطة في يدي تعني نجاة السلطان من مكيدة هذا الثعلب.",
     "characters_in_scene": [
-     "وزير"
+     "thief"
     ],
-    "visual": "The thin vizier walks away with a sinister smirk, his tall teal hat casting a long, sharp shadow against the palace floor.",
-    "motion": "The vizier turns and walks away, his tall teal hat shadow stretching across the floor as he smirks in darkness."
+    "visual": "The thief crouching in the shadows, waiting for the palace guards to pass by, moonlight filtering through the high windows.",
+    "motion": "Camera follows the thief crouching low. He hides behind a pillar as moonlight beams cut through the darkness of the hall."
    },
    {
     "n": 6,
     "speaker": "thief",
     "speaker_name": "اللص",
-    "line": null,
+    "line": "السلطان يثق بالوزير ثقة عمياء، لكنني سأكشف الحقيقة مهما كان الثمن.",
     "characters_in_scene": [
-     "لص"
+     "thief"
     ],
-    "visual": "The moonlight enters the empty palace hall through high windows, illuminating the thief as he sneaks toward the table to grab the map.",
-    "motion": "Camera tracks the thief emerging from curtains into moonlight, creeping stealthily across the palace floor toward the wooden map table."
+    "visual": "The thief looking over the city from the rooftops at night, city lights and market stalls visible in the background, cool blue night tones.",
+    "motion": "Camera tilts up to the thief standing on a rooftop. He overlooks the sprawling city market, illuminated by soft blue moonlight."
    },
    {
     "n": 7,
     "speaker": "thief",
     "speaker_name": "اللص",
-    "line": null,
+    "line": "الآن! الخريطة متروكة على الطاولة، سأستغل غياب الحراس لسرقتها بلمح البصر.",
     "characters_in_scene": [
-     "لص"
+     "thief"
     ],
-    "visual": "The thief's hand trembling slightly as it touches the rough paper of the map, his tiny dagger tucked firmly into his belt.",
-    "motion": "Extreme close-up on the thief’s trembling hand reaching out to grab the map while his dagger remains secured at his waist."
+    "visual": "The thief creeping back into the palace hall, reaching for the scroll on a wooden pedestal, candle wax dripping on the floor.",
+    "motion": "Camera tracks the thief sneaking toward the pedestal. He reaches for the scroll while dripping wax creates a quiet, rhythmic sound."
    },
    {
     "n": 8,
     "speaker": "thief",
     "speaker_name": "اللص",
-    "line": null,
+    "line": "لقد نجحت، الخريطة بين يدي الآن، سأبتعد عن القصر قبل أن يكتشفوا اختفاءها.",
     "characters_in_scene": [
-     "لص"
+     "thief"
     ],
-    "visual": "The thief running across rooftops under the moonlight, the city lights flickering far below, clutching the map tightly.",
-    "motion": "Low-angle tracking shot follows the thief sprinting across dark rooftops, clutching the map tightly against the distant flickering city lights."
+    "visual": "The thief clutching the scroll tightly against his chest, running towards the palace exit, long shadows on the stone walls.",
+    "motion": "Camera follows the thief’s frantic dash toward the palace exit. He grips the scroll tightly, his silhouette stretching across stone walls."
    },
    {
     "n": 9,
     "speaker": "thief",
     "speaker_name": "اللص",
-    "line": null,
+    "line": "لحظة، ما هذه الرموز الغريبة التي تظهر بوضوح تحت ضوء القمر على حواف الورق؟",
     "characters_in_scene": [
-     "لص"
+     "thief"
     ],
-    "visual": "Close-up of the thief looking at the edges of the map where strange, glowing, dark symbols are swirling on the paper fibers.",
-    "motion": "Camera zooms in on the map held in the thief’s hands; dark, glowing symbols swirl rhythmically across the rough paper fibers."
+    "visual": "The thief stopping in a narrow market alley, holding the map open to examine the strange glowing symbols, dark brick walls around him.",
+    "motion": "Camera pans over the map in the thief’s hands. Strange glowing symbols emerge on the parchment beneath the cool night moonlight."
    },
    {
     "n": 10,
     "speaker": "thief",
     "speaker_name": "اللص",
-    "line": null,
+    "line": "هل الخريطة مجرد فخ مميت؟",
     "characters_in_scene": [
-     "لص"
+     "thief"
     ],
-    "visual": "The thief's eyes widen with fear as the glowing symbols on the map seem to pulse with a dark, magical light.",
-    "motion": "Camera focuses on the thief’s terrified face as he reacts to the pulse of magical dark light emanating from the map."
-   },
-   {
-    "n": 11,
-    "speaker": "thief",
-    "speaker_name": "اللص",
-    "line": null,
-    "characters_in_scene": [
-     "لص"
-    ],
-    "visual": "The thief staring into the dark horizon, the map burning slightly in his hand, a look of realization and dread on his face.",
-    "motion": "Camera stays on the thief’s face as he stares at the horizon while the map begins to smoke and smolder faintly."
+    "visual": "Close-up of the thief's face showing fear and confusion, the map with mysterious glowing runes is in the foreground, sharp focus.",
+    "motion": "Camera pushes into the thief’s wide-eyed face. The glowing, mysterious runes remain in sharp focus, illuminating his expression of sudden dread."
    }
   ]
  }

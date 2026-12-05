@@ -44,151 +44,142 @@
   "n": 3,
   "summary": "يقتحم اللص والتاجر قصر السلطان قبل انطلاق الرحلة، ويقدمان الأدلة على تزوير الخريطة ومخطط الوزير لإيصال السلطان لمصيدة الرمال المتحركة. يغضب السلطان ويأمر بالقبض على الوزير، ويتم كشف الحقيقة للجميع.",
   "ending": "هل يسامح السلطان اللص على سرقته للخريطة أم يعاقبه على اقتحام القصر؟",
-  "hook": "مؤامرة الوزير تنكشف الآن!",
-  "teaser": "العدل يسود والوزير يلقى جزاءه.",
-  "caption": "مغامرة اللص الجريء تنتهي بانتصار الحق! شاهد كيف تم كشف مؤامرة الخريطة الملعونة.",
+  "hook": "خيانة الوزير تنكشف أخيراً!",
+  "teaser": "تحققت العدالة ونال كل ذي حق حقه.",
+  "caption": "كشف اللص الشجاع والتاجر الأمين مؤامرة الوزير الخائن لإنقاذ السلطان من مصيدة الموت.",
   "hashtags": [
-   "#قصص_أطفال",
-   "#مغامرات",
+   "#حكاية_خرافية",
+   "#مؤامرة_الصحراء",
    "#السلطان",
-   "#حكايات",
-   "#ذكاء",
-   "#عدل",
-   "#خيانة"
+   "#عدالة",
+   "#قصص_أطفال",
+   "#خيانة",
+   "#حكمة"
   ],
-  "call_to_action": "ما أكثر شخصية أعجبتك في هذه القصة؟ شاركنا رأيك في التعليقات!",
-  "best_post_time": "18:00-20:00 بتوقيت القاهرة، حيث يزداد تفاعل العائلات والأطفال في هذا الوقت.",
+  "call_to_action": "من كان بطل القصة الحقيقي برأيكم؟ اللص أم التاجر؟",
+  "best_post_time": "20:00 Cairo time, as it is prime time for family storytelling and relaxation.",
   "scenes": [
    {
     "n": 1,
     "speaker": "narrator",
     "speaker_name": "narrator",
-    "line": "بينما يحاصر الحراس السوق، يقتحم اللص والتاجر بوابة القصر لإنقاذ السلطان من مصيدة الموت.",
+    "line": "يقتحم اللص والتاجر قصر السلطان ليوقفا الرحلة المشؤومة قبل فوات الأوان.",
     "characters_in_scene": [
      "thief",
      "merchant"
     ],
-    "visual": "Close-up of the Thief and Merchant breathless and terrified, clutching a map with strange symbols, blurred palace gates in the background, golden hour lighting.",
-    "motion": "Camera pulls back from the terrified duo. They clutch the map tightly while palace gates loom blurry and golden behind them."
+    "visual": "Close-up of the thief and merchant bursting through the ornate golden doors of the palace hall, urgent expressions, palace guards in the blurry background, golden light filtering through high arches.",
+    "motion": "Camera zooms rapidly as the thief and merchant kick open golden doors, rushing forward while guards retreat into the blurry background."
    },
    {
     "n": 2,
     "speaker": "thief",
     "speaker_name": "اللص",
-    "line": null,
+    "line": "يا مولاي السلطان، توقف! هذه الخريطة ليست سوى فخ وضعها الوزير ليرسلك إلى الرمال المتحركة!",
     "characters_in_scene": [
      "thief",
-     "merchant",
      "sultan",
      "vizier"
     ],
-    "visual": "The Thief and Merchant stand in the grand Palace Hall, golden ornate pillars, Sultan sitting on his throne, Vizier standing beside him looking nervous, bright sunlight streaming through arched windows.",
-    "motion": "Camera pans across the hall to show the Sultan on his throne. Bright sunlight highlights the ornate pillars and nervous Vizier."
+    "visual": "The thief holding the torn map out towards the plump Sultan sitting on his throne, the Vizier looking nervous in the background, palace hall, marble floors, hanging silk banners.",
+    "motion": "Camera pans from the thief's extended arm holding the map to the Sultan on his throne, with the Vizier twitching nervously behind."
    },
    {
     "n": 3,
-    "speaker": "sultan",
-    "speaker_name": "السلطان",
-    "line": null,
+    "speaker": "vizier",
+    "speaker_name": "الوزير",
+    "line": "ما هذا الهراء يا فتى؟ أيها الحراس، اقبضوا على هذا اللص الذي يتجرأ على اقتحام بلاطي!",
     "characters_in_scene": [
-     "thief",
-     "merchant",
-     "sultan",
-     "vizier"
+     "vizier",
+     "thief"
     ],
-    "visual": "The Sultan stares intensely at the Thief, his jeweled turban sparkling, holding a sceptre, the Vizier tries to hide his face behind his high teal hat.",
-    "motion": "Close-up of the Sultan holding his sceptre. The camera shifts focus to the Vizier hiding his face behind his teal hat."
+    "visual": "The thin Vizier pointing a shaky finger at the thief inside the palace hall, tall teal hat casting a shadow, expensive mosaic wall decor behind them.",
+    "motion": "Camera pulls back sharply, focusing on the Vizier's trembling finger pointing forward as he shouts, casting a long shadow on the mosaics."
    },
    {
     "n": 4,
-    "speaker": "merchant",
-    "speaker_name": "التاجر",
-    "line": null,
+    "speaker": "sultan",
+    "speaker_name": "السلطان",
+    "line": "تمهل يا وزيري، انظر بنفسك إلى خط يدك على هذه الورقة، لقد كشف التاجر خدعتك الخسيسة!",
     "characters_in_scene": [
-     "thief",
-     "merchant",
      "sultan",
-     "vizier"
+     "vizier",
+     "merchant"
     ],
-    "visual": "The Merchant spreads the map on a marble table, pointing at handwriting, the Sultan leans forward with a look of realization.",
-    "motion": "Camera tilts down as the Merchant slams the map onto the table. The Sultan leans in, eyes widening in sudden realization."
+    "visual": "The Sultan standing up, holding the map, looking sternly at the Vizier in the middle of the palace hall, the Merchant standing beside the Sultan holding a coin bag.",
+    "motion": "Camera tracks the Sultan standing up, moving toward the Vizier while the merchant stands firm, holding his coin bag in the center."
    },
    {
     "n": 5,
-    "speaker": "vizier",
-    "speaker_name": "الوزير",
-    "line": null,
+    "speaker": "merchant",
+    "speaker_name": "التاجر",
+    "line": "لقد عرفت الخط فور رؤيته، إنه خط الوزير الذي اعتدت على التعامل معه في تجارته السرية!",
     "characters_in_scene": [
-     "thief",
      "merchant",
-     "sultan",
-     "vizier"
+     "sultan"
     ],
-    "visual": "The Vizier trembling, his pointed beard quivering, trying to step backward towards the exit, guards approaching from behind.",
-    "motion": "Camera zooms in on the trembling Vizier. He steps backward, his beard quivering as armored guards enter from the hall shadows."
+    "visual": "The merchant pointing at the map in the palace hall, striped robes bright in the sunlight, the Sultan nodding slowly with a grim expression.",
+    "motion": "Camera closes in on the map held by the Sultan as the merchant points to specific handwriting, sunlight hitting their striped robes."
    },
    {
     "n": 6,
     "speaker": "sultan",
     "speaker_name": "السلطان",
-    "line": null,
+    "line": "أيها الحراس، خذوا هذا الخائن إلى الزنزانة فوراً، لن يرى نور الشمس في صحرائي مجدداً!",
     "characters_in_scene": [
-     "thief",
-     "merchant",
      "sultan",
      "vizier"
     ],
-    "visual": "The Sultan stands up in fury, pointing his finger at the Vizier, guards with long spears closing in on the Vizier.",
-    "motion": "The Sultan rises abruptly and points at the Vizier. Camera tracks the guards as they encircle the Vizier with long spears."
+    "visual": "The Sultan gesturing towards the Vizier, guards grabbing the Vizier's arms in the grand palace hall, the Vizier looking defeated, stone pillars in the background.",
+    "motion": "Camera tilts down as guards drag the struggling Vizier across the marble floor; the Sultan watches sternly from the stone pillar background."
    },
    {
     "n": 7,
-    "speaker": "thief",
-    "speaker_name": "اللص",
-    "line": null,
+    "speaker": "sultan",
+    "speaker_name": "السلطان",
+    "line": "أما أنت أيها اللص، فقد أنقذت حياتي رغم خطئك، هل تقبل أن أمنحك العفو والوسام الملكي؟",
     "characters_in_scene": [
-     "thief",
-     "sultan"
+     "sultan",
+     "thief"
     ],
-    "visual": "The Thief stands humbly with bowed head, the Sultan looks down kindly at him, the background shows the Vizier being led away.",
-    "motion": "Camera focuses on the Thief bowing. In the background, the Vizier is dragged away by guards, shifting the atmosphere to relief."
+    "visual": "The Sultan leaning down towards the thief in the palace hall, gold medallions hanging from the wall, warm ambient glow, the thief looking surprised.",
+    "motion": "Camera moves forward into a medium shot, framing the Sultan leaning toward the thief, who blinks in shock under the warm light."
    },
    {
     "n": 8,
-    "speaker": "sultan",
-    "speaker_name": "السلطان",
-    "line": null,
+    "speaker": "thief",
+    "speaker_name": "اللص",
+    "line": "أقبل العفو يا مولاي، فهدفي كان حمايتك من غدر هذا الخائن لا سرقة كنوزك!",
     "characters_in_scene": [
      "thief",
      "sultan"
     ],
-    "visual": "The Sultan handing a golden medal to the Thief, a large bag of coins on the table nearby, warm light filling the palace hall.",
-    "motion": "Close-up shot of the Sultan placing a golden medal into the Thief's palm. The coin bag reflects the warm, bright light."
+    "visual": "The thief bowing deeply in the palace hall, holding his masked scarf, the Sultan smiling kindly, golden throne visible behind.",
+    "motion": "Camera pans with the thief as he bows deeply, revealing the golden throne behind them as the Sultan smiles down with approval."
    },
    {
     "n": 9,
     "speaker": "sultan",
     "speaker_name": "السلطان",
-    "line": null,
+    "line": "وأنت أيها التاجر، بصدقك وشجاعتك، أعينك اليوم مستشاراً أميناً في بلاطي الملكي.",
     "characters_in_scene": [
-     "merchant",
-     "sultan"
+     "sultan",
+     "merchant"
     ],
-    "visual": "The Sultan gestures towards the Merchant in his striped robe, signaling his new position as advisor, the Merchant bows respectfully.",
-    "motion": "Camera tracks the Sultan gesturing toward the Merchant. The Merchant bows low, acknowledging his new role amidst the golden hall."
+    "visual": "The Sultan shaking the merchant's hand in the palace hall, bright palace interior with intricate carpets and lanterns.",
+    "motion": "Camera circles the duo as the Sultan shakes the merchant's hand, capturing the vibrant palace rugs and hanging lanterns in the background."
    },
    {
     "n": 10,
     "speaker": "merchant",
     "speaker_name": "التاجر",
-    "line": null,
+    "line": "شكراً لك يا مولاي، سأخدم بلادي بكل إخلاص وأمانة من أجل مستقبل مشرق للجميع.",
     "characters_in_scene": [
-     "thief",
      "merchant",
      "sultan"
     ],
-    "visual": "The Thief, Merchant, and Sultan standing together in the hall, everyone smiling, the atmosphere is joyful and peaceful.",
-    "motion": "Camera pulls out to a wide shot of the trio standing together. They share smiles under the peaceful glow of sunlight."
+    "visual": "The merchant smiling proudly in the palace hall, the Sultan looking satisfied, the scene feels complete and peaceful.",
+    "motion": "Camera pulls back slowly, showing the merchant smiling and the Sultan looking satisfied, creating a calm, static composition in the hall."
    }
   ]
  }
