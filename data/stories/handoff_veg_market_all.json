@@ -1,0 +1,494 @@
+{
+ "note": "سيناريو جاهز لتصوير بحركة حقيقية. كل مشهد فيه: المتحدث، الجملة الحرفية، وصف ثابت للمكان والشخصيات في اللقطة (visual)، وتوجيه حركة وكاميرا (motion). مفيش أي نشر.",
+ "publishing": "النشر مقفول لحد ما صاحب الحساب يكتب \"انشر تلقائي\" بنفسه.",
+ "story_id": "veg_market-1796409741",
+ "niche": "veg_market",
+ "title": "مؤامرة المخزن السفلي",
+ "total_parts": 3,
+ "style": "3D animated Pixar-style, vertical 9:16, warm cinematic lighting, cute vegetable/fruit-headed characters on small human bodies",
+ "characters": [
+  {
+   "id": "carrot",
+   "name": "جزر",
+   "look": "tapered carrot head with green leaves, blue tunic, small wooden sword",
+   "voice": "male1",
+   "role": "hero",
+   "ref": "data/stories/veg_market-1796409741/refs/carrot.png"
+  },
+  {
+   "id": "pepper",
+   "name": "فلفل",
+   "look": "red chili head attached to a normal body, black vest, red bandana",
+   "voice": "male1",
+   "role": "hero",
+   "ref": "data/stories/veg_market-1796409741/refs/pepper.png"
+  },
+  {
+   "id": "beet",
+   "name": "شمندر",
+   "look": "magenta beetroot head, dark red robe with gold trim, scheming minister",
+   "voice": "male1",
+   "role": "villain",
+   "ref": "data/stories/veg_market-1796409741/refs/beet.png"
+  },
+  {
+   "id": "garlic",
+   "name": "ثوم",
+   "look": "white garlic bulb head, grandmother with round glasses, lilac shawl and cane",
+   "voice": "female1",
+   "role": "ally",
+   "ref": "data/stories/veg_market-1796409741/refs/garlic.png"
+  }
+ ],
+ "parts": [
+  {
+   "n": 1,
+   "summary": "يلاحظ جزر وفلفل اختفاء بذور المحاصيل النادرة من السوق كل ليلة، ويشاهدان ظلاً غامضاً يرتدي رداءً داكناً يسلل قرب خزانة السوق الكبيرة.",
+   "ending": "هل يكتشف البطلان أن الشمندر هو من كان يسرق البذور تحت جنح الظلام؟",
+   "hook": "سرقة غامضة تحت جنح الظلام!",
+   "teaser": "هل يكتشف البطلان أن الشمندر هو السارق؟",
+   "caption": "مؤامرة غامضة تهدد سوق الخضروات! اختفاء البذور يثير الرعب، ومن يقف خلف هذا الظل؟ تابعوا الجزء الأول من مغامرة جزر وفلفل.",
+   "hashtags": [
+    "#مغامرات_الخضروات",
+    "#مؤامرة_المخزن",
+    "#قصص_أطفال",
+    "#غموض",
+    "#جزر_وفلفل",
+    "#حكايات_ممتعة"
+   ],
+   "call_to_action": "من تعتقدون أن الظل الغامض؟ شاركونا توقعاتكم في التعليقات!",
+   "best_post_time": "18:00-20:00 بتوقيت القاهرة، حيث يزداد تفاعل العائلات والأطفال في هذا الوقت.",
+   "scenes": [
+    {
+     "n": 1,
+     "speaker": "narrator",
+     "speaker_name": "narrator",
+     "line": "تختفي بذورنا النادرة كل ليلة، والظل الغامض يتربص بنا في صمت!",
+     "characters_in_scene": [
+      "carrot",
+      "pepper"
+     ],
+     "visual": "Close-up of Carrot and Pepper's frightened faces, wide eyes, peering from behind a wooden crate in the night market, dim lantern light casting long shadows, dark moody atmosphere.",
+     "motion": "Camera zooms slowly into tight close-up. Carrot and Pepper peek nervously from behind a wooden crate, eyes darting in darkness."
+    },
+    {
+     "n": 2,
+     "speaker": "carrot",
+     "speaker_name": "جزر",
+     "line": "انظر يا فلفل، انظر إلى تلك الخزانة الكبيرة، هناك ظل يتحرك خلفها!",
+     "characters_in_scene": [
+      "carrot",
+      "pepper"
+     ],
+     "visual": "Carrot pointing with his wooden sword towards a large, ornate wooden cabinet in the night market square, a dark silhouette moving near the base, crates and fruit stalls in the blurred background.",
+     "motion": "Camera pans right to follow Carrot's sword pointing. A dark silhouette shifts behind the ornate cabinet amidst dim market stalls."
+    },
+    {
+     "n": 3,
+     "speaker": "pepper",
+     "speaker_name": "فلفل",
+     "line": "أراه يا جزر، إنه يرتدي رداءً داكناً ويتحرك بخفة غريبة نحو قبو الخزانة!",
+     "characters_in_scene": [
+      "carrot",
+      "pepper"
+     ],
+     "visual": "Pepper gripping his black vest, eyes fixed on the mysterious figure in a dark cloak slipping through a small door near the heavy wooden cabinet, night market street lamps glowing softly.",
+     "motion": "Camera tracks forward. Pepper grips his vest tightly, watching a cloaked figure vanish through a small cellar door near the cabinet."
+    },
+    {
+     "n": 4,
+     "speaker": "carrot",
+     "speaker_name": "جزر",
+     "line": "يجب أن نقترب أكثر، لا يمكننا السماح له بسرقة المزيد من بذورنا النادرة!",
+     "characters_in_scene": [
+      "carrot",
+      "pepper"
+     ],
+     "visual": "Carrot and Pepper creeping stealthily between stalls in the night market, wooden sword drawn, the dark cabinet looming large and mysterious in the background.",
+     "motion": "Camera follows behind the duo as they creep stealthily between market stalls, keeping the looming wooden cabinet in the blurred distance."
+    },
+    {
+     "n": 5,
+     "speaker": "pepper",
+     "speaker_name": "فلفل",
+     "line": "هل لاحظت ذلك الوميض الأرجواني الذي تركه خلفه عند الباب؟",
+     "characters_in_scene": [
+      "carrot",
+      "pepper"
+     ],
+     "visual": "Pepper pointing at glowing purple dust on the stone floor near the cupboard, Carrot looking down with a concerned expression, moonlight reflecting on the market stones.",
+     "motion": "Camera tilts down to the stone floor. Pepper points at shimmering purple dust as moonlight highlights the ground near the cupboard."
+    },
+    {
+     "n": 6,
+     "speaker": "carrot",
+     "speaker_name": "جزر",
+     "line": "إنه أمر مريب، هذا اللون يذكرني بشخص ما نراه دائماً في اجتماعات السوق!",
+     "characters_in_scene": [
+      "carrot",
+      "pepper"
+     ],
+     "visual": "Close-up of Carrot's face showing realization, Pepper's face showing shock, background showing the dark corner of the night market near the cellar entrance.",
+     "motion": "Camera cuts to alternating close-ups. Carrot expresses sudden realization followed by Pepper’s shock in the dimly lit market corner."
+    },
+    {
+     "n": 7,
+     "speaker": "pepper",
+     "speaker_name": "فلفل",
+     "line": "هل تعتقد أن الشمندر هو من يخطط لهذه السرقات لصالحه؟",
+     "characters_in_scene": [
+      "carrot",
+      "pepper"
+     ],
+     "visual": "Pepper whispering to Carrot, the cabinet door creaking open slightly, revealing a dark abyss behind it, hanging herbs and baskets visible in the background.",
+     "motion": "Camera zooms out slightly. Pepper whispers intensely as the heavy cabinet door creaks open to reveal a dark, empty abyss inside."
+    },
+    {
+     "n": 8,
+     "speaker": "carrot",
+     "speaker_name": "جزر",
+     "line": "لقد رأيته اليوم يهمس مع مساعديه حول التحكم في محاصيلنا بالكامل!",
+     "characters_in_scene": [
+      "carrot",
+      "pepper"
+     ],
+     "visual": "Carrot gesturing with his wooden sword, his blue tunic visible, background shows the dark entrance to the cellar underneath the grand cupboard.",
+     "motion": "Camera remains static on Carrot. He gestures emphatically with his wooden sword, gesturing toward the dark cellar entrance below the cabinet."
+    },
+    {
+     "n": 9,
+     "speaker": "pepper",
+     "speaker_name": "فلفل",
+     "line": "الصمت يا جزر، الظل عاد للتحرك داخل القبو، يجب أن نتصرف الآن!",
+     "characters_in_scene": [
+      "carrot",
+      "pepper"
+     ],
+     "visual": "Pepper holding his bandana, looking towards the dark cellar entrance, Carrot preparing to move forward, market lanterns flickering overhead.",
+     "motion": "Camera shakes slightly. Pepper signals for silence as the cellar entrance stirs, while flickering lanterns cast rhythmic shadows over the pair."
+    },
+    {
+     "n": 10,
+     "speaker": "carrot",
+     "speaker_name": "جزر",
+     "line": "هل يكتشف البطلان أن الشمندر هو من كان يسرق البذور تحت جنح الظلام؟",
+     "characters_in_scene": [
+      "carrot",
+      "pepper"
+     ],
+     "visual": "Carrot and Pepper silhouetted at the entrance of the dark cellar, looking down into the stairs, a faint purple glow emanating from below, tense and mysterious atmosphere.",
+     "motion": "Camera pulls back to a wide shot. The pair stands at the cellar threshold, bathed in an ominous, pulsing purple glow."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "summary": "يواجه جزر وفلفل الشمندر، لكنه يهرب بسرعة نحو دهليز مظلم، تاركاً وراءه أثراً من الغبار الأرجواني. تلتقي بهم العجوز ثوم وتكشف لهم أنها شهدت أحداثاً مماثلة في شبابها وتعرف الطريق لمخبأ سري تحت الخزانة.",
+   "ending": "هل ستنجح العجوز ثوم في توجيههما للمخبأ قبل أن يختفي الشمندر بالبذور للأبد؟",
+   "hook": "الخائن بيننا.. من سرق البذور؟",
+   "teaser": "هل ستنجح العجوز ثوم في توجيههما للمخبأ؟",
+   "caption": "مواجهة حاسمة في دهاليز السوق المظلمة! جزر وفلفل يواجهان خائناً غير متوقع. هل ستكشف العجوز ثوم أسرار الماضي؟",
+   "hashtags": [
+    "#مؤامرة_المخزن_السفلي",
+    "#مغامرات_الخضروات",
+    "#قصص_أطفال",
+    "#غموض",
+    "#جزر_وفلفل",
+    "#خيانة"
+   ],
+   "call_to_action": "ماذا تتوقعون أن تجدوا في المخبأ السري؟ اكتبوا في التعليقات!",
+   "best_post_time": "19:00-21:00 بتوقيت القاهرة، حيث يزداد تفاعل الأطفال والعائلات بعد العشاء.",
+   "scenes": [
+    {
+     "n": 1,
+     "speaker": "narrator",
+     "speaker_name": "narrator",
+     "line": "تتلاشى الظلال وتنكشف هوية السارق في قلب السوق المظلم بينما يهرب نحو المجهول.",
+     "characters_in_scene": [
+      "carrot",
+      "pepper",
+      "beet"
+     ],
+     "visual": "Close-up of Carrot and Pepper looking shocked at Beet who is holding a glowing seed bag, purple dust trails behind him, Night Market stalls in the background, dramatic lighting.",
+     "motion": "Camera zooms into Beet holding a glowing bag while purple dust particles float around him as Carrot and Pepper react."
+    },
+    {
+     "n": 2,
+     "speaker": "carrot",
+     "speaker_name": "جزر",
+     "line": "توقف أيها الشمندر! لقد كشفنا أمرك، سلم البذور فوراً قبل أن نضطر لاستخدام سيوفنا!",
+     "characters_in_scene": [
+      "carrot",
+      "pepper",
+      "beet"
+     ],
+     "visual": "Carrot pointing his wooden sword at Beet, Pepper standing beside him, Night Market street with overturned crates and flickering lanterns, tense atmosphere.",
+     "motion": "Camera tracks Carrot pointing his wooden sword at Beet amidst overturned crates and flickering lanterns in the narrow street."
+    },
+    {
+     "n": 3,
+     "speaker": "beet",
+     "speaker_name": "شمندر",
+     "line": "لن تمسكوا بي أبداً يا حمقى، هذه البذور ستجعلني الحاكم الوحيد لهذا السوق!",
+     "characters_in_scene": [
+      "beet"
+     ],
+     "visual": "Beet smirking while running towards a dark alleyway entrance, purple smoke swirling around his feet, Night Market cobblestones, shadowy corners.",
+     "motion": "Beet smirks while sprinting toward a dark alley, purple smoke swirling under his feet across the damp stone cobblestones."
+    },
+    {
+     "n": 4,
+     "speaker": "pepper",
+     "speaker_name": "فلفل",
+     "line": "انظر! لقد اختفى داخل ذلك الدهليز المظلم، يجب أن نلحق به قبل أن يغلق الباب السري!",
+     "characters_in_scene": [
+      "carrot",
+      "pepper"
+     ],
+     "visual": "Pepper pointing at a narrow dark opening behind a wooden crate in the Night Market, Carrot looking hesitant but determined, dusty air.",
+     "motion": "Camera pans from Pepper pointing at the dark opening to Carrot looking determined, dust motes dancing in the dim air."
+    },
+    {
+     "n": 5,
+     "speaker": "garlic",
+     "speaker_name": "ثوم",
+     "line": "توقفا يا صغيري! لا تندفعا نحو الظلام بلا حذر، فالشمندر أعد أفخاخاً لا تعرفانها.",
+     "characters_in_scene": [
+      "carrot",
+      "pepper",
+      "garlic"
+     ],
+     "visual": "Grandmother Garlic emerging from the shadows leaning on her cane, lilac shawl visible, holding a lantern, behind her the entrance to the cellar, night scene.",
+     "motion": "Garlic steps from shadows, leaning on her cane with a lit lantern, revealing the cellar entrance behind her in darkness."
+    },
+    {
+     "n": 6,
+     "speaker": "carrot",
+     "speaker_name": "جزر",
+     "line": "العجوز ثوم! هل تعرفين إلى أين يتجه هذا الشرير؟ نحن نطارد سارق بذور المحاصيل!",
+     "characters_in_scene": [
+      "carrot",
+      "garlic"
+     ],
+     "visual": "Carrot looking surprised at Garlic, cellar stairs in the background, dimly lit with stone walls, mossy textures.",
+     "motion": "Camera zooms in on Carrot turning toward Garlic, cellar stone walls and mossy textures visible in the low light."
+    },
+    {
+     "n": 7,
+     "speaker": "garlic",
+     "speaker_name": "ثوم",
+     "line": "رأيت هذا منذ سنوات طويلة، الشمندر لا يسرق فقط، إنه يزرع الخراب في قلب الأرض.",
+     "characters_in_scene": [
+      "garlic",
+      "pepper"
+     ],
+     "visual": "Garlic looking grave, tapping her cane on the floor, Pepper listening intently in the dimly lit cellar hallway.",
+     "motion": "Camera captures Garlic tapping her cane rhythmically on the floor while Pepper listens intently in the dark, narrow hallway."
+    },
+    {
+     "n": 8,
+     "speaker": "pepper",
+     "speaker_name": "فلفل",
+     "line": "هل تقصدين أن هناك مخبأً سرياً تحت هذه الخزانة العتيقة؟ يجب أن نعرف كيف نصل إليه!",
+     "characters_in_scene": [
+      "pepper",
+      "garlic"
+     ],
+     "visual": "Pepper looking at an old wooden cabinet against the stone wall of the cellar, Garlic nodding slowly, flickering torchlight on walls.",
+     "motion": "Camera focuses on the old wooden cabinet against the stone wall as flickering torchlight illuminates the dusty, cellar atmosphere."
+    },
+    {
+     "n": 9,
+     "speaker": "garlic",
+     "speaker_name": "ثوم",
+     "line": "نعم، اعرف المدخل الخفي، لكن الشمندر يسرع الآن لزرع البذور في التربة المظلمة.",
+     "characters_in_scene": [
+      "garlic",
+      "carrot",
+      "pepper"
+     ],
+     "visual": "Garlic pointing her cane towards a hidden lever behind the cabinet, Carrot and Pepper looking worried, cellar background.",
+     "motion": "Garlic points her cane at a hidden lever behind the cabinet; Carrot and Pepper exchange worried glances in the cellar."
+    },
+    {
+     "n": 10,
+     "speaker": "carrot",
+     "speaker_name": "جزر",
+     "line": "الوقت يداهمنا يا ثوم، أرشديني إلى الطريق، لن نسمح له بتدمير سوقنا الحبيب!",
+     "characters_in_scene": [
+      "carrot",
+      "garlic"
+     ],
+     "visual": "Carrot standing tall with his wooden sword, looking at Garlic, urgent expression, cellar shadows.",
+     "motion": "Carrot stands tall, brandishing his wooden sword toward Garlic, the urgency reflected in his facial expressions and tense posture."
+    },
+    {
+     "n": 11,
+     "speaker": "garlic",
+     "speaker_name": "ثوم",
+     "line": "هل ستنجح العجوز ثوم في توجيههما للمخبأ قبل أن يختفي الشمندر بالبذور للأبد؟",
+     "characters_in_scene": [
+      "garlic",
+      "carrot",
+      "pepper"
+     ],
+     "visual": "Garlic looking directly at the camera with a worried expression, Carrot and Pepper behind her waiting for instructions, dark cellar background, Part 2 cliffhanger.",
+     "motion": "Camera pushes slowly toward Garlic’s face as she looks into the lens, with Carrot and Pepper waiting anxiously behind her."
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "summary": "يدخل الأبطال المخبأ السري تحت الخزانة ليجدوا الشمندر يحاول زرع البذور في تربة مظلمة للسيطرة على السوق. تستخدم ثوم عصاها لفتح ضوء كاشف يضعف تأثير سحر الشمندر، ويقوم جزر وفلفل باستعادة كيس البذور.",
+   "ending": "تتم استعادة البذور لأهل السوق، ويتم نفي الشمندر بعيداً عن أراضي الخضروات.",
+   "hook": "الشمندر يغزو السوق سراً!",
+   "teaser": "عادت الحياة لساحة السوق من جديد.",
+   "caption": "خاتمة مؤامرة المخزن السفلي! هل نجح جزر وفلفل في حماية السوق من شر الشمندر؟ شاهدوا كيف استعادت الخضروات أملها.",
+   "hashtags": [
+    "#مغامرات_الخضروات",
+    "#قصص_أطفال",
+    "#مؤامرة_المخزن",
+    "#خيال",
+    "#حكايات",
+    "#قصص_عربية"
+   ],
+   "call_to_action": "ما أكثر شخصية أعجبتك في هذه المغامرة؟ شاركنا رأيك في التعليقات!",
+   "best_post_time": null,
+   "scenes": [
+    {
+     "n": 1,
+     "speaker": "narrator",
+     "speaker_name": "narrator",
+     "line": "في أعماق القبو المظلم، يوشك الشمندر على زرع بذور الفوضى الأبدية.",
+     "characters_in_scene": [
+      "beet"
+     ],
+     "visual": "Close-up of Beet's face, eyes glowing with dark purple magic, holding a glowing seed in a damp, shadowy underground cellar filled with wooden crates and cobwebs, dim moonlight filtering through cracks.",
+     "motion": "Close-up camera tracks into Beet's face; he clutches a pulsing seed while purple magic flickers in his glowing eyes."
+    },
+    {
+     "n": 2,
+     "speaker": "carrot",
+     "speaker_name": "جزر",
+     "line": "توقف يا شمندر، هذه البذور ليست ملكاً لك لتسلب حرية هذا السوق!",
+     "characters_in_scene": [
+      "carrot",
+      "beet"
+     ],
+     "visual": "Carrot pointing his small wooden sword at Beet in the center of the dark cellar, shelves with rotted produce in the background, dimly lit by a single flickering torch.",
+     "motion": "Camera pans down to Carrot, who raises his wooden sword toward Beet amidst the dark, flickering torchlight cellar scene."
+    },
+    {
+     "n": 3,
+     "speaker": "beet",
+     "speaker_name": "شمندر",
+     "line": "أنتم لا تفهمون شيئاً، هذه التربة المظلمة ستمنحني القوة لحكم السوق بأكمله!",
+     "characters_in_scene": [
+      "beet",
+      "carrot",
+      "pepper"
+     ],
+     "visual": "Beet stands over a patch of black, glowing soil on the floor, waving his robes, Pepper and Carrot look on with determination.",
+     "motion": "Low-angle shot; Beet gestures over glowing black soil while Carrot and Pepper watch tensely from the cellar shadows."
+    },
+    {
+     "n": 4,
+     "speaker": "pepper",
+     "speaker_name": "فلفل",
+     "line": "سأوقف هذا الجنون فوراً، يا جزر، استعد لاستعادة الحقوق لأصحابها!",
+     "characters_in_scene": [
+      "pepper",
+      "carrot"
+     ],
+     "visual": "Pepper adjusting his red bandana, stepping forward with confidence, stone walls of the cellar visible, metallic tools scattered on the ground.",
+     "motion": "Medium shot; Pepper tightens his bandana and strides forward, stepping over metallic tools toward the center of the room."
+    },
+    {
+     "n": 5,
+     "speaker": "beet",
+     "speaker_name": "شمندر",
+     "line": "ابتعدوا عن طريقي أيها الأغبياء، السحر الأرجواني أقوى مما تتخيلون!",
+     "characters_in_scene": [
+      "beet",
+      "pepper"
+     ],
+     "visual": "Beet chanting, purple mist swirling around his hands, flickering shadows on the damp walls of the cellar.",
+     "motion": "Camera circles Beet as purple mist spirals from his hands, casting shifting, chaotic shadows against the damp stone walls."
+    },
+    {
+     "n": 6,
+     "speaker": "garlic",
+     "speaker_name": "ثوم",
+     "line": "قوتك ليست إلا وهماً، وسأكشف الحقيقة بهذا الضوء المقدس يا شمندر!",
+     "characters_in_scene": [
+      "garlic",
+      "beet"
+     ],
+     "visual": "Garlic standing at the cellar entrance, raising her wooden cane which emits a bright, warm golden light that cuts through the purple fog.",
+     "motion": "Camera pulls back from the entrance as Garlic enters, raising a cane that blasts golden light through purple fog."
+    },
+    {
+     "n": 7,
+     "speaker": "beet",
+     "speaker_name": "شمندر",
+     "line": "لا! الضوء يحرق عيني، كيف تجرؤين على إفساد خطتي العظيمة؟",
+     "characters_in_scene": [
+      "beet",
+      "garlic"
+     ],
+     "visual": "Beet shrinking back, shielding his eyes from the golden light emanating from Garlic's cane, magical purple sparks fading into the air.",
+     "motion": "Beet recoils, shielding his face as the brilliant golden light dissolves the purple sparks floating in the cellar air."
+    },
+    {
+     "n": 8,
+     "speaker": "carrot",
+     "speaker_name": "جزر",
+     "line": "فلفل، الآن! التقط كيس البذور قبل أن يهرب هذا المخادع مجدداً!",
+     "characters_in_scene": [
+      "carrot",
+      "pepper"
+     ],
+     "visual": "Carrot rushing towards the fallen seed bag on the floor while the golden light illuminates the entire room.",
+     "motion": "Handheld tracking shot follows Carrot sprinting across the floor to grab the burlap bag under the piercing golden glow."
+    },
+    {
+     "n": 9,
+     "speaker": "pepper",
+     "speaker_name": "فلفل",
+     "line": "أمسكت به! لن تلمس هذه البذور مجدداً يا شمندر، لقد انتهى أمرك!",
+     "characters_in_scene": [
+      "pepper",
+      "beet"
+     ],
+     "visual": "Pepper holding the heavy burlap bag of seeds triumphantly, Beet is cornered against the stone wall, looking defeated.",
+     "motion": "Medium shot; Pepper lifts the bag high, triumphantly pinning Beet against the cellar wall as he cowers in defeat."
+    },
+    {
+     "n": 10,
+     "speaker": "garlic",
+     "speaker_name": "ثوم",
+     "line": "انظروا إلى الساحة الآن، البذور عادت لتزدهر وتملأ المكان بالأمل والحياة!",
+     "characters_in_scene": [
+      "garlic",
+      "carrot",
+      "pepper"
+     ],
+     "visual": "The group standing in the sunlit market square, lush green sprouts emerging from the ground, villagers cheering in the background.",
+     "motion": "Crane shot rises above the sunlit market square as green sprouts rapidly erupt from the ground near the group."
+    },
+    {
+     "n": 11,
+     "speaker": "carrot",
+     "speaker_name": "جزر",
+     "line": "لقد نفينا الشمندر بعيداً، والآن يمكن لسكان السوق العيش بسلام وكرامة مرة أخرى.",
+     "characters_in_scene": [
+      "carrot",
+      "pepper"
+     ],
+     "visual": "Carrot and Pepper standing together under the bright sun, a thriving garden behind them, peaceful market atmosphere.",
+     "motion": "Static wide shot; Carrot and Pepper stand smiling under the sun as the bustling market returns to peaceful life."
+    }
+   ]
+  }
+ ]
+}

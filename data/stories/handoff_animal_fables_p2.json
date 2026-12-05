@@ -1,0 +1,182 @@
+{
+ "note": "سيناريو جاهز لتصوير بحركة حقيقية. كل مشهد فيه: المتحدث، الجملة الحرفية، وصف ثابت للمكان والشخصيات في اللقطة (visual)، وتوجيه حركة وكاميرا (motion). مفيش أي نشر.",
+ "publishing": "النشر مقفول لحد ما صاحب الحساب يكتب \"انشر تلقائي\" بنفسه.",
+ "story_id": "animal_fables-1796409670",
+ "niche": "animal_fables",
+ "title": "عهد النهر المخادع",
+ "total_parts": 3,
+ "style": "warm storybook 3D animation, vertical 9:16, expressive animals with clothes, soft daylight",
+ "characters": [
+  {
+   "id": "wolf",
+   "name": "الذئب",
+   "look": "sly grey wolf in a ragged cloak",
+   "voice": "male1",
+   "role": "villain",
+   "ref": "data/stories/animal_fables-1796409670/refs/wolf.png"
+  },
+  {
+   "id": "lion",
+   "name": "الأسد",
+   "look": "proud lion king with golden mane and crown",
+   "voice": "male1",
+   "role": "ally",
+   "ref": "data/stories/animal_fables-1796409670/refs/lion.png"
+  },
+  {
+   "id": "tortoise",
+   "name": "السلحفاة",
+   "look": "patient old tortoise with walking stick",
+   "voice": "male1",
+   "role": "ally",
+   "ref": "data/stories/animal_fables-1796409670/refs/tortoise.png"
+  },
+  {
+   "id": "owl",
+   "name": "البومة",
+   "look": "wise owl with round spectacles and graduation cap",
+   "voice": "male1",
+   "role": "ally",
+   "ref": "data/stories/animal_fables-1796409670/refs/owl.png"
+  }
+ ],
+ "part": {
+  "n": 2,
+  "summary": "وضعت البومة والسلحفاة خطة ذكية تعتمد على إغراء الذئب بالوقوع في خطئه أمام الجميع. قامت السلحفاة بتجهيز منصة خشبية مخفية قرب النهر، بينما طلبت البومة من الأسد أن يأتي للنهر في وقت محدد ليشرب بسلام. اقتربت البومة من الذئب وأوهمته بأن الأسد ترك عرينه مفتوحاً، مما جعله ينسى وعده ويسرع نحو العرين بحثاً عن فريسة.",
+  "ending": "هل سيصل الذئب إلى العرين ويقع في الفخ الذي نصبه له حكماء الغابة أمام الأسد؟",
+  "hook": "الذئب يقع في فخه!",
+  "teaser": "هل يقع الذئب في فخ الأسد؟",
+  "caption": "هل سينخدع الذئب الماكر بخطة حكماء الغابة؟ شاهدوا كيف تحاول البومة والسلحفاة حماية الغابة من غدر الذئب في هذا الجزء المثير!",
+  "hashtags": [
+   "#قصص_أطفال",
+   "#حكايات",
+   "#الذئب_والنهر",
+   "#حكمة_الغابة",
+   "#قصص_تعليمية",
+   "#الأسد_والذئب",
+   "#عبرة"
+  ],
+  "call_to_action": "هل تظنون أن الذئب سيقع في الفخ؟ شاركونا توقعاتكم في التعليقات!",
+  "best_post_time": "18:00-20:00 بتوقيت القاهرة، حيث يكون الأطفال وأولياء الأمور مستعدين لوقت القصة قبل النوم.",
+  "scenes": [
+   {
+    "n": 1,
+    "speaker": "narrator",
+    "speaker_name": "narrator",
+    "line": "خيوط الفخ بدأت تحاك، والذئب يركض نحو نهايته المحتومة في الغابة.",
+    "characters_in_scene": [
+     "wolf"
+    ],
+    "visual": "Close up of a sly grey wolf's eyes gleaming with greed, ragged cloak edge visible, blurred forest trees in the background, dramatic golden sunset lighting.",
+    "motion": "Extreme close-up on the wolf's gleaming eyes; camera pans slightly as the wolf breathes, with blurred forest trees swaying in sunset light."
+   },
+   {
+    "n": 2,
+    "speaker": "owl",
+    "speaker_name": "البومة",
+    "line": "أيتها السلحفاة، المنصة الخشبية المخفية عند النهر جاهزة تماماً، والآن حان وقت التحرك.",
+    "characters_in_scene": [
+     "owl",
+     "tortoise"
+    ],
+    "visual": "Wise owl with spectacles looking at an old tortoise building a wooden platform near the riverbank, dense reeds and water reflections.",
+    "motion": "Camera tracks the owl landing on a branch; the tortoise hammers a wooden nail into the platform while reeds sway near the river."
+   },
+   {
+    "n": 3,
+    "speaker": "tortoise",
+    "speaker_name": "السلحفاة",
+    "line": "أنا مستعدة يا صديقتي البومة، سأختبئ خلف الصخور وأراقب كل حركات هذا الذئب الغادر.",
+    "characters_in_scene": [
+     "tortoise",
+     "owl"
+    ],
+    "visual": "Old tortoise with a wooden walking stick moving behind mossy grey stones at the riverbank, forest canopy above.",
+    "motion": "Camera follows the tortoise from a low angle as he waddles behind mossy stones, gripping his walking stick with steady, focused intent."
+   },
+   {
+    "n": 4,
+    "speaker": "owl",
+    "speaker_name": "البومة",
+    "line": "أيها الملك الأسد، أرجوك أن تأتي للنهر اليوم في وقت محدد، فنحن بحاجة لعدلك لإنهاء هذه المهزلة.",
+    "characters_in_scene": [
+     "owl",
+     "lion"
+    ],
+    "visual": "Owl with graduation cap talking to a proud lion with a golden mane and crown inside a rocky, spacious den with glowing embers.",
+    "motion": "Camera pans from the owl’s hovering position to the seated lion; embers glow softly in the den, casting flickering light on stone walls."
+   },
+   {
+    "n": 5,
+    "speaker": "lion",
+    "speaker_name": "الأسد",
+    "line": "سأكون هناك في الموعد يا بومة، لا أسمح لأي أحد أن يفسد سلام غابتي بوعود كاذبة.",
+    "characters_in_scene": [
+     "lion",
+     "owl"
+    ],
+    "visual": "Lion king standing tall and majestic in his den, shadows casting long silhouettes on the stone walls, intense and serious atmosphere.",
+    "motion": "The lion stands up slowly, chest puffing out; the camera zooms into his face while shadows stretch across the rocky den floor."
+   },
+   {
+    "n": 6,
+    "speaker": "owl",
+    "speaker_name": "البومة",
+    "line": "أيها الذئب الماكر، هل تعلم أن الأسد قد غادر عرينه وترك بابه مفتوحاً دون حراسة؟",
+    "characters_in_scene": [
+     "owl",
+     "wolf"
+    ],
+    "visual": "Owl hovering in front of a sly wolf wearing a ragged cloak in a forest clearing, dappled sunlight filtering through leaves.",
+    "motion": "The owl flutters around the wolf in a tight circle; the wolf leans forward, listening intently as dappled sunlight hits the forest floor."
+   },
+   {
+    "n": 7,
+    "speaker": "wolf",
+    "speaker_name": "الذئب",
+    "line": "حقاً؟ هذه فرصتي الذهبية لأصطاد فريسة ثمينة دون أن يجرؤ أحد على منعي!",
+    "characters_in_scene": [
+     "wolf"
+    ],
+    "visual": "Sly grey wolf licking his lips, eyes shining with malice, standing in the middle of a forest clearing with dry leaves on the ground.",
+    "motion": "Camera focuses on the wolf's face as he licks his lips, eyes darting around the clearing while dry leaves swirl near his feet."
+   },
+   {
+    "n": 8,
+    "speaker": "wolf",
+    "speaker_name": "الذئب",
+    "line": "سأركض بكل سرعتي نحو العرين، لن أضيع هذه اللحظة أبداً مهما كان الثمن.",
+    "characters_in_scene": [
+     "wolf"
+    ],
+    "visual": "Wolf sprinting through a narrow mountain pass, ragged cloak flapping in the wind, rugged grey rocks on both sides, motion blur.",
+    "motion": "Side-tracking shot of the wolf sprinting through the mountain pass; his tattered cloak ripples violently behind him against the blurred stone walls."
+   },
+   {
+    "n": 9,
+    "speaker": "owl",
+    "speaker_name": "البومة",
+    "line": "الآن يا سلحفاة، لنتجه بسرعة نحو العرين قبل أن يكتشف خديعتنا البسيطة.",
+    "characters_in_scene": [
+     "owl",
+     "tortoise"
+    ],
+    "visual": "Owl flying slowly while the tortoise waddles determinedly through the rocky pass, distant mountain peaks visible under a blue sky.",
+    "motion": "The camera pans horizontally to follow the owl flying low and the tortoise moving quickly over uneven terrain toward the distant peaks."
+   },
+   {
+    "n": 10,
+    "speaker": "owl",
+    "speaker_name": "البومة",
+    "line": "لقد بدأ الذئب يقترب من عرين الأسد، هل سيصل إلى هناك ويقع في الفخ الذي نصبه له حكماء الغابة أمام الأسد؟",
+    "characters_in_scene": [
+     "owl",
+     "tortoise",
+     "wolf"
+    ],
+    "visual": "The wolf approaching the dark entrance of the lion's den, with the wise owl and tortoise watching from behind a large boulder, high tension.",
+    "motion": "Wide shot shows the wolf approaching the den entrance while the owl and tortoise peer cautiously from behind a large, dark boulder."
+   }
+  ]
+ }
+}

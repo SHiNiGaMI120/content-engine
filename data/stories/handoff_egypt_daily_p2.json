@@ -1,0 +1,182 @@
+{
+ "note": "سيناريو جاهز لتصوير بحركة حقيقية. كل مشهد فيه: المتحدث، الجملة الحرفية، وصف ثابت للمكان والشخصيات في اللقطة (visual)، وتوجيه حركة وكاميرا (motion). مفيش أي نشر.",
+ "publishing": "النشر مقفول لحد ما صاحب الحساب يكتب \"انشر تلقائي\" بنفسه.",
+ "story_id": "egypt_daily-1796408981",
+ "niche": "egypt_daily",
+ "title": "مهمة البحث الضائع",
+ "total_parts": 3,
+ "style": "3D animated Pixar-style cartoon humans, vertical 9:16, warm realistic Cairo alley (hara), tea shop, microbus, balconies with laundry, golden evening light",
+ "characters": [
+  {
+   "id": "student",
+   "name": "الطالب",
+   "look": "12 year old Egyptian schoolboy in uniform with backpack",
+   "voice": "egy_child",
+   "role": "ally",
+   "ref": "data/stories/egypt_daily-1796408981/refs/student.png"
+  },
+  {
+   "id": "teacher",
+   "name": "الأستاذة",
+   "look": "Egyptian schoolteacher woman in headscarf, glasses, ruler and books",
+   "voice": "egy_f",
+   "role": "ally",
+   "ref": "data/stories/egypt_daily-1796408981/refs/teacher.png"
+  },
+  {
+   "id": "doorman",
+   "name": "البواب",
+   "look": "elderly Egyptian doorman in galabeya and white cap",
+   "voice": "egy_m",
+   "role": "ally",
+   "ref": "data/stories/egypt_daily-1796408981/refs/doorman.png"
+  },
+  {
+   "id": "baker",
+   "name": "الخباز",
+   "look": "cheerful Egyptian baker with flour on his face and a tray of bread",
+   "voice": "egy_m",
+   "role": "ally",
+   "ref": "data/stories/egypt_daily-1796408981/refs/baker.png"
+  }
+ ],
+ "part": {
+  "n": 2,
+  "summary": "يخبر البواب الطالب أنه وجد شنطة بالفعل ووضعها بجانب فرن الخباز ليحميها من المطر. يهرول الطالب إلى المخبز، لكن الخباز يخبره أنه رأى كشكولاً كبيراً، لكنه لا يعرف أين ذهب وسط زحمة الزبائن.",
+  "ending": "هل وقع الكشكول في يد شخص غريب أم أخذه الخباز ليخبئه في مكان آمن؟",
+  "hook": "أين ضاع كشكول البحث؟",
+  "teaser": "هل سرقه غريب أم خبأه الخباز؟",
+  "caption": "مغامرة البحث عن الكشكول لا تنتهي! هل ضاع أمل الطالب للأبد في فرن الخباز؟ تابعوا القصة.",
+  "hashtags": [
+   "#قصص_أطفال",
+   "#مغامرات",
+   "#مهمة_البحث_الضائع",
+   "#قصص_مصرية",
+   "#مدرسة",
+   "#تشويق"
+  ],
+  "call_to_action": "توقعوا معي، هل الخباز صادق أم يخفي شيئاً؟",
+  "best_post_time": "19:00-21:00 Cairo time, because families are home and kids are relaxing.",
+  "scenes": [
+   {
+    "n": 1,
+    "speaker": "narrator",
+    "speaker_name": "narrator",
+    "line": "في زحام القاهرة، يهرول طالب يبحث عن مستقبله المفقود بين أفران الخبازين.",
+    "characters_in_scene": [
+     "student"
+    ],
+    "visual": "Extreme close-up of the student's face, eyes wide with fear and sweat, blurred background of a busy street in Cairo, dramatic cinematic lighting.",
+    "motion": "Extreme close-up pans slowly up the student's face; background blur swirls with chaotic Cairo street lights and motion."
+   },
+   {
+    "n": 2,
+    "speaker": "student",
+    "speaker_name": "الطالب",
+    "line": "يا عم البواب، هل أنت متأكد أنك وضعت شنطتي بجانب فرن الخباز؟",
+    "characters_in_scene": [
+     "student",
+     "doorman"
+    ],
+    "visual": "The student panting, standing in front of a rustic bakery with wooden shelves of bread, the elderly doorman pointing with his finger towards the oven.",
+    "motion": "Camera pulls back to medium shot; student pants heavily, pointing as the elderly doorman gestures toward the rustic oven."
+   },
+   {
+    "n": 3,
+    "speaker": "doorman",
+    "speaker_name": "البواب",
+    "line": "أقسم لك يا بني أنني وضعتها هناك بعيداً عن المطر لكي تجدها فور عودتك.",
+    "characters_in_scene": [
+     "student",
+     "doorman"
+    ],
+    "visual": "The doorman in his olive-green thobe, gesturing reassuringly to the student, shelves with fresh bread visible in the background.",
+    "motion": "Camera stays steady; doorman in olive thobe leans forward, arms open, gesturing reassuringly while bread shelves remain visible."
+   },
+   {
+    "n": 4,
+    "speaker": "student",
+    "speaker_name": "الطالب",
+    "line": "يا عم الخباز، أرجوك، شنطتي التي كانت هنا أين ذهبت؟",
+    "characters_in_scene": [
+     "student",
+     "baker"
+    ],
+    "visual": "The student addressing the baker who is holding a circular metal tray of bread, warm flour-dusted atmosphere inside the bakery.",
+    "motion": "Camera tracks forward; student looks desperate while the baker holds a metal tray, flour dust floating in warm air."
+   },
+   {
+    "n": 5,
+    "speaker": "baker",
+    "speaker_name": "الخباز",
+    "line": "لقد رأيت كشكولاً كبيراً هنا منذ قليل، لكن الزحام كان شديداً ولم ألاحظ من أخذه.",
+    "characters_in_scene": [
+     "student",
+     "baker"
+    ],
+    "visual": "The baker wearing a beige apron with some flour stains, looking confused while holding the tray, background shows sacks of flour.",
+    "motion": "Camera pans across flour sacks; baker shakes his head in confusion, holding his tray, looking at the crowded street."
+   },
+   {
+    "n": 6,
+    "speaker": "student",
+    "speaker_name": "الطالب",
+    "line": "كيف لم تنتبه؟ هذا الكشكول هو كل حياتي الدراسية!",
+    "characters_in_scene": [
+     "student",
+     "baker"
+    ],
+    "visual": "Close-up of the student looking devastated, hands on head, the baker looking concerned behind the counter.",
+    "motion": "Camera zooms into the student's face; he clutches his hair in distress while the baker observes with genuine concern."
+   },
+   {
+    "n": 7,
+    "speaker": "baker",
+    "speaker_name": "الخباز",
+    "line": "لا تغضب يا صغيري، الزبائن كثيرون والكل يضع يده على الطاولات هنا.",
+    "characters_in_scene": [
+     "student",
+     "baker"
+    ],
+    "visual": "The baker setting down the metal tray on a wooden table, looking at the student with a sympathetic face.",
+    "motion": "Camera tilts down; baker places the metal tray on the wooden table, hands open, speaking with a sympathetic expression."
+   },
+   {
+    "n": 8,
+    "speaker": "student",
+    "speaker_name": "الطالب",
+    "line": "هل رأيت رجلاً غريباً يقترب من الفرن وهو يحمل شيئاً؟",
+    "characters_in_scene": [
+     "student",
+     "baker"
+    ],
+    "visual": "The student looking around the crowded bakery floor, searching under the tables, while the baker pauses.",
+    "motion": "Handheld camera follows the student ducking under tables; baker stands still in the background, watching the busy shop floor."
+   },
+   {
+    "n": 9,
+    "speaker": "baker",
+    "speaker_name": "الخباز",
+    "line": "ربما، كان هناك زبون يرتدي معطفاً طويلاً، لكنني كنت مشغولاً بإخراج الخبز من الفرن.",
+    "characters_in_scene": [
+     "student",
+     "baker"
+    ],
+    "visual": "A close-up of the baker's face, thinking hard, with the glowing embers of the bread oven reflecting in his eyes.",
+    "motion": "Close-up on baker; he narrows his eyes in thought, the warm orange glow from the oven illuminating his face."
+   },
+   {
+    "n": 10,
+    "speaker": "student",
+    "speaker_name": "الطالب",
+    "line": "يجب أن أجد هذا الشخص قبل أن يبتعد أكثر، هل تعتقد أنه سرقه أم خُبئ في مكان آمن؟",
+    "characters_in_scene": [
+     "student",
+     "baker"
+    ],
+    "visual": "The student looking towards the street exit, looking determined and fearful, with the baker standing by the hot oven, ending the scene.",
+    "motion": "Camera pulls back to wide shot; student turns toward the exit, determined, as the baker stands by the oven."
+   }
+  ]
+ }
+}

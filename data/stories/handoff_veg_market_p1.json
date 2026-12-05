@@ -1,5 +1,5 @@
 {
- "note": "الجزء الأول من قصة مؤامرة المخزن السفلي — سيناريو مشهد بمشهد: المتحدث، الجملة الحرفية، ووصف إنجليزي للمكان والحركة والضوء (من غير وصف شكل الشخصيات، لأن الريفيرنس بيحددها).",
+ "note": "سيناريو جاهز لتصوير بحركة حقيقية. كل مشهد فيه: المتحدث، الجملة الحرفية، وصف ثابت للمكان والشخصيات في اللقطة (visual)، وتوجيه حركة وكاميرا (motion). مفيش أي نشر.",
  "publishing": "النشر مقفول لحد ما صاحب الحساب يكتب \"انشر تلقائي\" بنفسه.",
  "story_id": "veg_market-1796409741",
  "niche": "veg_market",
@@ -44,6 +44,8 @@
   "n": 1,
   "summary": "يلاحظ جزر وفلفل اختفاء بذور المحاصيل النادرة من السوق كل ليلة، ويشاهدان ظلاً غامضاً يرتدي رداءً داكناً يسلل قرب خزانة السوق الكبيرة.",
   "ending": "هل يكتشف البطلان أن الشمندر هو من كان يسرق البذور تحت جنح الظلام؟",
+  "hook": "سرقة غامضة تحت جنح الظلام!",
+  "teaser": "هل يكتشف البطلان أن الشمندر هو السارق؟",
   "caption": "مؤامرة غامضة تهدد سوق الخضروات! اختفاء البذور يثير الرعب، ومن يقف خلف هذا الظل؟ تابعوا الجزء الأول من مغامرة جزر وفلفل.",
   "hashtags": [
    "#مغامرات_الخضروات",
@@ -53,8 +55,6 @@
    "#جزر_وفلفل",
    "#حكايات_ممتعة"
   ],
-  "hook": "سرقة غامضة تحت جنح الظلام!",
-  "teaser": "هل يكتشف البطلان أن الشمندر هو السارق؟",
   "call_to_action": "من تعتقدون أن الظل الغامض؟ شاركونا توقعاتكم في التعليقات!",
   "best_post_time": "18:00-20:00 بتوقيت القاهرة، حيث يزداد تفاعل العائلات والأطفال في هذا الوقت.",
   "scenes": [
@@ -67,7 +67,8 @@
      "carrot",
      "pepper"
     ],
-    "visual_prompt": "Close-up of Carrot and Pepper's frightened faces, wide eyes, peering from behind a wooden crate in the night market, dim lantern light casting long shadows, dark moody atmosphere."
+    "visual": "Close-up of Carrot and Pepper's frightened faces, wide eyes, peering from behind a wooden crate in the night market, dim lantern light casting long shadows, dark moody atmosphere.",
+    "motion": "Camera zooms slowly into tight close-up. Carrot and Pepper peek nervously from behind a wooden crate, eyes darting in darkness."
    },
    {
     "n": 2,
@@ -78,7 +79,8 @@
      "carrot",
      "pepper"
     ],
-    "visual_prompt": "Carrot pointing with his wooden sword towards a large, ornate wooden cabinet in the night market square, a dark silhouette moving near the base, crates and fruit stalls in the blurred background."
+    "visual": "Carrot pointing with his wooden sword towards a large, ornate wooden cabinet in the night market square, a dark silhouette moving near the base, crates and fruit stalls in the blurred background.",
+    "motion": "Camera pans right to follow Carrot's sword pointing. A dark silhouette shifts behind the ornate cabinet amidst dim market stalls."
    },
    {
     "n": 3,
@@ -89,7 +91,8 @@
      "carrot",
      "pepper"
     ],
-    "visual_prompt": "Pepper gripping his black vest, eyes fixed on the mysterious figure in a dark cloak slipping through a small door near the heavy wooden cabinet, night market street lamps glowing softly."
+    "visual": "Pepper gripping his black vest, eyes fixed on the mysterious figure in a dark cloak slipping through a small door near the heavy wooden cabinet, night market street lamps glowing softly.",
+    "motion": "Camera tracks forward. Pepper grips his vest tightly, watching a cloaked figure vanish through a small cellar door near the cabinet."
    },
    {
     "n": 4,
@@ -100,7 +103,8 @@
      "carrot",
      "pepper"
     ],
-    "visual_prompt": "Carrot and Pepper creeping stealthily between stalls in the night market, wooden sword drawn, the dark cabinet looming large and mysterious in the background."
+    "visual": "Carrot and Pepper creeping stealthily between stalls in the night market, wooden sword drawn, the dark cabinet looming large and mysterious in the background.",
+    "motion": "Camera follows behind the duo as they creep stealthily between market stalls, keeping the looming wooden cabinet in the blurred distance."
    },
    {
     "n": 5,
@@ -111,7 +115,8 @@
      "carrot",
      "pepper"
     ],
-    "visual_prompt": "Pepper pointing at glowing purple dust on the stone floor near the cupboard, Carrot looking down with a concerned expression, moonlight reflecting on the market stones."
+    "visual": "Pepper pointing at glowing purple dust on the stone floor near the cupboard, Carrot looking down with a concerned expression, moonlight reflecting on the market stones.",
+    "motion": "Camera tilts down to the stone floor. Pepper points at shimmering purple dust as moonlight highlights the ground near the cupboard."
    },
    {
     "n": 6,
@@ -122,7 +127,8 @@
      "carrot",
      "pepper"
     ],
-    "visual_prompt": "Close-up of Carrot's face showing realization, Pepper's face showing shock, background showing the dark corner of the night market near the cellar entrance."
+    "visual": "Close-up of Carrot's face showing realization, Pepper's face showing shock, background showing the dark corner of the night market near the cellar entrance.",
+    "motion": "Camera cuts to alternating close-ups. Carrot expresses sudden realization followed by Pepper’s shock in the dimly lit market corner."
    },
    {
     "n": 7,
@@ -133,7 +139,8 @@
      "carrot",
      "pepper"
     ],
-    "visual_prompt": "Pepper whispering to Carrot, the cabinet door creaking open slightly, revealing a dark abyss behind it, hanging herbs and baskets visible in the background."
+    "visual": "Pepper whispering to Carrot, the cabinet door creaking open slightly, revealing a dark abyss behind it, hanging herbs and baskets visible in the background.",
+    "motion": "Camera zooms out slightly. Pepper whispers intensely as the heavy cabinet door creaks open to reveal a dark, empty abyss inside."
    },
    {
     "n": 8,
@@ -144,7 +151,8 @@
      "carrot",
      "pepper"
     ],
-    "visual_prompt": "Carrot gesturing with his wooden sword, his blue tunic visible, background shows the dark entrance to the cellar underneath the grand cupboard."
+    "visual": "Carrot gesturing with his wooden sword, his blue tunic visible, background shows the dark entrance to the cellar underneath the grand cupboard.",
+    "motion": "Camera remains static on Carrot. He gestures emphatically with his wooden sword, gesturing toward the dark cellar entrance below the cabinet."
    },
    {
     "n": 9,
@@ -155,7 +163,8 @@
      "carrot",
      "pepper"
     ],
-    "visual_prompt": "Pepper holding his bandana, looking towards the dark cellar entrance, Carrot preparing to move forward, market lanterns flickering overhead."
+    "visual": "Pepper holding his bandana, looking towards the dark cellar entrance, Carrot preparing to move forward, market lanterns flickering overhead.",
+    "motion": "Camera shakes slightly. Pepper signals for silence as the cellar entrance stirs, while flickering lanterns cast rhythmic shadows over the pair."
    },
    {
     "n": 10,
@@ -166,7 +175,8 @@
      "carrot",
      "pepper"
     ],
-    "visual_prompt": "Carrot and Pepper silhouetted at the entrance of the dark cellar, looking down into the stairs, a faint purple glow emanating from below, tense and mysterious atmosphere."
+    "visual": "Carrot and Pepper silhouetted at the entrance of the dark cellar, looking down into the stairs, a faint purple glow emanating from below, tense and mysterious atmosphere.",
+    "motion": "Camera pulls back to a wide shot. The pair stands at the cellar threshold, bathed in an ominous, pulsing purple glow."
    }
   ]
  }

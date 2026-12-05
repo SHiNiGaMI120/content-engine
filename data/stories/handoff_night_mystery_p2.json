@@ -1,0 +1,195 @@
+{
+ "note": "سيناريو جاهز لتصوير بحركة حقيقية. كل مشهد فيه: المتحدث، الجملة الحرفية، وصف ثابت للمكان والشخصيات في اللقطة (visual)، وتوجيه حركة وكاميرا (motion). مفيش أي نشر.",
+ "publishing": "النشر مقفول لحد ما صاحب الحساب يكتب \"انشر تلقائي\" بنفسه.",
+ "story_id": "night_mystery-1796409680",
+ "niche": "night_mystery",
+ "title": "لغز الساعة المتوقفة عند ١١:١١",
+ "total_parts": 3,
+ "style": "Stylized 3D animated feature-film look with semi-realistic adult characters (the same adults as the reference images), dark moody night setting, vertical 9:16, deep blue and amber light, mild suspense, never gore",
+ "characters": [
+  {
+   "id": "detective",
+   "name": "المحقق",
+   "look": "male detective in his 50s, trench coat, fedora, magnifying glass",
+   "voice": "male1",
+   "role": "hero",
+   "ref": "data/stories/night_mystery-1796409680/refs/detective.png"
+  },
+  {
+   "id": "librarian",
+   "name": "أمينة المكتبة",
+   "look": "elderly woman librarian, grey bun, round glasses, cardigan",
+   "voice": "female1",
+   "role": "ally",
+   "ref": "data/stories/night_mystery-1796409680/refs/librarian.png"
+  },
+  {
+   "id": "stranger",
+   "name": "الغريب",
+   "look": "tall man in a long dark hooded coat",
+   "voice": "male1",
+   "role": "villain",
+   "ref": "data/stories/night_mystery-1796409680/refs/stranger.png"
+  },
+  {
+   "id": "guard",
+   "name": "الحارس",
+   "look": "burly night watchman in dark uniform cap with flashlight and keys",
+   "voice": "male1",
+   "role": "ally",
+   "ref": "data/stories/night_mystery-1796409680/refs/guard.png"
+  }
+ ],
+ "part": {
+  "n": 2,
+  "summary": "يستدعي المحقق الحارس لمساعدته في تتبع أثر الغريب وسط الأزقة المظلمة. يصلون إلى قبو سري أسفل برج الساعة، حيث يكتشفون أن الغريب ليس ساحراً، بل شخص يحاول إصلاح ميكانيزم معطل يربط بين حركة الساعة وأرشيف المكتبة.",
+  "ending": "عندما يفتح المحقق الكتاب المفقود الذي تركه الغريب، يجد جواباً مخفياً داخل الغلاف، لكن من هو الشخص الذي كتب هذه الرسالة ومنذ متى؟",
+  "hook": "الساعة توقفت.. والسر بدأ!",
+  "teaser": "من كتب هذه الرسالة ومنذ متى؟",
+  "caption": "هل الساعة مجرد آلة أم بوابة لشيء أكبر؟ اكتشفوا الحقيقة في الجزء الثاني من لغز الساعة ١١:١١.",
+  "hashtags": [
+   "#لغز_الساعة",
+   "#تحقيق",
+   "#غموض",
+   "#قصص_قصيرة",
+   "#أدب",
+   "#تشويق"
+  ],
+  "call_to_action": "ماذا تتوقعون أن يكون محتوى الرسالة؟ شاركونا آراءكم في التعليقات!",
+  "best_post_time": "20:00-22:00 Cairo time, as this is when mystery readers are most active.",
+  "scenes": [
+   {
+    "n": 1,
+    "speaker": "narrator",
+    "speaker_name": "narrator",
+    "line": "في قبو البرج المظلم، يكتشف المحقق أن توقف الساعة ليس خللاً تقنياً بل سر غامض.",
+    "characters_in_scene": [
+     "detective",
+     "guard"
+    ],
+    "visual": "Close-up of detective's face illuminated by a flashlight in a dark basement, rusty gears and cobwebs in background, dramatic shadows, moody atmosphere.",
+    "motion": "Camera pushes slowly into the detective's face. He holds a flashlight, panning the light across rusty, motionless brass gears behind him."
+   },
+   {
+    "n": 2,
+    "speaker": "detective",
+    "speaker_name": "المحقق",
+    "line": "أيها الحارس، انظر إلى هذه التروس المتصلة بأسلاك المكتبة؛ إنها ليست مجرد آلة زمن، بل هي نظام حماية معقد!",
+    "characters_in_scene": [
+     "detective",
+     "guard"
+    ],
+    "visual": "Detective pointing at massive brass gears in a basement, guard holding a flashlight nearby, dim yellow light, dusty atmosphere, old house hall style.",
+    "motion": "Camera pans right as the detective points a gloved finger at copper wires wrapped around vibrating, massive gears fixed to the wall."
+   },
+   {
+    "n": 3,
+    "speaker": "guard",
+    "speaker_name": "الحارس",
+    "line": "يا سيدي المحقق، لقد رأيت الغريب يعبث بهذه التروس قبل ثوانٍ، هل تعتقد أنه كان يحاول تخريبها أم إنقاذها؟",
+    "characters_in_scene": [
+     "detective",
+     "guard"
+    ],
+    "visual": "Guard looking worried at the detective, flashlight beam hitting the ceiling of the basement, scattered old tools on the floor.",
+    "motion": "Camera zooms in on the guard's trembling hands clutching his flashlight. He glances nervously at the dark, cluttered basement exit behind him."
+   },
+   {
+    "n": 4,
+    "speaker": "detective",
+    "speaker_name": "المحقق",
+    "line": "انظر هناك في الزاوية، لقد ترك حقيبته وهرب، يبدو أن الغريب كان يحاول إصلاح ميكانيزم معطل يربط حركة الساعة بأرشيفنا!",
+    "characters_in_scene": [
+     "detective",
+     "guard"
+    ],
+    "visual": "Detective picking up a dark leather book from a dusty wooden crate in the basement, guard watching closely with his flashlight.",
+    "motion": "Camera tracks down to the floor. The detective bends over to lift a worn leather book from a rotting wooden crate nearby."
+   },
+   {
+    "n": 5,
+    "speaker": "guard",
+    "speaker_name": "الحارس",
+    "line": "هذا الكتاب المفقود هو الذي سرقته أمينة المكتبة من السجلات، لماذا تركه الغريب في هذا القبو المهجور؟",
+    "characters_in_scene": [
+     "detective",
+     "guard"
+    ],
+    "visual": "Detective holding the black leather book, close up on the worn texture of the cover, dark basement background.",
+    "motion": "Camera focuses on the detective's hands holding the book. He wipes dust from the cover, revealing embossed symbols in the low light."
+   },
+   {
+    "n": 6,
+    "speaker": "detective",
+    "speaker_name": "المحقق",
+    "line": "لا أدري يا حارس، لكن حركاته كانت مدروسة، وكأنه يعرف أن إصلاح هذا الجزء سيمنع انهيار الوقت في المدينة.",
+    "characters_in_scene": [
+     "detective",
+     "guard"
+    ],
+    "visual": "Detective looking at the gear mechanism, deep focus in his eyes, flashlight reflecting on his hat.",
+    "motion": "Camera shifts to a tight profile shot of the detective. He stares intensely at the gear mechanism, his eyes reflecting the metal."
+   },
+   {
+    "n": 7,
+    "speaker": "guard",
+    "speaker_name": "الحارس",
+    "line": "أشعر بالخوف، فالأزقة بالخارج أصبحت غريبة والأمطار لم تتوقف منذ أن توقفت العقارب عند الحادية عشرة وإحدى عشرة دقيقة.",
+    "characters_in_scene": [
+     "detective",
+     "guard"
+    ],
+    "visual": "Guard looking towards the basement stairs, rain sounds implied, dark silhouette.",
+    "motion": "Camera pulls back to show the guard turning toward the basement stairs. He stands in silhouette, shivering as dust motes dance nearby."
+   },
+   {
+    "n": 8,
+    "speaker": "detective",
+    "speaker_name": "المحقق",
+    "line": "تماسك يا صديقي، فالإجابة ليست في الخارج، بل في هذه الصفحات التي بين يدي الآن.",
+    "characters_in_scene": [
+     "detective",
+     "guard"
+    ],
+    "visual": "Detective carefully opening the black book, a faint glow emanates from inside, guard leaning in with curiosity.",
+    "motion": "Camera tilts down to the book. The detective carefully lifts the cover, casting a soft, golden magical glow onto his focused face."
+   },
+   {
+    "n": 9,
+    "speaker": "detective",
+    "speaker_name": "المحقق",
+    "line": "إنها ترتجف، هل هذا الكتاب هو مفتاح اللغز الذي أبحث عنه طوال سنوات عملي في الشرطة؟",
+    "characters_in_scene": [
+     "detective",
+     "guard"
+    ],
+    "visual": "Close-up on the pages of the old book, ancient handwriting visible, detective's fingers touching the paper.",
+    "motion": "Camera zooms into the pages. The detective's trembling fingertips trace faded, glowing ink while the book hums with a faint rhythmic sound."
+   },
+   {
+    "n": 10,
+    "speaker": "guard",
+    "speaker_name": "الحارس",
+    "line": "هناك ورقة مطوية داخل الغلاف يا سيدي، مكتوبة بخط يد لا يبدو بشرياً تماماً!",
+    "characters_in_scene": [
+     "detective",
+     "guard"
+    ],
+    "visual": "Guard pointing at a yellowed, folded paper tucked inside the leather binding, detective looks shocked.",
+    "motion": "Camera focuses on the book's spine as the guard reaches out, pointing at a jagged, yellowed parchment protruding from the leather binding."
+   },
+   {
+    "n": 11,
+    "speaker": "detective",
+    "speaker_name": "المحقق",
+    "line": "عندما يفتح المحقق الكتاب المفقود الذي تركه الغريب، يجد جواباً مخفياً داخل الغلاف، لكن من هو الشخص الذي كتب هذه الرسالة ومنذ متى؟",
+    "characters_in_scene": [
+     "detective",
+     "guard"
+    ],
+    "visual": "Extreme close-up of the detective reading the letter, his face reflecting intense mystery, basement shadows wrapping around him.",
+    "motion": "Camera tightens on the detective’s eyes, widening in shock as he reads the glowing script, the basement shadows deepening around his silhouette."
+   }
+  ]
+ }
+}

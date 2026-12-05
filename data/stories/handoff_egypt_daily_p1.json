@@ -1,5 +1,5 @@
 {
- "note": "الجزء الأول من قصة مهمة البحث الضائع — سيناريو مشهد بمشهد: المتحدث، الجملة الحرفية، ووصف إنجليزي للمكان والحركة والضوء (من غير وصف شكل الشخصيات، لأن الريفيرنس بيحددها).",
+ "note": "سيناريو جاهز لتصوير بحركة حقيقية. كل مشهد فيه: المتحدث، الجملة الحرفية، وصف ثابت للمكان والشخصيات في اللقطة (visual)، وتوجيه حركة وكاميرا (motion). مفيش أي نشر.",
  "publishing": "النشر مقفول لحد ما صاحب الحساب يكتب \"انشر تلقائي\" بنفسه.",
  "story_id": "egypt_daily-1796408981",
  "niche": "egypt_daily",
@@ -44,6 +44,8 @@
   "n": 1,
   "summary": "يصل الطالب إلى بيته مجهداً ليجد شنطته خاوية من كشكول البحث المدرسي الهام الذي يجب تسليمه غداً. يصرخ الطالب في الحارة: 'ضاع مستقبلي!'، بينما يسمعه البواب وهو يمسح مدخل العمارة.",
   "ending": "هل رأى البواب الشنطة قبل أن يأخذها أحد عمال النظافة؟",
+  "hook": "مستقبلي ضاع في الشارع!",
+  "teaser": "هل رأى البواب الشنطة قبل عمال النظافة؟",
   "caption": "كارثة في الحارة! الطالب فقد أهم بحث مدرسي له. هل ضاع مستقبله بسبب كشكول؟ تابعوا القصة.",
   "hashtags": [
    "#مهمة_البحث_الضائع",
@@ -54,8 +56,6 @@
    "#مدرسة",
    "#طلاب"
   ],
-  "hook": "مستقبلي ضاع في الشارع!",
-  "teaser": "هل رأى البواب الشنطة قبل عمال النظافة؟",
   "call_to_action": "لو كنت مكان الطالب، ماذا ستفعل أولاً؟",
   "best_post_time": "18:00-20:00 Cairo time, when students are back from school.",
   "scenes": [
@@ -67,7 +67,8 @@
     "characters_in_scene": [
      "student"
     ],
-    "visual_prompt": "Close-up of a boy's horrified face, wide brown eyes, blue backpack open and empty, Cairo street at dusk with golden warm light, blurry background of balconies."
+    "visual": "Close-up of a boy's horrified face, wide brown eyes, blue backpack open and empty, Cairo street at dusk with golden warm light, blurry background of balconies.",
+    "motion": "Camera zooms into the boy's shocked face. He stares into his open blue backpack while street dust swirls around him."
    },
    {
     "n": 2,
@@ -78,7 +79,8 @@
      "student",
      "doorman"
     ],
-    "visual_prompt": "The student standing in the middle of a Cairo street, swinging his blue empty backpack, looking desperate, with the elderly doorman watching from the entrance of the building nearby."
+    "visual": "The student standing in the middle of a Cairo street, swinging his blue empty backpack, looking desperate, with the elderly doorman watching from the entrance of the building nearby.",
+    "motion": "Student spins in place, shaking his empty blue bag wildly. The doorman watches from the static apartment iron gate entrance."
    },
    {
     "n": 3,
@@ -89,7 +91,8 @@
      "doorman",
      "student"
     ],
-    "visual_prompt": "The elderly doorman holding a broom, leaning towards the distressed student, olive-green thobe visible, building entrance background with iron gate."
+    "visual": "The elderly doorman holding a broom, leaning towards the distressed student, olive-green thobe visible, building entrance background with iron gate.",
+    "motion": "Doorman leans forward gripping a wooden broom. The student gestures frantically toward the empty bag in the dusty street light."
    },
    {
     "n": 4,
@@ -100,7 +103,8 @@
      "student",
      "doorman"
     ],
-    "visual_prompt": "The student pointing at his empty blue backpack, crying, the doorman looking concerned, afternoon sun casting long shadows."
+    "visual": "The student pointing at his empty blue backpack, crying, the doorman looking concerned, afternoon sun casting long shadows.",
+    "motion": "Student points aggressively at his open backpack while weeping. Doorman stands firm, listening intently under the warm golden sunset glow."
    },
    {
     "n": 5,
@@ -111,7 +115,8 @@
      "doorman",
      "student"
     ],
-    "visual_prompt": "The doorman wiping his forehead with his hand, looking at the ground near the apartment entrance where dust and street debris are visible."
+    "visual": "The doorman wiping his forehead with his hand, looking at the ground near the apartment entrance where dust and street debris are visible.",
+    "motion": "Doorman wipes his brow with his sleeve, gesturing to the dirty ground. The student looks down, searching the pavement for clues."
    },
    {
     "n": 6,
@@ -122,7 +127,8 @@
      "student",
      "doorman"
     ],
-    "visual_prompt": "The student looking towards the direction of the bakery, a distant sign of a bakery visible down the street, sunset colors."
+    "visual": "The student looking towards the direction of the bakery, a distant sign of a bakery visible down the street, sunset colors.",
+    "motion": "Camera pans right toward a distant glowing bakery sign. The student turns his head, hope flickering in his wide, tired eyes."
    },
    {
     "n": 7,
@@ -133,7 +139,8 @@
      "doorman",
      "student"
     ],
-    "visual_prompt": "The doorman pointing a shaky finger towards the corner of the street, the student looking panicked."
+    "visual": "The doorman pointing a shaky finger towards the corner of the street, the student looking panicked.",
+    "motion": "Doorman points his finger toward the street corner. Student’s eyes widen in terror as he gazes toward the distant intersection."
    },
    {
     "n": 8,
@@ -144,7 +151,8 @@
      "student",
      "doorman"
     ],
-    "visual_prompt": "Close up of the student grabbing the doorman's sleeve in fear, desperation in his eyes."
+    "visual": "Close up of the student grabbing the doorman's sleeve in fear, desperation in his eyes.",
+    "motion": "Close-up of the student clutching the doorman's sleeve. The doorman remains calm while the student’s body shakes with growing panic."
    },
    {
     "n": 9,
@@ -155,7 +163,8 @@
      "doorman",
      "student"
     ],
-    "visual_prompt": "The doorman looking down the street where a garbage truck is dimly visible in the far background, the sun setting completely."
+    "visual": "The doorman looking down the street where a garbage truck is dimly visible in the far background, the sun setting completely.",
+    "motion": "Camera pulls back to reveal the dim silhouette of a garbage truck moving away in the dark, sunset-lit street background."
    }
   ]
  }

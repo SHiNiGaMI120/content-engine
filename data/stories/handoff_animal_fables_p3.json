@@ -1,0 +1,204 @@
+{
+ "note": "سيناريو جاهز لتصوير بحركة حقيقية. كل مشهد فيه: المتحدث، الجملة الحرفية، وصف ثابت للمكان والشخصيات في اللقطة (visual)، وتوجيه حركة وكاميرا (motion). مفيش أي نشر.",
+ "publishing": "النشر مقفول لحد ما صاحب الحساب يكتب \"انشر تلقائي\" بنفسه.",
+ "story_id": "animal_fables-1796409670",
+ "niche": "animal_fables",
+ "title": "عهد النهر المخادع",
+ "total_parts": 3,
+ "style": "warm storybook 3D animation, vertical 9:16, expressive animals with clothes, soft daylight",
+ "characters": [
+  {
+   "id": "wolf",
+   "name": "الذئب",
+   "look": "sly grey wolf in a ragged cloak",
+   "voice": "male1",
+   "role": "villain",
+   "ref": "data/stories/animal_fables-1796409670/refs/wolf.png"
+  },
+  {
+   "id": "lion",
+   "name": "الأسد",
+   "look": "proud lion king with golden mane and crown",
+   "voice": "male1",
+   "role": "ally",
+   "ref": "data/stories/animal_fables-1796409670/refs/lion.png"
+  },
+  {
+   "id": "tortoise",
+   "name": "السلحفاة",
+   "look": "patient old tortoise with walking stick",
+   "voice": "male1",
+   "role": "ally",
+   "ref": "data/stories/animal_fables-1796409670/refs/tortoise.png"
+  },
+  {
+   "id": "owl",
+   "name": "البومة",
+   "look": "wise owl with round spectacles and graduation cap",
+   "voice": "male1",
+   "role": "ally",
+   "ref": "data/stories/animal_fables-1796409670/refs/owl.png"
+  }
+ ],
+ "part": {
+  "n": 3,
+  "summary": "عندما وصل الذئب إلى العرين، وجد الأسد بانتظاره مع البومة والسلحفاة. كشفت البومة للأسد أن الذئب كان يتربص بالصغار عند النهر، بينما قدمت السلحفاة شهادتها بأنها رأته يخرق وعده. أدرك الأسد خيانة الذئب وأمره بمغادرة الغابة فوراً وعدم العودة أبداً.",
+  "ending": "فهمت الحيوانات أن الوعد لا قيمة له إذا لم يكن نابعاً من قلب صادق.",
+  "hook": "الذئب يواجه مصيره المحتوم!",
+  "teaser": "الصدق وحده يبني جسور الثقة الدائمة.",
+  "caption": "هل يمكن للوعود أن تظل قائمة دون صدق؟ شاهدوا كيف استردت الغابة أمانها بعد رحيل الذئب المخادع.",
+  "hashtags": [
+   "#قصص_أطفال",
+   "#حكمة",
+   "#قصص_عبرة",
+   "#الذئب_والخراف",
+   "#الغابة_السعيدة",
+   "#حكايات_ما_قبل_النوم",
+   "#الصدق_منجاة"
+  ],
+  "call_to_action": "ما هو الدرس الذي تعلمته من هذه القصة؟ شاركونا في التعليقات.",
+  "best_post_time": "18:00-20:00 Cairo time, when families gather for storytelling before sleep.",
+  "scenes": [
+   {
+    "n": 1,
+    "speaker": "narrator",
+    "speaker_name": "narrator",
+    "line": "في عرين الأسد، يواجه الذئب المخادع غضب الملك وحكمة حلفائه المخلصين.",
+    "characters_in_scene": [
+     "wolf",
+     "lion",
+     "owl",
+     "tortoise"
+    ],
+    "visual": "Close-up of the wolf's panicked face with a ragged cloak, reflected in the lion's angry golden eyes inside the dimly lit cave, flickering torchlight casting long shadows on the stone walls.",
+    "motion": "Camera pushes slowly into the wolf's trembling face; flickering torchlight illuminates the lion’s angry golden eyes reflecting the scene."
+   },
+   {
+    "n": 2,
+    "speaker": "owl",
+    "speaker_name": "البومة",
+    "line": "أيها الملك، ها قد سقط القناع وظهر خائن العهد أمامنا جميعاً!",
+    "characters_in_scene": [
+     "owl",
+     "lion",
+     "wolf"
+    ],
+    "visual": "The wise owl wearing graduation cap and spectacles stands tall on a stone ledge pointing a wing at the trembling wolf, inside the lion den with mossy walls.",
+    "motion": "Camera pans up to the owl on a stone ledge; he points his wing firmly at the wolf, who cowers below."
+   },
+   {
+    "n": 3,
+    "speaker": "tortoise",
+    "speaker_name": "السلحفاة",
+    "line": "لقد رأيته بعيني يتربص بصغير الأرنب عند ضفة النهر، لقد نكث وعوده يا مولاي.",
+    "characters_in_scene": [
+     "tortoise",
+     "lion",
+     "wolf"
+    ],
+    "visual": "The old tortoise leaning on a wooden walking stick, looking sternly at the wolf, the lion's massive paws are visible in the foreground.",
+    "motion": "Camera pulls back to reveal the tortoise leaning on his stick; the lion's massive claws loom prominently in the foreground."
+   },
+   {
+    "n": 4,
+    "speaker": "wolf",
+    "speaker_name": "الذئب",
+    "line": "أيها الأسد، إنها مجرد وشايات من هؤلاء الذين يغارون من ذكائي وقوتي!",
+    "characters_in_scene": [
+     "wolf",
+     "lion"
+    ],
+    "visual": "The wolf pulling his ragged cloak tighter around his frame, sweating, with the lion looming over him with a fierce golden mane.",
+    "motion": "Camera tracks around the wolf as he pulls his cloak tighter; the lion looms over him, casting a large shadow."
+   },
+   {
+    "n": 5,
+    "speaker": "lion",
+    "speaker_name": "الأسد",
+    "line": "الصمت! لقد أثبتت البومة والسلحفاة صدقهما، بينما أثبتَّ أنت أن غدرك لا حدود له.",
+    "characters_in_scene": [
+     "lion",
+     "wolf"
+    ],
+    "visual": "The lion king with his crown glistening in the torchlight, looking down at the wolf with absolute authority.",
+    "motion": "Camera zooms into the lion’s face; his crown glints in the torchlight as he stares down with intense, authoritative power."
+   },
+   {
+    "n": 6,
+    "speaker": "wolf",
+    "speaker_name": "الذئب",
+    "line": "أرجوك يا جلالة الملك، امنحني فرصة أخيرة لأثبت أنني تغيرت حقاً.",
+    "characters_in_scene": [
+     "wolf",
+     "lion"
+    ],
+    "visual": "The wolf kneeling on the stone floor of the den, his eyes wide with fake desperation, the lion remains unmoved.",
+    "motion": "Camera angles downward toward the wolf kneeling on the cold stone floor; he looks up with desperate, fake begging eyes."
+   },
+   {
+    "n": 7,
+    "speaker": "lion",
+    "speaker_name": "الأسد",
+    "line": "لا مكان للغادرين في غابتي، غادر الآن ولا تجرؤ على العودة أبداً!",
+    "characters_in_scene": [
+     "lion",
+     "wolf"
+    ],
+    "visual": "The lion roaring slightly, pointing with his claw towards the dark entrance of the den, the wolf looking defeated.",
+    "motion": "The lion roars, swiping his claw toward the den entrance; the wolf turns and scurries away into the dark shadows."
+   },
+   {
+    "n": 8,
+    "speaker": "owl",
+    "speaker_name": "البومة",
+    "line": "لقد رحل الذئب، والآن عادت الطمأنينة لتسكن أرجاء الغابة بفضل حكمتكم.",
+    "characters_in_scene": [
+     "owl",
+     "tortoise",
+     "lion"
+    ],
+    "visual": "The owl, tortoise, and lion standing in the bright forest clearing, sunbeams filtering through the trees, atmosphere is peaceful.",
+    "motion": "Camera pans across the forest clearing; the trio stands together as warm sunlight filters down through the green canopy."
+   },
+   {
+    "n": 9,
+    "speaker": "tortoise",
+    "speaker_name": "السلحفاة",
+    "line": "لقد تعلمنا اليوم أن القوة الحقيقية تكمن في العقل والصبر، لا في القوة العنيفة.",
+    "characters_in_scene": [
+     "tortoise",
+     "owl",
+     "lion"
+    ],
+    "visual": "The tortoise smiling, leaning on his stick, with the golden-maned lion nodding in agreement beside the owl.",
+    "motion": "Camera stays on the tortoise smiling; he nods at the lion and owl, who stand tall in the peaceful clearing."
+   },
+   {
+    "n": 10,
+    "speaker": "lion",
+    "speaker_name": "الأسد",
+    "line": "أجل، فكل عهد يقطعه المرء بلا صدق، يذوب كالثلج أمام شمس الحقيقة.",
+    "characters_in_scene": [
+     "lion",
+     "owl",
+     "tortoise"
+    ],
+    "visual": "Wide shot of the forest clearing, vibrant colors, birds starting to return to the trees, the trio standing together in unity.",
+    "motion": "Wide shot pulls back to show the entire clearing; birds fly into the trees as the trio remains unified together."
+   },
+   {
+    "n": 11,
+    "speaker": "owl",
+    "speaker_name": "البومة",
+    "line": "لقد فهمنا الآن أن الوعد لا قيمة له إذا لم يكن نابعاً من قلب صادق.",
+    "characters_in_scene": [
+     "owl",
+     "lion",
+     "tortoise"
+    ],
+    "visual": "Close-up of the trio looking towards the sunset, expressing relief and happiness, a perfect ending scene.",
+    "motion": "Camera slowly closes in on the faces of the trio; they watch the sunset with expressions of relief and collective peace."
+   }
+  ]
+ }
+}

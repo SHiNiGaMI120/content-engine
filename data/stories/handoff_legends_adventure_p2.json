@@ -1,0 +1,183 @@
+{
+ "note": "سيناريو جاهز لتصوير بحركة حقيقية. كل مشهد فيه: المتحدث، الجملة الحرفية، وصف ثابت للمكان والشخصيات في اللقطة (visual)، وتوجيه حركة وكاميرا (motion). مفيش أي نشر.",
+ "publishing": "النشر مقفول لحد ما صاحب الحساب يكتب \"انشر تلقائي\" بنفسه.",
+ "story_id": "legends_adventure-1796409674",
+ "niche": "legends_adventure",
+ "title": "مؤامرة خريطة الصحراء الملعونة",
+ "total_parts": 3,
+ "style": "Pixar-style 3D animated characters (same look as the reference images), epic fantasy world, vertical 9:16, golden desert, ancient Egyptian and Arabian Nights settings, dramatic lighting",
+ "characters": [
+  {
+   "id": "sultan",
+   "name": "السلطان",
+   "look": "kind plump sultan with big white jeweled turban and curly beard",
+   "voice": "male1",
+   "role": "ally",
+   "ref": "data/stories/legends_adventure-1796409674/refs/sultan.png"
+  },
+  {
+   "id": "vizier",
+   "name": "الوزير",
+   "look": "scheming thin vizier with tall teal hat and pointed beard",
+   "voice": "male1",
+   "role": "villain",
+   "ref": "data/stories/legends_adventure-1796409674/refs/vizier.png"
+  },
+  {
+   "id": "thief",
+   "name": "اللص",
+   "look": "cunning young street thief with masked scarf and tiny dagger",
+   "voice": "child",
+   "role": "ally",
+   "ref": "data/stories/legends_adventure-1796409674/refs/thief.png"
+  },
+  {
+   "id": "merchant",
+   "name": "التاجر",
+   "look": "cheerful merchant with striped robe and bag of coins",
+   "voice": "male1",
+   "role": "ally",
+   "ref": "data/stories/legends_adventure-1796409674/refs/merchant.png"
+  }
+ ],
+ "part": {
+  "n": 2,
+  "summary": "يذهب اللص إلى السوق ليبيع الخريطة أو يعرف سرها، فيلتقي بالتاجر الذي يمسك الخريطة بيده، ويشحب وجهه فور رؤية خط اليد المكتوب بها. يهمس التاجر للفتى بأن هذا الخط هو خط الوزير نفسه، مما يعني أن الخريطة ليست قديمة بل مزورة.",
+  "ending": "يظهر حراس الوزير فجأة ويحاصرون السوق، فكيف سيخرج اللص والتاجر من هذا المأزق؟",
+  "hook": "الخريطة مزورة وفخ للموت!",
+  "teaser": "كيف سيخرج اللص والتاجر من هذا المأزق؟",
+  "caption": "مؤامرة خريطة الصحراء الملعونة تصل إلى ذروتها في السوق! هل ينجو اللص والتاجر من حراس الوزير؟",
+  "hashtags": [
+   "#مؤامرة_الصحراء",
+   "#قصص_تشويق",
+   "#مغامرات",
+   "#اللص_والوزير",
+   "#حكايات_عربية",
+   "#غموض"
+  ],
+  "call_to_action": "ماذا يجب أن يفعل اللص والتاجر للهروب؟ شاركونا آراءكم!",
+  "best_post_time": "20:00 Cairo time, as it is the peak hour for viewers to enjoy dramatic stories.",
+  "scenes": [
+   {
+    "n": 1,
+    "speaker": "narrator",
+    "speaker_name": "narrator",
+    "line": "تلك الرموز على الخريطة ليست لغة قديمة، بل هي نداء للموت المحتوم.",
+    "characters_in_scene": [
+     "thief",
+     "merchant"
+    ],
+    "visual": "Close-up of the thief's trembling hands holding an ancient parchment map with glowing red ink symbols, a merchant with a striped robe peering over his shoulder, dusty market stall background, golden hour lighting.",
+    "motion": "Camera pushes slowly into the trembling hands. Red ink pulses on the parchment while the merchant leans in from behind."
+   },
+   {
+    "n": 2,
+    "speaker": "thief",
+    "speaker_name": "اللص",
+    "line": "أيها التاجر، لقد سرقت هذه الخريطة من القصر، أخبرني، هل تعرف ما سر هذه الرموز المريبة؟",
+    "characters_in_scene": [
+     "thief",
+     "merchant"
+    ],
+    "visual": "Thief standing at a merchant stall filled with colorful spices and brass lamps, a merchant looking at the map with wide, fearful eyes, bustling market alley setting.",
+    "motion": "Camera pans from the thief's intense face to the merchant's fearful eyes as he studies the map amid spice stalls."
+   },
+   {
+    "n": 3,
+    "speaker": "merchant",
+    "speaker_name": "التاجر",
+    "line": "يا إلهي، أبعدها عني! هذه ليست خريطة كنز، هذا خط الوزير المشؤوم بيده الخاصة!",
+    "characters_in_scene": [
+     "thief",
+     "merchant"
+    ],
+    "visual": "Merchant recoiling from the map in horror, shaking hands, the market alley bustling with shoppers in the blurry background, sun filtering through wooden roof slats.",
+    "motion": "Merchant jerks backward, knocking over a brass lamp. Dust motes dance in shafts of light as he recoils in terror."
+   },
+   {
+    "n": 4,
+    "speaker": "thief",
+    "speaker_name": "اللص",
+    "line": "الوزير؟ هل تعني أن خريطة الكنز الأسطوري ما هي إلا خدعة قذرة منه؟",
+    "characters_in_scene": [
+     "thief",
+     "merchant"
+    ],
+    "visual": "Thief whispering intensely, glancing over his shoulder, the merchant clutching his striped robe in panic, market stalls and woven baskets in the background.",
+    "motion": "Camera tracks the thief glancing nervously at shadows. Merchant clutches his striped robe tightly, looking around the crowded market aisle."
+   },
+   {
+    "n": 5,
+    "speaker": "merchant",
+    "speaker_name": "التاجر",
+    "line": "نعم، هذه الحروف الملتوية هي توقيعه السري، إنها خطة لإرسال السلطان إلى الرمال المتحركة ليختفي للأبد!",
+    "characters_in_scene": [
+     "thief",
+     "merchant"
+    ],
+    "visual": "Merchant pointing at a specific ink stain on the map, his face pale, market alley with hanging lanterns and clay pots, tense atmosphere.",
+    "motion": "Tight close-up of a shaking finger pointing at the glowing ink. Merchant's face turns pale against the hanging clay pots."
+   },
+   {
+    "n": 6,
+    "speaker": "thief",
+    "speaker_name": "اللص",
+    "line": "الوزير يغدر بالسلطان الطيب! يجب أن نصل للقصر فوراً ونكشف هذا المخطط قبل الرحلة.",
+    "characters_in_scene": [
+     "thief",
+     "merchant"
+    ],
+    "visual": "Thief gripping his small dagger hidden under his scarf, determination in his eyes, market alley with crates stacked high, shadows lengthening.",
+    "motion": "Camera zooms into the thief's eyes. He pulls his scarf tighter and grips the dagger hilt hidden beneath his clothes."
+   },
+   {
+    "n": 7,
+    "speaker": "merchant",
+    "speaker_name": "التاجر",
+    "line": "انتظر! اسمع صوت الخيول المعدني، إنه ليس صوتاً عادياً، إنه صوت حراس القصر!",
+    "characters_in_scene": [
+     "thief",
+     "merchant"
+    ],
+    "visual": "Merchant grabbing the thief's arm, listening to a distant sound of armor, market alley entrance with dust swirling, tense lighting.",
+    "motion": "Merchant grabs the thief's arm. Dust swirls at the market entrance as the rhythmic clanking of heavy armor approaches quickly."
+   },
+   {
+    "n": 8,
+    "speaker": "thief",
+    "speaker_name": "اللص",
+    "line": "لقد تتبعونا! انظر، جنود الوزير يغلقون مداخل السوق من كل جانب يا تاجر!",
+    "characters_in_scene": [
+     "thief",
+     "merchant"
+    ],
+    "visual": "Thief pulling down his masked scarf, looking at the market entrance, soldiers in uniforms appearing through the crowd, market alley scene, dramatic tension.",
+    "motion": "Camera follows the thief's gaze toward the market entrance, where metallic soldiers push through the scattering crowd of shoppers."
+   },
+   {
+    "n": 9,
+    "speaker": "merchant",
+    "speaker_name": "التاجر",
+    "line": "لقد وقعنا في الفخ، السيوف مسلولة نحونا، ماذا سنفعل والخريطة في أيدينا؟",
+    "characters_in_scene": [
+     "thief",
+     "merchant"
+    ],
+    "visual": "Merchant looking terrified at the surrounding guards, the thief holding the map tightly, market alley, soldiers encircling them, sunset casting orange light.",
+    "motion": "Low-angle shot showing guards encircling the pair. Merchant cowers as the thief clutches the map against his chest in fear."
+   },
+   {
+    "n": 10,
+    "speaker": "thief",
+    "speaker_name": "اللص",
+    "line": "يظهر حراس الوزير فجأة ويحاصرون السوق، فكيف سنخرج يا تاجر من هذا المأزق؟",
+    "characters_in_scene": [
+     "thief",
+     "merchant"
+    ],
+    "visual": "The thief and merchant back-to-back in the center of the market alley, surrounded by armed guards with tall hats, the map held aloft, extreme wide shot of the trap closing in.",
+    "motion": "Extreme wide shot pulls back rapidly as soldiers tighten the perimeter, trapping the thief and merchant within the market square."
+   }
+  ]
+ }
+}

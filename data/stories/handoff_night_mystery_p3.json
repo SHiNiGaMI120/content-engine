@@ -1,0 +1,169 @@
+{
+ "note": "سيناريو جاهز لتصوير بحركة حقيقية. كل مشهد فيه: المتحدث، الجملة الحرفية، وصف ثابت للمكان والشخصيات في اللقطة (visual)، وتوجيه حركة وكاميرا (motion). مفيش أي نشر.",
+ "publishing": "النشر مقفول لحد ما صاحب الحساب يكتب \"انشر تلقائي\" بنفسه.",
+ "story_id": "night_mystery-1796409680",
+ "niche": "night_mystery",
+ "title": "لغز الساعة المتوقفة عند ١١:١١",
+ "total_parts": 3,
+ "style": "Stylized 3D animated feature-film look with semi-realistic adult characters (the same adults as the reference images), dark moody night setting, vertical 9:16, deep blue and amber light, mild suspense, never gore",
+ "characters": [
+  {
+   "id": "detective",
+   "name": "المحقق",
+   "look": "male detective in his 50s, trench coat, fedora, magnifying glass",
+   "voice": "male1",
+   "role": "hero",
+   "ref": "data/stories/night_mystery-1796409680/refs/detective.png"
+  },
+  {
+   "id": "librarian",
+   "name": "أمينة المكتبة",
+   "look": "elderly woman librarian, grey bun, round glasses, cardigan",
+   "voice": "female1",
+   "role": "ally",
+   "ref": "data/stories/night_mystery-1796409680/refs/librarian.png"
+  },
+  {
+   "id": "stranger",
+   "name": "الغريب",
+   "look": "tall man in a long dark hooded coat",
+   "voice": "male1",
+   "role": "villain",
+   "ref": "data/stories/night_mystery-1796409680/refs/stranger.png"
+  },
+  {
+   "id": "guard",
+   "name": "الحارس",
+   "look": "burly night watchman in dark uniform cap with flashlight and keys",
+   "voice": "male1",
+   "role": "ally",
+   "ref": "data/stories/night_mystery-1796409680/refs/guard.png"
+  }
+ ],
+ "part": {
+  "n": 3,
+  "summary": "يقرأ المحقق الجواب الذي يكشف أن الساعة كانت تعمل كقفل لباب خلفي يمنع دخول الرطوبة والزمن التالف إلى المخطوطات. يقوم الحارس بمساعدة المحقق في استبدال الترس المكسور، بينما تعيد أمينة المكتبة الكتاب إلى مكانه لتبدأ الساعة بالدوران مجدداً.",
+  "ending": "عادت الساعة للعمل، فهل سيظل التاريخ محفوظاً بداخلها إلى الأبد، أم أن الزمن سيتوقف مرة أخرى؟",
+  "hook": "الساعة تكشف سرها الأخير!",
+  "teaser": "هل سيظل التاريخ محفوظاً بداخلها؟",
+  "caption": "لغز الساعة ١١:١١ يكتمل أخيراً! هل كان الزمن مجرد خدعة؟ شاهد الحقيقة الصادمة.",
+  "hashtags": [
+   "#لغز_الساعة",
+   "#غموض",
+   "#قصص_قصيرة",
+   "#تحقيق",
+   "#أدب",
+   "#نهاية_القصة",
+   "#تشويق"
+  ],
+  "call_to_action": "ما أكثر مشهد أثار إعجابك في هذه القصة؟ شاركنا رأيك!",
+  "best_post_time": "20:00-22:00 Cairo time, as this is when the audience is most active for mystery stories.",
+  "scenes": [
+   {
+    "n": 1,
+    "speaker": "narrator",
+    "speaker_name": "narrator",
+    "line": "رسالة الغريب تحذر: التروس المتوقفة هي البوابة الوحيدة التي تمنع تلاشي صفحات التاريخ للأبد.",
+    "characters_in_scene": [
+     "detective",
+     "guard"
+    ],
+    "visual": "Close-up of the detective's face lit by a dim lantern, holding a yellowed letter with trembling hands, inside the dusty clock tower basement, gears visible in the blurred background.",
+    "motion": "Tight vertical close-up. Camera pans slowly down the detective's face to the trembling letter while dust motes dance in lantern light."
+   },
+   {
+    "n": 2,
+    "speaker": "detective",
+    "speaker_name": "المحقق",
+    "line": "أيها الحارس، هذه الرسالة تقول إننا نواجه كارثة زمنية إذا لم نتحرك الآن، هل يمكنك رؤية الترس المتآكل خلف تلك العجلة الكبيرة؟",
+    "characters_in_scene": [
+     "detective",
+     "guard"
+    ],
+    "visual": "The detective pointing at a rusted, broken brass gear inside the clock tower, guard standing behind him holding a flashlight, shadows dancing on stone walls.",
+    "motion": "Camera pulls back from the detective's finger to reveal the rusted gear. Guard enters frame, sweeping his flashlight across stone walls."
+   },
+   {
+    "n": 3,
+    "speaker": "guard",
+    "speaker_name": "الحارس",
+    "line": "يا للهول، أرى الترس! إنه محطم تماماً بفعل الرطوبة، سأستخدم مفاتيحي لتثبيت المحور بينما تحاول أنت استبداله بقطعة الغيار.",
+    "characters_in_scene": [
+     "detective",
+     "guard"
+    ],
+    "visual": "The guard using his iron keys as a temporary lever against a large clock gear, the detective struggling with a heavy wrench, dusty atmosphere.",
+    "motion": "Camera zooms into the gear mechanism. Guard wedges heavy keys into place while the detective strains to turn a massive wrench."
+   },
+   {
+    "n": 4,
+    "speaker": "librarian",
+    "speaker_name": "أمينة المكتبة",
+    "line": "سأسرع إلى المكتبة لأعيد الكتاب إلى مكانه؛ فبدونه لن تكتمل الدائرة السحرية التي تحمي المخطوطات من هذا الزمن التالف!",
+    "characters_in_scene": [
+     "librarian"
+    ],
+    "visual": "The elderly librarian rushing through the library door, holding the black book tightly against her chest, shelves of ancient dusty books in the background.",
+    "motion": "Low-angle shot tracking the librarian as she sprints past towering wooden shelves, her silhouette blurred by frantic movement toward the exit."
+   },
+   {
+    "n": 5,
+    "speaker": "librarian",
+    "speaker_name": "أمينة المكتبة",
+    "line": "لقد وضعت الكتاب في مكانه المخصص، الآن يجب أن تبدأ الساعة بالدوران، هل تسمعان صوت التروس وهي تتحرك؟",
+    "characters_in_scene": [
+     "librarian"
+    ],
+    "visual": "The librarian placing the black book back on the shelf, eyes wide with anticipation, soft light reflecting off her glasses.",
+    "motion": "Camera settles on the librarian sliding the book into a slot. Her glasses catch the light as she looks upward in anticipation."
+   },
+   {
+    "n": 6,
+    "speaker": "detective",
+    "speaker_name": "المحقق",
+    "line": "نعم، أسمع صوتاً معدنياً قوياً، إنها تعمل! لقد نجحنا في ربط أجزاء الساعة بالمكتبة مجدداً، لقد توقف تآكل الصفحات!",
+    "characters_in_scene": [
+     "detective",
+     "guard"
+    ],
+    "visual": "The detective smiling as the giant clock gears start rotating slowly, blue sparks of light flickering around the mechanism.",
+    "motion": "Extreme close-up of metallic gears grinding into motion. Blue sparks ignite in the air as the camera tracks the clockwise spin."
+   },
+   {
+    "n": 7,
+    "speaker": "guard",
+    "speaker_name": "الحارس",
+    "line": "بصفتي الحارس، لم أكن أعرف أن هذه الآلة القديمة كانت تحمي مدينتنا من النسيان، لقد كانت مهمة شاقة لكنها ضرورية.",
+    "characters_in_scene": [
+     "detective",
+     "guard"
+    ],
+    "visual": "The guard wiping sweat from his forehead with his uniform sleeve, looking up at the ceiling of the clock tower as light fills the room.",
+    "motion": "Camera tilts upward from the guard's tired face to the ceiling, capturing golden light flooding the clock tower through rotating brass."
+   },
+   {
+    "n": 8,
+    "speaker": "detective",
+    "speaker_name": "المحقق",
+    "line": "لقد كان الغريب حفيداً لأمين مكتبة سابق، وقد ضحى بالكثير ليمنع انهيار هذا النظام السحري، نحن مدينون له بالشكر.",
+    "characters_in_scene": [
+     "detective"
+    ],
+    "visual": "Detective standing alone in the center of the clock tower, holding the magnifying glass, looking pensively at the now moving clock hands.",
+    "motion": "Steadicam circles the solitary detective in the center of the tower, framing his silhouette against the rhythmic shadows of moving gears."
+   },
+   {
+    "n": 9,
+    "speaker": "detective",
+    "speaker_name": "المحقق",
+    "line": "لقد عادت الساعة للعمل، لكن هل تعتقد حقاً أن التاريخ سيكون محفوظاً بداخلها إلى الأبد، أم أن الزمن سيتوقف مرة أخرى في المستقبل؟",
+    "characters_in_scene": [
+     "detective",
+     "librarian"
+    ],
+    "visual": "The detective and the librarian standing together in the library, looking out the window at the clock tower silhouette against the clearing sky.",
+    "motion": "Static shot from inside the library. Camera focuses on their faces, then shifts focus to the clock tower silhouette outside window."
+   }
+  ]
+ }
+}

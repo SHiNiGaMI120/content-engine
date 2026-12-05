@@ -1,0 +1,182 @@
+{
+ "note": "سيناريو جاهز لتصوير بحركة حقيقية. كل مشهد فيه: المتحدث، الجملة الحرفية، وصف ثابت للمكان والشخصيات في اللقطة (visual)، وتوجيه حركة وكاميرا (motion). مفيش أي نشر.",
+ "publishing": "النشر مقفول لحد ما صاحب الحساب يكتب \"انشر تلقائي\" بنفسه.",
+ "story_id": "egypt_daily-1796408981",
+ "niche": "egypt_daily",
+ "title": "مهمة البحث الضائع",
+ "total_parts": 3,
+ "style": "3D animated Pixar-style cartoon humans, vertical 9:16, warm realistic Cairo alley (hara), tea shop, microbus, balconies with laundry, golden evening light",
+ "characters": [
+  {
+   "id": "student",
+   "name": "الطالب",
+   "look": "12 year old Egyptian schoolboy in uniform with backpack",
+   "voice": "egy_child",
+   "role": "ally",
+   "ref": "data/stories/egypt_daily-1796408981/refs/student.png"
+  },
+  {
+   "id": "teacher",
+   "name": "الأستاذة",
+   "look": "Egyptian schoolteacher woman in headscarf, glasses, ruler and books",
+   "voice": "egy_f",
+   "role": "ally",
+   "ref": "data/stories/egypt_daily-1796408981/refs/teacher.png"
+  },
+  {
+   "id": "doorman",
+   "name": "البواب",
+   "look": "elderly Egyptian doorman in galabeya and white cap",
+   "voice": "egy_m",
+   "role": "ally",
+   "ref": "data/stories/egypt_daily-1796408981/refs/doorman.png"
+  },
+  {
+   "id": "baker",
+   "name": "الخباز",
+   "look": "cheerful Egyptian baker with flour on his face and a tray of bread",
+   "voice": "egy_m",
+   "role": "ally",
+   "ref": "data/stories/egypt_daily-1796408981/refs/baker.png"
+  }
+ ],
+ "part": {
+  "n": 3,
+  "summary": "يظهر الخباز الكشكول وهو مغلف بورق نظيف لحمايته من الدقيق، ويشرح أنه ظنه كتاب طبخ ضائع. يركض الطالب إلى المدرسة ليجد الأستاذة تقف أمام الباب تنتظر الطلبات.",
+  "ending": "هل ستقبل الأستاذة البحث رغم تأخره، وما هو الدرس الذي تعلمه الطالب عن ترتيب أولوياته؟",
+  "hook": "مفاجأة داخل فرن الخباز!",
+  "teaser": "في التعاون، نجد ما ضاع منا.",
+  "caption": "لماذا الكشكول ملفوف بورق غريب؟ شاهدوا كيف أنقذ أهل الحارة مستقبل الطالب في اللحظة الأخيرة!",
+  "hashtags": [
+   "#مهمة_البحث_الضائع",
+   "#قصص_أطفال",
+   "#التعاون",
+   "#دروس_الحياة",
+   "#مصر",
+   "#قصة_قصيرة"
+  ],
+  "call_to_action": "ما هو أغلى شيء ضاع منك وكيف استعدته؟ شاركنا قصتك في التعليقات!",
+  "best_post_time": "18:00-20:00 Cairo time, as kids and parents are usually relaxing after school and work.",
+  "scenes": [
+   {
+    "n": 1,
+    "speaker": "narrator",
+    "speaker_name": "narrator",
+    "line": "بينما كان اليأس ينهش قلبه، ظهر الخباز فجأة ملوحاً بشيء غريب ومغلف!",
+    "characters_in_scene": [
+     "baker",
+     "student"
+    ],
+    "visual": "Close-up of the baker's hands holding a flour-dusted notebook wrapped in clean white paper, the student's wide brown eyes reflecting relief and shock, inside a dimly lit bakery filled with sacks of flour and warm light.",
+    "motion": "Close-up on hands holding a wrapped notebook. Camera tilts up to reveal the student’s shocked face and the baker’s hands."
+   },
+   {
+    "n": 2,
+    "speaker": "baker",
+    "speaker_name": "الخباز",
+    "line": "يا ابني، لا تقلق، لقد ظننت هذا الكشكول كتاب طبخ سقط منك، فغلفته بورق نظيف لأحميه من الدقيق!",
+    "characters_in_scene": [
+     "baker",
+     "student"
+    ],
+    "visual": "The baker in his beige apron stands behind the wooden counter of the bakery, showing the wrapped notebook to the student, warm orange sunlight streaming through the window.",
+    "motion": "Medium shot of the baker behind the wooden counter. He gently slides the wrapped notebook forward toward the student."
+   },
+   {
+    "n": 3,
+    "speaker": "student",
+    "speaker_name": "الطالب",
+    "line": "شكراً يا عمي، لقد كدت أفقد صوابي، فهذا الكشكول هو مستقبلي الدراسي بالكامل!",
+    "characters_in_scene": [
+     "student",
+     "baker"
+    ],
+    "visual": "The student grabs the notebook with both hands, looking up at the baker with intense gratitude, the bakery counter is filled with metal trays of bread rolls in the background.",
+    "motion": "Close-up of the student grabbing the notebook tightly with both hands, pulling it to his chest with a relieved smile."
+   },
+   {
+    "n": 4,
+    "speaker": "baker",
+    "speaker_name": "الخباز",
+    "line": "أسرع الآن يا بطل، لا تضيع دقيقة أخرى، المدرسة تنتظرك ولن يسامحك الوقت إذا تأخرت!",
+    "characters_in_scene": [
+     "baker",
+     "student"
+    ],
+    "visual": "The baker gestures towards the door with his wooden ruler, his expression encouraging, while flour dust dances in the air.",
+    "motion": "Medium shot. The baker points firmly with a ruler toward the exit. The student nods and turns toward the door."
+   },
+   {
+    "n": 5,
+    "speaker": "student",
+    "speaker_name": "الطالب",
+    "line": "سأركض بكل قوتي، سأصل قبل أن تغلق الأستاذة الباب، شكراً لكل من ساعدني اليوم!",
+    "characters_in_scene": [
+     "student"
+    ],
+    "visual": "The student running out of the bakery into the bright street, the blue backpack bouncing on his back, the bustling Cairo street in the background.",
+    "motion": "Wide tracking shot from behind as the student sprints out of the bakery into the busy Cairo street."
+   },
+   {
+    "n": 6,
+    "speaker": "student",
+    "speaker_name": "الطالب",
+    "line": "انتظري يا أستاذة، أنا آسف جداً على التأخير، لم يكن الأمر بيدي!",
+    "characters_in_scene": [
+     "student",
+     "teacher"
+    ],
+    "visual": "The student breathless in front of the school entrance, the teacher standing there with a stack of books and her ruler, checking her watch.",
+    "motion": "Medium shot at the school gate. The student leans on his knees, panting, as the teacher stands holding books."
+   },
+   {
+    "n": 7,
+    "speaker": "teacher",
+    "speaker_name": "الأستاذة",
+    "line": "لماذا أنت متعب هكذا يا بني، وهل هذا هو كشكول البحث الذي كنت تبحث عنه؟",
+    "characters_in_scene": [
+     "teacher",
+     "student"
+    ],
+    "visual": "The teacher looking down over her round glasses at the student, her expression stern but softening as she notices the notebook.",
+    "motion": "Close-up on the teacher’s face, looking over her glasses. She leans forward slightly to inspect the notebook in his hand."
+   },
+   {
+    "n": 8,
+    "speaker": "student",
+    "speaker_name": "الطالب",
+    "line": "نعم يا أستاذة، لقد ضاع في الحارة، لكن البواب والخباز ساعداني في العثور عليه، أهل الحارة هم من أنقذوني!",
+    "characters_in_scene": [
+     "student",
+     "teacher"
+    ],
+    "visual": "The student holding the notebook out towards the teacher, standing at the school entrance, the school building visible in the background.",
+    "motion": "Medium shot. The student extends his arm, presenting the notebook to the teacher while gesturing back toward the neighborhood."
+   },
+   {
+    "n": 9,
+    "speaker": "teacher",
+    "speaker_name": "الأستاذة",
+    "line": "هذا رائع يا بني، فالأمانة مسؤولية جماعية، وأنا أقبل بحثك لأنك كنت صادقاً معي في حكايتك.",
+    "characters_in_scene": [
+     "teacher",
+     "student"
+    ],
+    "visual": "The teacher smiling warmly at the student, taking the notebook from his hands, the morning light illuminating her beige cardigan.",
+    "motion": "Medium shot. The teacher accepts the notebook with a warm smile, placing her other hand gently on his shoulder."
+   },
+   {
+    "n": 10,
+    "speaker": "student",
+    "speaker_name": "الطالب",
+    "line": "لقد تعلمت اليوم أن التعاون هو سر النجاح، وأن التنظيم هو الذي يحمينا من الضياع مستقبلاً.",
+    "characters_in_scene": [
+     "student",
+     "teacher"
+    ],
+    "visual": "The student smiling brightly, relieved and enlightened, standing next to the teacher at the entrance of the school.",
+    "motion": "Medium shot. The student and teacher stand side-by-side at the school entrance, both looking toward the camera and smiling."
+   }
+  ]
+ }
+}

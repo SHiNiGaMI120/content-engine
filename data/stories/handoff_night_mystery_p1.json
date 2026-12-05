@@ -1,5 +1,5 @@
 {
- "note": "الجزء الأول من قصة لغز الساعة المتوقفة عند ١١:١١ — سيناريو مشهد بمشهد: المتحدث، الجملة الحرفية، ووصف إنجليزي للمكان والحركة والضوء (من غير وصف شكل الشخصيات، لأن الريفيرنس بيحددها).",
+ "note": "سيناريو جاهز لتصوير بحركة حقيقية. كل مشهد فيه: المتحدث، الجملة الحرفية، وصف ثابت للمكان والشخصيات في اللقطة (visual)، وتوجيه حركة وكاميرا (motion). مفيش أي نشر.",
  "publishing": "النشر مقفول لحد ما صاحب الحساب يكتب \"انشر تلقائي\" بنفسه.",
  "story_id": "night_mystery-1796409680",
  "niche": "night_mystery",
@@ -44,6 +44,8 @@
   "n": 1,
   "summary": "في ليلة مطيرة بمدينة قديمة، تتوقف عقارب برج الساعة العتيق تماماً عند الساعة ١١:١١. لاحظت أمينة المكتبة أثناء جردها للمخطوطات أن كتاباً قديماً بجلد أسود قد اختفى من الرف، بينما شوهد الغريب يغادر المكان مسرعاً تحت المطر.",
   "ending": "لماذا توقفت الساعة في هذه اللحظة بالذات، وهل سرقة الكتاب مرتبطة بوقف الزمن في المدينة؟",
+  "hook": "الساعة توقفت فجأة!",
+  "teaser": "هل سرقة الكتاب مرتبطة بوقف الزمن؟",
   "caption": "ساعة المدينة توقفت عند ١١:١١ وكتاب أثري اختفى! هل هذه صدفة أم نذير شؤم؟ انضموا للمحقق في رحلة حل اللغز.",
   "hashtags": [
    "#لغز_الساعة",
@@ -53,8 +55,6 @@
    "#أدب_بوليسي",
    "#١١_١١"
   ],
-  "hook": "الساعة توقفت فجأة!",
-  "teaser": "هل سرقة الكتاب مرتبطة بوقف الزمن؟",
   "call_to_action": "ماذا تتوقعون أن يكون في الكتاب المفقود؟ شاركونا توقعاتكم!",
   "best_post_time": "20:00 Cairo time, as it is the ideal hour for mystery stories.",
   "scenes": [
@@ -64,7 +64,8 @@
     "speaker_name": "narrator",
     "line": "في ليلة مطيرة بمدينة قديمة، توقف الزمن فجأة عند الساعة الحادية عشرة وإحدى عشرة دقيقة.",
     "characters_in_scene": [],
-    "visual_prompt": "Close-up of an old, intricate clock tower face frozen at 11:11, heavy rain streaks visible against the glass, dark moody atmosphere, cold blue lighting, clock_tower"
+    "visual": "Close-up of an old, intricate clock tower face frozen at 11:11, heavy rain streaks visible against the glass, dark moody atmosphere, cold blue lighting, clock_tower",
+    "motion": "Close-up of the clock face; camera slowly zooms in as heavy rain streaks continuously slide down the dark, illuminated glass."
    },
    {
     "n": 2,
@@ -74,7 +75,8 @@
     "characters_in_scene": [
      "أمينة المكتبة"
     ],
-    "visual_prompt": "An elderly librarian with a grey bun and round glasses standing in a dim, dusty library with mahogany shelves, clutching her cardigan in fear, library"
+    "visual": "An elderly librarian with a grey bun and round glasses standing in a dim, dusty library with mahogany shelves, clutching her cardigan in fear, library",
+    "motion": "Camera pans right to show the librarian trembling before a gap in the mahogany bookshelf, her hands clutching her cardigan tightly."
    },
    {
     "n": 3,
@@ -85,7 +87,8 @@
      "أمينة المكتبة",
      "الحارس"
     ],
-    "visual_prompt": "A burly night watchman in a dark uniform holding a bright flashlight, his face etched with worry, standing near the library entrance, library"
+    "visual": "A burly night watchman in a dark uniform holding a bright flashlight, his face etched with worry, standing near the library entrance, library",
+    "motion": "The guard enters from the left, swinging his flashlight beam across the dark room while gesturing toward the distant library entrance."
    },
    {
     "n": 4,
@@ -97,7 +100,8 @@
      "الحارس",
      "المحقق"
     ],
-    "visual_prompt": "Detective in his 50s, wearing a trench coat and fedora, holding a magnifying glass in his gloved hand, looking intently at the wet floor, library"
+    "visual": "Detective in his 50s, wearing a trench coat and fedora, holding a magnifying glass in his gloved hand, looking intently at the wet floor, library",
+    "motion": "The detective stands firm, tilting his fedora forward while lowering his magnifying glass to inspect the floor near the dusty shelves."
    },
    {
     "n": 5,
@@ -108,7 +112,8 @@
      "أمينة المكتبة",
      "المحقق"
     ],
-    "visual_prompt": "The librarian pointing towards a dark doorway in the library, illuminated by the detective's flashlight, dusty floor with visible footprints, library"
+    "visual": "The librarian pointing towards a dark doorway in the library, illuminated by the detective's flashlight, dusty floor with visible footprints, library",
+    "motion": "The librarian points downward; the camera tilts down to track the flashlight beam revealing muddy footprints leading toward a dark doorway."
    },
    {
     "n": 6,
@@ -119,7 +124,8 @@
      "أمينة المكتبة",
      "المحقق"
     ],
-    "visual_prompt": "The detective crouching to examine the muddy footprints, his expression stern, shadow of his fedora casting over his face, library"
+    "visual": "The detective crouching to examine the muddy footprints, his expression stern, shadow of his fedora casting over his face, library",
+    "motion": "The detective kneels beside the muddy prints, his gloved hand hovering near the floor as he examines the deep, wide tracks."
    },
    {
     "n": 7,
@@ -130,7 +136,8 @@
      "الحارس",
      "المحقق"
     ],
-    "visual_prompt": "The guard holding his heavy keychain, looking confused and nervous, standing near the library's heavy stone wall, library"
+    "visual": "The guard holding his heavy keychain, looking confused and nervous, standing near the library's heavy stone wall, library",
+    "motion": "The guard holds up his heavy keychain, shaking his head in confusion while standing against the cold, dark stone library wall."
    },
    {
     "n": 8,
@@ -141,7 +148,8 @@
      "الحارس",
      "المحقق"
     ],
-    "visual_prompt": "The detective gesturing toward the dark exit, rain lashing against the glass windows in the background, library"
+    "visual": "The detective gesturing toward the dark exit, rain lashing against the glass windows in the background, library",
+    "motion": "The detective stands and gestures sharply toward the exit, his coat tail swishing as they move toward the pouring rain outside."
    },
    {
     "n": 9,
@@ -153,7 +161,8 @@
      "المحقق",
      "الحارس"
     ],
-    "visual_prompt": "The librarian peering through a window towards the dark rain-drenched street, pointing at a tall shadowed figure running outside, night_street"
+    "visual": "The librarian peering through a window towards the dark rain-drenched street, pointing at a tall shadowed figure running outside, night_street",
+    "motion": "The librarian presses her hands against the window, pointing at a hooded figure sprinting through the rain with a dark book."
    },
    {
     "n": 10,
@@ -163,7 +172,8 @@
     "characters_in_scene": [
      "المحقق"
     ],
-    "visual_prompt": "Detective standing in the middle of a dark, wet cobblestone street, looking up at the looming clock tower, the silhouette of a hooded man disappearing in the distance, night_street"
+    "visual": "Detective standing in the middle of a dark, wet cobblestone street, looking up at the looming clock tower, the silhouette of a hooded man disappearing in the distance, night_street",
+    "motion": "Low angle shot of the detective looking up at the frozen clock tower while a hooded shadow vanishes into the misty alleyway."
    }
   ]
  }

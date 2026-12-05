@@ -1,5 +1,5 @@
 {
- "note": "الجزء الأول من قصة عهد النهر المخادع — سيناريو مشهد بمشهد: المتحدث، الجملة الحرفية، ووصف إنجليزي للمكان والحركة والضوء (من غير وصف شكل الشخصيات، لأن الريفيرنس بيحددها).",
+ "note": "سيناريو جاهز لتصوير بحركة حقيقية. كل مشهد فيه: المتحدث، الجملة الحرفية، وصف ثابت للمكان والشخصيات في اللقطة (visual)، وتوجيه حركة وكاميرا (motion). مفيش أي نشر.",
  "publishing": "النشر مقفول لحد ما صاحب الحساب يكتب \"انشر تلقائي\" بنفسه.",
  "story_id": "animal_fables-1796409670",
  "niche": "animal_fables",
@@ -44,6 +44,8 @@
   "n": 1,
   "summary": "توسل الذئب إلى سكان الغابة ليسمحوا له بالشرب من النهر، واعداً إياهم بأنه لن يصطاد في الغابة أبداً. وافقت الحيوانات على مضض، لكن البومة والسلحفاة راقبتاه من بعيد وشككتا في صدقه. بعد ساعات، رأت البومة الذئب يتربص بأرنب صغير عند حافة الغابة.",
   "ending": "كيف ستتمكن البومة والسلحفاة من إيقاف الذئب دون أن يكتشف مراقبتهما له؟",
+  "hook": "وعدٌ كاذبٌ يهدد الغابة!",
+  "teaser": "كيف ستوقف البومة والسلحفاة الذئب خفية؟",
   "caption": "خيانة تحت ضوء القمر! هل سينجو الأرنب الصغير من مخالب الذئب الغادر؟ اكتشفوا كيف يراقب حكماء الغابة التحركات المشبوهة في هذا الجزء المثير من 'عهد النهر المخادع'.",
   "hashtags": [
    "#قصص_أطفال",
@@ -54,8 +56,6 @@
    "#قصص_تربوية",
    "#مغامرة"
   ],
-  "hook": "وعدٌ كاذبٌ يهدد الغابة!",
-  "teaser": "كيف ستوقف البومة والسلحفاة الذئب خفية؟",
   "call_to_action": "هل تعتقد أن الذئب سيفي بوعده؟ شاركونا آراءكم في التعليقات!",
   "best_post_time": "18:00-20:00 Cairo time, as it is the ideal time for family bedtime stories.",
   "scenes": [
@@ -67,7 +67,8 @@
     "characters_in_scene": [
      "wolf"
     ],
-    "visual_prompt": "Close-up of the sly grey wolf with a ragged cloak, his yellow eyes glowing with malice in the dark forest, forest clearing background with moonlight filtering through twisted branches, high contrast, dramatic atmosphere."
+    "visual": "Close-up of the sly grey wolf with a ragged cloak, his yellow eyes glowing with malice in the dark forest, forest clearing background with moonlight filtering through twisted branches, high contrast, dramatic atmosphere.",
+    "motion": "Camera pushes slowly into the wolf's glowing eyes; his ragged cloak flutters as he smirks amidst the dark, moonlit forest trees."
    },
    {
     "n": 2,
@@ -80,7 +81,8 @@
      "tortoise",
      "owl"
     ],
-    "visual_prompt": "The sly wolf standing humbly by the riverbank in a ragged cloak, facing the proud lion king and other animals, river flowing in background with mossy rocks, soft sunset lighting."
+    "visual": "The sly wolf standing humbly by the riverbank in a ragged cloak, facing the proud lion king and other animals, river flowing in background with mossy rocks, soft sunset lighting.",
+    "motion": "Camera pans right to show the wolf bowing low by the flowing river, gesturing towards the lion and watching animals expectantly."
    },
    {
     "n": 3,
@@ -91,7 +93,8 @@
      "lion",
      "wolf"
     ],
-    "visual_prompt": "The golden-maned lion king standing tall with his crown, looking down at the wolf, riverbank setting, calm but tense atmosphere, golden hour light."
+    "visual": "The golden-maned lion king standing tall with his crown, looking down at the wolf, riverbank setting, calm but tense atmosphere, golden hour light.",
+    "motion": "Camera tilts up to frame the lion's towering silhouette; he stares down coldly at the wolf while the river ripples behind."
    },
    {
     "n": 4,
@@ -102,7 +105,8 @@
      "owl",
      "tortoise"
     ],
-    "visual_prompt": "The owl with round spectacles and a graduation cap looking sideways, tortoise with a walking stick standing nearby, riverbank grass in focus, dusk setting."
+    "visual": "The owl with round spectacles and a graduation cap looking sideways, tortoise with a walking stick standing nearby, riverbank grass in focus, dusk setting.",
+    "motion": "Camera zooms in on the owl's spectacles; she tilts her head toward the tortoise, who leans on his stick, whispering cautiously."
    },
    {
     "n": 5,
@@ -113,7 +117,8 @@
      "tortoise",
      "owl"
     ],
-    "visual_prompt": "Old tortoise holding a wooden walking stick, looking sagely at the owl, background shows the river reflecting the darkening sky, quiet and observant mood."
+    "visual": "Old tortoise holding a wooden walking stick, looking sagely at the owl, background shows the river reflecting the darkening sky, quiet and observant mood.",
+    "motion": "Camera tracks the tortoise as he shakes his head; he gestures with his wooden stick toward the darkening riverbank in contemplation."
    },
    {
     "n": 6,
@@ -125,7 +130,8 @@
      "tortoise",
      "wolf"
     ],
-    "visual_prompt": "The owl perched on a tree branch, the tortoise looking through bushes, in the distance the wolf is crouching near a rabbit, forest clearing, silhouettes under moonlight."
+    "visual": "The owl perched on a tree branch, the tortoise looking through bushes, in the distance the wolf is crouching near a rabbit, forest clearing, silhouettes under moonlight.",
+    "motion": "Camera pans to the tree line where the wolf crouches; he stalks a rabbit while the owl watches from her branch."
    },
    {
     "n": 7,
@@ -136,7 +142,8 @@
      "tortoise",
      "owl"
     ],
-    "visual_prompt": "Tortoise pointing with his stick towards the distance where the wolf is hiding, forest clearing, dark moody tones, sharp focus on the tortoise's concerned face."
+    "visual": "Tortoise pointing with his stick towards the distance where the wolf is hiding, forest clearing, dark moody tones, sharp focus on the tortoise's concerned face.",
+    "motion": "Camera pulls back from the tortoise's face as he points emphatically with his stick toward the wolf lurking in the distance."
    },
    {
     "n": 8,
@@ -147,7 +154,8 @@
      "owl",
      "tortoise"
     ],
-    "visual_prompt": "The owl with her round spectacles reflecting the moon, talking quietly to the tortoise, deep forest shadows, cinematic lighting."
+    "visual": "The owl with her round spectacles reflecting the moon, talking quietly to the tortoise, deep forest shadows, cinematic lighting.",
+    "motion": "Camera orbits the owl and tortoise; they huddle close in deep shadows, plotting together as the moonlight reflects in their eyes."
    },
    {
     "n": 9,
@@ -158,7 +166,8 @@
      "tortoise",
      "owl"
     ],
-    "visual_prompt": "Close-up of the old tortoise looking worried, in the background the wolf is still lurking, forest clearing, suspenseful atmosphere."
+    "visual": "Close-up of the old tortoise looking worried, in the background the wolf is still lurking, forest clearing, suspenseful atmosphere.",
+    "motion": "Camera focuses on the tortoise's worried face, then shifts focus to the blurred, prowling wolf moving through the background forest clearing."
    }
   ]
  }

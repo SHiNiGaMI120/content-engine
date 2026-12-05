@@ -1,5 +1,5 @@
 {
- "note": "الجزء الأول من قصة مؤامرة خريطة الصحراء الملعونة — سيناريو مشهد بمشهد: المتحدث، الجملة الحرفية، ووصف إنجليزي للمكان والحركة والضوء (من غير وصف شكل الشخصيات، لأن الريفيرنس بيحددها).",
+ "note": "سيناريو جاهز لتصوير بحركة حقيقية. كل مشهد فيه: المتحدث، الجملة الحرفية، وصف ثابت للمكان والشخصيات في اللقطة (visual)، وتوجيه حركة وكاميرا (motion). مفيش أي نشر.",
  "publishing": "النشر مقفول لحد ما صاحب الحساب يكتب \"انشر تلقائي\" بنفسه.",
  "story_id": "legends_adventure-1796409674",
  "niche": "legends_adventure",
@@ -44,6 +44,8 @@
   "n": 1,
   "summary": "يقدم الوزير خريطة قديمة للسلطان مدعياً أنها تقود إلى كنز أسطوري في قلب الصحراء القاحلة، بينما يراقب اللص المشهد من خلف الستائر. يقرر اللص سرقة الخريطة ليلاً لحماية السلطان من مجهول لا يطمئن له.",
   "ending": "بينما يفر اللص بالخريطة، يلاحظ وجود رموز غريبة على حواف الورق، فهل الخريطة مجرد فخ مميت؟",
+  "hook": "خريطة الموت تنتظر السلطان!",
+  "teaser": "هل الخريطة مجرد فخ مميت؟",
   "caption": "خريطة الصحراء الملعونة ليست مجرد ورق قديم، بل هي بداية لمؤامرة تهدد حياة السلطان! هل سيتمكن اللص من كشف الوزير قبل فوات الأوان؟",
   "hashtags": [
    "#مؤامرة",
@@ -54,8 +56,6 @@
    "#خيال",
    "#مغامرة"
   ],
-  "hook": "خريطة الموت تنتظر السلطان!",
-  "teaser": "هل الخريطة مجرد فخ مميت؟",
   "call_to_action": "هل تعتقد أن الوزير يخطط لشر؟ أخبرنا في التعليقات!",
   "best_post_time": null,
   "scenes": [
@@ -68,7 +68,8 @@
      "سلطان",
      "وزير"
     ],
-    "visual_prompt": "Extreme close-up on the weathered, glowing edges of an ancient map held by a scheming vizier with a tall teal hat inside the opulent, candlelit palace hall."
+    "visual": "Extreme close-up on the weathered, glowing edges of an ancient map held by a scheming vizier with a tall teal hat inside the opulent, candlelit palace hall.",
+    "motion": "Extreme close-up pans slowly over the glowing map edges while the vizier's fingers trace the ancient, weathered parchment surface."
    },
    {
     "n": 2,
@@ -79,7 +80,8 @@
      "سلطان",
      "وزير"
     ],
-    "visual_prompt": "The thin vizier with a pointed beard gestures towards a parchment map spread on a low wooden table before the kind, plump Sultan in his large white jeweled turban."
+    "visual": "The thin vizier with a pointed beard gestures towards a parchment map spread on a low wooden table before the kind, plump Sultan in his large white jeweled turban.",
+    "motion": "Camera pulls back to show the vizier pointing at the map while the Sultan leans forward, observing the golden palace table."
    },
    {
     "n": 3,
@@ -90,7 +92,8 @@
      "سلطان",
      "وزير"
     ],
-    "visual_prompt": "The Sultan looks with wide, curious eyes at the map, his curly beard touching his chest, while gold ornaments glow in the warm palace light."
+    "visual": "The Sultan looks with wide, curious eyes at the map, his curly beard touching his chest, while gold ornaments glow in the warm palace light.",
+    "motion": "Camera dollies in on the Sultan's face; his eyes widen as candlelight flickers, illuminating his jeweled turban and golden ornaments."
    },
    {
     "n": 4,
@@ -100,7 +103,8 @@
     "characters_in_scene": [
      "لص"
     ],
-    "visual_prompt": "A cunning thief with a masked scarf hiding in the velvet curtains of the palace hall, clutching a tiny dagger, eyes fixed on the map."
+    "visual": "A cunning thief with a masked scarf hiding in the velvet curtains of the palace hall, clutching a tiny dagger, eyes fixed on the map.",
+    "motion": "Camera focuses on the thief’s masked eyes peeking through velvet curtains, his hand gripping a tiny dagger, watching the table."
    },
    {
     "n": 5,
@@ -110,7 +114,8 @@
     "characters_in_scene": [
      "وزير"
     ],
-    "visual_prompt": "The thin vizier walks away with a sinister smirk, his tall teal hat casting a long, sharp shadow against the palace floor."
+    "visual": "The thin vizier walks away with a sinister smirk, his tall teal hat casting a long, sharp shadow against the palace floor.",
+    "motion": "The vizier turns and walks away, his tall teal hat shadow stretching across the floor as he smirks in darkness."
    },
    {
     "n": 6,
@@ -120,7 +125,8 @@
     "characters_in_scene": [
      "لص"
     ],
-    "visual_prompt": "The moonlight enters the empty palace hall through high windows, illuminating the thief as he sneaks toward the table to grab the map."
+    "visual": "The moonlight enters the empty palace hall through high windows, illuminating the thief as he sneaks toward the table to grab the map.",
+    "motion": "Camera tracks the thief emerging from curtains into moonlight, creeping stealthily across the palace floor toward the wooden map table."
    },
    {
     "n": 7,
@@ -130,7 +136,8 @@
     "characters_in_scene": [
      "لص"
     ],
-    "visual_prompt": "The thief's hand trembling slightly as it touches the rough paper of the map, his tiny dagger tucked firmly into his belt."
+    "visual": "The thief's hand trembling slightly as it touches the rough paper of the map, his tiny dagger tucked firmly into his belt.",
+    "motion": "Extreme close-up on the thief’s trembling hand reaching out to grab the map while his dagger remains secured at his waist."
    },
    {
     "n": 8,
@@ -140,7 +147,8 @@
     "characters_in_scene": [
      "لص"
     ],
-    "visual_prompt": "The thief running across rooftops under the moonlight, the city lights flickering far below, clutching the map tightly."
+    "visual": "The thief running across rooftops under the moonlight, the city lights flickering far below, clutching the map tightly.",
+    "motion": "Low-angle tracking shot follows the thief sprinting across dark rooftops, clutching the map tightly against the distant flickering city lights."
    },
    {
     "n": 9,
@@ -150,7 +158,8 @@
     "characters_in_scene": [
      "لص"
     ],
-    "visual_prompt": "Close-up of the thief looking at the edges of the map where strange, glowing, dark symbols are swirling on the paper fibers."
+    "visual": "Close-up of the thief looking at the edges of the map where strange, glowing, dark symbols are swirling on the paper fibers.",
+    "motion": "Camera zooms in on the map held in the thief’s hands; dark, glowing symbols swirl rhythmically across the rough paper fibers."
    },
    {
     "n": 10,
@@ -160,7 +169,8 @@
     "characters_in_scene": [
      "لص"
     ],
-    "visual_prompt": "The thief's eyes widen with fear as the glowing symbols on the map seem to pulse with a dark, magical light."
+    "visual": "The thief's eyes widen with fear as the glowing symbols on the map seem to pulse with a dark, magical light.",
+    "motion": "Camera focuses on the thief’s terrified face as he reacts to the pulse of magical dark light emanating from the map."
    },
    {
     "n": 11,
@@ -170,7 +180,8 @@
     "characters_in_scene": [
      "لص"
     ],
-    "visual_prompt": "The thief staring into the dark horizon, the map burning slightly in his hand, a look of realization and dread on his face."
+    "visual": "The thief staring into the dark horizon, the map burning slightly in his hand, a look of realization and dread on his face.",
+    "motion": "Camera stays on the thief’s face as he stares at the horizon while the map begins to smoke and smolder faintly."
    }
   ]
  }
