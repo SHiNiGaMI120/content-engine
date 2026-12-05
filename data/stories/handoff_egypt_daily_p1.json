@@ -44,127 +44,149 @@
   "n": 1,
   "summary": "يصل الطالب إلى بيته مجهداً ليجد شنطته خاوية من كشكول البحث المدرسي الهام الذي يجب تسليمه غداً. يصرخ الطالب في الحارة: 'ضاع مستقبلي!'، بينما يسمعه البواب وهو يمسح مدخل العمارة.",
   "ending": "هل رأى البواب الشنطة قبل أن يأخذها أحد عمال النظافة؟",
-  "hook": "مستقبلي ضاع في الشارع!",
-  "teaser": "هل رأى البواب الشنطة قبل عمال النظافة؟",
-  "caption": "كارثة في الحارة! الطالب فقد أهم بحث مدرسي له. هل ضاع مستقبله بسبب كشكول؟ تابعوا القصة.",
+  "hook": "ضاع مستقبلي في لحظة!",
+  "teaser": "هل رأى البواب الشنطة قبل أن يأخذها عامل النظافة؟",
+  "caption": "كارثة في الحارة! ضاع بحث المدرسة ومستقبل الطالب في خطر. هل يلحق به قبل فوات الأوان؟",
   "hashtags": [
+   "#مغامرات",
    "#مهمة_البحث_الضائع",
    "#قصص_أطفال",
-   "#مغامرات",
    "#مصر",
-   "#حكايات",
-   "#مدرسة",
-   "#طلاب"
+   "#كشكول_المدرسة",
+   "#غموض"
   ],
-  "call_to_action": "لو كنت مكان الطالب، ماذا ستفعل أولاً؟",
-  "best_post_time": "18:00-20:00 Cairo time, when students are back from school.",
+  "call_to_action": "تفتكروا الكشكول راح فين؟ اكتبوا توقعاتكم في التعليقات!",
+  "best_post_time": "18:00-20:00 توقيت القاهرة، وقت تجمع العائلات لمتابعة القصص.",
   "scenes": [
    {
     "n": 1,
     "speaker": "narrator",
     "speaker_name": "narrator",
-    "line": "في لمح البصر، تبخر أهم بحث مدرسي من حقيبة الطالب في قلب الحارة.",
+    "line": "في لحظة واحدة، تحول حلم النجاح إلى كابوس يطارد الطالب في حارته الضيقة.",
     "characters_in_scene": [
      "student"
     ],
-    "visual": "Close-up of a boy's horrified face, wide brown eyes, blue backpack open and empty, Cairo street at dusk with golden warm light, blurry background of balconies.",
-    "motion": "Camera zooms into the boy's shocked face. He stares into his open blue backpack while street dust swirls around him."
+    "visual": "Close-up of the student's face showing extreme shock and fear, eyes wide open, with a blurry background of a messy Cairo street at sunset, warm orange light reflecting on his face.",
+    "motion": "Tight close-up on the student's trembling face; camera zooms in slowly while warm orange sunset light flickers across his wide eyes."
    },
    {
     "n": 2,
     "speaker": "student",
     "speaker_name": "الطالب",
-    "line": "يا نهار أسود! فين الكشكول؟ شنطتي فاضية تماماً، مستقبلي ضاع يا ناس!",
+    "line": "لا لا لا! الشنطة فاضية! فين كشكول البحث المهم؟ ضاع مستقبلي!",
     "characters_in_scene": [
-     "student",
-     "doorman"
+     "student"
     ],
-    "visual": "The student standing in the middle of a Cairo street, swinging his blue empty backpack, looking desperate, with the elderly doorman watching from the entrance of the building nearby.",
-    "motion": "Student spins in place, shaking his empty blue bag wildly. The doorman watches from the static apartment iron gate entrance."
+    "visual": "The student standing in the middle of cairo_street holding his open blue backpack upside down, looking inside with despair, old apartment buildings with hanging laundry in the background, late afternoon sun.",
+    "motion": "Camera pulls back to reveal the student shaking his empty blue backpack upside down, standing amidst the narrow, cluttered Cairo street."
    },
    {
     "n": 3,
     "speaker": "doorman",
     "speaker_name": "البواب",
-    "line": "اهدأ يا بني، ما هذا الصراخ في مدخل العمارة، ما الذي ضاع منك بالضبط؟",
+    "line": "اهدا يا بني، ليه الصراخ ده كله؟ إيه اللي حصل معاك يا شاطر؟",
     "characters_in_scene": [
-     "doorman",
-     "student"
+     "student",
+     "doorman"
     ],
-    "visual": "The elderly doorman holding a broom, leaning towards the distressed student, olive-green thobe visible, building entrance background with iron gate.",
-    "motion": "Doorman leans forward gripping a wooden broom. The student gestures frantically toward the empty bag in the dusty street light."
+    "visual": "The doorman in his olive-green thobe holding a broom, standing by the entrance of a building on cairo_street, looking concerned at the crying student, soft street lighting.",
+    "motion": "Medium shot; the doorman stands by the building entrance clutching a broom, watching the distressed student with a concerned, furrowed expression."
    },
    {
     "n": 4,
     "speaker": "student",
     "speaker_name": "الطالب",
-    "line": "كشكول البحث المدرسي يا عمي! لو ما سلمتوش بكرة، المدرسين هيضيعوني، كنت حاطه هنا في الشنطة!",
+    "line": "يا عم البواب، بحث المدرسة ضاع! لو ملقتهوش هسقط في المادة دي!",
     "characters_in_scene": [
      "student",
      "doorman"
     ],
-    "visual": "The student pointing at his empty blue backpack, crying, the doorman looking concerned, afternoon sun casting long shadows.",
-    "motion": "Student points aggressively at his open backpack while weeping. Doorman stands firm, listening intently under the warm golden sunset glow."
+    "visual": "The student pointing at his empty blue backpack while talking to the doorman, who is leaning on his broom in cairo_street, dusty afternoon air.",
+    "motion": "Camera tracks the student as he frantically gestures toward his open bag, while the doorman leans heavily on his wooden broom."
    },
    {
     "n": 5,
     "speaker": "doorman",
     "speaker_name": "البواب",
-    "line": "أنا كنت بمسح المدخل هنا من ساعة، وشفت حاجات كتير مرمية، أنت كنت فين قبل ما توصل؟",
+    "line": "بحث؟ طيب صفهولي، يمكن شفت حاجة وأنا بكنس المدخل من شوية.",
     "characters_in_scene": [
-     "doorman",
-     "student"
+     "student",
+     "doorman"
     ],
-    "visual": "The doorman wiping his forehead with his hand, looking at the ground near the apartment entrance where dust and street debris are visible.",
-    "motion": "Doorman wipes his brow with his sleeve, gesturing to the dirty ground. The student looks down, searching the pavement for clues."
+    "visual": "The doorman adjusting his white kufi cap and looking thoughtfully at the student on cairo_street, stone walls and heavy wooden doors in the background.",
+    "motion": "Close-up on the doorman adjusting his kufi; he squints thoughtfully, looking down at the ground as he begins to process the request."
    },
    {
     "n": 6,
     "speaker": "student",
     "speaker_name": "الطالب",
-    "line": "كنت عند المخبز بشتري عيش، هل ممكن أكون نسيته هناك يا عمي؟",
+    "line": "كشكول كبير عليه غلاف أزرق ومكتوب عليه اسمي بخط واضح، أرجوك يا عم البواب افتكر!",
     "characters_in_scene": [
      "student",
      "doorman"
     ],
-    "visual": "The student looking towards the direction of the bakery, a distant sign of a bakery visible down the street, sunset colors.",
-    "motion": "Camera pans right toward a distant glowing bakery sign. The student turns his head, hope flickering in his wide, tired eyes."
+    "visual": "The student gesturing with his hands to show the size of the notebook, the doorman frowning as he tries to recall, cairo_street environment with shadows lengthening.",
+    "motion": "The student uses his hands to outline the notebook size; the camera pans between their faces against the fading street shadows."
    },
    {
     "n": 7,
     "speaker": "doorman",
     "speaker_name": "البواب",
-    "line": "ممكن، بس أنا شفت شنطة زرقاء قريبة من رصيف الشارع قبل ما عربية النظافة تيجي.",
+    "line": "يا نهار أبيض! أنا شوفت حاجة زي دي مرمية جنب الرصيف وقت ما كنت بكنس.",
     "characters_in_scene": [
-     "doorman",
-     "student"
+     "student",
+     "doorman"
     ],
-    "visual": "The doorman pointing a shaky finger towards the corner of the street, the student looking panicked.",
-    "motion": "Doorman points his finger toward the street corner. Student’s eyes widen in terror as he gazes toward the distant intersection."
+    "visual": "The doorman pointing down the street towards the direction of the bakery, his face showing realization, cairo_street with cobblestones visible.",
+    "motion": "The doorman suddenly gasps and points his finger toward the bakery down the street; camera follows his gesture into the distance."
    },
    {
     "n": 8,
     "speaker": "student",
     "speaker_name": "الطالب",
-    "line": "شنطة زرقاء؟ دي شنطتي فعلاً، أرجوك يا عمي قولي إنك شفتها قبل ما العمال ياخدوها!",
+    "line": "فين؟ قول لي بسرعة فين المكان ده عشان ألحق أجمعه!",
     "characters_in_scene": [
      "student",
      "doorman"
     ],
-    "visual": "Close up of the student grabbing the doorman's sleeve in fear, desperation in his eyes.",
-    "motion": "Close-up of the student clutching the doorman's sleeve. The doorman remains calm while the student’s body shakes with growing panic."
+    "visual": "The student grabbing the doorman's sleeve in urgency, looking at the street ahead, the background shows the corner leading to the bakery.",
+    "motion": "Student grabs the doorman's sleeve, pulling him slightly while staring intensely toward the bakery corner, camera trembling for added urgency."
    },
    {
     "n": 9,
     "speaker": "doorman",
     "speaker_name": "البواب",
-    "line": "لا أدري، هل رأى البواب الشنطة قبل أن يأخذها أحد عمال النظافة؟",
+    "line": "كان عند فرن الخباز، بس يا ترى لسه موجود ولا جه عامل النظافة وشاله؟",
     "characters_in_scene": [
-     "doorman",
-     "student"
+     "student",
+     "doorman"
     ],
-    "visual": "The doorman looking down the street where a garbage truck is dimly visible in the far background, the sun setting completely.",
-    "motion": "Camera pulls back to reveal the dim silhouette of a garbage truck moving away in the dark, sunset-lit street background."
+    "visual": "The doorman looking worried towards the bakery corner, the sun is almost set, creating long dark shadows on cairo_street, intense and anxious mood.",
+    "motion": "Camera centers on the doorman looking toward the dark bakery corner, his expression shifting from certainty to deep, anxious contemplation."
+   },
+   {
+    "n": 10,
+    "speaker": "student",
+    "speaker_name": "الطالب",
+    "line": "يا رب يكون لسه هناك، لازم ألحقه قبل ما يضيع مني للأبد!",
+    "characters_in_scene": [
+     "student",
+     "doorman"
+    ],
+    "visual": "The student turning around to run towards the bakery, his backpack swinging on his back, the doorman watching him with a worried expression on cairo_street.",
+    "motion": "The student abruptly pivots and sprints toward the corner, his empty backpack bouncing, as the doorman watches him disappear into shadow."
+   },
+   {
+    "n": 11,
+    "speaker": "doorman",
+    "speaker_name": "البواب",
+    "line": "استنى يا ولدي، هل رأى البواب الشنطة قبل أن يأخذها أحد عمال النظافة؟",
+    "characters_in_scene": [
+     "student",
+     "doorman"
+    ],
+    "visual": "Close-up of the doorman's face filled with doubt and concern as he watches the student run away into the darkening cairo_street, blue twilight mood.",
+    "motion": "Tight close-up on the doorman's worried face; camera stays static as blue twilight deepens around him, casting long, somber evening shadows."
    }
   ]
  }
