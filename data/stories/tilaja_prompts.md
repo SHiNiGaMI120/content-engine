@@ -150,10 +150,10 @@ Vertical 9:16, 8 seconds, one character. No on-screen text, no lettering, no sig
 **الجملة:** أنا جبت الجردل ده للمكسب… مش للبذور!
 
 ```
-CORN bursts in through the storeroom door hugging a big empty tin bucket, teal jacket flapping. POTATO and LEMON turn toward her. Handheld wide shot, morning light spilling in behind her. Vertical 9:16, three characters in frame, CORN in focus, no text.
-Character references: POTATO = potato.png (round brown potato head with small dark eyes and a warm smile, denim farmer overalls over a cream shirt, straw hat, brown boots); LEMON = lemon.png (yellow lemon head with a pointed top, tall white chef hat, white double-breasted chef jacket and apron, wooden spoon in one hand); CORN = corn.png (golden corn cob head with green husk leaves and pale tassels, teal hooded jacket, small lute on a strap, brown boots)
+CORN bursts in through the storeroom door hugging a big empty tin bucket, teal jacket flapping, framed in the doorway with morning light behind her. Handheld medium shot on her face. Vertical 9:16, one character, no text.
+Character references: CORN = corn.png (golden corn cob head with green husk leaves and pale tassels, teal hooded jacket, small lute on a strap, brown boots)
 Spoken Arabic line (lip-sync): "أنا جبت الجردل ده للمكسب… مش للبذور!"
-Vertical 9:16, 8 seconds, two characters. No on-screen text, no lettering, no signs.
+Vertical 9:16, 8 seconds, one character. No on-screen text, no lettering, no signs.
 ```
 
 ### مشهد 4 — بطاطس
@@ -216,10 +216,10 @@ Vertical 9:16, 8 seconds, two characters. No on-screen text, no lettering, no si
 **الجملة:** ده مش جردلي! جردلي في المخزن… أنا مش حرامية!
 
 ```
-CORN scrambles up through the hatch, eyes wide, pointing back down the stairs. The bucket sits between the three of them. Tight three-shot, handheld. Vertical 9:16, three characters, no text.
-Character references: CORN = corn.png (golden corn cob head with green husk leaves and pale tassels, teal hooded jacket, small lute on a strap, brown boots)
+CORN scrambles up through the rooftop hatch, eyes wide, pointing back down the stairs at POTATO, who stands holding the tin bucket. Two-shot, handheld, low sun behind them. Vertical 9:16, two characters, no text.
+Character references: POTATO = potato.png (round brown potato head with small dark eyes and a warm smile, denim farmer overalls over a cream shirt, straw hat, brown boots); CORN = corn.png (golden corn cob head with green husk leaves and pale tassels, teal hooded jacket, small lute on a strap, brown boots)
 Spoken Arabic line (lip-sync): "ده مش جردلي! جردلي في المخزن… أنا مش حرامية!"
-Vertical 9:16, 8 seconds, one character. No on-screen text, no lettering, no signs.
+Vertical 9:16, 8 seconds, two characters. No on-screen text, no lettering, no signs.
 ```
 
 ### مشهد 10 — بطاطس
@@ -340,8 +340,8 @@ Vertical 9:16, 8 seconds, two characters. No on-screen text, no lettering, no si
 **الجملة:** الكزبرة دي أحسن من اللي في المخزن… يبقى نبيعها مع بعض.
 
 ```
-LEMON comes up through the hatch, ledger under her arm, looks at the pots, then at both of them, and finally smiles. Sunrise breaks over the rooftop, all three lit warm. Wide shot, camera slowly pulls back. Vertical 9:16, three characters, no text.
-Character references: LEMON = lemon.png (yellow lemon head with a pointed top, tall white chef hat, white double-breasted chef jacket and apron, wooden spoon in one hand)
+LEMON comes up through the rooftop hatch beside POTATO and looks at the row of coriander pots, then at him, and finally smiles; at the edge of frame a silver-tipped cane rests against a pot, its owner out of frame. Sunrise over the rooftop, wide shot, camera slowly pulls back. Vertical 9:16, two characters, no text.
+Character references: POTATO = potato.png (round brown potato head with small dark eyes and a warm smile, denim farmer overalls over a cream shirt, straw hat, brown boots); LEMON = lemon.png (yellow lemon head with a pointed top, tall white chef hat, white double-breasted chef jacket and apron, wooden spoon in one hand)
 Spoken Arabic line (lip-sync): "الكزبرة دي أحسن من اللي في المخزن… يبقى نبيعها مع بعض."
-Vertical 9:16, 8 seconds, one character. No on-screen text, no lettering, no signs.
+Vertical 9:16, 8 seconds, two characters. No on-screen text, no lettering, no signs.
 ```
