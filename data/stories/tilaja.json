@@ -45,8 +45,9 @@
    "id": "pumpkin",
    "name_ar": "يقطين",
    "role": "ally",
-   "look": "orange pumpkin head with a green stem and leaves on top, brown waistcoat over a cream shirt, dark skirt, brown boots",
-   "wants_ar": "يكمّل نومه ويحس إن حد بيسأل عنه"
+   "look": "ribbed orange pumpkin head with clear vertical ridges and a green calyx stem on top, friendly face, brown waistcoat over a cream shirt, brown knee-length dress, brown boots",
+   "wants_ar": "يكمّل نومه ويحس إن حد بيسأل عنه",
+   "ref_image": "pumpkin_v2.png"
   }
  ],
  "parts": [

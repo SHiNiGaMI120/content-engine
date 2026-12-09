@@ -46,9 +46,9 @@
   {
    "id": "pumpkin",
    "name_ar": "يقطين",
-   "ref_image": "pumpkin.png",
+   "ref_image": "pumpkin_v2.png",
    "prompt_name": "PUMPKIN",
-   "look": "orange pumpkin head with a green stem and leaves on top, brown waistcoat over a cream shirt, dark skirt, brown boots",
+   "look": "ribbed orange pumpkin head with clear vertical ridges and a green calyx stem on top, friendly face, brown waistcoat over a cream shirt, brown knee-length dress, brown boots",
    "role": "ally"
   }
  ],
@@ -67,7 +67,7 @@
      "characters": [
       "potato"
      ],
-     "prompt": "Cold blue light inside a small steel pantry fridge at night. POTATO stands on tiptoe at the middle shelf holding an empty metal bucket up to the light, loose green seeds scattered on the shelf. Tight medium shot, camera slowly pushes in on his face. Character references: POTATO = potato.png (round brown potato head with small dark eyes and a warm smile, denim farmer overalls over a cream shirt, straw hat, brown boots)\nSpoken Arabic line (lip-sync): \"الجردل فاضي… والساعة ٢… والعربية هتمشي الفجر!\"\nVertical 9:16, 8 seconds, one character. No on-screen text, no lettering, no signs."
+     "prompt": "Cold blue light inside a small steel pantry fridge at night. POTATO stands on tiptoe at the middle shelf holding an empty metal bucket up to the light, loose green seeds scattered on the shelf. Tight medium shot, camera slowly pushes in on his face.\nCharacter references: POTATO = potato.png (round brown potato head with small dark eyes and a warm smile, denim farmer overalls over a cream shirt, straw hat, brown boots)\nSpoken Arabic line (lip-sync): \"الجردل فاضي… والساعة ٢… والعربية هتمشي الفجر!\"\nVertical 9:16, 8 seconds, one character. No on-screen text, no lettering, no signs."
     },
     {
      "n": 2,
@@ -77,7 +77,7 @@
      "characters": [
       "potato"
      ],
-     "prompt": "POTATO spins toward the heavy fridge door. Behind him the shelf with the empty bucket. The door edge glows with a thin line of warm light from the corridor. Over-the-shoulder shot, handheld feel. Character references: POTATO = potato.png (round brown potato head with small dark eyes and a warm smile, denim farmer overalls over a cream shirt, straw hat, brown boots)\nSpoken Arabic line (lip-sync): \"مين هناك؟\"\nVertical 9:16, 8 seconds, one character. No on-screen text, no lettering, no signs."
+     "prompt": "POTATO spins toward the heavy fridge door. Behind him the shelf with the empty bucket. The door edge glows with a thin line of warm light from the corridor. Over-the-shoulder shot, handheld feel.\nCharacter references: POTATO = potato.png (round brown potato head with small dark eyes and a warm smile, denim farmer overalls over a cream shirt, straw hat, brown boots)\nSpoken Arabic line (lip-sync): \"مين هناك؟\"\nVertical 9:16, 8 seconds, one character. No on-screen text, no lettering, no signs."
     },
     {
      "n": 3,
@@ -87,7 +87,7 @@
      "characters": [
       "potato"
      ],
-     "prompt": "POTATO hammers both fists on the closed steel door from inside, keys on his belt jingling. Frosty air puffs from his mouth, cold blue light behind him. Low angle, camera shakes slightly with each hit. Character references: POTATO = potato.png (round brown potato head with small dark eyes and a warm smile, denim farmer overalls over a cream shirt, straw hat, brown boots)\nSpoken Arabic line (lip-sync): \"افتحوا! أنا جوه التلاجة!\"\nVertical 9:16, 8 seconds, one character. No on-screen text, no lettering, no signs."
+     "prompt": "POTATO hammers both fists on the closed steel door from inside, keys on his belt jingling. Frosty air puffs from his mouth, cold blue light behind him. Low angle, camera shakes slightly with each hit.\nCharacter references: POTATO = potato.png (round brown potato head with small dark eyes and a warm smile, denim farmer overalls over a cream shirt, straw hat, brown boots)\nSpoken Arabic line (lip-sync): \"افتحوا! أنا جوه التلاجة!\"\nVertical 9:16, 8 seconds, one character. No on-screen text, no lettering, no signs."
     },
     {
      "n": 4,
@@ -97,7 +97,7 @@
      "characters": [
       "pumpkin"
      ],
-     "prompt": "Outside in the dim storeroom corridor, PUMPKIN shuffles in with a small lantern, waistcoat crooked, eyes half closed, yawning. The closed fridge door behind him. Wide static shot. Character references: PUMPKIN = pumpkin.png (orange pumpkin head with a green stem and leaves on top, brown waistcoat over a cream shirt, dark skirt, brown boots)\nSpoken Arabic line (lip-sync): \"مين بيخبط كده؟ أنا لسه صاحي من النوم!\"\nVertical 9:16, 8 seconds, one character. No on-screen text, no lettering, no signs."
+     "prompt": "Outside in the dim storeroom corridor, PUMPKIN shuffles in with a small lantern, waistcoat crooked, eyes half closed, yawning. The closed fridge door behind him. Wide static shot.\nCharacter references: PUMPKIN = pumpkin_v2.png (ribbed orange pumpkin head with clear vertical ridges and a green calyx stem on top, friendly face, brown waistcoat over a cream shirt, brown knee-length dress, brown boots)\nSpoken Arabic line (lip-sync): \"مين بيخبط كده؟ أنا لسه صاحي من النوم!\"\nVertical 9:16, 8 seconds, one character. No on-screen text, no lettering, no signs."
     },
     {
      "n": 5,
@@ -107,7 +107,7 @@
      "characters": [
       "pumpkin"
      ],
-     "prompt": "PUMPKIN leans close to the fridge door and speaks calmly through it, lantern raised. The corridor behind him leads to a narrow service door that swings shut on its own spring. Camera slowly tilts from the lantern to the back door. Character references: PUMPKIN = pumpkin.png (orange pumpkin head with a green stem and leaves on top, brown waistcoat over a cream shirt, dark skirt, brown boots)\nSpoken Arabic line (lip-sync): \"الباب الخلفي بيقفل لوحده يا راجل… مش أول مرة.\"\nVertical 9:16, 8 seconds, one character. No on-screen text, no lettering, no signs."
+     "prompt": "PUMPKIN leans close to the fridge door and speaks calmly through it, lantern raised. The corridor behind him leads to a narrow service door that swings shut on its own spring. Camera slowly tilts from the lantern to the back door.\nCharacter references: PUMPKIN = pumpkin_v2.png (ribbed orange pumpkin head with clear vertical ridges and a green calyx stem on top, friendly face, brown waistcoat over a cream shirt, brown knee-length dress, brown boots)\nSpoken Arabic line (lip-sync): \"الباب الخلفي بيقفل لوحده يا راجل… مش أول مرة.\"\nVertical 9:16, 8 seconds, one character. No on-screen text, no lettering, no signs."
     },
     {
      "n": 6,
@@ -129,7 +129,7 @@
       "potato",
       "lemon"
      ],
-     "prompt": "POTATO steps out of the fridge, shaking, straw hat crooked, hands raised. LEMON watches him with narrow eyes, spoon lowered. Cold light behind him, warm light on her. Two-shot, camera drifts between them. Character references: POTATO = potato.png (round brown potato head with small dark eyes and a warm smile, denim farmer overalls over a cream shirt, straw hat, brown boots); LEMON = lemon.png (yellow lemon head with a pointed top, tall white chef hat, white double-breasted chef jacket and apron, wooden spoon in one hand)\nSpoken Arabic line (lip-sync): \"حد قفل عليّ الباب… أقسم بالله أنا مش حرامي.\"\nVertical 9:16, 8 seconds, two characters. No on-screen text, no lettering, no signs."
+     "prompt": "POTATO steps out of the fridge, shaking, straw hat crooked, hands raised. LEMON watches him with narrow eyes, spoon lowered. Cold light behind him, warm light on her. Two-shot, camera drifts between them.\nCharacter references: POTATO = potato.png (round brown potato head with small dark eyes and a warm smile, denim farmer overalls over a cream shirt, straw hat, brown boots); LEMON = lemon.png (yellow lemon head with a pointed top, tall white chef hat, white double-breasted chef jacket and apron, wooden spoon in one hand)\nSpoken Arabic line (lip-sync): \"حد قفل عليّ الباب… أقسم بالله أنا مش حرامي.\"\nVertical 9:16, 8 seconds, two characters. No on-screen text, no lettering, no signs."
     },
     {
      "n": 8,
@@ -140,7 +140,7 @@
       "potato",
       "lemon"
      ],
-     "prompt": "LEMON holds up a brass key she has just pulled from POTATO's overall pocket. His face falls. Close on the key in her fingers, then rack focus to his eyes. Character references: POTATO = potato.png (round brown potato head with small dark eyes and a warm smile, denim farmer overalls over a cream shirt, straw hat, brown boots); LEMON = lemon.png (yellow lemon head with a pointed top, tall white chef hat, white double-breasted chef jacket and apron, wooden spoon in one hand)\nSpoken Arabic line (lip-sync): \"ده مفتاح المخزن… إنت دخلت وخدت البذور بنفسك؟\"\nVertical 9:16, 8 seconds, two characters. No on-screen text, no lettering, no signs."
+     "prompt": "LEMON holds up a brass key she has just pulled from POTATO's overall pocket. His face falls. Close on the key in her fingers, then rack focus to his eyes.\nCharacter references: POTATO = potato.png (round brown potato head with small dark eyes and a warm smile, denim farmer overalls over a cream shirt, straw hat, brown boots); LEMON = lemon.png (yellow lemon head with a pointed top, tall white chef hat, white double-breasted chef jacket and apron, wooden spoon in one hand)\nSpoken Arabic line (lip-sync): \"ده مفتاح المخزن… إنت دخلت وخدت البذور بنفسك؟\"\nVertical 9:16, 8 seconds, two characters. No on-screen text, no lettering, no signs."
     },
     {
      "n": 9,
@@ -151,7 +151,7 @@
       "potato",
       "lemon"
      ],
-     "prompt": "POTATO points at the long shelf of sealed buckets behind him, each one lined up perfectly. LEMON stands firm, arms crossed. Wide shot of the storeroom aisle, single bulb overhead. Character references: POTATO = potato.png (round brown potato head with small dark eyes and a warm smile, denim farmer overalls over a cream shirt, straw hat, brown boots); LEMON = lemon.png (yellow lemon head with a pointed top, tall white chef hat, white double-breasted chef jacket and apron, wooden spoon in one hand)\nSpoken Arabic line (lip-sync): \"أنا بعدّ كل جردل كل ليلة! ليه أسرق حاجة أنا بحرسها؟\"\nVertical 9:16, 8 seconds, two characters. No on-screen text, no lettering, no signs."
+     "prompt": "POTATO points at the long shelf of sealed buckets behind him, each one lined up perfectly. LEMON stands firm, arms crossed. Wide shot of the storeroom aisle, single bulb overhead.\nCharacter references: POTATO = potato.png (round brown potato head with small dark eyes and a warm smile, denim farmer overalls over a cream shirt, straw hat, brown boots); LEMON = lemon.png (yellow lemon head with a pointed top, tall white chef hat, white double-breasted chef jacket and apron, wooden spoon in one hand)\nSpoken Arabic line (lip-sync): \"أنا بعدّ كل جردل كل ليلة! ليه أسرق حاجة أنا بحرسها؟\"\nVertical 9:16, 8 seconds, two characters. No on-screen text, no lettering, no signs."
     },
     {
      "n": 10,
@@ -162,7 +162,7 @@
       "potato",
       "lemon"
      ],
-     "prompt": "Through the small high window a truck's headlight sweeps across the storeroom wall. LEMON turns her head toward the sound, key still in her hand; POTATO looks up at the window. Slow push in on the two faces lit by the passing light. Character references: POTATO = potato.png (round brown potato head with small dark eyes and a warm smile, denim farmer overalls over a cream shirt, straw hat, brown boots); LEMON = lemon.png (yellow lemon head with a pointed top, tall white chef hat, white double-breasted chef jacket and apron, wooden spoon in one hand)\nSpoken Arabic line (lip-sync): \"الكزبرة محدش بيعدها يا بطاطس… والعربية وصلت.\"\nVertical 9:16, 8 seconds, two characters. No on-screen text, no lettering, no signs."
+     "prompt": "Through the small high window a truck's headlight sweeps across the storeroom wall. LEMON turns her head toward the sound, key still in her hand; POTATO looks up at the window. Slow push in on the two faces lit by the passing light.\nCharacter references: POTATO = potato.png (round brown potato head with small dark eyes and a warm smile, denim farmer overalls over a cream shirt, straw hat, brown boots); LEMON = lemon.png (yellow lemon head with a pointed top, tall white chef hat, white double-breasted chef jacket and apron, wooden spoon in one hand)\nSpoken Arabic line (lip-sync): \"الكزبرة محدش بيعدها يا بطاطس… والعربية وصلت.\"\nVertical 9:16, 8 seconds, two characters. No on-screen text, no lettering, no signs."
     }
    ]
   }
