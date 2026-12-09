@@ -1,0 +1,394 @@
+{
+ "story": "التلاجة",
+ "story_id": "tilaja-1",
+ "niche": "veg_market",
+ "rules": {
+  "aspect": "vertical 9:16",
+  "scene_seconds": 8,
+  "cast_per_scene": "one or two characters only",
+  "no_text": "no legible lettering, no signs, no captions burned into the frame",
+  "dialogue": "Arabic lines are the lip-sync lines, one speaker per scene except where marked",
+  "style": "3D Pixar-style cartoon vegetable characters, warm cinematic light, shallow depth of field"
+ },
+ "characters": [
+  {
+   "id": "potato",
+   "name_ar": "بطاطس",
+   "ref_image": "potato.png",
+   "prompt_name": "POTATO",
+   "look": "round brown potato head with small dark eyes and a warm smile, denim farmer overalls over a cream shirt, straw hat, brown boots",
+   "role": "hero"
+  },
+  {
+   "id": "lemon",
+   "name_ar": "ليمون",
+   "ref_image": "lemon.png",
+   "prompt_name": "LEMON",
+   "look": "yellow lemon head with a pointed top, tall white chef hat, white double-breasted chef jacket and apron, wooden spoon in one hand",
+   "role": "ally"
+  },
+  {
+   "id": "eggplant",
+   "name_ar": "باذنجان",
+   "ref_image": "eggplant.png",
+   "prompt_name": "EGGPLANT",
+   "look": "glossy deep purple eggplant head with a green stalk, long navy-purple robe with silver embroidery and small stars, carved staff with a purple gem",
+   "role": "villain"
+  },
+  {
+   "id": "corn",
+   "name_ar": "ذرة",
+   "ref_image": "corn.png",
+   "prompt_name": "CORN",
+   "look": "golden corn cob head with green husk leaves and pale tassels, teal hooded jacket, small lute on a strap, brown boots",
+   "role": "ally"
+  },
+  {
+   "id": "pumpkin",
+   "name_ar": "يقطين",
+   "ref_image": "pumpkin.png",
+   "prompt_name": "PUMPKIN",
+   "look": "orange pumpkin head with a green stem and leaves on top, brown waistcoat over a cream shirt, dark skirt, brown boots",
+   "role": "ally"
+  }
+ ],
+ "parts": [
+  {
+   "n": 1,
+   "title_ar": "الليلة اللي اتقفل فيها الباب",
+   "scene_seconds": 8,
+   "runtime_seconds": 80,
+   "scenes": [
+    {
+     "n": 1,
+     "speaker": "potato",
+     "speaker_name": "بطاطس",
+     "line_ar": "الجردل فاضي… والساعة ٢… والعربية هتمشي الفجر!",
+     "characters": [
+      "potato"
+     ],
+     "prompt": "Cold blue light inside a small steel pantry fridge at night. POTATO stands on tiptoe at the middle shelf holding an empty metal bucket up to the light, loose green seeds scattered on the shelf. Tight medium shot, camera slowly pushes in on his face. Character references: POTATO = potato.png (round brown potato head with small dark eyes and a warm smile, denim farmer overalls over a cream shirt, straw hat, brown boots)\nSpoken Arabic line (lip-sync): \"الجردل فاضي… والساعة ٢… والعربية هتمشي الفجر!\"\nVertical 9:16, 8 seconds, one character. No on-screen text, no lettering, no signs."
+    },
+    {
+     "n": 2,
+     "speaker": "potato",
+     "speaker_name": "بطاطس",
+     "line_ar": "مين هناك؟",
+     "characters": [
+      "potato"
+     ],
+     "prompt": "POTATO spins toward the heavy fridge door. Behind him the shelf with the empty bucket. The door edge glows with a thin line of warm light from the corridor. Over-the-shoulder shot, handheld feel. Character references: POTATO = potato.png (round brown potato head with small dark eyes and a warm smile, denim farmer overalls over a cream shirt, straw hat, brown boots)\nSpoken Arabic line (lip-sync): \"مين هناك؟\"\nVertical 9:16, 8 seconds, one character. No on-screen text, no lettering, no signs."
+    },
+    {
+     "n": 3,
+     "speaker": "potato",
+     "speaker_name": "بطاطس",
+     "line_ar": "افتحوا! أنا جوه التلاجة!",
+     "characters": [
+      "potato"
+     ],
+     "prompt": "POTATO hammers both fists on the closed steel door from inside, keys on his belt jingling. Frosty air puffs from his mouth, cold blue light behind him. Low angle, camera shakes slightly with each hit. Character references: POTATO = potato.png (round brown potato head with small dark eyes and a warm smile, denim farmer overalls over a cream shirt, straw hat, brown boots)\nSpoken Arabic line (lip-sync): \"افتحوا! أنا جوه التلاجة!\"\nVertical 9:16, 8 seconds, one character. No on-screen text, no lettering, no signs."
+    },
+    {
+     "n": 4,
+     "speaker": "pumpkin",
+     "speaker_name": "يقطين",
+     "line_ar": "مين بيخبط كده؟ أنا لسه صاحي من النوم!",
+     "characters": [
+      "pumpkin"
+     ],
+     "prompt": "Outside in the dim storeroom corridor, PUMPKIN shuffles in with a small lantern, waistcoat crooked, eyes half closed, yawning. The closed fridge door behind him. Wide static shot. Character references: PUMPKIN = pumpkin.png (orange pumpkin head with a green stem and leaves on top, brown waistcoat over a cream shirt, dark skirt, brown boots)\nSpoken Arabic line (lip-sync): \"مين بيخبط كده؟ أنا لسه صاحي من النوم!\"\nVertical 9:16, 8 seconds, one character. No on-screen text, no lettering, no signs."
+    },
+    {
+     "n": 5,
+     "speaker": "pumpkin",
+     "speaker_name": "يقطين",
+     "line_ar": "الباب الخلفي بيقفل لوحده يا راجل… مش أول مرة.",
+     "characters": [
+      "pumpkin"
+     ],
+     "prompt": "PUMPKIN leans close to the fridge door and speaks calmly through it, lantern raised. The corridor behind him leads to a narrow service door that swings shut on its own spring. Camera slowly tilts from the lantern to the back door. Character references: PUMPKIN = pumpkin.png (orange pumpkin head with a green stem and leaves on top, brown waistcoat over a cream shirt, dark skirt, brown boots)\nSpoken Arabic line (lip-sync): \"الباب الخلفي بيقفل لوحده يا راجل… مش أول مرة.\"\nVertical 9:16, 8 seconds, one character. No on-screen text, no lettering, no signs."
+    },
+    {
+     "n": 6,
+     "speaker": "lemon",
+     "speaker_name": "ليمون",
+     "line_ar": "بطاطس! إنت جوه إزاي؟",
+     "characters": [
+      "potato",
+      "lemon"
+     ],
+     "prompt": "Dawn light. LEMON pulls the fridge door open with both hands, wooden spoon in her fist, apron over her night clothes. Cold mist rolls out at her feet. Medium shot from inside the fridge looking out. Vertical 9:16, two characters (LEMON at the door, POTATO silhouetted), no text.\nCharacter references: POTATO = potato.png (round brown potato head with small dark eyes and a warm smile, denim farmer overalls over a cream shirt, straw hat, brown boots); LEMON = lemon.png (yellow lemon head with a pointed top, tall white chef hat, white double-breasted chef jacket and apron, wooden spoon in one hand)\nSpoken Arabic line (lip-sync): \"بطاطس! إنت جوه إزاي؟\"\nVertical 9:16, 8 seconds, two characters. No on-screen text, no lettering, no signs."
+    },
+    {
+     "n": 7,
+     "speaker": "potato",
+     "speaker_name": "بطاطس",
+     "line_ar": "حد قفل عليّ الباب… أقسم بالله أنا مش حرامي.",
+     "characters": [
+      "potato",
+      "lemon"
+     ],
+     "prompt": "POTATO steps out of the fridge, shaking, straw hat crooked, hands raised. LEMON watches him with narrow eyes, spoon lowered. Cold light behind him, warm light on her. Two-shot, camera drifts between them. Character references: POTATO = potato.png (round brown potato head with small dark eyes and a warm smile, denim farmer overalls over a cream shirt, straw hat, brown boots); LEMON = lemon.png (yellow lemon head with a pointed top, tall white chef hat, white double-breasted chef jacket and apron, wooden spoon in one hand)\nSpoken Arabic line (lip-sync): \"حد قفل عليّ الباب… أقسم بالله أنا مش حرامي.\"\nVertical 9:16, 8 seconds, two characters. No on-screen text, no lettering, no signs."
+    },
+    {
+     "n": 8,
+     "speaker": "lemon",
+     "speaker_name": "ليمون",
+     "line_ar": "ده مفتاح المخزن… إنت دخلت وخدت البذور بنفسك؟",
+     "characters": [
+      "potato",
+      "lemon"
+     ],
+     "prompt": "LEMON holds up a brass key she has just pulled from POTATO's overall pocket. His face falls. Close on the key in her fingers, then rack focus to his eyes. Character references: POTATO = potato.png (round brown potato head with small dark eyes and a warm smile, denim farmer overalls over a cream shirt, straw hat, brown boots); LEMON = lemon.png (yellow lemon head with a pointed top, tall white chef hat, white double-breasted chef jacket and apron, wooden spoon in one hand)\nSpoken Arabic line (lip-sync): \"ده مفتاح المخزن… إنت دخلت وخدت البذور بنفسك؟\"\nVertical 9:16, 8 seconds, two characters. No on-screen text, no lettering, no signs."
+    },
+    {
+     "n": 9,
+     "speaker": "potato",
+     "speaker_name": "بطاطس",
+     "line_ar": "أنا بعدّ كل جردل كل ليلة! ليه أسرق حاجة أنا بحرسها؟",
+     "characters": [
+      "potato",
+      "lemon"
+     ],
+     "prompt": "POTATO points at the long shelf of sealed buckets behind him, each one lined up perfectly. LEMON stands firm, arms crossed. Wide shot of the storeroom aisle, single bulb overhead. Character references: POTATO = potato.png (round brown potato head with small dark eyes and a warm smile, denim farmer overalls over a cream shirt, straw hat, brown boots); LEMON = lemon.png (yellow lemon head with a pointed top, tall white chef hat, white double-breasted chef jacket and apron, wooden spoon in one hand)\nSpoken Arabic line (lip-sync): \"أنا بعدّ كل جردل كل ليلة! ليه أسرق حاجة أنا بحرسها؟\"\nVertical 9:16, 8 seconds, two characters. No on-screen text, no lettering, no signs."
+    },
+    {
+     "n": 10,
+     "speaker": "lemon",
+     "speaker_name": "ليمون",
+     "line_ar": "الكزبرة محدش بيعدها يا بطاطس… والعربية وصلت.",
+     "characters": [
+      "potato",
+      "lemon"
+     ],
+     "prompt": "Through the small high window a truck's headlight sweeps across the storeroom wall. LEMON turns her head toward the sound, key still in her hand; POTATO looks up at the window. Slow push in on the two faces lit by the passing light. Character references: POTATO = potato.png (round brown potato head with small dark eyes and a warm smile, denim farmer overalls over a cream shirt, straw hat, brown boots); LEMON = lemon.png (yellow lemon head with a pointed top, tall white chef hat, white double-breasted chef jacket and apron, wooden spoon in one hand)\nSpoken Arabic line (lip-sync): \"الكزبرة محدش بيعدها يا بطاطس… والعربية وصلت.\"\nVertical 9:16, 8 seconds, two characters. No on-screen text, no lettering, no signs."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title_ar": "اللي محدش بيعدّه",
+   "scene_seconds": 8,
+   "runtime_seconds": 80,
+   "scenes": [
+    {
+     "n": 1,
+     "speaker": "potato",
+     "speaker_name": "بطاطس",
+     "line_ar": "لو أنا الحرامي… ليه الكزبرة بس اللي ناقصة؟",
+     "characters": [
+      "potato"
+     ],
+     "prompt": "POTATO sits on an upturned crate in the storeroom, elbows on knees, counting on his fingers. Around him buckets and sacks. Grey morning light from the high window. Medium shot, slow dolly around him. Character references: POTATO = potato.png (round brown potato head with small dark eyes and a warm smile, denim farmer overalls over a cream shirt, straw hat, brown boots)\nSpoken Arabic line (lip-sync): \"لو أنا الحرامي… ليه الكزبرة بس اللي ناقصة؟\"\nVertical 9:16, 8 seconds, one character. No on-screen text, no lettering, no signs."
+    },
+    {
+     "n": 2,
+     "speaker": "lemon",
+     "speaker_name": "ليمون",
+     "line_ar": "الكزبرة أرخص حاجة عندنا… مين عايز يسرقها؟",
+     "characters": [
+      "lemon"
+     ],
+     "prompt": "LEMON crouches beside him with an open ledger, tapping the page with her spoon. Both look at the shelf. Warm lamp light against cold morning light. Two-shot from above. Character references: LEMON = lemon.png (yellow lemon head with a pointed top, tall white chef hat, white double-breasted chef jacket and apron, wooden spoon in one hand)\nSpoken Arabic line (lip-sync): \"الكزبرة أرخص حاجة عندنا… مين عايز يسرقها؟\"\nVertical 9:16, 8 seconds, one character. No on-screen text, no lettering, no signs."
+    },
+    {
+     "n": 3,
+     "speaker": "corn",
+     "speaker_name": "ذرة",
+     "line_ar": "أنا جبت الجردل ده للمكسب… مش للبذور!",
+     "characters": [
+      "potato",
+      "lemon",
+      "corn"
+     ],
+     "prompt": "CORN bursts in through the storeroom door hugging a big empty tin bucket, teal jacket flapping. POTATO and LEMON turn toward her. Handheld wide shot, morning light spilling in behind her. Vertical 9:16, three characters in frame, CORN in focus, no text.\nCharacter references: POTATO = potato.png (round brown potato head with small dark eyes and a warm smile, denim farmer overalls over a cream shirt, straw hat, brown boots); LEMON = lemon.png (yellow lemon head with a pointed top, tall white chef hat, white double-breasted chef jacket and apron, wooden spoon in one hand); CORN = corn.png (golden corn cob head with green husk leaves and pale tassels, teal hooded jacket, small lute on a strap, brown boots)\nSpoken Arabic line (lip-sync): \"أنا جبت الجردل ده للمكسب… مش للبذور!\"\nVertical 9:16, 8 seconds, two characters. No on-screen text, no lettering, no signs."
+    },
+    {
+     "n": 4,
+     "speaker": "potato",
+     "speaker_name": "بطاطس",
+     "line_ar": "طب إيه اللي في جردلك ده؟",
+     "characters": [
+      "potato",
+      "corn"
+     ],
+     "prompt": "POTATO steps close and looks down into CORN's tin bucket. It is completely empty and clean, a faint ring of green dust at the bottom. Close shot over the bucket rim. Character references: POTATO = potato.png (round brown potato head with small dark eyes and a warm smile, denim farmer overalls over a cream shirt, straw hat, brown boots); CORN = corn.png (golden corn cob head with green husk leaves and pale tassels, teal hooded jacket, small lute on a strap, brown boots)\nSpoken Arabic line (lip-sync): \"طب إيه اللي في جردلك ده؟\"\nVertical 9:16, 8 seconds, two characters. No on-screen text, no lettering, no signs."
+    },
+    {
+     "n": 5,
+     "speaker": "lemon",
+     "speaker_name": "ليمون",
+     "line_ar": "العربية هتمشي بعد ساعة… لو البذور مش موجودة الصفقة بتضيع.",
+     "characters": [
+      "lemon"
+     ],
+     "prompt": "LEMON slams the ledger shut and points at the wall clock. Behind her the loading door is half open, daylight and a truck bumper visible. Wide shot, clock in frame. Character references: LEMON = lemon.png (yellow lemon head with a pointed top, tall white chef hat, white double-breasted chef jacket and apron, wooden spoon in one hand)\nSpoken Arabic line (lip-sync): \"العربية هتمشي بعد ساعة… لو البذور مش موجودة الصفقة بتضيع.\"\nVertical 9:16, 8 seconds, one character. No on-screen text, no lettering, no signs."
+    },
+    {
+     "n": 6,
+     "speaker": "potato",
+     "speaker_name": "بطاطس",
+     "line_ar": "أصص؟ ومبلولة؟ حد بيسقي فوق هنا!",
+     "characters": [
+      "potato"
+     ],
+     "prompt": "Rooftop at sunrise. POTATO climbs out of a small stairwell hatch and freezes: a row of clay pots with young green coriander, soil dark and wet, a watering can beside them. Camera rises with him, wide reveal. Character references: POTATO = potato.png (round brown potato head with small dark eyes and a warm smile, denim farmer overalls over a cream shirt, straw hat, brown boots)\nSpoken Arabic line (lip-sync): \"أصص؟ ومبلولة؟ حد بيسقي فوق هنا!\"\nVertical 9:16, 8 seconds, one character. No on-screen text, no lettering, no signs."
+    },
+    {
+     "n": 7,
+     "speaker": "potato",
+     "speaker_name": "بطاطس",
+     "line_ar": "جردل ذرة… يعني هي اللي بتزرع هنا!",
+     "characters": [
+      "potato"
+     ],
+     "prompt": "POTATO kneels and pulls a tin bucket out from behind the pots, the same empty bucket from the storeroom, green dust inside. Close shot on his hands and the bucket, rooftop skyline soft behind. Character references: POTATO = potato.png (round brown potato head with small dark eyes and a warm smile, denim farmer overalls over a cream shirt, straw hat, brown boots)\nSpoken Arabic line (lip-sync): \"جردل ذرة… يعني هي اللي بتزرع هنا!\"\nVertical 9:16, 8 seconds, one character. No on-screen text, no lettering, no signs."
+    },
+    {
+     "n": 8,
+     "speaker": "lemon",
+     "speaker_name": "ليمون",
+     "line_ar": "إنت متأكد؟ دي هتتسجن.",
+     "characters": [
+      "potato",
+      "lemon"
+     ],
+     "prompt": "LEMON stands at the hatch with the ledger against her chest, wind moving her apron. POTATO holds the bucket up. Two-shot across the rooftop, low sun flare. Character references: POTATO = potato.png (round brown potato head with small dark eyes and a warm smile, denim farmer overalls over a cream shirt, straw hat, brown boots); LEMON = lemon.png (yellow lemon head with a pointed top, tall white chef hat, white double-breasted chef jacket and apron, wooden spoon in one hand)\nSpoken Arabic line (lip-sync): \"إنت متأكد؟ دي هتتسجن.\"\nVertical 9:16, 8 seconds, two characters. No on-screen text, no lettering, no signs."
+    },
+    {
+     "n": 9,
+     "speaker": "corn",
+     "speaker_name": "ذرة",
+     "line_ar": "ده مش جردلي! جردلي في المخزن… أنا مش حرامية!",
+     "characters": [
+      "corn"
+     ],
+     "prompt": "CORN scrambles up through the hatch, eyes wide, pointing back down the stairs. The bucket sits between the three of them. Tight three-shot, handheld. Character references: CORN = corn.png (golden corn cob head with green husk leaves and pale tassels, teal hooded jacket, small lute on a strap, brown boots)\nSpoken Arabic line (lip-sync): \"ده مش جردلي! جردلي في المخزن… أنا مش حرامية!\"\nVertical 9:16, 8 seconds, one character. No on-screen text, no lettering, no signs."
+    },
+    {
+     "n": 10,
+     "speaker": "potato",
+     "speaker_name": "بطاطس",
+     "line_ar": "استنى! أنا عارف مين…",
+     "characters": [
+      "potato"
+     ],
+     "prompt": "Down in the street the truck engine starts. POTATO runs across the rooftop toward the pots. Final frame: a hand with a silver-topped cane tip lifting a watering can behind the plants, face out of frame. Character references: POTATO = potato.png (round brown potato head with small dark eyes and a warm smile, denim farmer overalls over a cream shirt, straw hat, brown boots)\nSpoken Arabic line (lip-sync): \"استنى! أنا عارف مين…\"\nVertical 9:16, 8 seconds, one character. No on-screen text, no lettering, no signs."
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title_ar": "الدقيق اللي فضح كل حاجة",
+   "scene_seconds": 8,
+   "runtime_seconds": 80,
+   "scenes": [
+    {
+     "n": 1,
+     "speaker": "potato",
+     "speaker_name": "بطاطس",
+     "line_ar": "الدقيق ده هيقولي مين طلع السطح قبلي.",
+     "characters": [
+      "potato"
+     ],
+     "prompt": "Rooftop at night. POTATO walks backwards laying a thin line of flour across the floor between the pots and the hatch, holding a paper bag. Moonlight and one hanging bulb. Low tracking shot along the flour line. Character references: POTATO = potato.png (round brown potato head with small dark eyes and a warm smile, denim farmer overalls over a cream shirt, straw hat, brown boots)\nSpoken Arabic line (lip-sync): \"الدقيق ده هيقولي مين طلع السطح قبلي.\"\nVertical 9:16, 8 seconds, one character. No on-screen text, no lettering, no signs."
+    },
+    {
+     "n": 2,
+     "speaker": "potato",
+     "speaker_name": "بطاطس",
+     "line_ar": "الباب مفتوح… تعال يا حرامي.",
+     "characters": [
+      "potato"
+     ],
+     "prompt": "POTATO props the storeroom fridge door open with a crate and hides behind a stack of sacks, keys held still against his chest. Cold light spills out across the floor. Wide static shot, deep shadows. Character references: POTATO = potato.png (round brown potato head with small dark eyes and a warm smile, denim farmer overalls over a cream shirt, straw hat, brown boots)\nSpoken Arabic line (lip-sync): \"الباب مفتوح… تعال يا حرامي.\"\nVertical 9:16, 8 seconds, one character. No on-screen text, no lettering, no signs."
+    },
+    {
+     "n": 3,
+     "speaker": "eggplant",
+     "speaker_name": "باذنجان",
+     "line_ar": "آخر مرة… وبعدها أسيب المكان ده خلاص.",
+     "characters": [
+      "eggplant"
+     ],
+     "prompt": "EGGPLANT slips into the cold light, silver cane hooked over his arm, and fills a small cloth bag from the coriander bucket with careful, practised hands. Close shot on the seeds running through his fingers. Character references: EGGPLANT = eggplant.png (glossy deep purple eggplant head with a green stalk, long navy-purple robe with silver embroidery and small stars, carved staff with a purple gem)\nSpoken Arabic line (lip-sync): \"آخر مرة… وبعدها أسيب المكان ده خلاص.\"\nVertical 9:16, 8 seconds, one character. No on-screen text, no lettering, no signs."
+    },
+    {
+     "n": 4,
+     "speaker": "eggplant",
+     "speaker_name": "باذنجان",
+     "line_ar": "مين حط دقيق هنا؟!",
+     "characters": [
+      "eggplant"
+     ],
+     "prompt": "Rooftop. EGGPLANT freezes mid-step, flour prints glowing white behind him in the moonlight, his cane hovering over the line. He looks down. Overhead shot on his footprints. Character references: EGGPLANT = eggplant.png (glossy deep purple eggplant head with a green stalk, long navy-purple robe with silver embroidery and small stars, carved staff with a purple gem)\nSpoken Arabic line (lip-sync): \"مين حط دقيق هنا؟!\"\nVertical 9:16, 8 seconds, one character. No on-screen text, no lettering, no signs."
+    },
+    {
+     "n": 5,
+     "speaker": "potato",
+     "speaker_name": "بطاطس",
+     "line_ar": "أنا.",
+     "characters": [
+      "potato",
+      "eggplant"
+     ],
+     "prompt": "POTATO steps out from behind the tall plants, flour bag still in hand. EGGPLANT turns sharply, bag clutched to his chest. Two-shot across the pots, one bulb swinging between them. Character references: POTATO = potato.png (round brown potato head with small dark eyes and a warm smile, denim farmer overalls over a cream shirt, straw hat, brown boots); EGGPLANT = eggplant.png (glossy deep purple eggplant head with a green stalk, long navy-purple robe with silver embroidery and small stars, carved staff with a purple gem)\nSpoken Arabic line (lip-sync): \"أنا.\"\nVertical 9:16, 8 seconds, two characters. No on-screen text, no lettering, no signs."
+    },
+    {
+     "n": 6,
+     "speaker": "eggplant",
+     "speaker_name": "باذنجان",
+     "line_ar": "أنا بسقي زرعي… ماليش دعوة ببذور المخزن.",
+     "characters": [
+      "eggplant"
+     ],
+     "prompt": "EGGPLANT gestures wide at the pots with his free hand, charming smile, cane tapping the ground. The cloth bag is half hidden behind his coat. Medium shot, camera slowly circles him. Character references: EGGPLANT = eggplant.png (glossy deep purple eggplant head with a green stalk, long navy-purple robe with silver embroidery and small stars, carved staff with a purple gem)\nSpoken Arabic line (lip-sync): \"أنا بسقي زرعي… ماليش دعوة ببذور المخزن.\"\nVertical 9:16, 8 seconds, one character. No on-screen text, no lettering, no signs."
+    },
+    {
+     "n": 7,
+     "speaker": "potato",
+     "speaker_name": "بطاطس",
+     "line_ar": "طب إيه ده اللي في إيدك؟",
+     "characters": [
+      "potato",
+      "eggplant"
+     ],
+     "prompt": "Close on EGGPLANT's hand: green coriander seeds spilling from his fist into the bag. His smile dies. Shallow focus, moonlight. Character references: POTATO = potato.png (round brown potato head with small dark eyes and a warm smile, denim farmer overalls over a cream shirt, straw hat, brown boots); EGGPLANT = eggplant.png (glossy deep purple eggplant head with a green stalk, long navy-purple robe with silver embroidery and small stars, carved staff with a purple gem)\nSpoken Arabic line (lip-sync): \"طب إيه ده اللي في إيدك؟\"\nVertical 9:16, 8 seconds, two characters. No on-screen text, no lettering, no signs."
+    },
+    {
+     "n": 8,
+     "speaker": "eggplant",
+     "speaker_name": "باذنجان",
+     "line_ar": "من ٣ شهور بزرع كزبرة هنا… عشان أرجّع اسمي اللي اتشهر عليه بالغش.",
+     "characters": [
+      "potato",
+      "eggplant"
+     ],
+     "prompt": "EGGPLANT sits down heavily on a crate, coat open, cane across his knees, tired eyes on the plants. POTATO stands over him, listening. Warm bulb light against cold sky. Slow push in on EGGPLANT's face. Character references: POTATO = potato.png (round brown potato head with small dark eyes and a warm smile, denim farmer overalls over a cream shirt, straw hat, brown boots); EGGPLANT = eggplant.png (glossy deep purple eggplant head with a green stalk, long navy-purple robe with silver embroidery and small stars, carved staff with a purple gem)\nSpoken Arabic line (lip-sync): \"من ٣ شهور بزرع كزبرة هنا… عشان أرجّع اسمي اللي اتشهر عليه بالغش.\"\nVertical 9:16, 8 seconds, two characters. No on-screen text, no lettering, no signs."
+    },
+    {
+     "n": 9,
+     "speaker": "eggplant",
+     "speaker_name": "باذنجان",
+     "line_ar": "وأنا اللي حطيت المفتاح في جيبك… وقفلت الباب بالغلط وأنا طالع.",
+     "characters": [
+      "potato",
+      "eggplant"
+     ],
+     "prompt": "EGGPLANT holds out the brass spare key flat on his palm toward POTATO. Behind them the stairwell hatch glows. Two-shot, hands in focus. Character references: POTATO = potato.png (round brown potato head with small dark eyes and a warm smile, denim farmer overalls over a cream shirt, straw hat, brown boots); EGGPLANT = eggplant.png (glossy deep purple eggplant head with a green stalk, long navy-purple robe with silver embroidery and small stars, carved staff with a purple gem)\nSpoken Arabic line (lip-sync): \"وأنا اللي حطيت المفتاح في جيبك… وقفلت الباب بالغلط وأنا طالع.\"\nVertical 9:16, 8 seconds, two characters. No on-screen text, no lettering, no signs."
+    },
+    {
+     "n": 10,
+     "speaker": "lemon",
+     "speaker_name": "ليمون",
+     "line_ar": "الكزبرة دي أحسن من اللي في المخزن… يبقى نبيعها مع بعض.",
+     "characters": [
+      "lemon"
+     ],
+     "prompt": "LEMON comes up through the hatch, ledger under her arm, looks at the pots, then at both of them, and finally smiles. Sunrise breaks over the rooftop, all three lit warm. Wide shot, camera slowly pulls back. Character references: LEMON = lemon.png (yellow lemon head with a pointed top, tall white chef hat, white double-breasted chef jacket and apron, wooden spoon in one hand)\nSpoken Arabic line (lip-sync): \"الكزبرة دي أحسن من اللي في المخزن… يبقى نبيعها مع بعض.\"\nVertical 9:16, 8 seconds, one character. No on-screen text, no lettering, no signs."
+    }
+   ]
+  }
+ ]
+}

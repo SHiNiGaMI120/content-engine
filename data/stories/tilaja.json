@@ -1,0 +1,278 @@
+{
+ "story_id": "tilaja-1",
+ "niche": "veg_market",
+ "title": "التلاجة",
+ "format": {
+  "aspect": "vertical 9:16",
+  "scene_seconds": 8,
+  "cast_per_scene": "one or two characters only",
+  "no_text": "no legible lettering, no signs, no captions burned into the frame",
+  "dialogue": "Arabic lines are the lip-sync lines, one speaker per scene except where marked",
+  "style": "3D Pixar-style cartoon vegetable characters, warm cinematic light, shallow depth of field"
+ },
+ "publishing": "النشر مقفول لحد ما صاحب الحساب يكتب \"انشر تلقائي\" بنفسه.",
+ "premise_ar": "ليلة واحدة قبل ما صندوق البذور يمشي الفجر، الكزبرة بتختفي وأمين المخزن بيتقفل جوه التلاجة، وكل دليل بيقول إنه هو الحرامي.",
+ "characters": [
+  {
+   "id": "potato",
+   "name_ar": "بطاطس",
+   "role": "hero",
+   "look": "round brown potato head with small dark eyes and a warm smile, denim farmer overalls over a cream shirt, straw hat, brown boots",
+   "wants_ar": "يثبت إنه مش حرامي وينام أخيرًا"
+  },
+  {
+   "id": "lemon",
+   "name_ar": "ليمون",
+   "role": "ally",
+   "look": "yellow lemon head with a pointed top, tall white chef hat, white double-breasted chef jacket and apron, wooden spoon in one hand",
+   "wants_ar": "الصفقة تكمل والأمانة ترجع"
+  },
+  {
+   "id": "eggplant",
+   "name_ar": "باذنجان",
+   "role": "villain",
+   "look": "glossy deep purple eggplant head with a green stalk, long navy-purple robe with silver embroidery and small stars, carved staff with a purple gem",
+   "wants_ar": "يرجع اسمه ومكانه اللي اتشهر عليه بالغش"
+  },
+  {
+   "id": "corn",
+   "name_ar": "ذرة",
+   "role": "ally",
+   "look": "golden corn cob head with green husk leaves and pale tassels, teal hooded jacket, small lute on a strap, brown boots",
+   "wants_ar": "تكسب وتشهر نفسها"
+  },
+  {
+   "id": "pumpkin",
+   "name_ar": "يقطين",
+   "role": "ally",
+   "look": "orange pumpkin head with a green stem and leaves on top, brown waistcoat over a cream shirt, dark skirt, brown boots",
+   "wants_ar": "يكمّل نومه ويحس إن حد بيسأل عنه"
+  }
+ ],
+ "parts": [
+  {
+   "n": 1,
+   "title_ar": "الليلة اللي اتقفل فيها الباب",
+   "scenes": [
+    {
+     "n": 1,
+     "speaker": "potato",
+     "line": "الجردل فاضي… والساعة ٢… والعربية هتمشي الفجر!",
+     "prompt": "Cold blue light inside a small steel pantry fridge at night. POTATO stands on tiptoe at the middle shelf holding an empty metal bucket up to the light, loose green seeds scattered on the shelf. Tight medium shot, camera slowly pushes in on his face. Vertical 9:16, one character, no text."
+    },
+    {
+     "n": 2,
+     "speaker": "potato",
+     "line": "مين هناك؟",
+     "prompt": "POTATO spins toward the heavy fridge door. Behind him the shelf with the empty bucket. The door edge glows with a thin line of warm light from the corridor. Over-the-shoulder shot, handheld feel. Vertical 9:16, one character, no text."
+    },
+    {
+     "n": 3,
+     "speaker": "potato",
+     "line": "افتحوا! أنا جوه التلاجة!",
+     "prompt": "POTATO hammers both fists on the closed steel door from inside, keys on his belt jingling. Frosty air puffs from his mouth, cold blue light behind him. Low angle, camera shakes slightly with each hit. Vertical 9:16, one character, no text."
+    },
+    {
+     "n": 4,
+     "speaker": "pumpkin",
+     "line": "مين بيخبط كده؟ أنا لسه صاحي من النوم!",
+     "prompt": "Outside in the dim storeroom corridor, PUMPKIN shuffles in with a small lantern, waistcoat crooked, eyes half closed, yawning. The closed fridge door behind him. Wide static shot. Vertical 9:16, one character, no text."
+    },
+    {
+     "n": 5,
+     "speaker": "pumpkin",
+     "line": "الباب الخلفي بيقفل لوحده يا راجل… مش أول مرة.",
+     "prompt": "PUMPKIN leans close to the fridge door and speaks calmly through it, lantern raised. The corridor behind him leads to a narrow service door that swings shut on its own spring. Camera slowly tilts from the lantern to the back door. Vertical 9:16, one character, no text."
+    },
+    {
+     "n": 6,
+     "speaker": "lemon",
+     "line": "بطاطس! إنت جوه إزاي؟",
+     "prompt": "Dawn light. LEMON pulls the fridge door open with both hands, wooden spoon in her fist, apron over her night clothes. Cold mist rolls out at her feet. Medium shot from inside the fridge looking out. Vertical 9:16, two characters (LEMON at the door, POTATO silhouetted), no text."
+    },
+    {
+     "n": 7,
+     "speaker": "potato",
+     "line": "حد قفل عليّ الباب… أقسم بالله أنا مش حرامي.",
+     "prompt": "POTATO steps out of the fridge, shaking, straw hat crooked, hands raised. LEMON watches him with narrow eyes, spoon lowered. Cold light behind him, warm light on her. Two-shot, camera drifts between them. Vertical 9:16, two characters, no text."
+    },
+    {
+     "n": 8,
+     "speaker": "lemon",
+     "line": "ده مفتاح المخزن… إنت دخلت وخدت البذور بنفسك؟",
+     "prompt": "LEMON holds up a brass key she has just pulled from POTATO's overall pocket. His face falls. Close on the key in her fingers, then rack focus to his eyes. Vertical 9:16, two characters, no text."
+    },
+    {
+     "n": 9,
+     "speaker": "potato",
+     "line": "أنا بعدّ كل جردل كل ليلة! ليه أسرق حاجة أنا بحرسها؟",
+     "prompt": "POTATO points at the long shelf of sealed buckets behind him, each one lined up perfectly. LEMON stands firm, arms crossed. Wide shot of the storeroom aisle, single bulb overhead. Vertical 9:16, two characters, no text."
+    },
+    {
+     "n": 10,
+     "speaker": "lemon",
+     "line": "الكزبرة محدش بيعدها يا بطاطس… والعربية وصلت.",
+     "prompt": "Through the small high window a truck's headlight sweeps across the storeroom wall. LEMON turns her head toward the sound, key still in her hand; POTATO looks up at the window. Slow push in on the two faces lit by the passing light. Vertical 9:16, two characters, no text."
+    }
+   ],
+   "ends_on_ar": "ليمون بتلاقي المفتاح الاحتياطي في جيب البطاطس، والعربية بتوصل في نفس اللحظة."
+  },
+  {
+   "n": 2,
+   "title_ar": "اللي محدش بيعدّه",
+   "scenes": [
+    {
+     "n": 1,
+     "speaker": "potato",
+     "line": "لو أنا الحرامي… ليه الكزبرة بس اللي ناقصة؟",
+     "prompt": "POTATO sits on an upturned crate in the storeroom, elbows on knees, counting on his fingers. Around him buckets and sacks. Grey morning light from the high window. Medium shot, slow dolly around him. Vertical 9:16, one character, no text."
+    },
+    {
+     "n": 2,
+     "speaker": "lemon",
+     "line": "الكزبرة أرخص حاجة عندنا… مين عايز يسرقها؟",
+     "prompt": "LEMON crouches beside him with an open ledger, tapping the page with her spoon. Both look at the shelf. Warm lamp light against cold morning light. Two-shot from above. Vertical 9:16, two characters, no text."
+    },
+    {
+     "n": 3,
+     "speaker": "corn",
+     "line": "أنا جبت الجردل ده للمكسب… مش للبذور!",
+     "prompt": "CORN bursts in through the storeroom door hugging a big empty tin bucket, teal jacket flapping. POTATO and LEMON turn toward her. Handheld wide shot, morning light spilling in behind her. Vertical 9:16, three characters in frame, CORN in focus, no text."
+    },
+    {
+     "n": 4,
+     "speaker": "potato",
+     "line": "طب إيه اللي في جردلك ده؟",
+     "prompt": "POTATO steps close and looks down into CORN's tin bucket. It is completely empty and clean, a faint ring of green dust at the bottom. Close shot over the bucket rim. Vertical 9:16, two characters, no text."
+    },
+    {
+     "n": 5,
+     "speaker": "lemon",
+     "line": "العربية هتمشي بعد ساعة… لو البذور مش موجودة الصفقة بتضيع.",
+     "prompt": "LEMON slams the ledger shut and points at the wall clock. Behind her the loading door is half open, daylight and a truck bumper visible. Wide shot, clock in frame. Vertical 9:16, one character, no text."
+    },
+    {
+     "n": 6,
+     "speaker": "potato",
+     "line": "أصص؟ ومبلولة؟ حد بيسقي فوق هنا!",
+     "prompt": "Rooftop at sunrise. POTATO climbs out of a small stairwell hatch and freezes: a row of clay pots with young green coriander, soil dark and wet, a watering can beside them. Camera rises with him, wide reveal. Vertical 9:16, one character, no text."
+    },
+    {
+     "n": 7,
+     "speaker": "potato",
+     "line": "جردل ذرة… يعني هي اللي بتزرع هنا!",
+     "prompt": "POTATO kneels and pulls a tin bucket out from behind the pots, the same empty bucket from the storeroom, green dust inside. Close shot on his hands and the bucket, rooftop skyline soft behind. Vertical 9:16, one character, no text."
+    },
+    {
+     "n": 8,
+     "speaker": "lemon",
+     "line": "إنت متأكد؟ دي هتتسجن.",
+     "prompt": "LEMON stands at the hatch with the ledger against her chest, wind moving her apron. POTATO holds the bucket up. Two-shot across the rooftop, low sun flare. Vertical 9:16, two characters, no text."
+    },
+    {
+     "n": 9,
+     "speaker": "corn",
+     "line": "ده مش جردلي! جردلي في المخزن… أنا مش حرامية!",
+     "prompt": "CORN scrambles up through the hatch, eyes wide, pointing back down the stairs. The bucket sits between the three of them. Tight three-shot, handheld. Vertical 9:16, three characters, no text."
+    },
+    {
+     "n": 10,
+     "speaker": "potato",
+     "line": "استنى! أنا عارف مين…",
+     "prompt": "Down in the street the truck engine starts. POTATO runs across the rooftop toward the pots. Final frame: a hand with a silver-topped cane tip lifting a watering can behind the plants, face out of frame. Vertical 9:16, no text."
+    }
+   ],
+   "ends_on_ar": "البطاطس بيتهم الذرة غلط، والعربية بتبدأ تتحرك، وآخر لقطة إيد بتسقي الأصص من غير وش."
+  },
+  {
+   "n": 3,
+   "title_ar": "الدقيق اللي فضح كل حاجة",
+   "scenes": [
+    {
+     "n": 1,
+     "speaker": "potato",
+     "line": "الدقيق ده هيقولي مين طلع السطح قبلي.",
+     "prompt": "Rooftop at night. POTATO walks backwards laying a thin line of flour across the floor between the pots and the hatch, holding a paper bag. Moonlight and one hanging bulb. Low tracking shot along the flour line. Vertical 9:16, one character, no text."
+    },
+    {
+     "n": 2,
+     "speaker": "potato",
+     "line": "الباب مفتوح… تعال يا حرامي.",
+     "prompt": "POTATO props the storeroom fridge door open with a crate and hides behind a stack of sacks, keys held still against his chest. Cold light spills out across the floor. Wide static shot, deep shadows. Vertical 9:16, one character, no text."
+    },
+    {
+     "n": 3,
+     "speaker": "eggplant",
+     "line": "آخر مرة… وبعدها أسيب المكان ده خلاص.",
+     "prompt": "EGGPLANT slips into the cold light, silver cane hooked over his arm, and fills a small cloth bag from the coriander bucket with careful, practised hands. Close shot on the seeds running through his fingers. Vertical 9:16, one character, no text."
+    },
+    {
+     "n": 4,
+     "speaker": "eggplant",
+     "line": "مين حط دقيق هنا؟!",
+     "prompt": "Rooftop. EGGPLANT freezes mid-step, flour prints glowing white behind him in the moonlight, his cane hovering over the line. He looks down. Overhead shot on his footprints. Vertical 9:16, one character, no text."
+    },
+    {
+     "n": 5,
+     "speaker": "potato",
+     "line": "أنا.",
+     "prompt": "POTATO steps out from behind the tall plants, flour bag still in hand. EGGPLANT turns sharply, bag clutched to his chest. Two-shot across the pots, one bulb swinging between them. Vertical 9:16, two characters, no text."
+    },
+    {
+     "n": 6,
+     "speaker": "eggplant",
+     "line": "أنا بسقي زرعي… ماليش دعوة ببذور المخزن.",
+     "prompt": "EGGPLANT gestures wide at the pots with his free hand, charming smile, cane tapping the ground. The cloth bag is half hidden behind his coat. Medium shot, camera slowly circles him. Vertical 9:16, two characters, no text."
+    },
+    {
+     "n": 7,
+     "speaker": "potato",
+     "line": "طب إيه ده اللي في إيدك؟",
+     "prompt": "Close on EGGPLANT's hand: green coriander seeds spilling from his fist into the bag. His smile dies. Shallow focus, moonlight. Vertical 9:16, one character, no text."
+    },
+    {
+     "n": 8,
+     "speaker": "eggplant",
+     "line": "من ٣ شهور بزرع كزبرة هنا… عشان أرجّع اسمي اللي اتشهر عليه بالغش.",
+     "prompt": "EGGPLANT sits down heavily on a crate, coat open, cane across his knees, tired eyes on the plants. POTATO stands over him, listening. Warm bulb light against cold sky. Slow push in on EGGPLANT's face. Vertical 9:16, two characters, no text."
+    },
+    {
+     "n": 9,
+     "speaker": "eggplant",
+     "line": "وأنا اللي حطيت المفتاح في جيبك… وقفلت الباب بالغلط وأنا طالع.",
+     "prompt": "EGGPLANT holds out the brass spare key flat on his palm toward POTATO. Behind them the stairwell hatch glows. Two-shot, hands in focus. Vertical 9:16, two characters, no text."
+    },
+    {
+     "n": 10,
+     "speaker": "lemon",
+     "line": "الكزبرة دي أحسن من اللي في المخزن… يبقى نبيعها مع بعض.",
+     "prompt": "LEMON comes up through the hatch, ledger under her arm, looks at the pots, then at both of them, and finally smiles. Sunrise breaks over the rooftop, all three lit warm. Wide shot, camera slowly pulls back. Vertical 9:16, three characters, no text."
+    }
+   ],
+   "ends_on_ar": "باذنجان بيعترف ويسلّم المفتاح، وليمون بتقرر تبيع الكزبرة مع بعض بدل ما تسلّم حد."
+  }
+ ],
+ "lesson_ar": "اللي بياخد القليل كل ليلة فاكر نفسه مش حرامي، والاتهام السريع بيوقّع البريء قبل ما الحقيقة توصل.",
+ "planted_details": [
+  {
+   "detail": "الباب الخلفي للتلاجة بيقفل لوحده وبيطلع على السطح",
+   "planted_in": "ج١ م٥ على لسان يقطين",
+   "pays_off": "ج١ م٣ (اتقفل جوه) وج٣ م٩ (باذنجان طالع من الباب الخلفي)"
+  },
+  {
+   "detail": "الكزبرة هي الحاجة الوحيدة اللي محدش بيعدّها",
+   "planted_in": "ج١ م٩ على لسان ليمون",
+   "pays_off": "ج٢ م١-م٢ (كل الناقص كزبرة)"
+  },
+  {
+   "detail": "السطح فيه أصص من سنين",
+   "planted_in": "ج٢ م٦ (أول ما بيطلع)",
+   "pays_off": "ج٣ (مكان الزرع والمواجهة)"
+  },
+  {
+   "detail": "المفتاح الاحتياطي للمخزن معلق ورا الباب",
+   "planted_in": "ج١ م٨ (بيتلاقى في جيب البطاطس)",
+   "pays_off": "ج٣ م٩ (باذنجان بيعترف إنه اللي حطّه)"
+  }
+ ]
+}
