@@ -1,0 +1,695 @@
+{
+ "story": "التلاجة",
+ "story_id": "tilaja-1",
+ "version": 4,
+ "what_changed": [
+  "Two locked setting paragraphs, STOREROOM and ROOFTOP, each word for word identical every time that place appears, and every scene says at the top which of the two it uses. The story geography is the one in the script, rooftop included.",
+  "Every spoken line is one to six words, Egyptian colloquial, picked for clean pronunciation.",
+  "One fixed voice per character, the approved map, carried in every prompt as a descriptor and in the audio slot as <Audio 1>.",
+  "Scene logic written for each scene: where the lead stands, who is in the room, what each one can see. The cold-room door stays shut in parts 2 and 3; the thief comes up the stairwell, which is why the flour line works.",
+  "Part 3 blocking fixed without changing its beats: the bait is the bucket back on the shelf (storeroom), the trap is the flour on the roof, the confession and the ending are on the roof.",
+  "The unseen hand in part 2 holds EGGPLANT's carved staff with the purple gem, matching eggplant.png.",
+  "Every scene carries its location's empty room as the last reference image (room_storeroom.png or room_rooftop.png)."
+ ],
+ "setting_locks": {
+  "storeroom": "LOCATION: STOREROOM, identical in every shot: the back storeroom of a small vegetable shop before sunrise, one narrow concrete room. Left wall: a long steel shelf of sealed metal buckets. Floor: wooden crates and burlap sacks. Middle: a worn wooden work table. Ceiling: one bare bulb on a cord. Far wall: one small high window and a closed steel cold-room door. Back corner: a narrow open stairwell going up to the roof, and beside it a narrow back door that swings shut on its own spring. Light: cold grey-blue dawn through the high window plus the warm bulb. Nothing else exists here: no rooftop in frame, no yard, no street, no truck, no shop counter, no customers, no second room, no sunlight.",
+  "rooftop": "LOCATION: ROOFTOP, identical in every shot: the flat concrete roof of the same small vegetable shop before sunrise, open sky. Foreground: the top of the stairwell with its raised wooden hatch cover. Middle: a row of clay pots of young green coriander in dark wet soil, with a metal watering can beside them. Right: a low parapet wall, a rusted water tank on a steel stand, a washing line with no clothes on it. Background: soft out-of-focus low rooftops, far away. Light: cold grey-blue dawn sky, and warm bulb light rising out of the open stairwell. Nothing else exists here: no street below in frame, no people on other roofs, no shop front, no truck, no signage, no sunlight."
+ },
+ "room_plates": {
+  "storeroom": "room_storeroom.png",
+  "rooftop": "room_rooftop.png"
+ },
+ "rules": {
+  "aspect": "vertical 9:16",
+  "scene_seconds": 8,
+  "cast_per_scene": "one or two characters only",
+  "no_text": "no legible lettering, no signs, no captions burned into the frame",
+  "dialogue": "one speaker per scene, the Arabic line is the lip-sync line",
+  "style": "3D Pixar-style cartoon vegetables, cinematic light, shallow depth of field"
+ },
+ "tool_facts": {
+  "images": "up to 6, PNG/JPG/WebP, each one is a reference and NOT a first frame",
+  "audio": "optional MP3/WAV up to 5MB, only the first 15 seconds are used, referenced as <Audio 1>; videos with audio use the Quality queue",
+  "orientation": "Portrait",
+  "voice_control": "none. No voice, accent, gender or pitch setting in the video tool. Voice is either left to the model or supplied as an audio file."
+ },
+ "voice_map": [
+  {
+   "id": "potato",
+   "name_ar": "بطاطس",
+   "ref_image": "potato.png",
+   "look": "round brown potato head with small dark eyes and a warm smile, denim farmer overalls over a cream shirt, straw hat, brown boots",
+   "voice": "Puck",
+   "gender": "male",
+   "note": "male voice 1",
+   "descriptor": "warm adult male voice, low, a little tired, unhurried"
+  },
+  {
+   "id": "lemon",
+   "name_ar": "ليمون",
+   "ref_image": "lemon.png",
+   "look": "yellow lemon head with a pointed top, tall white chef hat, white double-breasted chef jacket and apron, wooden spoon in one hand",
+   "voice": "Kore",
+   "gender": "female",
+   "note": "female voice 1",
+   "descriptor": "brisk adult female voice, mid-high, quick and sure of herself"
+  },
+  {
+   "id": "corn",
+   "name_ar": "ذرة",
+   "ref_image": "corn.png",
+   "look": "golden corn cob head with green husk leaves and pale tassels, teal hooded jacket, small lute on a strap, brown boots",
+   "voice": "Despina",
+   "gender": "female",
+   "note": "female voice 3",
+   "descriptor": "young female voice, light and quick, nervous energy"
+  },
+  {
+   "id": "eggplant",
+   "name_ar": "باذنجان",
+   "ref_image": "eggplant.png",
+   "look": "glossy deep purple eggplant head with a green stalk, long navy-purple robe with silver embroidery and small stars, carved wooden staff tipped with a purple gem",
+   "voice": "Charon",
+   "gender": "male",
+   "note": "deep male voice",
+   "descriptor": "deep slow male voice, smooth and silky, never raises his voice"
+  },
+  {
+   "id": "pumpkin",
+   "name_ar": "يقطين",
+   "ref_image": "pumpkin_v2.png",
+   "look": "ribbed orange pumpkin head with clear vertical ridges and a green calyx stem on top, friendly face, brown waistcoat over a cream shirt, brown knee-length dress, brown boots",
+   "voice": "Leda",
+   "gender": "female",
+   "note": "female voice 2, different from lemon",
+   "descriptor": "older female voice, warm and slow, sleepy"
+  }
+ ],
+ "parts": [
+  {
+   "n": 2,
+   "title_ar": "اللي محدش بيعدّه",
+   "scene_seconds": 8,
+   "runtime_seconds": 80,
+   "scene_logic_walk": [
+    {
+     "n": 1,
+     "location": "STOREROOM",
+     "speaker": "بطاطس",
+     "logic": "POTATO alone on the crate, facing the shelf. LEMON is not in the room yet. He can see the gap in the shelf and the closed cold-room door."
+    },
+    {
+     "n": 2,
+     "location": "STOREROOM",
+     "speaker": "ليمون",
+     "logic": "LEMON comes in from the shop side; the cold-room door stays shut and nobody opens it. She can see POTATO on the crate and the gap in the shelf. He can see the ledger and her face."
+    },
+    {
+     "n": 3,
+     "location": "STOREROOM",
+     "speaker": "بطاطس",
+     "logic": "POTATO on his feet between the shelf and the table. Both can see the empty slot and the shut cold-room door. Nobody opens the door in this part."
+    },
+    {
+     "n": 4,
+     "location": "STOREROOM",
+     "speaker": "ذرة",
+     "logic": "CORN enters alone with the bucket she was sent to fill for the weighing scale. POTATO and LEMON are behind the camera line, out of frame."
+    },
+    {
+     "n": 5,
+     "location": "STOREROOM",
+     "speaker": "بطاطس",
+     "logic": "POTATO and CORN at the work table, the bucket between them. Both can see the green dust. Neither has been up the stairwell yet."
+    },
+    {
+     "n": 6,
+     "location": "ROOFTOP",
+     "speaker": "بطاطس",
+     "logic": "POTATO alone, just out of the stairwell. He went up because the back door that closes by itself opens onto these stairs. He can see the pots and the water tank; nobody else is on the roof."
+    },
+    {
+     "n": 7,
+     "location": "ROOFTOP",
+     "speaker": "بطاطس",
+     "logic": "POTATO alone, crouched behind the pots. He can see the bucket and the watering can; the stairwell is behind him."
+    },
+    {
+     "n": 8,
+     "location": "ROOFTOP",
+     "speaker": "ليمون",
+     "logic": "LEMON arrives from the stairwell, so she sees POTATO, the bucket and the pots at once. She came up because the truck is waiting and she could not find him."
+    },
+    {
+     "n": 9,
+     "location": "ROOFTOP",
+     "speaker": "بطاطس",
+     "logic": "POTATO faces CORN at the hatch. She can see the bucket and the pots. He thinks the bucket is hers; he cannot see the corner behind the water tank."
+    },
+    {
+     "n": 10,
+     "location": "ROOFTOP",
+     "speaker": "ذرة",
+     "logic": "CORN facing POTATO. Over his shoulder she sees the staff and the hand; his back is to it. The hand is the only thing that moves."
+    }
+   ],
+   "scenes": [
+    {
+     "n": 1,
+     "location": "STOREROOM",
+     "speaker": "potato",
+     "speaker_name": "بطاطس",
+     "line_ar": "لو أنا الحرامي… ليه الكزبرة بس؟",
+     "characters": [
+      "potato"
+     ],
+     "ref_images": [
+      "potato.png",
+      "room_storeroom.png"
+     ],
+     "voice": {
+      "name": "Puck",
+      "gender": "male",
+      "descriptor": "warm adult male voice, low, a little tired, unhurried"
+     },
+     "scene_logic": "POTATO alone on the crate, facing the shelf. LEMON is not in the room yet. He can see the gap in the shelf and the closed cold-room door.",
+     "prompt": "POTATO sits on an upturned wooden crate in the middle of the room facing the long steel shelf, counting on his fingers; one slot on the shelf is empty. LOCATION: STOREROOM, identical in every shot: the back storeroom of a small vegetable shop before sunrise, one narrow concrete room. Left wall: a long steel shelf of sealed metal buckets. Floor: wooden crates and burlap sacks. Middle: a worn wooden work table. Ceiling: one bare bulb on a cord. Far wall: one small high window and a closed steel cold-room door. Back corner: a narrow open stairwell going up to the roof, and beside it a narrow back door that swings shut on its own spring. Light: cold grey-blue dawn through the high window plus the warm bulb. Nothing else exists here: no rooftop in frame, no yard, no street, no truck, no shop counter, no customers, no second room, no sunlight. <Image 1> is POTATO (round brown potato head with small dark eyes and a warm smile, denim farmer overalls over a cream shirt, straw hat, brown boots). <Image 2> is the empty room only: copy the room, the props and the light from it, take no characters from it. Only this character in the shot, he appears exactly once, no duplicates. Spoken Arabic line (POTATO), lip-sync: \"لو أنا الحرامي… ليه الكزبرة بس؟\" Voice: warm adult male voice, low, a little tired, unhurried. Medium shot, slow push in on his face. Vertical 9:16, 8 seconds, one character. No on-screen text, no lettering, no signs.",
+     "prompt_with_audio": "POTATO sits on an upturned wooden crate in the middle of the room facing the long steel shelf, counting on his fingers; one slot on the shelf is empty. LOCATION: STOREROOM, identical in every shot: the back storeroom of a small vegetable shop before sunrise, one narrow concrete room. Left wall: a long steel shelf of sealed metal buckets. Floor: wooden crates and burlap sacks. Middle: a worn wooden work table. Ceiling: one bare bulb on a cord. Far wall: one small high window and a closed steel cold-room door. Back corner: a narrow open stairwell going up to the roof, and beside it a narrow back door that swings shut on its own spring. Light: cold grey-blue dawn through the high window plus the warm bulb. Nothing else exists here: no rooftop in frame, no yard, no street, no truck, no shop counter, no customers, no second room, no sunlight. <Image 1> is POTATO (round brown potato head with small dark eyes and a warm smile, denim farmer overalls over a cream shirt, straw hat, brown boots). <Image 2> is the empty room only: copy the room, the props and the light from it, take no characters from it. Only this character in the shot, he appears exactly once, no duplicates. <Audio 1> is the voice of POTATO. The character speaks exactly in sync with <Audio 1>, no other voice is heard. Line: \"لو أنا الحرامي… ليه الكزبرة بس؟\" Voice: warm adult male voice, low, a little tired, unhurried. Medium shot, slow push in on his face. Vertical 9:16, 8 seconds, one character. No on-screen text, no lettering, no signs."
+    },
+    {
+     "n": 2,
+     "location": "STOREROOM",
+     "speaker": "lemon",
+     "speaker_name": "ليمون",
+     "line_ar": "الكزبرة أرخص حاجة… مين يسرقها؟",
+     "characters": [
+      "lemon",
+      "potato"
+     ],
+     "ref_images": [
+      "lemon.png",
+      "potato.png",
+      "room_storeroom.png"
+     ],
+     "voice": {
+      "name": "Kore",
+      "gender": "female",
+      "descriptor": "brisk adult female voice, mid-high, quick and sure of herself"
+     },
+     "scene_logic": "LEMON comes in from the shop side; the cold-room door stays shut and nobody opens it. She can see POTATO on the crate and the gap in the shelf. He can see the ledger and her face.",
+     "prompt": "LEMON walks in through the shop door, sets an open ledger on the wooden work table and taps the page with her wooden spoon; POTATO stays seated on the crate, watching her. LOCATION: STOREROOM, identical in every shot: the back storeroom of a small vegetable shop before sunrise, one narrow concrete room. Left wall: a long steel shelf of sealed metal buckets. Floor: wooden crates and burlap sacks. Middle: a worn wooden work table. Ceiling: one bare bulb on a cord. Far wall: one small high window and a closed steel cold-room door. Back corner: a narrow open stairwell going up to the roof, and beside it a narrow back door that swings shut on its own spring. Light: cold grey-blue dawn through the high window plus the warm bulb. Nothing else exists here: no rooftop in frame, no yard, no street, no truck, no shop counter, no customers, no second room, no sunlight. <Image 1> is LEMON (yellow lemon head with a pointed top, tall white chef hat, white double-breasted chef jacket and apron, wooden spoon in one hand). <Image 2> is POTATO (round brown potato head with small dark eyes and a warm smile, denim farmer overalls over a cream shirt, straw hat, brown boots). <Image 3> is the empty room only: copy the room, the props and the light from it, take no characters from it. Only these characters in the shot, each appears exactly once, no duplicates. Spoken Arabic line (LEMON), lip-sync: \"الكزبرة أرخص حاجة… مين يسرقها؟\" Voice: brisk adult female voice, mid-high, quick and sure of herself. Two-shot, warm bulb light on her face. Vertical 9:16, 8 seconds, two characters. No on-screen text, no lettering, no signs.",
+     "prompt_with_audio": "LEMON walks in through the shop door, sets an open ledger on the wooden work table and taps the page with her wooden spoon; POTATO stays seated on the crate, watching her. LOCATION: STOREROOM, identical in every shot: the back storeroom of a small vegetable shop before sunrise, one narrow concrete room. Left wall: a long steel shelf of sealed metal buckets. Floor: wooden crates and burlap sacks. Middle: a worn wooden work table. Ceiling: one bare bulb on a cord. Far wall: one small high window and a closed steel cold-room door. Back corner: a narrow open stairwell going up to the roof, and beside it a narrow back door that swings shut on its own spring. Light: cold grey-blue dawn through the high window plus the warm bulb. Nothing else exists here: no rooftop in frame, no yard, no street, no truck, no shop counter, no customers, no second room, no sunlight. <Image 1> is LEMON (yellow lemon head with a pointed top, tall white chef hat, white double-breasted chef jacket and apron, wooden spoon in one hand). <Image 2> is POTATO (round brown potato head with small dark eyes and a warm smile, denim farmer overalls over a cream shirt, straw hat, brown boots). <Image 3> is the empty room only: copy the room, the props and the light from it, take no characters from it. Only these characters in the shot, each appears exactly once, no duplicates. <Audio 1> is the voice of LEMON. The character speaks exactly in sync with <Audio 1>, no other voice is heard. Line: \"الكزبرة أرخص حاجة… مين يسرقها؟\" Voice: brisk adult female voice, mid-high, quick and sure of herself. Two-shot, warm bulb light on her face. Vertical 9:16, 8 seconds, two characters. No on-screen text, no lettering, no signs."
+    },
+    {
+     "n": 3,
+     "location": "STOREROOM",
+     "speaker": "potato",
+     "speaker_name": "بطاطس",
+     "line_ar": "اللي بياخد… بيعرف الأماكن.",
+     "characters": [
+      "potato",
+      "lemon"
+     ],
+     "ref_images": [
+      "potato.png",
+      "lemon.png",
+      "room_storeroom.png"
+     ],
+     "voice": {
+      "name": "Puck",
+      "gender": "male",
+      "descriptor": "warm adult male voice, low, a little tired, unhurried"
+     },
+     "scene_logic": "POTATO on his feet between the shelf and the table. Both can see the empty slot and the shut cold-room door. Nobody opens the door in this part.",
+     "prompt": "POTATO stands and points at the empty slot on the steel shelf, then at the closed steel cold-room door; LEMON holds the ledger open and listens. LOCATION: STOREROOM, identical in every shot: the back storeroom of a small vegetable shop before sunrise, one narrow concrete room. Left wall: a long steel shelf of sealed metal buckets. Floor: wooden crates and burlap sacks. Middle: a worn wooden work table. Ceiling: one bare bulb on a cord. Far wall: one small high window and a closed steel cold-room door. Back corner: a narrow open stairwell going up to the roof, and beside it a narrow back door that swings shut on its own spring. Light: cold grey-blue dawn through the high window plus the warm bulb. Nothing else exists here: no rooftop in frame, no yard, no street, no truck, no shop counter, no customers, no second room, no sunlight. <Image 1> is POTATO (round brown potato head with small dark eyes and a warm smile, denim farmer overalls over a cream shirt, straw hat, brown boots). <Image 2> is LEMON (yellow lemon head with a pointed top, tall white chef hat, white double-breasted chef jacket and apron, wooden spoon in one hand). <Image 3> is the empty room only: copy the room, the props and the light from it, take no characters from it. Only these characters in the shot, each appears exactly once, no duplicates. Spoken Arabic line (POTATO), lip-sync: \"اللي بياخد… بيعرف الأماكن.\" Voice: warm adult male voice, low, a little tired, unhurried. Medium two-shot, slow lateral camera move. Vertical 9:16, 8 seconds, two characters. No on-screen text, no lettering, no signs.",
+     "prompt_with_audio": "POTATO stands and points at the empty slot on the steel shelf, then at the closed steel cold-room door; LEMON holds the ledger open and listens. LOCATION: STOREROOM, identical in every shot: the back storeroom of a small vegetable shop before sunrise, one narrow concrete room. Left wall: a long steel shelf of sealed metal buckets. Floor: wooden crates and burlap sacks. Middle: a worn wooden work table. Ceiling: one bare bulb on a cord. Far wall: one small high window and a closed steel cold-room door. Back corner: a narrow open stairwell going up to the roof, and beside it a narrow back door that swings shut on its own spring. Light: cold grey-blue dawn through the high window plus the warm bulb. Nothing else exists here: no rooftop in frame, no yard, no street, no truck, no shop counter, no customers, no second room, no sunlight. <Image 1> is POTATO (round brown potato head with small dark eyes and a warm smile, denim farmer overalls over a cream shirt, straw hat, brown boots). <Image 2> is LEMON (yellow lemon head with a pointed top, tall white chef hat, white double-breasted chef jacket and apron, wooden spoon in one hand). <Image 3> is the empty room only: copy the room, the props and the light from it, take no characters from it. Only these characters in the shot, each appears exactly once, no duplicates. <Audio 1> is the voice of POTATO. The character speaks exactly in sync with <Audio 1>, no other voice is heard. Line: \"اللي بياخد… بيعرف الأماكن.\" Voice: warm adult male voice, low, a little tired, unhurried. Medium two-shot, slow lateral camera move. Vertical 9:16, 8 seconds, two characters. No on-screen text, no lettering, no signs."
+    },
+    {
+     "n": 4,
+     "location": "STOREROOM",
+     "speaker": "corn",
+     "speaker_name": "ذرة",
+     "line_ar": "جبت الجردل للميزان… فاضي.",
+     "characters": [
+      "corn"
+     ],
+     "ref_images": [
+      "corn.png",
+      "room_storeroom.png"
+     ],
+     "voice": {
+      "name": "Despina",
+      "gender": "female",
+      "descriptor": "young female voice, light and quick, nervous energy"
+     },
+     "scene_logic": "CORN enters alone with the bucket she was sent to fill for the weighing scale. POTATO and LEMON are behind the camera line, out of frame.",
+     "prompt": "CORN pushes the shop door open, hugging an empty tin bucket against her teal jacket, small lute on its strap; she stops beside the work table. LOCATION: STOREROOM, identical in every shot: the back storeroom of a small vegetable shop before sunrise, one narrow concrete room. Left wall: a long steel shelf of sealed metal buckets. Floor: wooden crates and burlap sacks. Middle: a worn wooden work table. Ceiling: one bare bulb on a cord. Far wall: one small high window and a closed steel cold-room door. Back corner: a narrow open stairwell going up to the roof, and beside it a narrow back door that swings shut on its own spring. Light: cold grey-blue dawn through the high window plus the warm bulb. Nothing else exists here: no rooftop in frame, no yard, no street, no truck, no shop counter, no customers, no second room, no sunlight. <Image 1> is CORN (golden corn cob head with green husk leaves and pale tassels, teal hooded jacket, small lute on a strap, brown boots). <Image 2> is the empty room only: copy the room, the props and the light from it, take no characters from it. Only this character in the shot, he appears exactly once, no duplicates. Spoken Arabic line (CORN), lip-sync: \"جبت الجردل للميزان… فاضي.\" Voice: young female voice, light and quick, nervous energy. Handheld medium shot on her face. Vertical 9:16, 8 seconds, one character. No on-screen text, no lettering, no signs.",
+     "prompt_with_audio": "CORN pushes the shop door open, hugging an empty tin bucket against her teal jacket, small lute on its strap; she stops beside the work table. LOCATION: STOREROOM, identical in every shot: the back storeroom of a small vegetable shop before sunrise, one narrow concrete room. Left wall: a long steel shelf of sealed metal buckets. Floor: wooden crates and burlap sacks. Middle: a worn wooden work table. Ceiling: one bare bulb on a cord. Far wall: one small high window and a closed steel cold-room door. Back corner: a narrow open stairwell going up to the roof, and beside it a narrow back door that swings shut on its own spring. Light: cold grey-blue dawn through the high window plus the warm bulb. Nothing else exists here: no rooftop in frame, no yard, no street, no truck, no shop counter, no customers, no second room, no sunlight. <Image 1> is CORN (golden corn cob head with green husk leaves and pale tassels, teal hooded jacket, small lute on a strap, brown boots). <Image 2> is the empty room only: copy the room, the props and the light from it, take no characters from it. Only this character in the shot, he appears exactly once, no duplicates. <Audio 1> is the voice of CORN. The character speaks exactly in sync with <Audio 1>, no other voice is heard. Line: \"جبت الجردل للميزان… فاضي.\" Voice: young female voice, light and quick, nervous energy. Handheld medium shot on her face. Vertical 9:16, 8 seconds, one character. No on-screen text, no lettering, no signs."
+    },
+    {
+     "n": 5,
+     "location": "STOREROOM",
+     "speaker": "potato",
+     "speaker_name": "بطاطس",
+     "line_ar": "استنى… الغبار هنا أخضر.",
+     "characters": [
+      "potato",
+      "corn"
+     ],
+     "ref_images": [
+      "potato.png",
+      "corn.png",
+      "room_storeroom.png"
+     ],
+     "voice": {
+      "name": "Puck",
+      "gender": "male",
+      "descriptor": "warm adult male voice, low, a little tired, unhurried"
+     },
+     "scene_logic": "POTATO and CORN at the work table, the bucket between them. Both can see the green dust. Neither has been up the stairwell yet.",
+     "prompt": "POTATO takes the tin bucket from CORN and tilts it toward the bare bulb: a thin ring of green dust sits in the bottom. CORN leans in over the rim. LOCATION: STOREROOM, identical in every shot: the back storeroom of a small vegetable shop before sunrise, one narrow concrete room. Left wall: a long steel shelf of sealed metal buckets. Floor: wooden crates and burlap sacks. Middle: a worn wooden work table. Ceiling: one bare bulb on a cord. Far wall: one small high window and a closed steel cold-room door. Back corner: a narrow open stairwell going up to the roof, and beside it a narrow back door that swings shut on its own spring. Light: cold grey-blue dawn through the high window plus the warm bulb. Nothing else exists here: no rooftop in frame, no yard, no street, no truck, no shop counter, no customers, no second room, no sunlight. <Image 1> is POTATO (round brown potato head with small dark eyes and a warm smile, denim farmer overalls over a cream shirt, straw hat, brown boots). <Image 2> is CORN (golden corn cob head with green husk leaves and pale tassels, teal hooded jacket, small lute on a strap, brown boots). <Image 3> is the empty room only: copy the room, the props and the light from it, take no characters from it. Only these characters in the shot, each appears exactly once, no duplicates. Spoken Arabic line (POTATO), lip-sync: \"استنى… الغبار هنا أخضر.\" Voice: warm adult male voice, low, a little tired, unhurried. Close on the inside of the bucket, then rack focus to POTATO's eyes. Vertical 9:16, 8 seconds, two characters. No on-screen text, no lettering, no signs.",
+     "prompt_with_audio": "POTATO takes the tin bucket from CORN and tilts it toward the bare bulb: a thin ring of green dust sits in the bottom. CORN leans in over the rim. LOCATION: STOREROOM, identical in every shot: the back storeroom of a small vegetable shop before sunrise, one narrow concrete room. Left wall: a long steel shelf of sealed metal buckets. Floor: wooden crates and burlap sacks. Middle: a worn wooden work table. Ceiling: one bare bulb on a cord. Far wall: one small high window and a closed steel cold-room door. Back corner: a narrow open stairwell going up to the roof, and beside it a narrow back door that swings shut on its own spring. Light: cold grey-blue dawn through the high window plus the warm bulb. Nothing else exists here: no rooftop in frame, no yard, no street, no truck, no shop counter, no customers, no second room, no sunlight. <Image 1> is POTATO (round brown potato head with small dark eyes and a warm smile, denim farmer overalls over a cream shirt, straw hat, brown boots). <Image 2> is CORN (golden corn cob head with green husk leaves and pale tassels, teal hooded jacket, small lute on a strap, brown boots). <Image 3> is the empty room only: copy the room, the props and the light from it, take no characters from it. Only these characters in the shot, each appears exactly once, no duplicates. <Audio 1> is the voice of POTATO. The character speaks exactly in sync with <Audio 1>, no other voice is heard. Line: \"استنى… الغبار هنا أخضر.\" Voice: warm adult male voice, low, a little tired, unhurried. Close on the inside of the bucket, then rack focus to POTATO's eyes. Vertical 9:16, 8 seconds, two characters. No on-screen text, no lettering, no signs."
+    },
+    {
+     "n": 6,
+     "location": "ROOFTOP",
+     "speaker": "potato",
+     "speaker_name": "بطاطس",
+     "line_ar": "كزبرة… مزروعة فوق السطح؟",
+     "characters": [
+      "potato"
+     ],
+     "ref_images": [
+      "potato.png",
+      "room_rooftop.png"
+     ],
+     "voice": {
+      "name": "Puck",
+      "gender": "male",
+      "descriptor": "warm adult male voice, low, a little tired, unhurried"
+     },
+     "scene_logic": "POTATO alone, just out of the stairwell. He went up because the back door that closes by itself opens onto these stairs. He can see the pots and the water tank; nobody else is on the roof.",
+     "prompt": "POTATO pushes the wooden hatch cover up and climbs out of the stairwell onto the roof; a row of clay pots of young green coriander sits in the middle of the roof, soil dark and wet. LOCATION: ROOFTOP, identical in every shot: the flat concrete roof of the same small vegetable shop before sunrise, open sky. Foreground: the top of the stairwell with its raised wooden hatch cover. Middle: a row of clay pots of young green coriander in dark wet soil, with a metal watering can beside them. Right: a low parapet wall, a rusted water tank on a steel stand, a washing line with no clothes on it. Background: soft out-of-focus low rooftops, far away. Light: cold grey-blue dawn sky, and warm bulb light rising out of the open stairwell. Nothing else exists here: no street below in frame, no people on other roofs, no shop front, no truck, no signage, no sunlight. <Image 1> is POTATO (round brown potato head with small dark eyes and a warm smile, denim farmer overalls over a cream shirt, straw hat, brown boots). <Image 2> is the empty room only: copy the room, the props and the light from it, take no characters from it. Only this character in the shot, he appears exactly once, no duplicates. Spoken Arabic line (POTATO), lip-sync: \"كزبرة… مزروعة فوق السطح؟\" Voice: warm adult male voice, low, a little tired, unhurried. Camera rises with him, wide reveal of the roof. Vertical 9:16, 8 seconds, one character. No on-screen text, no lettering, no signs.",
+     "prompt_with_audio": "POTATO pushes the wooden hatch cover up and climbs out of the stairwell onto the roof; a row of clay pots of young green coriander sits in the middle of the roof, soil dark and wet. LOCATION: ROOFTOP, identical in every shot: the flat concrete roof of the same small vegetable shop before sunrise, open sky. Foreground: the top of the stairwell with its raised wooden hatch cover. Middle: a row of clay pots of young green coriander in dark wet soil, with a metal watering can beside them. Right: a low parapet wall, a rusted water tank on a steel stand, a washing line with no clothes on it. Background: soft out-of-focus low rooftops, far away. Light: cold grey-blue dawn sky, and warm bulb light rising out of the open stairwell. Nothing else exists here: no street below in frame, no people on other roofs, no shop front, no truck, no signage, no sunlight. <Image 1> is POTATO (round brown potato head with small dark eyes and a warm smile, denim farmer overalls over a cream shirt, straw hat, brown boots). <Image 2> is the empty room only: copy the room, the props and the light from it, take no characters from it. Only this character in the shot, he appears exactly once, no duplicates. <Audio 1> is the voice of POTATO. The character speaks exactly in sync with <Audio 1>, no other voice is heard. Line: \"كزبرة… مزروعة فوق السطح؟\" Voice: warm adult male voice, low, a little tired, unhurried. Camera rises with him, wide reveal of the roof. Vertical 9:16, 8 seconds, one character. No on-screen text, no lettering, no signs."
+    },
+    {
+     "n": 7,
+     "location": "ROOFTOP",
+     "speaker": "potato",
+     "speaker_name": "بطاطس",
+     "line_ar": "ده جردل المخزن… هنا؟",
+     "characters": [
+      "potato"
+     ],
+     "ref_images": [
+      "potato.png",
+      "room_rooftop.png"
+     ],
+     "voice": {
+      "name": "Puck",
+      "gender": "male",
+      "descriptor": "warm adult male voice, low, a little tired, unhurried"
+     },
+     "scene_logic": "POTATO alone, crouched behind the pots. He can see the bucket and the watering can; the stairwell is behind him.",
+     "prompt": "POTATO kneels and pulls the tin bucket out from behind the pots: the same empty bucket from the storeroom, a green ring of dust inside it. LOCATION: ROOFTOP, identical in every shot: the flat concrete roof of the same small vegetable shop before sunrise, open sky. Foreground: the top of the stairwell with its raised wooden hatch cover. Middle: a row of clay pots of young green coriander in dark wet soil, with a metal watering can beside them. Right: a low parapet wall, a rusted water tank on a steel stand, a washing line with no clothes on it. Background: soft out-of-focus low rooftops, far away. Light: cold grey-blue dawn sky, and warm bulb light rising out of the open stairwell. Nothing else exists here: no street below in frame, no people on other roofs, no shop front, no truck, no signage, no sunlight. <Image 1> is POTATO (round brown potato head with small dark eyes and a warm smile, denim farmer overalls over a cream shirt, straw hat, brown boots). <Image 2> is the empty room only: copy the room, the props and the light from it, take no characters from it. Only this character in the shot, he appears exactly once, no duplicates. Spoken Arabic line (POTATO), lip-sync: \"ده جردل المخزن… هنا؟\" Voice: warm adult male voice, low, a little tired, unhurried. Close shot on his hands and the bucket, the parapet soft behind. Vertical 9:16, 8 seconds, one character. No on-screen text, no lettering, no signs.",
+     "prompt_with_audio": "POTATO kneels and pulls the tin bucket out from behind the pots: the same empty bucket from the storeroom, a green ring of dust inside it. LOCATION: ROOFTOP, identical in every shot: the flat concrete roof of the same small vegetable shop before sunrise, open sky. Foreground: the top of the stairwell with its raised wooden hatch cover. Middle: a row of clay pots of young green coriander in dark wet soil, with a metal watering can beside them. Right: a low parapet wall, a rusted water tank on a steel stand, a washing line with no clothes on it. Background: soft out-of-focus low rooftops, far away. Light: cold grey-blue dawn sky, and warm bulb light rising out of the open stairwell. Nothing else exists here: no street below in frame, no people on other roofs, no shop front, no truck, no signage, no sunlight. <Image 1> is POTATO (round brown potato head with small dark eyes and a warm smile, denim farmer overalls over a cream shirt, straw hat, brown boots). <Image 2> is the empty room only: copy the room, the props and the light from it, take no characters from it. Only this character in the shot, he appears exactly once, no duplicates. <Audio 1> is the voice of POTATO. The character speaks exactly in sync with <Audio 1>, no other voice is heard. Line: \"ده جردل المخزن… هنا؟\" Voice: warm adult male voice, low, a little tired, unhurried. Close shot on his hands and the bucket, the parapet soft behind. Vertical 9:16, 8 seconds, one character. No on-screen text, no lettering, no signs."
+    },
+    {
+     "n": 8,
+     "location": "ROOFTOP",
+     "speaker": "lemon",
+     "speaker_name": "ليمون",
+     "line_ar": "العربية مستنية… والبذور هنا.",
+     "characters": [
+      "lemon",
+      "potato"
+     ],
+     "ref_images": [
+      "lemon.png",
+      "potato.png",
+      "room_rooftop.png"
+     ],
+     "voice": {
+      "name": "Kore",
+      "gender": "female",
+      "descriptor": "brisk adult female voice, mid-high, quick and sure of herself"
+     },
+     "scene_logic": "LEMON arrives from the stairwell, so she sees POTATO, the bucket and the pots at once. She came up because the truck is waiting and she could not find him.",
+     "prompt": "LEMON comes up out of the stairwell with the ledger against her chest and stops when she sees the row of pots; POTATO turns with the bucket in his hand. LOCATION: ROOFTOP, identical in every shot: the flat concrete roof of the same small vegetable shop before sunrise, open sky. Foreground: the top of the stairwell with its raised wooden hatch cover. Middle: a row of clay pots of young green coriander in dark wet soil, with a metal watering can beside them. Right: a low parapet wall, a rusted water tank on a steel stand, a washing line with no clothes on it. Background: soft out-of-focus low rooftops, far away. Light: cold grey-blue dawn sky, and warm bulb light rising out of the open stairwell. Nothing else exists here: no street below in frame, no people on other roofs, no shop front, no truck, no signage, no sunlight. <Image 1> is LEMON (yellow lemon head with a pointed top, tall white chef hat, white double-breasted chef jacket and apron, wooden spoon in one hand). <Image 2> is POTATO (round brown potato head with small dark eyes and a warm smile, denim farmer overalls over a cream shirt, straw hat, brown boots). <Image 3> is the empty room only: copy the room, the props and the light from it, take no characters from it. Only these characters in the shot, each appears exactly once, no duplicates. Spoken Arabic line (LEMON), lip-sync: \"العربية مستنية… والبذور هنا.\" Voice: brisk adult female voice, mid-high, quick and sure of herself. Two-shot across the roof, low dawn light. Vertical 9:16, 8 seconds, two characters. No on-screen text, no lettering, no signs.",
+     "prompt_with_audio": "LEMON comes up out of the stairwell with the ledger against her chest and stops when she sees the row of pots; POTATO turns with the bucket in his hand. LOCATION: ROOFTOP, identical in every shot: the flat concrete roof of the same small vegetable shop before sunrise, open sky. Foreground: the top of the stairwell with its raised wooden hatch cover. Middle: a row of clay pots of young green coriander in dark wet soil, with a metal watering can beside them. Right: a low parapet wall, a rusted water tank on a steel stand, a washing line with no clothes on it. Background: soft out-of-focus low rooftops, far away. Light: cold grey-blue dawn sky, and warm bulb light rising out of the open stairwell. Nothing else exists here: no street below in frame, no people on other roofs, no shop front, no truck, no signage, no sunlight. <Image 1> is LEMON (yellow lemon head with a pointed top, tall white chef hat, white double-breasted chef jacket and apron, wooden spoon in one hand). <Image 2> is POTATO (round brown potato head with small dark eyes and a warm smile, denim farmer overalls over a cream shirt, straw hat, brown boots). <Image 3> is the empty room only: copy the room, the props and the light from it, take no characters from it. Only these characters in the shot, each appears exactly once, no duplicates. <Audio 1> is the voice of LEMON. The character speaks exactly in sync with <Audio 1>, no other voice is heard. Line: \"العربية مستنية… والبذور هنا.\" Voice: brisk adult female voice, mid-high, quick and sure of herself. Two-shot across the roof, low dawn light. Vertical 9:16, 8 seconds, two characters. No on-screen text, no lettering, no signs."
+    },
+    {
+     "n": 9,
+     "location": "ROOFTOP",
+     "speaker": "potato",
+     "speaker_name": "بطاطس",
+     "line_ar": "جردلك جنب الزرع… ليه؟",
+     "characters": [
+      "potato",
+      "corn"
+     ],
+     "ref_images": [
+      "potato.png",
+      "corn.png",
+      "room_rooftop.png"
+     ],
+     "voice": {
+      "name": "Puck",
+      "gender": "male",
+      "descriptor": "warm adult male voice, low, a little tired, unhurried"
+     },
+     "scene_logic": "POTATO faces CORN at the hatch. She can see the bucket and the pots. He thinks the bucket is hers; he cannot see the corner behind the water tank.",
+     "prompt": "POTATO holds the tin bucket out toward CORN, who has just come up through the hatch behind LEMON and stops at the top step. LOCATION: ROOFTOP, identical in every shot: the flat concrete roof of the same small vegetable shop before sunrise, open sky. Foreground: the top of the stairwell with its raised wooden hatch cover. Middle: a row of clay pots of young green coriander in dark wet soil, with a metal watering can beside them. Right: a low parapet wall, a rusted water tank on a steel stand, a washing line with no clothes on it. Background: soft out-of-focus low rooftops, far away. Light: cold grey-blue dawn sky, and warm bulb light rising out of the open stairwell. Nothing else exists here: no street below in frame, no people on other roofs, no shop front, no truck, no signage, no sunlight. <Image 1> is POTATO (round brown potato head with small dark eyes and a warm smile, denim farmer overalls over a cream shirt, straw hat, brown boots). <Image 2> is CORN (golden corn cob head with green husk leaves and pale tassels, teal hooded jacket, small lute on a strap, brown boots). <Image 3> is the empty room only: copy the room, the props and the light from it, take no characters from it. Only these characters in the shot, each appears exactly once, no duplicates. Spoken Arabic line (POTATO), lip-sync: \"جردلك جنب الزرع… ليه؟\" Voice: warm adult male voice, low, a little tired, unhurried. Two-shot, camera between them, the pots in the foreground. Vertical 9:16, 8 seconds, two characters. No on-screen text, no lettering, no signs.",
+     "prompt_with_audio": "POTATO holds the tin bucket out toward CORN, who has just come up through the hatch behind LEMON and stops at the top step. LOCATION: ROOFTOP, identical in every shot: the flat concrete roof of the same small vegetable shop before sunrise, open sky. Foreground: the top of the stairwell with its raised wooden hatch cover. Middle: a row of clay pots of young green coriander in dark wet soil, with a metal watering can beside them. Right: a low parapet wall, a rusted water tank on a steel stand, a washing line with no clothes on it. Background: soft out-of-focus low rooftops, far away. Light: cold grey-blue dawn sky, and warm bulb light rising out of the open stairwell. Nothing else exists here: no street below in frame, no people on other roofs, no shop front, no truck, no signage, no sunlight. <Image 1> is POTATO (round brown potato head with small dark eyes and a warm smile, denim farmer overalls over a cream shirt, straw hat, brown boots). <Image 2> is CORN (golden corn cob head with green husk leaves and pale tassels, teal hooded jacket, small lute on a strap, brown boots). <Image 3> is the empty room only: copy the room, the props and the light from it, take no characters from it. Only these characters in the shot, each appears exactly once, no duplicates. <Audio 1> is the voice of POTATO. The character speaks exactly in sync with <Audio 1>, no other voice is heard. Line: \"جردلك جنب الزرع… ليه؟\" Voice: warm adult male voice, low, a little tired, unhurried. Two-shot, camera between them, the pots in the foreground. Vertical 9:16, 8 seconds, two characters. No on-screen text, no lettering, no signs."
+    },
+    {
+     "n": 10,
+     "location": "ROOFTOP",
+     "speaker": "corn",
+     "speaker_name": "ذرة",
+     "line_ar": "أنا مش حرامية… بصّ وراك!",
+     "characters": [
+      "corn"
+     ],
+     "ref_images": [
+      "corn.png",
+      "room_rooftop.png"
+     ],
+     "voice": {
+      "name": "Despina",
+      "gender": "female",
+      "descriptor": "young female voice, light and quick, nervous energy"
+     },
+     "scene_logic": "CORN facing POTATO. Over his shoulder she sees the staff and the hand; his back is to it. The hand is the only thing that moves.",
+     "prompt": "CORN points past POTATO's shoulder; behind the pots a dark hand holding a carved wooden staff tipped with a purple gem lifts the metal watering can, the owner's face out of frame. LOCATION: ROOFTOP, identical in every shot: the flat concrete roof of the same small vegetable shop before sunrise, open sky. Foreground: the top of the stairwell with its raised wooden hatch cover. Middle: a row of clay pots of young green coriander in dark wet soil, with a metal watering can beside them. Right: a low parapet wall, a rusted water tank on a steel stand, a washing line with no clothes on it. Background: soft out-of-focus low rooftops, far away. Light: cold grey-blue dawn sky, and warm bulb light rising out of the open stairwell. Nothing else exists here: no street below in frame, no people on other roofs, no shop front, no truck, no signage, no sunlight. <Image 1> is CORN (golden corn cob head with green husk leaves and pale tassels, teal hooded jacket, small lute on a strap, brown boots). <Image 2> is the empty room only: copy the room, the props and the light from it, take no characters from it. Only this character in the shot, he appears exactly once, no duplicates. Spoken Arabic line (CORN), lip-sync: \"أنا مش حرامية… بصّ وراك!\" Voice: young female voice, light and quick, nervous energy. Foreground: POTATO's shoulder, out of focus. Focus pulls to the hand behind the pots. Vertical 9:16, 8 seconds, one character. No on-screen text, no lettering, no signs.",
+     "prompt_with_audio": "CORN points past POTATO's shoulder; behind the pots a dark hand holding a carved wooden staff tipped with a purple gem lifts the metal watering can, the owner's face out of frame. LOCATION: ROOFTOP, identical in every shot: the flat concrete roof of the same small vegetable shop before sunrise, open sky. Foreground: the top of the stairwell with its raised wooden hatch cover. Middle: a row of clay pots of young green coriander in dark wet soil, with a metal watering can beside them. Right: a low parapet wall, a rusted water tank on a steel stand, a washing line with no clothes on it. Background: soft out-of-focus low rooftops, far away. Light: cold grey-blue dawn sky, and warm bulb light rising out of the open stairwell. Nothing else exists here: no street below in frame, no people on other roofs, no shop front, no truck, no signage, no sunlight. <Image 1> is CORN (golden corn cob head with green husk leaves and pale tassels, teal hooded jacket, small lute on a strap, brown boots). <Image 2> is the empty room only: copy the room, the props and the light from it, take no characters from it. Only this character in the shot, he appears exactly once, no duplicates. <Audio 1> is the voice of CORN. The character speaks exactly in sync with <Audio 1>, no other voice is heard. Line: \"أنا مش حرامية… بصّ وراك!\" Voice: young female voice, light and quick, nervous energy. Foreground: POTATO's shoulder, out of focus. Focus pulls to the hand behind the pots. Vertical 9:16, 8 seconds, one character. No on-screen text, no lettering, no signs."
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title_ar": "الدقيق اللي فضح كل حاجة",
+   "scene_seconds": 8,
+   "runtime_seconds": 80,
+   "scene_logic_walk": [
+    {
+     "n": 1,
+     "location": "ROOFTOP",
+     "speaker": "بطاطس",
+     "logic": "POTATO alone on the roof. The stairwell is the only way up, so anyone who comes for the pots has to walk through the flour."
+    },
+    {
+     "n": 2,
+     "location": "STOREROOM",
+     "speaker": "بطاطس",
+     "logic": "POTATO alone in the storeroom, setting bait and leaving the usual way in open. He then goes up the stairs and is not in this room again."
+    },
+    {
+     "n": 3,
+     "location": "STOREROOM",
+     "speaker": "باذنجان",
+     "logic": "EGGPLANT alone at the shelf. He cannot see the stairwell behind him and knows nothing about the flour on the roof."
+    },
+    {
+     "n": 4,
+     "location": "ROOFTOP",
+     "speaker": "باذنجان",
+     "logic": "EGGPLANT alone on the roof, three steps from the pots. He can see his own footprints; the water tank is behind him and he has not looked at it."
+    },
+    {
+     "n": 5,
+     "location": "ROOFTOP",
+     "speaker": "بطاطس",
+     "logic": "POTATO now in the open between the tank and the pots. Both can see each other; the hatch is between them."
+    },
+    {
+     "n": 6,
+     "location": "ROOFTOP",
+     "speaker": "باذنجان",
+     "logic": "EGGPLANT beside the pots, POTATO two steps away. Both can see the pots. The bag is behind EGGPLANT's robe, out of POTATO's sight."
+    },
+    {
+     "n": 7,
+     "location": "ROOFTOP",
+     "speaker": "باذنجان",
+     "logic": "Close-up only: his hand, the seeds, the bag. POTATO is out of frame but EGGPLANT is speaking to him."
+    },
+    {
+     "n": 8,
+     "location": "ROOFTOP",
+     "speaker": "باذنجان",
+     "logic": "Both on the roof: EGGPLANT seated on the crate, POTATO standing. The pots are between them."
+    },
+    {
+     "n": 9,
+     "location": "ROOFTOP",
+     "speaker": "باذنجان",
+     "logic": "Both on the roof, close. The key is the only thing in focus between them."
+    },
+    {
+     "n": 10,
+     "location": "ROOFTOP",
+     "speaker": "ليمون",
+     "logic": "LEMON arrives from the stairwell; POTATO by the pots; EGGPLANT out of frame at the edge, only his staff visible. LEMON can see the pots, the flour and the footprints."
+    }
+   ],
+   "scenes": [
+    {
+     "n": 1,
+     "location": "ROOFTOP",
+     "speaker": "potato",
+     "speaker_name": "بطاطس",
+     "line_ar": "الدقيق هيقولي مين طلع.",
+     "characters": [
+      "potato"
+     ],
+     "ref_images": [
+      "potato.png",
+      "room_rooftop.png"
+     ],
+     "voice": {
+      "name": "Puck",
+      "gender": "male",
+      "descriptor": "warm adult male voice, low, a little tired, unhurried"
+     },
+     "scene_logic": "POTATO alone on the roof. The stairwell is the only way up, so anyone who comes for the pots has to walk through the flour.",
+     "prompt": "POTATO walks backwards across the roof between the stairwell hatch and the coriander pots, shaking a thin line of flour onto the concrete from a paper bag. LOCATION: ROOFTOP, identical in every shot: the flat concrete roof of the same small vegetable shop before sunrise, open sky. Foreground: the top of the stairwell with its raised wooden hatch cover. Middle: a row of clay pots of young green coriander in dark wet soil, with a metal watering can beside them. Right: a low parapet wall, a rusted water tank on a steel stand, a washing line with no clothes on it. Background: soft out-of-focus low rooftops, far away. Light: cold grey-blue dawn sky, and warm bulb light rising out of the open stairwell. Nothing else exists here: no street below in frame, no people on other roofs, no shop front, no truck, no signage, no sunlight. <Image 1> is POTATO (round brown potato head with small dark eyes and a warm smile, denim farmer overalls over a cream shirt, straw hat, brown boots). <Image 2> is the empty room only: copy the room, the props and the light from it, take no characters from it. Only this character in the shot, he appears exactly once, no duplicates. Spoken Arabic line (POTATO), lip-sync: \"الدقيق هيقولي مين طلع.\" Voice: warm adult male voice, low, a little tired, unhurried. Low tracking shot along the flour line. Vertical 9:16, 8 seconds, one character. No on-screen text, no lettering, no signs.",
+     "prompt_with_audio": "POTATO walks backwards across the roof between the stairwell hatch and the coriander pots, shaking a thin line of flour onto the concrete from a paper bag. LOCATION: ROOFTOP, identical in every shot: the flat concrete roof of the same small vegetable shop before sunrise, open sky. Foreground: the top of the stairwell with its raised wooden hatch cover. Middle: a row of clay pots of young green coriander in dark wet soil, with a metal watering can beside them. Right: a low parapet wall, a rusted water tank on a steel stand, a washing line with no clothes on it. Background: soft out-of-focus low rooftops, far away. Light: cold grey-blue dawn sky, and warm bulb light rising out of the open stairwell. Nothing else exists here: no street below in frame, no people on other roofs, no shop front, no truck, no signage, no sunlight. <Image 1> is POTATO (round brown potato head with small dark eyes and a warm smile, denim farmer overalls over a cream shirt, straw hat, brown boots). <Image 2> is the empty room only: copy the room, the props and the light from it, take no characters from it. Only this character in the shot, he appears exactly once, no duplicates. <Audio 1> is the voice of POTATO. The character speaks exactly in sync with <Audio 1>, no other voice is heard. Line: \"الدقيق هيقولي مين طلع.\" Voice: warm adult male voice, low, a little tired, unhurried. Low tracking shot along the flour line. Vertical 9:16, 8 seconds, one character. No on-screen text, no lettering, no signs."
+    },
+    {
+     "n": 2,
+     "location": "STOREROOM",
+     "speaker": "potato",
+     "speaker_name": "بطاطس",
+     "line_ar": "الجردل هنا… تعال خده.",
+     "characters": [
+      "potato"
+     ],
+     "ref_images": [
+      "potato.png",
+      "room_storeroom.png"
+     ],
+     "voice": {
+      "name": "Puck",
+      "gender": "male",
+      "descriptor": "warm adult male voice, low, a little tired, unhurried"
+     },
+     "scene_logic": "POTATO alone in the storeroom, setting bait and leaving the usual way in open. He then goes up the stairs and is not in this room again.",
+     "prompt": "POTATO sets the tin coriander bucket back on the steel shelf, wedges the narrow back door open with a wooden crate, and steps back into the dark beside the stairwell. LOCATION: STOREROOM, identical in every shot: the back storeroom of a small vegetable shop before sunrise, one narrow concrete room. Left wall: a long steel shelf of sealed metal buckets. Floor: wooden crates and burlap sacks. Middle: a worn wooden work table. Ceiling: one bare bulb on a cord. Far wall: one small high window and a closed steel cold-room door. Back corner: a narrow open stairwell going up to the roof, and beside it a narrow back door that swings shut on its own spring. Light: cold grey-blue dawn through the high window plus the warm bulb. Nothing else exists here: no rooftop in frame, no yard, no street, no truck, no shop counter, no customers, no second room, no sunlight. <Image 1> is POTATO (round brown potato head with small dark eyes and a warm smile, denim farmer overalls over a cream shirt, straw hat, brown boots). <Image 2> is the empty room only: copy the room, the props and the light from it, take no characters from it. Only this character in the shot, he appears exactly once, no duplicates. Spoken Arabic line (POTATO), lip-sync: \"الجردل هنا… تعال خده.\" Voice: warm adult male voice, low, a little tired, unhurried. Wide static shot, the bucket bright on the shelf, deep shadows. Vertical 9:16, 8 seconds, one character. No on-screen text, no lettering, no signs.",
+     "prompt_with_audio": "POTATO sets the tin coriander bucket back on the steel shelf, wedges the narrow back door open with a wooden crate, and steps back into the dark beside the stairwell. LOCATION: STOREROOM, identical in every shot: the back storeroom of a small vegetable shop before sunrise, one narrow concrete room. Left wall: a long steel shelf of sealed metal buckets. Floor: wooden crates and burlap sacks. Middle: a worn wooden work table. Ceiling: one bare bulb on a cord. Far wall: one small high window and a closed steel cold-room door. Back corner: a narrow open stairwell going up to the roof, and beside it a narrow back door that swings shut on its own spring. Light: cold grey-blue dawn through the high window plus the warm bulb. Nothing else exists here: no rooftop in frame, no yard, no street, no truck, no shop counter, no customers, no second room, no sunlight. <Image 1> is POTATO (round brown potato head with small dark eyes and a warm smile, denim farmer overalls over a cream shirt, straw hat, brown boots). <Image 2> is the empty room only: copy the room, the props and the light from it, take no characters from it. Only this character in the shot, he appears exactly once, no duplicates. <Audio 1> is the voice of POTATO. The character speaks exactly in sync with <Audio 1>, no other voice is heard. Line: \"الجردل هنا… تعال خده.\" Voice: warm adult male voice, low, a little tired, unhurried. Wide static shot, the bucket bright on the shelf, deep shadows. Vertical 9:16, 8 seconds, one character. No on-screen text, no lettering, no signs."
+    },
+    {
+     "n": 3,
+     "location": "STOREROOM",
+     "speaker": "eggplant",
+     "speaker_name": "باذنجان",
+     "line_ar": "آخر مرة… وبعدها أسيب المكان.",
+     "characters": [
+      "eggplant"
+     ],
+     "ref_images": [
+      "eggplant.png",
+      "room_storeroom.png"
+     ],
+     "voice": {
+      "name": "Charon",
+      "gender": "male",
+      "descriptor": "deep slow male voice, smooth and silky, never raises his voice"
+     },
+     "scene_logic": "EGGPLANT alone at the shelf. He cannot see the stairwell behind him and knows nothing about the flour on the roof.",
+     "prompt": "EGGPLANT slips in through the propped back door, staff hooked over his arm, lifts the coriander bucket off the steel shelf and fills a small cloth bag with careful, practised hands. LOCATION: STOREROOM, identical in every shot: the back storeroom of a small vegetable shop before sunrise, one narrow concrete room. Left wall: a long steel shelf of sealed metal buckets. Floor: wooden crates and burlap sacks. Middle: a worn wooden work table. Ceiling: one bare bulb on a cord. Far wall: one small high window and a closed steel cold-room door. Back corner: a narrow open stairwell going up to the roof, and beside it a narrow back door that swings shut on its own spring. Light: cold grey-blue dawn through the high window plus the warm bulb. Nothing else exists here: no rooftop in frame, no yard, no street, no truck, no shop counter, no customers, no second room, no sunlight. <Image 1> is EGGPLANT (glossy deep purple eggplant head with a green stalk, long navy-purple robe with silver embroidery and small stars, carved wooden staff tipped with a purple gem). <Image 2> is the empty room only: copy the room, the props and the light from it, take no characters from it. Only this character in the shot, he appears exactly once, no duplicates. Spoken Arabic line (EGGPLANT), lip-sync: \"آخر مرة… وبعدها أسيب المكان.\" Voice: deep slow male voice, smooth and silky, never raises his voice. Close shot on the seeds running through his fingers. Vertical 9:16, 8 seconds, one character. No on-screen text, no lettering, no signs.",
+     "prompt_with_audio": "EGGPLANT slips in through the propped back door, staff hooked over his arm, lifts the coriander bucket off the steel shelf and fills a small cloth bag with careful, practised hands. LOCATION: STOREROOM, identical in every shot: the back storeroom of a small vegetable shop before sunrise, one narrow concrete room. Left wall: a long steel shelf of sealed metal buckets. Floor: wooden crates and burlap sacks. Middle: a worn wooden work table. Ceiling: one bare bulb on a cord. Far wall: one small high window and a closed steel cold-room door. Back corner: a narrow open stairwell going up to the roof, and beside it a narrow back door that swings shut on its own spring. Light: cold grey-blue dawn through the high window plus the warm bulb. Nothing else exists here: no rooftop in frame, no yard, no street, no truck, no shop counter, no customers, no second room, no sunlight. <Image 1> is EGGPLANT (glossy deep purple eggplant head with a green stalk, long navy-purple robe with silver embroidery and small stars, carved wooden staff tipped with a purple gem). <Image 2> is the empty room only: copy the room, the props and the light from it, take no characters from it. Only this character in the shot, he appears exactly once, no duplicates. <Audio 1> is the voice of EGGPLANT. The character speaks exactly in sync with <Audio 1>, no other voice is heard. Line: \"آخر مرة… وبعدها أسيب المكان.\" Voice: deep slow male voice, smooth and silky, never raises his voice. Close shot on the seeds running through his fingers. Vertical 9:16, 8 seconds, one character. No on-screen text, no lettering, no signs."
+    },
+    {
+     "n": 4,
+     "location": "ROOFTOP",
+     "speaker": "eggplant",
+     "speaker_name": "باذنجان",
+     "line_ar": "مين حط دقيق هنا؟!",
+     "characters": [
+      "eggplant"
+     ],
+     "ref_images": [
+      "eggplant.png",
+      "room_rooftop.png"
+     ],
+     "voice": {
+      "name": "Charon",
+      "gender": "male",
+      "descriptor": "deep slow male voice, smooth and silky, never raises his voice"
+     },
+     "scene_logic": "EGGPLANT alone on the roof, three steps from the pots. He can see his own footprints; the water tank is behind him and he has not looked at it.",
+     "prompt": "EGGPLANT climbs out of the stairwell onto the roof with the cloth bag, then freezes: white flour footprints lead from the hatch to his feet, his staff hovering over the flour line. LOCATION: ROOFTOP, identical in every shot: the flat concrete roof of the same small vegetable shop before sunrise, open sky. Foreground: the top of the stairwell with its raised wooden hatch cover. Middle: a row of clay pots of young green coriander in dark wet soil, with a metal watering can beside them. Right: a low parapet wall, a rusted water tank on a steel stand, a washing line with no clothes on it. Background: soft out-of-focus low rooftops, far away. Light: cold grey-blue dawn sky, and warm bulb light rising out of the open stairwell. Nothing else exists here: no street below in frame, no people on other roofs, no shop front, no truck, no signage, no sunlight. <Image 1> is EGGPLANT (glossy deep purple eggplant head with a green stalk, long navy-purple robe with silver embroidery and small stars, carved wooden staff tipped with a purple gem). <Image 2> is the empty room only: copy the room, the props and the light from it, take no characters from it. Only this character in the shot, he appears exactly once, no duplicates. Spoken Arabic line (EGGPLANT), lip-sync: \"مين حط دقيق هنا؟!\" Voice: deep slow male voice, smooth and silky, never raises his voice. Overhead shot on the footprints, then tilt up to his face. Vertical 9:16, 8 seconds, one character. No on-screen text, no lettering, no signs.",
+     "prompt_with_audio": "EGGPLANT climbs out of the stairwell onto the roof with the cloth bag, then freezes: white flour footprints lead from the hatch to his feet, his staff hovering over the flour line. LOCATION: ROOFTOP, identical in every shot: the flat concrete roof of the same small vegetable shop before sunrise, open sky. Foreground: the top of the stairwell with its raised wooden hatch cover. Middle: a row of clay pots of young green coriander in dark wet soil, with a metal watering can beside them. Right: a low parapet wall, a rusted water tank on a steel stand, a washing line with no clothes on it. Background: soft out-of-focus low rooftops, far away. Light: cold grey-blue dawn sky, and warm bulb light rising out of the open stairwell. Nothing else exists here: no street below in frame, no people on other roofs, no shop front, no truck, no signage, no sunlight. <Image 1> is EGGPLANT (glossy deep purple eggplant head with a green stalk, long navy-purple robe with silver embroidery and small stars, carved wooden staff tipped with a purple gem). <Image 2> is the empty room only: copy the room, the props and the light from it, take no characters from it. Only this character in the shot, he appears exactly once, no duplicates. <Audio 1> is the voice of EGGPLANT. The character speaks exactly in sync with <Audio 1>, no other voice is heard. Line: \"مين حط دقيق هنا؟!\" Voice: deep slow male voice, smooth and silky, never raises his voice. Overhead shot on the footprints, then tilt up to his face. Vertical 9:16, 8 seconds, one character. No on-screen text, no lettering, no signs."
+    },
+    {
+     "n": 5,
+     "location": "ROOFTOP",
+     "speaker": "potato",
+     "speaker_name": "بطاطس",
+     "line_ar": "أنا.",
+     "characters": [
+      "potato",
+      "eggplant"
+     ],
+     "ref_images": [
+      "potato.png",
+      "eggplant.png",
+      "room_rooftop.png"
+     ],
+     "voice": {
+      "name": "Puck",
+      "gender": "male",
+      "descriptor": "warm adult male voice, low, a little tired, unhurried"
+     },
+     "scene_logic": "POTATO now in the open between the tank and the pots. Both can see each other; the hatch is between them.",
+     "prompt": "POTATO steps out from behind the water tank, the paper bag of flour still in his hand; EGGPLANT turns sharply, the cloth bag clutched to his chest. LOCATION: ROOFTOP, identical in every shot: the flat concrete roof of the same small vegetable shop before sunrise, open sky. Foreground: the top of the stairwell with its raised wooden hatch cover. Middle: a row of clay pots of young green coriander in dark wet soil, with a metal watering can beside them. Right: a low parapet wall, a rusted water tank on a steel stand, a washing line with no clothes on it. Background: soft out-of-focus low rooftops, far away. Light: cold grey-blue dawn sky, and warm bulb light rising out of the open stairwell. Nothing else exists here: no street below in frame, no people on other roofs, no shop front, no truck, no signage, no sunlight. <Image 1> is POTATO (round brown potato head with small dark eyes and a warm smile, denim farmer overalls over a cream shirt, straw hat, brown boots). <Image 2> is EGGPLANT (glossy deep purple eggplant head with a green stalk, long navy-purple robe with silver embroidery and small stars, carved wooden staff tipped with a purple gem). <Image 3> is the empty room only: copy the room, the props and the light from it, take no characters from it. Only these characters in the shot, each appears exactly once, no duplicates. Spoken Arabic line (POTATO), lip-sync: \"أنا.\" Voice: warm adult male voice, low, a little tired, unhurried. Two-shot across the flour line. Vertical 9:16, 8 seconds, two characters. No on-screen text, no lettering, no signs.",
+     "prompt_with_audio": "POTATO steps out from behind the water tank, the paper bag of flour still in his hand; EGGPLANT turns sharply, the cloth bag clutched to his chest. LOCATION: ROOFTOP, identical in every shot: the flat concrete roof of the same small vegetable shop before sunrise, open sky. Foreground: the top of the stairwell with its raised wooden hatch cover. Middle: a row of clay pots of young green coriander in dark wet soil, with a metal watering can beside them. Right: a low parapet wall, a rusted water tank on a steel stand, a washing line with no clothes on it. Background: soft out-of-focus low rooftops, far away. Light: cold grey-blue dawn sky, and warm bulb light rising out of the open stairwell. Nothing else exists here: no street below in frame, no people on other roofs, no shop front, no truck, no signage, no sunlight. <Image 1> is POTATO (round brown potato head with small dark eyes and a warm smile, denim farmer overalls over a cream shirt, straw hat, brown boots). <Image 2> is EGGPLANT (glossy deep purple eggplant head with a green stalk, long navy-purple robe with silver embroidery and small stars, carved wooden staff tipped with a purple gem). <Image 3> is the empty room only: copy the room, the props and the light from it, take no characters from it. Only these characters in the shot, each appears exactly once, no duplicates. <Audio 1> is the voice of POTATO. The character speaks exactly in sync with <Audio 1>, no other voice is heard. Line: \"أنا.\" Voice: warm adult male voice, low, a little tired, unhurried. Two-shot across the flour line. Vertical 9:16, 8 seconds, two characters. No on-screen text, no lettering, no signs."
+    },
+    {
+     "n": 6,
+     "location": "ROOFTOP",
+     "speaker": "eggplant",
+     "speaker_name": "باذنجان",
+     "line_ar": "أنا بسقي زرعي… وبس.",
+     "characters": [
+      "eggplant",
+      "potato"
+     ],
+     "ref_images": [
+      "eggplant.png",
+      "potato.png",
+      "room_rooftop.png"
+     ],
+     "voice": {
+      "name": "Charon",
+      "gender": "male",
+      "descriptor": "deep slow male voice, smooth and silky, never raises his voice"
+     },
+     "scene_logic": "EGGPLANT beside the pots, POTATO two steps away. Both can see the pots. The bag is behind EGGPLANT's robe, out of POTATO's sight.",
+     "prompt": "EGGPLANT spreads his free hand wide toward the pots with a charming smile, the cloth bag half hidden behind his robe; his staff taps the concrete once. LOCATION: ROOFTOP, identical in every shot: the flat concrete roof of the same small vegetable shop before sunrise, open sky. Foreground: the top of the stairwell with its raised wooden hatch cover. Middle: a row of clay pots of young green coriander in dark wet soil, with a metal watering can beside them. Right: a low parapet wall, a rusted water tank on a steel stand, a washing line with no clothes on it. Background: soft out-of-focus low rooftops, far away. Light: cold grey-blue dawn sky, and warm bulb light rising out of the open stairwell. Nothing else exists here: no street below in frame, no people on other roofs, no shop front, no truck, no signage, no sunlight. <Image 1> is EGGPLANT (glossy deep purple eggplant head with a green stalk, long navy-purple robe with silver embroidery and small stars, carved wooden staff tipped with a purple gem). <Image 2> is POTATO (round brown potato head with small dark eyes and a warm smile, denim farmer overalls over a cream shirt, straw hat, brown boots). <Image 3> is the empty room only: copy the room, the props and the light from it, take no characters from it. Only these characters in the shot, each appears exactly once, no duplicates. Spoken Arabic line (EGGPLANT), lip-sync: \"أنا بسقي زرعي… وبس.\" Voice: deep slow male voice, smooth and silky, never raises his voice. Medium shot, camera slowly circles him. Vertical 9:16, 8 seconds, two characters. No on-screen text, no lettering, no signs.",
+     "prompt_with_audio": "EGGPLANT spreads his free hand wide toward the pots with a charming smile, the cloth bag half hidden behind his robe; his staff taps the concrete once. LOCATION: ROOFTOP, identical in every shot: the flat concrete roof of the same small vegetable shop before sunrise, open sky. Foreground: the top of the stairwell with its raised wooden hatch cover. Middle: a row of clay pots of young green coriander in dark wet soil, with a metal watering can beside them. Right: a low parapet wall, a rusted water tank on a steel stand, a washing line with no clothes on it. Background: soft out-of-focus low rooftops, far away. Light: cold grey-blue dawn sky, and warm bulb light rising out of the open stairwell. Nothing else exists here: no street below in frame, no people on other roofs, no shop front, no truck, no signage, no sunlight. <Image 1> is EGGPLANT (glossy deep purple eggplant head with a green stalk, long navy-purple robe with silver embroidery and small stars, carved wooden staff tipped with a purple gem). <Image 2> is POTATO (round brown potato head with small dark eyes and a warm smile, denim farmer overalls over a cream shirt, straw hat, brown boots). <Image 3> is the empty room only: copy the room, the props and the light from it, take no characters from it. Only these characters in the shot, each appears exactly once, no duplicates. <Audio 1> is the voice of EGGPLANT. The character speaks exactly in sync with <Audio 1>, no other voice is heard. Line: \"أنا بسقي زرعي… وبس.\" Voice: deep slow male voice, smooth and silky, never raises his voice. Medium shot, camera slowly circles him. Vertical 9:16, 8 seconds, two characters. No on-screen text, no lettering, no signs."
+    },
+    {
+     "n": 7,
+     "location": "ROOFTOP",
+     "speaker": "eggplant",
+     "speaker_name": "باذنجان",
+     "line_ar": "دي بذور المخزن.",
+     "characters": [
+      "eggplant"
+     ],
+     "ref_images": [
+      "eggplant.png",
+      "room_rooftop.png"
+     ],
+     "voice": {
+      "name": "Charon",
+      "gender": "male",
+      "descriptor": "deep slow male voice, smooth and silky, never raises his voice"
+     },
+     "scene_logic": "Close-up only: his hand, the seeds, the bag. POTATO is out of frame but EGGPLANT is speaking to him.",
+     "prompt": "Close on EGGPLANT's fist opening over the cloth bag: green coriander seeds spilling out of his hand. His smile dies. LOCATION: ROOFTOP, identical in every shot: the flat concrete roof of the same small vegetable shop before sunrise, open sky. Foreground: the top of the stairwell with its raised wooden hatch cover. Middle: a row of clay pots of young green coriander in dark wet soil, with a metal watering can beside them. Right: a low parapet wall, a rusted water tank on a steel stand, a washing line with no clothes on it. Background: soft out-of-focus low rooftops, far away. Light: cold grey-blue dawn sky, and warm bulb light rising out of the open stairwell. Nothing else exists here: no street below in frame, no people on other roofs, no shop front, no truck, no signage, no sunlight. <Image 1> is EGGPLANT (glossy deep purple eggplant head with a green stalk, long navy-purple robe with silver embroidery and small stars, carved wooden staff tipped with a purple gem). <Image 2> is the empty room only: copy the room, the props and the light from it, take no characters from it. Only this character in the shot, he appears exactly once, no duplicates. Spoken Arabic line (EGGPLANT), lip-sync: \"دي بذور المخزن.\" Voice: deep slow male voice, smooth and silky, never raises his voice. Shallow focus on the seeds, dawn light from above. Vertical 9:16, 8 seconds, one character. No on-screen text, no lettering, no signs.",
+     "prompt_with_audio": "Close on EGGPLANT's fist opening over the cloth bag: green coriander seeds spilling out of his hand. His smile dies. LOCATION: ROOFTOP, identical in every shot: the flat concrete roof of the same small vegetable shop before sunrise, open sky. Foreground: the top of the stairwell with its raised wooden hatch cover. Middle: a row of clay pots of young green coriander in dark wet soil, with a metal watering can beside them. Right: a low parapet wall, a rusted water tank on a steel stand, a washing line with no clothes on it. Background: soft out-of-focus low rooftops, far away. Light: cold grey-blue dawn sky, and warm bulb light rising out of the open stairwell. Nothing else exists here: no street below in frame, no people on other roofs, no shop front, no truck, no signage, no sunlight. <Image 1> is EGGPLANT (glossy deep purple eggplant head with a green stalk, long navy-purple robe with silver embroidery and small stars, carved wooden staff tipped with a purple gem). <Image 2> is the empty room only: copy the room, the props and the light from it, take no characters from it. Only this character in the shot, he appears exactly once, no duplicates. <Audio 1> is the voice of EGGPLANT. The character speaks exactly in sync with <Audio 1>, no other voice is heard. Line: \"دي بذور المخزن.\" Voice: deep slow male voice, smooth and silky, never raises his voice. Shallow focus on the seeds, dawn light from above. Vertical 9:16, 8 seconds, one character. No on-screen text, no lettering, no signs."
+    },
+    {
+     "n": 8,
+     "location": "ROOFTOP",
+     "speaker": "eggplant",
+     "speaker_name": "باذنجان",
+     "line_ar": "بزرع من ٣ شهور… عشان اسمي.",
+     "characters": [
+      "eggplant",
+      "potato"
+     ],
+     "ref_images": [
+      "eggplant.png",
+      "potato.png",
+      "room_rooftop.png"
+     ],
+     "voice": {
+      "name": "Charon",
+      "gender": "male",
+      "descriptor": "deep slow male voice, smooth and silky, never raises his voice"
+     },
+     "scene_logic": "Both on the roof: EGGPLANT seated on the crate, POTATO standing. The pots are between them.",
+     "prompt": "EGGPLANT sits down heavily on a wooden crate by the parapet, robe open, staff across his knees, tired eyes on the pots; POTATO stands over him and listens. LOCATION: ROOFTOP, identical in every shot: the flat concrete roof of the same small vegetable shop before sunrise, open sky. Foreground: the top of the stairwell with its raised wooden hatch cover. Middle: a row of clay pots of young green coriander in dark wet soil, with a metal watering can beside them. Right: a low parapet wall, a rusted water tank on a steel stand, a washing line with no clothes on it. Background: soft out-of-focus low rooftops, far away. Light: cold grey-blue dawn sky, and warm bulb light rising out of the open stairwell. Nothing else exists here: no street below in frame, no people on other roofs, no shop front, no truck, no signage, no sunlight. <Image 1> is EGGPLANT (glossy deep purple eggplant head with a green stalk, long navy-purple robe with silver embroidery and small stars, carved wooden staff tipped with a purple gem). <Image 2> is POTATO (round brown potato head with small dark eyes and a warm smile, denim farmer overalls over a cream shirt, straw hat, brown boots). <Image 3> is the empty room only: copy the room, the props and the light from it, take no characters from it. Only these characters in the shot, each appears exactly once, no duplicates. Spoken Arabic line (EGGPLANT), lip-sync: \"بزرع من ٣ شهور… عشان اسمي.\" Voice: deep slow male voice, smooth and silky, never raises his voice. Slow push in on EGGPLANT's face. Vertical 9:16, 8 seconds, two characters. No on-screen text, no lettering, no signs.",
+     "prompt_with_audio": "EGGPLANT sits down heavily on a wooden crate by the parapet, robe open, staff across his knees, tired eyes on the pots; POTATO stands over him and listens. LOCATION: ROOFTOP, identical in every shot: the flat concrete roof of the same small vegetable shop before sunrise, open sky. Foreground: the top of the stairwell with its raised wooden hatch cover. Middle: a row of clay pots of young green coriander in dark wet soil, with a metal watering can beside them. Right: a low parapet wall, a rusted water tank on a steel stand, a washing line with no clothes on it. Background: soft out-of-focus low rooftops, far away. Light: cold grey-blue dawn sky, and warm bulb light rising out of the open stairwell. Nothing else exists here: no street below in frame, no people on other roofs, no shop front, no truck, no signage, no sunlight. <Image 1> is EGGPLANT (glossy deep purple eggplant head with a green stalk, long navy-purple robe with silver embroidery and small stars, carved wooden staff tipped with a purple gem). <Image 2> is POTATO (round brown potato head with small dark eyes and a warm smile, denim farmer overalls over a cream shirt, straw hat, brown boots). <Image 3> is the empty room only: copy the room, the props and the light from it, take no characters from it. Only these characters in the shot, each appears exactly once, no duplicates. <Audio 1> is the voice of EGGPLANT. The character speaks exactly in sync with <Audio 1>, no other voice is heard. Line: \"بزرع من ٣ شهور… عشان اسمي.\" Voice: deep slow male voice, smooth and silky, never raises his voice. Slow push in on EGGPLANT's face. Vertical 9:16, 8 seconds, two characters. No on-screen text, no lettering, no signs."
+    },
+    {
+     "n": 9,
+     "location": "ROOFTOP",
+     "speaker": "eggplant",
+     "speaker_name": "باذنجان",
+     "line_ar": "المفتاح ده… أنا حطيته في جيبك.",
+     "characters": [
+      "eggplant",
+      "potato"
+     ],
+     "ref_images": [
+      "eggplant.png",
+      "potato.png",
+      "room_rooftop.png"
+     ],
+     "voice": {
+      "name": "Charon",
+      "gender": "male",
+      "descriptor": "deep slow male voice, smooth and silky, never raises his voice"
+     },
+     "scene_logic": "Both on the roof, close. The key is the only thing in focus between them.",
+     "prompt": "EGGPLANT holds out the brass spare key flat on his palm toward POTATO, eyes down. LOCATION: ROOFTOP, identical in every shot: the flat concrete roof of the same small vegetable shop before sunrise, open sky. Foreground: the top of the stairwell with its raised wooden hatch cover. Middle: a row of clay pots of young green coriander in dark wet soil, with a metal watering can beside them. Right: a low parapet wall, a rusted water tank on a steel stand, a washing line with no clothes on it. Background: soft out-of-focus low rooftops, far away. Light: cold grey-blue dawn sky, and warm bulb light rising out of the open stairwell. Nothing else exists here: no street below in frame, no people on other roofs, no shop front, no truck, no signage, no sunlight. <Image 1> is EGGPLANT (glossy deep purple eggplant head with a green stalk, long navy-purple robe with silver embroidery and small stars, carved wooden staff tipped with a purple gem). <Image 2> is POTATO (round brown potato head with small dark eyes and a warm smile, denim farmer overalls over a cream shirt, straw hat, brown boots). <Image 3> is the empty room only: copy the room, the props and the light from it, take no characters from it. Only these characters in the shot, each appears exactly once, no duplicates. Spoken Arabic line (EGGPLANT), lip-sync: \"المفتاح ده… أنا حطيته في جيبك.\" Voice: deep slow male voice, smooth and silky, never raises his voice. Two-shot, hands in focus, faces soft. Vertical 9:16, 8 seconds, two characters. No on-screen text, no lettering, no signs.",
+     "prompt_with_audio": "EGGPLANT holds out the brass spare key flat on his palm toward POTATO, eyes down. LOCATION: ROOFTOP, identical in every shot: the flat concrete roof of the same small vegetable shop before sunrise, open sky. Foreground: the top of the stairwell with its raised wooden hatch cover. Middle: a row of clay pots of young green coriander in dark wet soil, with a metal watering can beside them. Right: a low parapet wall, a rusted water tank on a steel stand, a washing line with no clothes on it. Background: soft out-of-focus low rooftops, far away. Light: cold grey-blue dawn sky, and warm bulb light rising out of the open stairwell. Nothing else exists here: no street below in frame, no people on other roofs, no shop front, no truck, no signage, no sunlight. <Image 1> is EGGPLANT (glossy deep purple eggplant head with a green stalk, long navy-purple robe with silver embroidery and small stars, carved wooden staff tipped with a purple gem). <Image 2> is POTATO (round brown potato head with small dark eyes and a warm smile, denim farmer overalls over a cream shirt, straw hat, brown boots). <Image 3> is the empty room only: copy the room, the props and the light from it, take no characters from it. Only these characters in the shot, each appears exactly once, no duplicates. <Audio 1> is the voice of EGGPLANT. The character speaks exactly in sync with <Audio 1>, no other voice is heard. Line: \"المفتاح ده… أنا حطيته في جيبك.\" Voice: deep slow male voice, smooth and silky, never raises his voice. Two-shot, hands in focus, faces soft. Vertical 9:16, 8 seconds, two characters. No on-screen text, no lettering, no signs."
+    },
+    {
+     "n": 10,
+     "location": "ROOFTOP",
+     "speaker": "lemon",
+     "speaker_name": "ليمون",
+     "line_ar": "نبيع الكزبرة دي مع بعض.",
+     "characters": [
+      "lemon",
+      "potato"
+     ],
+     "ref_images": [
+      "lemon.png",
+      "potato.png",
+      "room_rooftop.png"
+     ],
+     "voice": {
+      "name": "Kore",
+      "gender": "female",
+      "descriptor": "brisk adult female voice, mid-high, quick and sure of herself"
+     },
+     "scene_logic": "LEMON arrives from the stairwell; POTATO by the pots; EGGPLANT out of frame at the edge, only his staff visible. LEMON can see the pots, the flour and the footprints.",
+     "prompt": "LEMON comes up out of the stairwell with the closed ledger under her arm, looks at the row of coriander pots, then at POTATO, and smiles; the sky behind her is paler now. At the edge of frame a carved wooden staff rests against a pot, its owner out of frame. LOCATION: ROOFTOP, identical in every shot: the flat concrete roof of the same small vegetable shop before sunrise, open sky. Foreground: the top of the stairwell with its raised wooden hatch cover. Middle: a row of clay pots of young green coriander in dark wet soil, with a metal watering can beside them. Right: a low parapet wall, a rusted water tank on a steel stand, a washing line with no clothes on it. Background: soft out-of-focus low rooftops, far away. Light: cold grey-blue dawn sky, and warm bulb light rising out of the open stairwell. Nothing else exists here: no street below in frame, no people on other roofs, no shop front, no truck, no signage, no sunlight. <Image 1> is LEMON (yellow lemon head with a pointed top, tall white chef hat, white double-breasted chef jacket and apron, wooden spoon in one hand). <Image 2> is POTATO (round brown potato head with small dark eyes and a warm smile, denim farmer overalls over a cream shirt, straw hat, brown boots). <Image 3> is the empty room only: copy the room, the props and the light from it, take no characters from it. Only these characters in the shot, each appears exactly once, no duplicates. Spoken Arabic line (LEMON), lip-sync: \"نبيع الكزبرة دي مع بعض.\" Voice: brisk adult female voice, mid-high, quick and sure of herself. Wide shot, camera slowly pulls back. Vertical 9:16, 8 seconds, two characters. No on-screen text, no lettering, no signs.",
+     "prompt_with_audio": "LEMON comes up out of the stairwell with the closed ledger under her arm, looks at the row of coriander pots, then at POTATO, and smiles; the sky behind her is paler now. At the edge of frame a carved wooden staff rests against a pot, its owner out of frame. LOCATION: ROOFTOP, identical in every shot: the flat concrete roof of the same small vegetable shop before sunrise, open sky. Foreground: the top of the stairwell with its raised wooden hatch cover. Middle: a row of clay pots of young green coriander in dark wet soil, with a metal watering can beside them. Right: a low parapet wall, a rusted water tank on a steel stand, a washing line with no clothes on it. Background: soft out-of-focus low rooftops, far away. Light: cold grey-blue dawn sky, and warm bulb light rising out of the open stairwell. Nothing else exists here: no street below in frame, no people on other roofs, no shop front, no truck, no signage, no sunlight. <Image 1> is LEMON (yellow lemon head with a pointed top, tall white chef hat, white double-breasted chef jacket and apron, wooden spoon in one hand). <Image 2> is POTATO (round brown potato head with small dark eyes and a warm smile, denim farmer overalls over a cream shirt, straw hat, brown boots). <Image 3> is the empty room only: copy the room, the props and the light from it, take no characters from it. Only these characters in the shot, each appears exactly once, no duplicates. <Audio 1> is the voice of LEMON. The character speaks exactly in sync with <Audio 1>, no other voice is heard. Line: \"نبيع الكزبرة دي مع بعض.\" Voice: brisk adult female voice, mid-high, quick and sure of herself. Wide shot, camera slowly pulls back. Vertical 9:16, 8 seconds, two characters. No on-screen text, no lettering, no signs."
+    }
+   ]
+  }
+ ],
+ "plate_prompts": {
+  "how": "generate one empty take per location with the video tool itself, then keep a clean frame as the room plate (that way the plate is in the same style and light as the scenes, which a free image generator did not manage)",
+  "storeroom": "LOCATION: STOREROOM, identical in every shot: the back storeroom of a small vegetable shop before sunrise, one narrow concrete room. Left wall: a long steel shelf of sealed metal buckets. Floor: wooden crates and burlap sacks. Middle: a worn wooden work table. Ceiling: one bare bulb on a cord. Far wall: one small high window and a closed steel cold-room door. Back corner: a narrow open stairwell going up to the roof, and beside it a narrow back door that swings shut on its own spring. Light: cold grey-blue dawn through the high window plus the warm bulb. Nothing else exists here: no rooftop in frame, no yard, no street, no truck, no shop counter, no customers, no second room, no sunlight. Empty room, no characters, no people, camera locked off at eye height in the middle of the room. Vertical 9:16, 8 seconds, no characters. No on-screen text, no lettering, no signs.",
+  "rooftop": "LOCATION: ROOFTOP, identical in every shot: the flat concrete roof of the same small vegetable shop before sunrise, open sky. Foreground: the top of the stairwell with its raised wooden hatch cover. Middle: a row of clay pots of young green coriander in dark wet soil, with a metal watering can beside them. Right: a low parapet wall, a rusted water tank on a steel stand, a washing line with no clothes on it. Background: soft out-of-focus low rooftops, far away. Light: cold grey-blue dawn sky, and warm bulb light rising out of the open stairwell. Nothing else exists here: no street below in frame, no people on other roofs, no shop front, no truck, no signage, no sunlight. Empty roof, no characters, no people, camera locked off at eye height near the stairwell. Vertical 9:16, 8 seconds, no characters. No on-screen text, no lettering, no signs."
+ }
+}
