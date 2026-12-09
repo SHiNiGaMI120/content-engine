@@ -1,0 +1,381 @@
+{
+ "story": "التلاجة",
+ "story_id": "tilaja-1",
+ "part": 2,
+ "version": 2,
+ "title_ar": "اللي محدش بيعدّه",
+ "what_changed_from_v1": [
+  "One locked setting for the whole part, repeated word for word in all ten prompts: the storeroom. The rooftop scenes are gone; the coriander pots now grow in the back alcove behind the burlap curtain, inside the same room.",
+  "Every spoken line cut to four to six words, Egyptian colloquial, chosen for clean pronunciation.",
+  "Fixed voice per character, carried in every prompt, plus a matching TTS file per line for the tool's audio slot.",
+  "Scene logic written for each scene: where the lead stands, who is in the room, what each one can see. The cold-room door stays shut in this part, nobody opens it.",
+  "The unseen hand now holds EGGPLANT's carved staff with the purple gem, matching eggplant.png (v1 hinted a silver cane, which is not in the reference)."
+ ],
+ "setting_lock": "SETTING, identical in every shot: the back storeroom of a small vegetable shop before sunrise, one narrow concrete room. Left wall: a long steel shelf of sealed metal buckets. Floor: wooden crates and burlap sacks. Middle: a worn wooden work table. Ceiling: one bare bulb on a cord. Far wall: one small high window and a closed steel cold-room door. Back corner: a narrow alcove behind a hanging burlap curtain. Light: cold grey-blue dawn through the high window plus the warm bulb. Nothing else exists here: no rooftop, no yard, no street, no truck in frame, no shop counter, no customers, no second room, no sunlight.",
+ "rules": {
+  "aspect": "vertical 9:16",
+  "scene_seconds": 8,
+  "cast_per_scene": "one or two characters only",
+  "no_text": "no legible lettering, no signs, no captions burned into the frame",
+  "dialogue": "one speaker per scene, Arabic line is the lip-sync line",
+  "style": "3D Pixar-style cartoon vegetables, cinematic light, shallow depth of field",
+  "image_slots": "character references first, in the order listed; a room plate can go last as one extra image if you have one"
+ },
+ "tool_facts": {
+  "images": "up to 6, PNG/JPG/WebP, each is a reference and NOT a first frame",
+  "audio": "optional MP3/WAV up to 5MB, only the first 15 seconds are used, reference it as <Audio 1>; videos with audio use the Quality queue",
+  "orientation": "Portrait",
+  "voice_control": "none. The tool has no voice, accent, gender or pitch setting; voice is either left to the model or supplied as an audio file"
+ },
+ "characters": [
+  {
+   "id": "potato",
+   "name_ar": "بطاطس",
+   "ref_image": "potato.png",
+   "look": "round brown potato head with small dark eyes and a warm smile, denim farmer overalls over a cream shirt, straw hat, brown boots",
+   "voice": {
+    "gender": "male",
+    "tts": "ar-EG-ShakirNeural",
+    "rate": "-3%",
+    "pitch": "-6Hz",
+    "descriptor": "warm adult male voice, low, a little tired, unhurried"
+   }
+  },
+  {
+   "id": "lemon",
+   "name_ar": "ليمون",
+   "ref_image": "lemon.png",
+   "look": "yellow lemon head with a pointed top, tall white chef hat, white double-breasted chef jacket and apron, wooden spoon in one hand",
+   "voice": {
+    "gender": "female",
+    "tts": "ar-EG-SalmaNeural",
+    "rate": "+8%",
+    "pitch": "+12Hz",
+    "descriptor": "brisk adult female voice, mid-high, quick and sure of herself"
+   }
+  },
+  {
+   "id": "corn",
+   "name_ar": "ذرة",
+   "ref_image": "corn.png",
+   "look": "golden corn cob head with green husk leaves and pale tassels, teal hooded jacket, small lute on a strap, brown boots",
+   "voice": {
+    "gender": "female",
+    "tts": "ar-EG-SalmaNeural",
+    "rate": "+16%",
+    "pitch": "+28Hz",
+    "descriptor": "young female voice, light and quick, nervous energy"
+   }
+  },
+  {
+   "id": "eggplant",
+   "name_ar": "باذنجان",
+   "ref_image": "eggplant.png",
+   "look": "glossy deep purple eggplant head with a green stalk, long navy-purple robe with silver embroidery and small stars, carved wooden staff tipped with a purple gem",
+   "voice": {
+    "gender": "male",
+    "tts": "ar-SY-LaithNeural",
+    "rate": "-18%",
+    "pitch": "-14Hz",
+    "descriptor": "deep slow male voice, smooth and silky, never raises his voice"
+   }
+  },
+  {
+   "id": "pumpkin",
+   "name_ar": "يقطين",
+   "ref_image": "pumpkin_v2.png",
+   "look": "ribbed orange pumpkin head with clear vertical ridges and a green calyx stem on top, friendly face, brown waistcoat over a cream shirt, brown knee-length dress, brown boots",
+   "voice": {
+    "gender": "male",
+    "tts": "ar-EG-ShakirNeural",
+    "rate": "-25%",
+    "pitch": "-18Hz",
+    "descriptor": "older male voice, gravelly and slow, sleepy"
+   }
+  }
+ ],
+ "scene_logic_walk": [
+  {
+   "n": 1,
+   "speaker": "بطاطس",
+   "logic": "POTATO alone on the crate, facing the shelf. LEMON is not in the room yet. He can see the gap in the shelf and the closed cold-room door; nothing else moves."
+  },
+  {
+   "n": 2,
+   "speaker": "ليمون",
+   "logic": "LEMON enters from the cold-room door (she does not open the cold room, it stays shut). She can see POTATO on the crate and the gap in the shelf. POTATO can see the ledger and her face."
+  },
+  {
+   "n": 3,
+   "speaker": "بطاطس",
+   "logic": "POTATO on his feet between the shelf and the table. Both can see the empty slot and the shut cold-room door. Nobody opens the door in this part."
+  },
+  {
+   "n": 4,
+   "speaker": "ذرة",
+   "logic": "CORN enters alone from the storeroom door with the bucket she was sent to fill for the weighing scale. POTATO and LEMON are behind the camera line, out of frame."
+  },
+  {
+   "n": 5,
+   "speaker": "بطاطس",
+   "logic": "POTATO and CORN stand at the work table, the bucket between them. Both can see the green dust; neither has seen the alcove yet."
+  },
+  {
+   "n": 6,
+   "speaker": "ليمون",
+   "logic": "LEMON alone. The truck is outside and never shown: only the sweep of its light on the wall. She can see the clock on the wall and the window."
+  },
+  {
+   "n": 7,
+   "speaker": "بطاطس",
+   "logic": "POTATO alone, crouched in the back corner. The pots are behind the curtain, so nobody could see them from the table. The steel shelf stays visible at the frame edge."
+  },
+  {
+   "n": 8,
+   "speaker": "ليمون",
+   "logic": "LEMON arrives behind POTATO, so she sees the pots and his hands in the soil at the same moment. Both are lit by the same bulb."
+  },
+  {
+   "n": 9,
+   "speaker": "بطاطس",
+   "logic": "POTATO in the alcove with the bucket; CORN at the curtain, three steps away, so she can see the bucket and the pots but not what is behind the water tank."
+  },
+  {
+   "n": 10,
+   "speaker": "ذرة",
+   "logic": "CORN facing POTATO. Over his shoulder she sees the staff and the hand; he has his back to it. The hand is the only thing that moves."
+  }
+ ],
+ "scenes": [
+  {
+   "n": 1,
+   "speaker": "potato",
+   "speaker_name": "بطاطس",
+   "line_ar": "لو أنا الحرامي… ليه الكزبرة بس؟",
+   "characters": [
+    "potato"
+   ],
+   "ref_images": [
+    "potato.png"
+   ],
+   "voice": {
+    "tts_voice": "ar-EG-ShakirNeural",
+    "rate": "-3%",
+    "pitch": "-6Hz",
+    "descriptor": "warm adult male voice, low, a little tired, unhurried"
+   },
+   "scene_logic": "POTATO alone on the crate, facing the shelf. LEMON is not in the room yet. He can see the gap in the shelf and the closed cold-room door; nothing else moves.",
+   "audio_file": "tilaja_p2_s01_potato.mp3",
+   "prompt": "POTATO sits on an upturned wooden crate in the middle of the room facing the long steel shelf, counting on his fingers; one slot on the shelf is empty. SETTING, identical in every shot: the back storeroom of a small vegetable shop before sunrise, one narrow concrete room. Left wall: a long steel shelf of sealed metal buckets. Floor: wooden crates and burlap sacks. Middle: a worn wooden work table. Ceiling: one bare bulb on a cord. Far wall: one small high window and a closed steel cold-room door. Back corner: a narrow alcove behind a hanging burlap curtain. Light: cold grey-blue dawn through the high window plus the warm bulb. Nothing else exists here: no rooftop, no yard, no street, no truck in frame, no shop counter, no customers, no second room, no sunlight. <Image 1> is POTATO (round brown potato head with small dark eyes and a warm smile, denim farmer overalls over a cream shirt, straw hat, brown boots). Only this character is in the shot, he appears exactly once, no duplicate. Spoken Arabic line (POTATO), lip-sync: \"لو أنا الحرامي… ليه الكزبرة بس؟\" Voice: warm adult male voice, low, a little tired, unhurried. Medium shot, slow push in on his face. Vertical 9:16, 8 seconds, one character. No on-screen text, no lettering, no signs.",
+   "prompt_with_audio": "POTATO sits on an upturned wooden crate in the middle of the room facing the long steel shelf, counting on his fingers; one slot on the shelf is empty. SETTING, identical in every shot: the back storeroom of a small vegetable shop before sunrise, one narrow concrete room. Left wall: a long steel shelf of sealed metal buckets. Floor: wooden crates and burlap sacks. Middle: a worn wooden work table. Ceiling: one bare bulb on a cord. Far wall: one small high window and a closed steel cold-room door. Back corner: a narrow alcove behind a hanging burlap curtain. Light: cold grey-blue dawn through the high window plus the warm bulb. Nothing else exists here: no rooftop, no yard, no street, no truck in frame, no shop counter, no customers, no second room, no sunlight. <Image 1> is POTATO (round brown potato head with small dark eyes and a warm smile, denim farmer overalls over a cream shirt, straw hat, brown boots). Only this character is in the shot, he appears exactly once, no duplicate. <Audio 1> is the voice of POTATO. The character speaks exactly in sync with <Audio 1>, no other voice is heard. Line: \"لو أنا الحرامي… ليه الكزبرة بس؟\" Voice: warm adult male voice, low, a little tired, unhurried. Medium shot, slow push in on his face. Vertical 9:16, 8 seconds, one character. No on-screen text, no lettering, no signs."
+  },
+  {
+   "n": 2,
+   "speaker": "lemon",
+   "speaker_name": "ليمون",
+   "line_ar": "الكزبرة أرخص حاجة… مين يسرقها؟",
+   "characters": [
+    "lemon",
+    "potato"
+   ],
+   "ref_images": [
+    "lemon.png",
+    "potato.png"
+   ],
+   "voice": {
+    "tts_voice": "ar-EG-SalmaNeural",
+    "rate": "+8%",
+    "pitch": "+12Hz",
+    "descriptor": "brisk adult female voice, mid-high, quick and sure of herself"
+   },
+   "scene_logic": "LEMON enters from the cold-room door (she does not open the cold room, it stays shut). She can see POTATO on the crate and the gap in the shelf. POTATO can see the ledger and her face.",
+   "audio_file": "tilaja_p2_s02_lemon.mp3",
+   "prompt": "LEMON walks in from the cold-room door, sets an open ledger on the wooden work table and taps the page with her wooden spoon; POTATO stays seated on the crate, watching her. SETTING, identical in every shot: the back storeroom of a small vegetable shop before sunrise, one narrow concrete room. Left wall: a long steel shelf of sealed metal buckets. Floor: wooden crates and burlap sacks. Middle: a worn wooden work table. Ceiling: one bare bulb on a cord. Far wall: one small high window and a closed steel cold-room door. Back corner: a narrow alcove behind a hanging burlap curtain. Light: cold grey-blue dawn through the high window plus the warm bulb. Nothing else exists here: no rooftop, no yard, no street, no truck in frame, no shop counter, no customers, no second room, no sunlight. <Image 1> is LEMON (yellow lemon head with a pointed top, tall white chef hat, white double-breasted chef jacket and apron, wooden spoon in one hand). <Image 2> is POTATO (round brown potato head with small dark eyes and a warm smile, denim farmer overalls over a cream shirt, straw hat, brown boots). Only these two characters are in the shot, each appears exactly once, no duplicate. Spoken Arabic line (LEMON), lip-sync: \"الكزبرة أرخص حاجة… مين يسرقها؟\" Voice: brisk adult female voice, mid-high, quick and sure of herself. Two-shot, warm bulb light on her face. Vertical 9:16, 8 seconds, two characters. No on-screen text, no lettering, no signs.",
+   "prompt_with_audio": "LEMON walks in from the cold-room door, sets an open ledger on the wooden work table and taps the page with her wooden spoon; POTATO stays seated on the crate, watching her. SETTING, identical in every shot: the back storeroom of a small vegetable shop before sunrise, one narrow concrete room. Left wall: a long steel shelf of sealed metal buckets. Floor: wooden crates and burlap sacks. Middle: a worn wooden work table. Ceiling: one bare bulb on a cord. Far wall: one small high window and a closed steel cold-room door. Back corner: a narrow alcove behind a hanging burlap curtain. Light: cold grey-blue dawn through the high window plus the warm bulb. Nothing else exists here: no rooftop, no yard, no street, no truck in frame, no shop counter, no customers, no second room, no sunlight. <Image 1> is LEMON (yellow lemon head with a pointed top, tall white chef hat, white double-breasted chef jacket and apron, wooden spoon in one hand). <Image 2> is POTATO (round brown potato head with small dark eyes and a warm smile, denim farmer overalls over a cream shirt, straw hat, brown boots). Only these two characters are in the shot, each appears exactly once, no duplicate. <Audio 1> is the voice of LEMON. The character speaks exactly in sync with <Audio 1>, no other voice is heard. Line: \"الكزبرة أرخص حاجة… مين يسرقها؟\" Voice: brisk adult female voice, mid-high, quick and sure of herself. Two-shot, warm bulb light on her face. Vertical 9:16, 8 seconds, two characters. No on-screen text, no lettering, no signs."
+  },
+  {
+   "n": 3,
+   "speaker": "potato",
+   "speaker_name": "بطاطس",
+   "line_ar": "اللي بياخد… بيعرف الأماكن.",
+   "characters": [
+    "potato",
+    "lemon"
+   ],
+   "ref_images": [
+    "potato.png",
+    "lemon.png"
+   ],
+   "voice": {
+    "tts_voice": "ar-EG-ShakirNeural",
+    "rate": "-3%",
+    "pitch": "-6Hz",
+    "descriptor": "warm adult male voice, low, a little tired, unhurried"
+   },
+   "scene_logic": "POTATO on his feet between the shelf and the table. Both can see the empty slot and the shut cold-room door. Nobody opens the door in this part.",
+   "audio_file": "tilaja_p2_s03_potato.mp3",
+   "prompt": "POTATO stands and points at the empty slot on the steel shelf, then at the closed steel cold-room door; LEMON holds the ledger open and listens. SETTING, identical in every shot: the back storeroom of a small vegetable shop before sunrise, one narrow concrete room. Left wall: a long steel shelf of sealed metal buckets. Floor: wooden crates and burlap sacks. Middle: a worn wooden work table. Ceiling: one bare bulb on a cord. Far wall: one small high window and a closed steel cold-room door. Back corner: a narrow alcove behind a hanging burlap curtain. Light: cold grey-blue dawn through the high window plus the warm bulb. Nothing else exists here: no rooftop, no yard, no street, no truck in frame, no shop counter, no customers, no second room, no sunlight. <Image 1> is POTATO (round brown potato head with small dark eyes and a warm smile, denim farmer overalls over a cream shirt, straw hat, brown boots). <Image 2> is LEMON (yellow lemon head with a pointed top, tall white chef hat, white double-breasted chef jacket and apron, wooden spoon in one hand). Only these two characters are in the shot, each appears exactly once, no duplicate. Spoken Arabic line (POTATO), lip-sync: \"اللي بياخد… بيعرف الأماكن.\" Voice: warm adult male voice, low, a little tired, unhurried. Medium two-shot, slow lateral camera move. Vertical 9:16, 8 seconds, two characters. No on-screen text, no lettering, no signs.",
+   "prompt_with_audio": "POTATO stands and points at the empty slot on the steel shelf, then at the closed steel cold-room door; LEMON holds the ledger open and listens. SETTING, identical in every shot: the back storeroom of a small vegetable shop before sunrise, one narrow concrete room. Left wall: a long steel shelf of sealed metal buckets. Floor: wooden crates and burlap sacks. Middle: a worn wooden work table. Ceiling: one bare bulb on a cord. Far wall: one small high window and a closed steel cold-room door. Back corner: a narrow alcove behind a hanging burlap curtain. Light: cold grey-blue dawn through the high window plus the warm bulb. Nothing else exists here: no rooftop, no yard, no street, no truck in frame, no shop counter, no customers, no second room, no sunlight. <Image 1> is POTATO (round brown potato head with small dark eyes and a warm smile, denim farmer overalls over a cream shirt, straw hat, brown boots). <Image 2> is LEMON (yellow lemon head with a pointed top, tall white chef hat, white double-breasted chef jacket and apron, wooden spoon in one hand). Only these two characters are in the shot, each appears exactly once, no duplicate. <Audio 1> is the voice of POTATO. The character speaks exactly in sync with <Audio 1>, no other voice is heard. Line: \"اللي بياخد… بيعرف الأماكن.\" Voice: warm adult male voice, low, a little tired, unhurried. Medium two-shot, slow lateral camera move. Vertical 9:16, 8 seconds, two characters. No on-screen text, no lettering, no signs."
+  },
+  {
+   "n": 4,
+   "speaker": "corn",
+   "speaker_name": "ذرة",
+   "line_ar": "جبت الجردل للميزان… فاضي.",
+   "characters": [
+    "corn"
+   ],
+   "ref_images": [
+    "corn.png"
+   ],
+   "voice": {
+    "tts_voice": "ar-EG-SalmaNeural",
+    "rate": "+16%",
+    "pitch": "+28Hz",
+    "descriptor": "young female voice, light and quick, nervous energy"
+   },
+   "scene_logic": "CORN enters alone from the storeroom door with the bucket she was sent to fill for the weighing scale. POTATO and LEMON are behind the camera line, out of frame.",
+   "audio_file": "tilaja_p2_s04_corn.mp3",
+   "prompt": "CORN pushes the storeroom door open, hugging an empty tin bucket against her teal jacket, small lute on its strap; she stops beside the work table. SETTING, identical in every shot: the back storeroom of a small vegetable shop before sunrise, one narrow concrete room. Left wall: a long steel shelf of sealed metal buckets. Floor: wooden crates and burlap sacks. Middle: a worn wooden work table. Ceiling: one bare bulb on a cord. Far wall: one small high window and a closed steel cold-room door. Back corner: a narrow alcove behind a hanging burlap curtain. Light: cold grey-blue dawn through the high window plus the warm bulb. Nothing else exists here: no rooftop, no yard, no street, no truck in frame, no shop counter, no customers, no second room, no sunlight. <Image 1> is CORN (golden corn cob head with green husk leaves and pale tassels, teal hooded jacket, small lute on a strap, brown boots). Only this character is in the shot, he appears exactly once, no duplicate. Spoken Arabic line (CORN), lip-sync: \"جبت الجردل للميزان… فاضي.\" Voice: young female voice, light and quick, nervous energy. Handheld medium shot on her face. Vertical 9:16, 8 seconds, one character. No on-screen text, no lettering, no signs.",
+   "prompt_with_audio": "CORN pushes the storeroom door open, hugging an empty tin bucket against her teal jacket, small lute on its strap; she stops beside the work table. SETTING, identical in every shot: the back storeroom of a small vegetable shop before sunrise, one narrow concrete room. Left wall: a long steel shelf of sealed metal buckets. Floor: wooden crates and burlap sacks. Middle: a worn wooden work table. Ceiling: one bare bulb on a cord. Far wall: one small high window and a closed steel cold-room door. Back corner: a narrow alcove behind a hanging burlap curtain. Light: cold grey-blue dawn through the high window plus the warm bulb. Nothing else exists here: no rooftop, no yard, no street, no truck in frame, no shop counter, no customers, no second room, no sunlight. <Image 1> is CORN (golden corn cob head with green husk leaves and pale tassels, teal hooded jacket, small lute on a strap, brown boots). Only this character is in the shot, he appears exactly once, no duplicate. <Audio 1> is the voice of CORN. The character speaks exactly in sync with <Audio 1>, no other voice is heard. Line: \"جبت الجردل للميزان… فاضي.\" Voice: young female voice, light and quick, nervous energy. Handheld medium shot on her face. Vertical 9:16, 8 seconds, one character. No on-screen text, no lettering, no signs."
+  },
+  {
+   "n": 5,
+   "speaker": "potato",
+   "speaker_name": "بطاطس",
+   "line_ar": "استنى… الغبار هنا أخضر.",
+   "characters": [
+    "potato",
+    "corn"
+   ],
+   "ref_images": [
+    "potato.png",
+    "corn.png"
+   ],
+   "voice": {
+    "tts_voice": "ar-EG-ShakirNeural",
+    "rate": "-3%",
+    "pitch": "-6Hz",
+    "descriptor": "warm adult male voice, low, a little tired, unhurried"
+   },
+   "scene_logic": "POTATO and CORN stand at the work table, the bucket between them. Both can see the green dust; neither has seen the alcove yet.",
+   "audio_file": "tilaja_p2_s05_potato.mp3",
+   "prompt": "POTATO takes the tin bucket from CORN and tilts it toward the bare bulb: a thin ring of green dust sits in the bottom. CORN leans in, still holding the handle. SETTING, identical in every shot: the back storeroom of a small vegetable shop before sunrise, one narrow concrete room. Left wall: a long steel shelf of sealed metal buckets. Floor: wooden crates and burlap sacks. Middle: a worn wooden work table. Ceiling: one bare bulb on a cord. Far wall: one small high window and a closed steel cold-room door. Back corner: a narrow alcove behind a hanging burlap curtain. Light: cold grey-blue dawn through the high window plus the warm bulb. Nothing else exists here: no rooftop, no yard, no street, no truck in frame, no shop counter, no customers, no second room, no sunlight. <Image 1> is POTATO (round brown potato head with small dark eyes and a warm smile, denim farmer overalls over a cream shirt, straw hat, brown boots). <Image 2> is CORN (golden corn cob head with green husk leaves and pale tassels, teal hooded jacket, small lute on a strap, brown boots). Only these two characters are in the shot, each appears exactly once, no duplicate. Spoken Arabic line (POTATO), lip-sync: \"استنى… الغبار هنا أخضر.\" Voice: warm adult male voice, low, a little tired, unhurried. Close on the inside of the bucket, then rack focus to POTATO's eyes. Vertical 9:16, 8 seconds, two characters. No on-screen text, no lettering, no signs.",
+   "prompt_with_audio": "POTATO takes the tin bucket from CORN and tilts it toward the bare bulb: a thin ring of green dust sits in the bottom. CORN leans in, still holding the handle. SETTING, identical in every shot: the back storeroom of a small vegetable shop before sunrise, one narrow concrete room. Left wall: a long steel shelf of sealed metal buckets. Floor: wooden crates and burlap sacks. Middle: a worn wooden work table. Ceiling: one bare bulb on a cord. Far wall: one small high window and a closed steel cold-room door. Back corner: a narrow alcove behind a hanging burlap curtain. Light: cold grey-blue dawn through the high window plus the warm bulb. Nothing else exists here: no rooftop, no yard, no street, no truck in frame, no shop counter, no customers, no second room, no sunlight. <Image 1> is POTATO (round brown potato head with small dark eyes and a warm smile, denim farmer overalls over a cream shirt, straw hat, brown boots). <Image 2> is CORN (golden corn cob head with green husk leaves and pale tassels, teal hooded jacket, small lute on a strap, brown boots). Only these two characters are in the shot, each appears exactly once, no duplicate. <Audio 1> is the voice of POTATO. The character speaks exactly in sync with <Audio 1>, no other voice is heard. Line: \"استنى… الغبار هنا أخضر.\" Voice: warm adult male voice, low, a little tired, unhurried. Close on the inside of the bucket, then rack focus to POTATO's eyes. Vertical 9:16, 8 seconds, two characters. No on-screen text, no lettering, no signs."
+  },
+  {
+   "n": 6,
+   "speaker": "lemon",
+   "speaker_name": "ليمون",
+   "line_ar": "العربية بتمشي بعد ساعة.",
+   "characters": [
+    "lemon"
+   ],
+   "ref_images": [
+    "lemon.png"
+   ],
+   "voice": {
+    "tts_voice": "ar-EG-SalmaNeural",
+    "rate": "+8%",
+    "pitch": "+12Hz",
+    "descriptor": "brisk adult female voice, mid-high, quick and sure of herself"
+   },
+   "scene_logic": "LEMON alone. The truck is outside and never shown: only the sweep of its light on the wall. She can see the clock on the wall and the window.",
+   "audio_file": "tilaja_p2_s06_lemon.mp3",
+   "prompt": "LEMON alone at the work table, ledger open in one hand; a white headlight glow sweeps across the far wall and the small high window, and the bare bulb flickers. SETTING, identical in every shot: the back storeroom of a small vegetable shop before sunrise, one narrow concrete room. Left wall: a long steel shelf of sealed metal buckets. Floor: wooden crates and burlap sacks. Middle: a worn wooden work table. Ceiling: one bare bulb on a cord. Far wall: one small high window and a closed steel cold-room door. Back corner: a narrow alcove behind a hanging burlap curtain. Light: cold grey-blue dawn through the high window plus the warm bulb. Nothing else exists here: no rooftop, no yard, no street, no truck in frame, no shop counter, no customers, no second room, no sunlight. <Image 1> is LEMON (yellow lemon head with a pointed top, tall white chef hat, white double-breasted chef jacket and apron, wooden spoon in one hand). Only this character is in the shot, he appears exactly once, no duplicate. Spoken Arabic line (LEMON), lip-sync: \"العربية بتمشي بعد ساعة.\" Voice: brisk adult female voice, mid-high, quick and sure of herself. Medium shot, slow tilt from the ledger up to the window. Vertical 9:16, 8 seconds, one character. No on-screen text, no lettering, no signs.",
+   "prompt_with_audio": "LEMON alone at the work table, ledger open in one hand; a white headlight glow sweeps across the far wall and the small high window, and the bare bulb flickers. SETTING, identical in every shot: the back storeroom of a small vegetable shop before sunrise, one narrow concrete room. Left wall: a long steel shelf of sealed metal buckets. Floor: wooden crates and burlap sacks. Middle: a worn wooden work table. Ceiling: one bare bulb on a cord. Far wall: one small high window and a closed steel cold-room door. Back corner: a narrow alcove behind a hanging burlap curtain. Light: cold grey-blue dawn through the high window plus the warm bulb. Nothing else exists here: no rooftop, no yard, no street, no truck in frame, no shop counter, no customers, no second room, no sunlight. <Image 1> is LEMON (yellow lemon head with a pointed top, tall white chef hat, white double-breasted chef jacket and apron, wooden spoon in one hand). Only this character is in the shot, he appears exactly once, no duplicate. <Audio 1> is the voice of LEMON. The character speaks exactly in sync with <Audio 1>, no other voice is heard. Line: \"العربية بتمشي بعد ساعة.\" Voice: brisk adult female voice, mid-high, quick and sure of herself. Medium shot, slow tilt from the ledger up to the window. Vertical 9:16, 8 seconds, one character. No on-screen text, no lettering, no signs."
+  },
+  {
+   "n": 7,
+   "speaker": "potato",
+   "speaker_name": "بطاطس",
+   "line_ar": "كزبرة… مزروعة جوه المخزن؟",
+   "characters": [
+    "potato"
+   ],
+   "ref_images": [
+    "potato.png"
+   ],
+   "voice": {
+    "tts_voice": "ar-EG-ShakirNeural",
+    "rate": "-3%",
+    "pitch": "-6Hz",
+    "descriptor": "warm adult male voice, low, a little tired, unhurried"
+   },
+   "scene_logic": "POTATO alone, crouched in the back corner. The pots are behind the curtain, so nobody could see them from the table. The steel shelf stays visible at the frame edge.",
+   "audio_file": "tilaja_p2_s07_potato.mp3",
+   "prompt": "POTATO pulls the hanging burlap curtain aside in the back corner: a row of clay pots of young green coriander under the bulb, dark wet soil, a metal watering can on the floor beside them. SETTING, identical in every shot: the back storeroom of a small vegetable shop before sunrise, one narrow concrete room. Left wall: a long steel shelf of sealed metal buckets. Floor: wooden crates and burlap sacks. Middle: a worn wooden work table. Ceiling: one bare bulb on a cord. Far wall: one small high window and a closed steel cold-room door. Back corner: a narrow alcove behind a hanging burlap curtain. Light: cold grey-blue dawn through the high window plus the warm bulb. Nothing else exists here: no rooftop, no yard, no street, no truck in frame, no shop counter, no customers, no second room, no sunlight. <Image 1> is POTATO (round brown potato head with small dark eyes and a warm smile, denim farmer overalls over a cream shirt, straw hat, brown boots). Only this character is in the shot, he appears exactly once, no duplicate. Spoken Arabic line (POTATO), lip-sync: \"كزبرة… مزروعة جوه المخزن؟\" Voice: warm adult male voice, low, a little tired, unhurried. Camera moves in with him, wide reveal of the alcove. Vertical 9:16, 8 seconds, one character. No on-screen text, no lettering, no signs.",
+   "prompt_with_audio": "POTATO pulls the hanging burlap curtain aside in the back corner: a row of clay pots of young green coriander under the bulb, dark wet soil, a metal watering can on the floor beside them. SETTING, identical in every shot: the back storeroom of a small vegetable shop before sunrise, one narrow concrete room. Left wall: a long steel shelf of sealed metal buckets. Floor: wooden crates and burlap sacks. Middle: a worn wooden work table. Ceiling: one bare bulb on a cord. Far wall: one small high window and a closed steel cold-room door. Back corner: a narrow alcove behind a hanging burlap curtain. Light: cold grey-blue dawn through the high window plus the warm bulb. Nothing else exists here: no rooftop, no yard, no street, no truck in frame, no shop counter, no customers, no second room, no sunlight. <Image 1> is POTATO (round brown potato head with small dark eyes and a warm smile, denim farmer overalls over a cream shirt, straw hat, brown boots). Only this character is in the shot, he appears exactly once, no duplicate. <Audio 1> is the voice of POTATO. The character speaks exactly in sync with <Audio 1>, no other voice is heard. Line: \"كزبرة… مزروعة جوه المخزن؟\" Voice: warm adult male voice, low, a little tired, unhurried. Camera moves in with him, wide reveal of the alcove. Vertical 9:16, 8 seconds, one character. No on-screen text, no lettering, no signs."
+  },
+  {
+   "n": 8,
+   "speaker": "lemon",
+   "speaker_name": "ليمون",
+   "line_ar": "ده مش شغل حد من بره.",
+   "characters": [
+    "lemon",
+    "potato"
+   ],
+   "ref_images": [
+    "lemon.png",
+    "potato.png"
+   ],
+   "voice": {
+    "tts_voice": "ar-EG-SalmaNeural",
+    "rate": "+8%",
+    "pitch": "+12Hz",
+    "descriptor": "brisk adult female voice, mid-high, quick and sure of herself"
+   },
+   "scene_logic": "LEMON arrives behind POTATO, so she sees the pots and his hands in the soil at the same moment. Both are lit by the same bulb.",
+   "audio_file": "tilaja_p2_s08_lemon.mp3",
+   "prompt": "LEMON steps up to his shoulder, closed ledger in her hand, and looks from the pots to his face. SETTING, identical in every shot: the back storeroom of a small vegetable shop before sunrise, one narrow concrete room. Left wall: a long steel shelf of sealed metal buckets. Floor: wooden crates and burlap sacks. Middle: a worn wooden work table. Ceiling: one bare bulb on a cord. Far wall: one small high window and a closed steel cold-room door. Back corner: a narrow alcove behind a hanging burlap curtain. Light: cold grey-blue dawn through the high window plus the warm bulb. Nothing else exists here: no rooftop, no yard, no street, no truck in frame, no shop counter, no customers, no second room, no sunlight. <Image 1> is LEMON (yellow lemon head with a pointed top, tall white chef hat, white double-breasted chef jacket and apron, wooden spoon in one hand). <Image 2> is POTATO (round brown potato head with small dark eyes and a warm smile, denim farmer overalls over a cream shirt, straw hat, brown boots). Only these two characters are in the shot, each appears exactly once, no duplicate. Spoken Arabic line (LEMON), lip-sync: \"ده مش شغل حد من بره.\" Voice: brisk adult female voice, mid-high, quick and sure of herself. Two-shot in the alcove, the bulb between them. Vertical 9:16, 8 seconds, two characters. No on-screen text, no lettering, no signs.",
+   "prompt_with_audio": "LEMON steps up to his shoulder, closed ledger in her hand, and looks from the pots to his face. SETTING, identical in every shot: the back storeroom of a small vegetable shop before sunrise, one narrow concrete room. Left wall: a long steel shelf of sealed metal buckets. Floor: wooden crates and burlap sacks. Middle: a worn wooden work table. Ceiling: one bare bulb on a cord. Far wall: one small high window and a closed steel cold-room door. Back corner: a narrow alcove behind a hanging burlap curtain. Light: cold grey-blue dawn through the high window plus the warm bulb. Nothing else exists here: no rooftop, no yard, no street, no truck in frame, no shop counter, no customers, no second room, no sunlight. <Image 1> is LEMON (yellow lemon head with a pointed top, tall white chef hat, white double-breasted chef jacket and apron, wooden spoon in one hand). <Image 2> is POTATO (round brown potato head with small dark eyes and a warm smile, denim farmer overalls over a cream shirt, straw hat, brown boots). Only these two characters are in the shot, each appears exactly once, no duplicate. <Audio 1> is the voice of LEMON. The character speaks exactly in sync with <Audio 1>, no other voice is heard. Line: \"ده مش شغل حد من بره.\" Voice: brisk adult female voice, mid-high, quick and sure of herself. Two-shot in the alcove, the bulb between them. Vertical 9:16, 8 seconds, two characters. No on-screen text, no lettering, no signs."
+  },
+  {
+   "n": 9,
+   "speaker": "potato",
+   "speaker_name": "بطاطس",
+   "line_ar": "جردلك جنب الزرع… ليه؟",
+   "characters": [
+    "potato",
+    "corn"
+   ],
+   "ref_images": [
+    "potato.png",
+    "corn.png"
+   ],
+   "voice": {
+    "tts_voice": "ar-EG-ShakirNeural",
+    "rate": "-3%",
+    "pitch": "-6Hz",
+    "descriptor": "warm adult male voice, low, a little tired, unhurried"
+   },
+   "scene_logic": "POTATO in the alcove with the bucket; CORN at the curtain, three steps away, so she can see the bucket and the pots but not what is behind the water tank.",
+   "audio_file": "tilaja_p2_s09_potato.mp3",
+   "prompt": "POTATO lifts the tin bucket from the floor beside the pots and holds it out toward CORN, who stands in the alcove entrance. SETTING, identical in every shot: the back storeroom of a small vegetable shop before sunrise, one narrow concrete room. Left wall: a long steel shelf of sealed metal buckets. Floor: wooden crates and burlap sacks. Middle: a worn wooden work table. Ceiling: one bare bulb on a cord. Far wall: one small high window and a closed steel cold-room door. Back corner: a narrow alcove behind a hanging burlap curtain. Light: cold grey-blue dawn through the high window plus the warm bulb. Nothing else exists here: no rooftop, no yard, no street, no truck in frame, no shop counter, no customers, no second room, no sunlight. <Image 1> is POTATO (round brown potato head with small dark eyes and a warm smile, denim farmer overalls over a cream shirt, straw hat, brown boots). <Image 2> is CORN (golden corn cob head with green husk leaves and pale tassels, teal hooded jacket, small lute on a strap, brown boots). Only these two characters are in the shot, each appears exactly once, no duplicate. Spoken Arabic line (POTATO), lip-sync: \"جردلك جنب الزرع… ليه؟\" Voice: warm adult male voice, low, a little tired, unhurried. Two-shot, camera between them, the pots in the foreground. Vertical 9:16, 8 seconds, two characters. No on-screen text, no lettering, no signs.",
+   "prompt_with_audio": "POTATO lifts the tin bucket from the floor beside the pots and holds it out toward CORN, who stands in the alcove entrance. SETTING, identical in every shot: the back storeroom of a small vegetable shop before sunrise, one narrow concrete room. Left wall: a long steel shelf of sealed metal buckets. Floor: wooden crates and burlap sacks. Middle: a worn wooden work table. Ceiling: one bare bulb on a cord. Far wall: one small high window and a closed steel cold-room door. Back corner: a narrow alcove behind a hanging burlap curtain. Light: cold grey-blue dawn through the high window plus the warm bulb. Nothing else exists here: no rooftop, no yard, no street, no truck in frame, no shop counter, no customers, no second room, no sunlight. <Image 1> is POTATO (round brown potato head with small dark eyes and a warm smile, denim farmer overalls over a cream shirt, straw hat, brown boots). <Image 2> is CORN (golden corn cob head with green husk leaves and pale tassels, teal hooded jacket, small lute on a strap, brown boots). Only these two characters are in the shot, each appears exactly once, no duplicate. <Audio 1> is the voice of POTATO. The character speaks exactly in sync with <Audio 1>, no other voice is heard. Line: \"جردلك جنب الزرع… ليه؟\" Voice: warm adult male voice, low, a little tired, unhurried. Two-shot, camera between them, the pots in the foreground. Vertical 9:16, 8 seconds, two characters. No on-screen text, no lettering, no signs."
+  },
+  {
+   "n": 10,
+   "speaker": "corn",
+   "speaker_name": "ذرة",
+   "line_ar": "أنا مش حرامية… بصّ وراك!",
+   "characters": [
+    "corn"
+   ],
+   "ref_images": [
+    "corn.png"
+   ],
+   "voice": {
+    "tts_voice": "ar-EG-SalmaNeural",
+    "rate": "+16%",
+    "pitch": "+28Hz",
+    "descriptor": "young female voice, light and quick, nervous energy"
+   },
+   "scene_logic": "CORN facing POTATO. Over his shoulder she sees the staff and the hand; he has his back to it. The hand is the only thing that moves.",
+   "audio_file": "tilaja_p2_s10_corn.mp3",
+   "prompt": "CORN backs toward the door and points past POTATO's shoulder; behind the pots a dark hand holding a carved wooden staff tipped with a purple gem lifts the metal watering can, the owner's face out of frame. SETTING, identical in every shot: the back storeroom of a small vegetable shop before sunrise, one narrow concrete room. Left wall: a long steel shelf of sealed metal buckets. Floor: wooden crates and burlap sacks. Middle: a worn wooden work table. Ceiling: one bare bulb on a cord. Far wall: one small high window and a closed steel cold-room door. Back corner: a narrow alcove behind a hanging burlap curtain. Light: cold grey-blue dawn through the high window plus the warm bulb. Nothing else exists here: no rooftop, no yard, no street, no truck in frame, no shop counter, no customers, no second room, no sunlight. <Image 1> is CORN (golden corn cob head with green husk leaves and pale tassels, teal hooded jacket, small lute on a strap, brown boots). Only this character is in the shot, he appears exactly once, no duplicate. Spoken Arabic line (CORN), lip-sync: \"أنا مش حرامية… بصّ وراك!\" Voice: young female voice, light and quick, nervous energy. Foreground: POTATO's shoulder, out of focus. Focus pulls to the hand behind the pots. Vertical 9:16, 8 seconds, two characters. No on-screen text, no lettering, no signs.",
+   "prompt_with_audio": "CORN backs toward the door and points past POTATO's shoulder; behind the pots a dark hand holding a carved wooden staff tipped with a purple gem lifts the metal watering can, the owner's face out of frame. SETTING, identical in every shot: the back storeroom of a small vegetable shop before sunrise, one narrow concrete room. Left wall: a long steel shelf of sealed metal buckets. Floor: wooden crates and burlap sacks. Middle: a worn wooden work table. Ceiling: one bare bulb on a cord. Far wall: one small high window and a closed steel cold-room door. Back corner: a narrow alcove behind a hanging burlap curtain. Light: cold grey-blue dawn through the high window plus the warm bulb. Nothing else exists here: no rooftop, no yard, no street, no truck in frame, no shop counter, no customers, no second room, no sunlight. <Image 1> is CORN (golden corn cob head with green husk leaves and pale tassels, teal hooded jacket, small lute on a strap, brown boots). Only this character is in the shot, he appears exactly once, no duplicate. <Audio 1> is the voice of CORN. The character speaks exactly in sync with <Audio 1>, no other voice is heard. Line: \"أنا مش حرامية… بصّ وراك!\" Voice: young female voice, light and quick, nervous energy. Foreground: POTATO's shoulder, out of focus. Focus pulls to the hand behind the pots. Vertical 9:16, 8 seconds, two characters. No on-screen text, no lettering, no signs."
+  }
+ ]
+}
