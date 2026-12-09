@@ -1,0 +1,1000 @@
+{
+ "story": "مؤامرة خريطة الصحراء الملعونة",
+ "story_id": "legends_adventure-1796409674",
+ "niche": "legends_adventure",
+ "version": 1,
+ "style": "Pixar-style 3D animated characters (same look as the reference images), epic fantasy world, vertical 9:16, golden desert, ancient Egyptian and Arabian Nights settings, dramatic lighting",
+ "what_changed": [
+  "Three locked settings, word for word identical every time that place appears: the palace hall in daylight, the palace hall at night, the market alley at night. Every scene names its location.",
+  "The thief's rooftop beat is gone, so part 1 uses three locks instead of five, and his motive line moved into the hall at night where the lock already is.",
+  "The market part is set at night, which continues straight from the theft instead of jumping to golden hour with a crowd in frame.",
+  "Every line was in formal Arabic; all of them are rewritten in Egyptian colloquial at six words or fewer.",
+  "Part 3 had no dialogue at all in the handoff; lines are written to the approved beats, nothing in the plot changed.",
+  "Cast cut to one or two characters per scene. Guards are only ever spear tips entering frame, never a third character.",
+  "Fixed voice per character, carried in every prompt."
+ ],
+ "setting_locks": {
+  "palace_day": "LOCATION: THE PALACE HALL IN DAYLIGHT, identical in every shot: one long golden hall with tall carved pillars, a raised throne at the far end, deep red carpets, brass lantern stands, tall arched windows down one side, and tall carved doors at the near end. Everything is plain and unmarked: no writing, no banners with letters, no plaques, no numbers, no inscriptions on the pillars. Light: bright warm morning sun through the arched windows, long light shafts on the carpet. Nothing else exists here: no people in the hall except the characters named in the shot, no tables except one wooden pedestal, no other rooms, no daylight outside the windows.",
+  "palace_night": "LOCATION: THE PALACE HALL AT NIGHT, identical in every shot: the same long golden hall with tall carved pillars, the raised throne at the far end, deep red carpets, brass lantern stands, tall arched windows down one side, and tall carved doors at the near end. Everything is plain and unmarked: no writing, no banners with letters, no plaques, no numbers, no inscriptions on the pillars. Light: low candlelight from the lantern stands plus blue moonlight through the high windows, deep shadows between the pillars. Nothing else exists here: no people in the hall except the characters named in the shot, no guards in frame, no other rooms.",
+  "alley_night": "LOCATION: THE MARKET ALLEY AT NIGHT, identical in every shot: one narrow alley between mud-brick walls, wooden stalls with brass lamps, hanging clay pots, stacked crates, a string of small lanterns overhead, and the palace wall far behind. Everything is plain and unmarked: no signs, no lettering, no numbers, no writing on any surface. Light: warm lantern light from the stalls plus blue moonlight from above. Nothing else exists here: no crowd, no shoppers, no carts, no animals, no other people."
+ },
+ "room_plates": {
+  "palace_day": "plate_palace_day.png",
+  "palace_night": "plate_palace_night.png",
+  "alley_night": "plate_alley_night.png"
+ },
+ "plate_prompts": {
+  "palace_day": "LOCATION: THE PALACE HALL IN DAYLIGHT, identical in every shot: one long golden hall with tall carved pillars, a raised throne at the far end, deep red carpets, brass lantern stands, tall arched windows down one side, and tall carved doors at the near end. Everything is plain and unmarked: no writing, no banners with letters, no plaques, no numbers, no inscriptions on the pillars. Light: bright warm morning sun through the arched windows, long light shafts on the carpet. Nothing else exists here: no people in the hall except the characters named in the shot, no tables except one wooden pedestal, no other rooms, no daylight outside the windows. Empty, no characters, no people, camera locked off at eye height. Vertical 9:16, 8 seconds, no characters. No on-screen text, no lettering, no signs.",
+  "palace_night": "LOCATION: THE PALACE HALL AT NIGHT, identical in every shot: the same long golden hall with tall carved pillars, the raised throne at the far end, deep red carpets, brass lantern stands, tall arched windows down one side, and tall carved doors at the near end. Everything is plain and unmarked: no writing, no banners with letters, no plaques, no numbers, no inscriptions on the pillars. Light: low candlelight from the lantern stands plus blue moonlight through the high windows, deep shadows between the pillars. Nothing else exists here: no people in the hall except the characters named in the shot, no guards in frame, no other rooms. Empty, no characters, no people, camera locked off at eye height. Vertical 9:16, 8 seconds, no characters. No on-screen text, no lettering, no signs.",
+  "alley_night": "LOCATION: THE MARKET ALLEY AT NIGHT, identical in every shot: one narrow alley between mud-brick walls, wooden stalls with brass lamps, hanging clay pots, stacked crates, a string of small lanterns overhead, and the palace wall far behind. Everything is plain and unmarked: no signs, no lettering, no numbers, no writing on any surface. Light: warm lantern light from the stalls plus blue moonlight from above. Nothing else exists here: no crowd, no shoppers, no carts, no animals, no other people. Empty, no characters, no people, camera locked off at eye height. Vertical 9:16, 8 seconds, no characters. No on-screen text, no lettering, no signs."
+ },
+ "rules": {
+  "aspect": "vertical 9:16",
+  "scene_seconds": 8,
+  "cast_per_scene": "one or two characters only",
+  "no_text": "no legible lettering, no signs, no captions burned into the frame",
+  "dialogue": "one speaker per scene, the Arabic line is the lip-sync line unless the speaker is the narrator",
+  "style": "Pixar-style 3D animated characters (same look as the reference images), epic fantasy world, vertical 9:16, golden desert, ancient Egyptian and Arabian Nights settings, dramatic lighting"
+ },
+ "tool_facts": {
+  "images": "up to 6, PNG/JPG/WebP, each one is a reference and NOT a first frame",
+  "audio": "optional MP3/WAV up to 5MB, only the first 15 seconds are used, referenced as <Audio 1>; videos with audio use the Quality queue",
+  "orientation": "Portrait",
+  "voice_control": "none. No voice, accent, gender or pitch setting in the video tool. Voice is either left to the model or supplied as an audio file."
+ },
+ "voice_map": [
+  {
+   "id": "thief",
+   "name": "اللص",
+   "gender": "male",
+   "role": "hero",
+   "voice": "Puck",
+   "look": "cunning young street thief with masked scarf and tiny dagger",
+   "ref": "data/stories/legends_adventure-1796409674/refs/thief.png",
+   "descriptor": "young male voice, quick and low, street-smart",
+   "note": "young male"
+  },
+  {
+   "id": "sultan",
+   "name": "السلطان",
+   "gender": "male",
+   "role": "ally",
+   "voice": "Fenrir",
+   "look": "kind plump sultan with big white jeweled turban and curly beard",
+   "ref": "data/stories/legends_adventure-1796409674/refs/sultan.png",
+   "descriptor": "warm older male voice, low, pleased with himself",
+   "note": "male"
+  },
+  {
+   "id": "vizier",
+   "name": "الوزير",
+   "gender": "male",
+   "role": "villain",
+   "voice": "Charon",
+   "look": "scheming thin vizier with tall teal hat and pointed beard",
+   "ref": "data/stories/legends_adventure-1796409674/refs/vizier.png",
+   "descriptor": "deep silky male voice, slow and smooth",
+   "note": "deep male"
+  },
+  {
+   "id": "merchant",
+   "name": "التاجر",
+   "gender": "male",
+   "role": "ally",
+   "voice": "Orus",
+   "look": "cheerful merchant with striped robe and bag of coins",
+   "ref": "data/stories/legends_adventure-1796409674/refs/merchant.png",
+   "descriptor": "male voice, mid, fast and nervous",
+   "note": "male"
+  },
+  {
+   "id": "narrator",
+   "name": "narrator",
+   "gender": "male",
+   "voice": "Iapetus",
+   "descriptor": "calm clear male voice, slow storytelling pace",
+   "note": "voice-over only, never on screen"
+  }
+ ],
+ "parts": [
+  {
+   "n": 1,
+   "title_ar": "الخريطة",
+   "scene_seconds": 8,
+   "runtime_seconds": 80,
+   "locations_used": [
+    "alley_night",
+    "palace_day",
+    "palace_night"
+   ],
+   "scene_logic_walk": [
+    {
+     "n": 1,
+     "location": "PALACE_DAY",
+     "logic": "VIZIER and SULTAN at the throne. Both can see the parchment; the thief is not in frame."
+    },
+    {
+     "n": 2,
+     "location": "PALACE_DAY",
+     "logic": "Both at the throne. Both can see the parchment; nobody else is in the hall."
+    },
+    {
+     "n": 3,
+     "location": "PALACE_DAY",
+     "logic": "SULTAN on the throne, VIZIER standing before it. Both can see the parchment on the sultan's knee."
+    },
+    {
+     "n": 4,
+     "location": "PALACE_DAY",
+     "logic": "THIEF behind the drape, SULTAN at the throne. The thief can see the parchment; the sultan cannot see him."
+    },
+    {
+     "n": 5,
+     "location": "PALACE_NIGHT",
+     "logic": "THIEF alone in the dark hall. The pedestal with the parchment is a few steps away; no guards are in frame."
+    },
+    {
+     "n": 6,
+     "location": "PALACE_NIGHT",
+     "logic": "THIEF alone at the pedestal. He can see the parchment; the tall doors are behind him."
+    },
+    {
+     "n": 7,
+     "location": "PALACE_NIGHT",
+     "logic": "THIEF alone, running for the doors. The throne is empty behind him."
+    },
+    {
+     "n": 8,
+     "location": "ALLEY_NIGHT",
+     "logic": "THIEF alone in the alley. The lantern is above him; the palace wall is behind him."
+    },
+    {
+     "n": 9,
+     "location": "ALLEY_NIGHT",
+     "logic": "THIEF alone, the map open in both hands."
+    },
+    {
+     "n": 10,
+     "location": "ALLEY_NIGHT",
+     "logic": "THIEF alone. He has seen the symbols; nobody else is in the alley."
+    }
+   ],
+   "scenes": [
+    {
+     "n": 1,
+     "location": "PALACE_DAY",
+     "speaker": "narrator",
+     "speaker_name": "narrator",
+     "line_ar": "الوزير بيحيك فخ… والسلطان مش شايف.",
+     "characters": [
+      "sultan",
+      "vizier"
+     ],
+     "ref_images": [
+      "data/stories/legends_adventure-1796409674/refs/sultan.png",
+      "data/stories/legends_adventure-1796409674/refs/vizier.png",
+      "plate_palace_day.png"
+     ],
+     "voice": {
+      "name": "Iapetus",
+      "gender": "male",
+      "descriptor": "calm clear male voice, slow storytelling pace"
+     },
+     "scene_logic": "VIZIER and SULTAN at the throne. Both can see the parchment; the thief is not in frame.",
+     "prompt": "VIZIER leans toward the SULTAN on the throne, unrolling a yellowed parchment; the sultan's jeweled turban catches the window light. LOCATION: THE PALACE HALL IN DAYLIGHT, identical in every shot: one long golden hall with tall carved pillars, a raised throne at the far end, deep red carpets, brass lantern stands, tall arched windows down one side, and tall carved doors at the near end. Everything is plain and unmarked: no writing, no banners with letters, no plaques, no numbers, no inscriptions on the pillars. Light: bright warm morning sun through the arched windows, long light shafts on the carpet. Nothing else exists here: no people in the hall except the characters named in the shot, no tables except one wooden pedestal, no other rooms, no daylight outside the windows. <Image 1> is SULTAN (kind plump sultan with big white jeweled turban and curly beard). <Image 2> is VIZIER (scheming thin vizier with tall teal hat and pointed beard). <Image 3> is the empty room only: copy the place, the props and the light from it, take no characters from it. Only these two characters are in the shot, each appears exactly once, no duplicate. Narrator voice-over, nobody on screen speaks and no lips move: \"الوزير بيحيك فخ… والسلطان مش شايف.\" Voice: calm clear male voice, slow storytelling pace. Medium shot from the side of the throne, the vizier's face half in shadow. Vertical 9:16, 8 seconds, two characters. No on-screen text, no lettering, no signs.",
+     "prompt_with_audio": "VIZIER leans toward the SULTAN on the throne, unrolling a yellowed parchment; the sultan's jeweled turban catches the window light. LOCATION: THE PALACE HALL IN DAYLIGHT, identical in every shot: one long golden hall with tall carved pillars, a raised throne at the far end, deep red carpets, brass lantern stands, tall arched windows down one side, and tall carved doors at the near end. Everything is plain and unmarked: no writing, no banners with letters, no plaques, no numbers, no inscriptions on the pillars. Light: bright warm morning sun through the arched windows, long light shafts on the carpet. Nothing else exists here: no people in the hall except the characters named in the shot, no tables except one wooden pedestal, no other rooms, no daylight outside the windows. <Image 1> is SULTAN (kind plump sultan with big white jeweled turban and curly beard). <Image 2> is VIZIER (scheming thin vizier with tall teal hat and pointed beard). <Image 3> is the empty room only: copy the place, the props and the light from it, take no characters from it. Only these two characters are in the shot, each appears exactly once, no duplicate. <Audio 1> is a narrator voice-over. Nobody on screen speaks and no lips move. Narration: \"الوزير بيحيك فخ… والسلطان مش شايف.\" Voice: calm clear male voice, slow storytelling pace. Medium shot from the side of the throne, the vizier's face half in shadow. Vertical 9:16, 8 seconds, two characters. No on-screen text, no lettering, no signs."
+    },
+    {
+     "n": 2,
+     "location": "PALACE_DAY",
+     "speaker": "vizier",
+     "speaker_name": "الوزير",
+     "line_ar": "يا مولاي… خريطة لكنز في الصحرا.",
+     "characters": [
+      "sultan",
+      "vizier"
+     ],
+     "ref_images": [
+      "data/stories/legends_adventure-1796409674/refs/sultan.png",
+      "data/stories/legends_adventure-1796409674/refs/vizier.png",
+      "plate_palace_day.png"
+     ],
+     "voice": {
+      "name": "Charon",
+      "gender": "male",
+      "descriptor": "deep silky male voice, slow and smooth"
+     },
+     "scene_logic": "Both at the throne. Both can see the parchment; nobody else is in the hall.",
+     "prompt": "VIZIER holds the old parchment open in front of the SULTAN with both hands and taps one corner of it. LOCATION: THE PALACE HALL IN DAYLIGHT, identical in every shot: one long golden hall with tall carved pillars, a raised throne at the far end, deep red carpets, brass lantern stands, tall arched windows down one side, and tall carved doors at the near end. Everything is plain and unmarked: no writing, no banners with letters, no plaques, no numbers, no inscriptions on the pillars. Light: bright warm morning sun through the arched windows, long light shafts on the carpet. Nothing else exists here: no people in the hall except the characters named in the shot, no tables except one wooden pedestal, no other rooms, no daylight outside the windows. <Image 1> is SULTAN (kind plump sultan with big white jeweled turban and curly beard). <Image 2> is VIZIER (scheming thin vizier with tall teal hat and pointed beard). <Image 3> is the empty room only: copy the place, the props and the light from it, take no characters from it. Only these two characters are in the shot, each appears exactly once, no duplicate. Spoken Arabic line (VIZIER), lip-sync: \"يا مولاي… خريطة لكنز في الصحرا.\" Voice: deep silky male voice, slow and smooth. Close two-shot over the parchment. Vertical 9:16, 8 seconds, two characters. No on-screen text, no lettering, no signs.",
+     "prompt_with_audio": "VIZIER holds the old parchment open in front of the SULTAN with both hands and taps one corner of it. LOCATION: THE PALACE HALL IN DAYLIGHT, identical in every shot: one long golden hall with tall carved pillars, a raised throne at the far end, deep red carpets, brass lantern stands, tall arched windows down one side, and tall carved doors at the near end. Everything is plain and unmarked: no writing, no banners with letters, no plaques, no numbers, no inscriptions on the pillars. Light: bright warm morning sun through the arched windows, long light shafts on the carpet. Nothing else exists here: no people in the hall except the characters named in the shot, no tables except one wooden pedestal, no other rooms, no daylight outside the windows. <Image 1> is SULTAN (kind plump sultan with big white jeweled turban and curly beard). <Image 2> is VIZIER (scheming thin vizier with tall teal hat and pointed beard). <Image 3> is the empty room only: copy the place, the props and the light from it, take no characters from it. Only these two characters are in the shot, each appears exactly once, no duplicate. <Audio 1> is the voice of VIZIER. The character speaks exactly in sync with <Audio 1>, no other voice is heard. Line: \"يا مولاي… خريطة لكنز في الصحرا.\" Voice: deep silky male voice, slow and smooth. Close two-shot over the parchment. Vertical 9:16, 8 seconds, two characters. No on-screen text, no lettering, no signs."
+    },
+    {
+     "n": 3,
+     "location": "PALACE_DAY",
+     "speaker": "sultan",
+     "speaker_name": "السلطان",
+     "line_ar": "الرحلة بكرة… إنت حكيم يا وزيري.",
+     "characters": [
+      "sultan",
+      "vizier"
+     ],
+     "ref_images": [
+      "data/stories/legends_adventure-1796409674/refs/sultan.png",
+      "data/stories/legends_adventure-1796409674/refs/vizier.png",
+      "plate_palace_day.png"
+     ],
+     "voice": {
+      "name": "Fenrir",
+      "gender": "male",
+      "descriptor": "warm older male voice, low, pleased with himself"
+     },
+     "scene_logic": "SULTAN on the throne, VIZIER standing before it. Both can see the parchment on the sultan's knee.",
+     "prompt": "SULTAN taps the parchment and leans back on the throne, grinning; VIZIER bows and hides a smile. LOCATION: THE PALACE HALL IN DAYLIGHT, identical in every shot: one long golden hall with tall carved pillars, a raised throne at the far end, deep red carpets, brass lantern stands, tall arched windows down one side, and tall carved doors at the near end. Everything is plain and unmarked: no writing, no banners with letters, no plaques, no numbers, no inscriptions on the pillars. Light: bright warm morning sun through the arched windows, long light shafts on the carpet. Nothing else exists here: no people in the hall except the characters named in the shot, no tables except one wooden pedestal, no other rooms, no daylight outside the windows. <Image 1> is SULTAN (kind plump sultan with big white jeweled turban and curly beard). <Image 2> is VIZIER (scheming thin vizier with tall teal hat and pointed beard). <Image 3> is the empty room only: copy the place, the props and the light from it, take no characters from it. Only these two characters are in the shot, each appears exactly once, no duplicate. Spoken Arabic line (SULTAN), lip-sync: \"الرحلة بكرة… إنت حكيم يا وزيري.\" Voice: warm older male voice, low, pleased with himself. Medium shot, the sultan on the throne, the vizier small in front of him. Vertical 9:16, 8 seconds, two characters. No on-screen text, no lettering, no signs.",
+     "prompt_with_audio": "SULTAN taps the parchment and leans back on the throne, grinning; VIZIER bows and hides a smile. LOCATION: THE PALACE HALL IN DAYLIGHT, identical in every shot: one long golden hall with tall carved pillars, a raised throne at the far end, deep red carpets, brass lantern stands, tall arched windows down one side, and tall carved doors at the near end. Everything is plain and unmarked: no writing, no banners with letters, no plaques, no numbers, no inscriptions on the pillars. Light: bright warm morning sun through the arched windows, long light shafts on the carpet. Nothing else exists here: no people in the hall except the characters named in the shot, no tables except one wooden pedestal, no other rooms, no daylight outside the windows. <Image 1> is SULTAN (kind plump sultan with big white jeweled turban and curly beard). <Image 2> is VIZIER (scheming thin vizier with tall teal hat and pointed beard). <Image 3> is the empty room only: copy the place, the props and the light from it, take no characters from it. Only these two characters are in the shot, each appears exactly once, no duplicate. <Audio 1> is the voice of SULTAN. The character speaks exactly in sync with <Audio 1>, no other voice is heard. Line: \"الرحلة بكرة… إنت حكيم يا وزيري.\" Voice: warm older male voice, low, pleased with himself. Medium shot, the sultan on the throne, the vizier small in front of him. Vertical 9:16, 8 seconds, two characters. No on-screen text, no lettering, no signs."
+    },
+    {
+     "n": 4,
+     "location": "PALACE_DAY",
+     "speaker": "thief",
+     "speaker_name": "اللص",
+     "line_ar": "أنا هاخد الخريطة قبل السلطان.",
+     "characters": [
+      "thief",
+      "sultan"
+     ],
+     "ref_images": [
+      "data/stories/legends_adventure-1796409674/refs/thief.png",
+      "data/stories/legends_adventure-1796409674/refs/sultan.png",
+      "plate_palace_day.png"
+     ],
+     "voice": {
+      "name": "Puck",
+      "gender": "male",
+      "descriptor": "young male voice, quick and low, street-smart"
+     },
+     "scene_logic": "THIEF behind the drape, SULTAN at the throne. The thief can see the parchment; the sultan cannot see him.",
+     "prompt": "From behind a heavy velvet drape at the edge of the hall, THIEF watches the SULTAN turn the parchment over in his hands. LOCATION: THE PALACE HALL IN DAYLIGHT, identical in every shot: one long golden hall with tall carved pillars, a raised throne at the far end, deep red carpets, brass lantern stands, tall arched windows down one side, and tall carved doors at the near end. Everything is plain and unmarked: no writing, no banners with letters, no plaques, no numbers, no inscriptions on the pillars. Light: bright warm morning sun through the arched windows, long light shafts on the carpet. Nothing else exists here: no people in the hall except the characters named in the shot, no tables except one wooden pedestal, no other rooms, no daylight outside the windows. <Image 1> is THIEF (cunning young street thief with masked scarf and tiny dagger). <Image 2> is SULTAN (kind plump sultan with big white jeweled turban and curly beard). <Image 3> is the empty room only: copy the place, the props and the light from it, take no characters from it. Only these two characters are in the shot, each appears exactly once, no duplicate. Spoken Arabic line (THIEF), lip-sync: \"أنا هاخد الخريطة قبل السلطان.\" Voice: young male voice, quick and low, street-smart. Medium shot from behind the drape, the thief's masked face in the gap, the sultan soft beyond. Vertical 9:16, 8 seconds, two characters. No on-screen text, no lettering, no signs.",
+     "prompt_with_audio": "From behind a heavy velvet drape at the edge of the hall, THIEF watches the SULTAN turn the parchment over in his hands. LOCATION: THE PALACE HALL IN DAYLIGHT, identical in every shot: one long golden hall with tall carved pillars, a raised throne at the far end, deep red carpets, brass lantern stands, tall arched windows down one side, and tall carved doors at the near end. Everything is plain and unmarked: no writing, no banners with letters, no plaques, no numbers, no inscriptions on the pillars. Light: bright warm morning sun through the arched windows, long light shafts on the carpet. Nothing else exists here: no people in the hall except the characters named in the shot, no tables except one wooden pedestal, no other rooms, no daylight outside the windows. <Image 1> is THIEF (cunning young street thief with masked scarf and tiny dagger). <Image 2> is SULTAN (kind plump sultan with big white jeweled turban and curly beard). <Image 3> is the empty room only: copy the place, the props and the light from it, take no characters from it. Only these two characters are in the shot, each appears exactly once, no duplicate. <Audio 1> is the voice of THIEF. The character speaks exactly in sync with <Audio 1>, no other voice is heard. Line: \"أنا هاخد الخريطة قبل السلطان.\" Voice: young male voice, quick and low, street-smart. Medium shot from behind the drape, the thief's masked face in the gap, the sultan soft beyond. Vertical 9:16, 8 seconds, two characters. No on-screen text, no lettering, no signs."
+    },
+    {
+     "n": 5,
+     "location": "PALACE_NIGHT",
+     "speaker": "thief",
+     "speaker_name": "اللص",
+     "line_ar": "السلطان واثق فيه… وأنا مش واثق.",
+     "characters": [
+      "thief"
+     ],
+     "ref_images": [
+      "data/stories/legends_adventure-1796409674/refs/thief.png",
+      "plate_palace_night.png"
+     ],
+     "voice": {
+      "name": "Puck",
+      "gender": "male",
+      "descriptor": "young male voice, quick and low, street-smart"
+     },
+     "scene_logic": "THIEF alone in the dark hall. The pedestal with the parchment is a few steps away; no guards are in frame.",
+     "prompt": "THIEF crouches in the dark hall behind a pillar while moonlight cuts through the high windows. LOCATION: THE PALACE HALL AT NIGHT, identical in every shot: the same long golden hall with tall carved pillars, the raised throne at the far end, deep red carpets, brass lantern stands, tall arched windows down one side, and tall carved doors at the near end. Everything is plain and unmarked: no writing, no banners with letters, no plaques, no numbers, no inscriptions on the pillars. Light: low candlelight from the lantern stands plus blue moonlight through the high windows, deep shadows between the pillars. Nothing else exists here: no people in the hall except the characters named in the shot, no guards in frame, no other rooms. <Image 1> is THIEF (cunning young street thief with masked scarf and tiny dagger). <Image 2> is the empty room only: copy the place, the props and the light from it, take no characters from it. Only this character is in the shot, he appears exactly once, no duplicate. Spoken Arabic line (THIEF), lip-sync: \"السلطان واثق فيه… وأنا مش واثق.\" Voice: young male voice, quick and low, street-smart. Low shot, the thief's face half lit by the moon. Vertical 9:16, 8 seconds, one character. No on-screen text, no lettering, no signs.",
+     "prompt_with_audio": "THIEF crouches in the dark hall behind a pillar while moonlight cuts through the high windows. LOCATION: THE PALACE HALL AT NIGHT, identical in every shot: the same long golden hall with tall carved pillars, the raised throne at the far end, deep red carpets, brass lantern stands, tall arched windows down one side, and tall carved doors at the near end. Everything is plain and unmarked: no writing, no banners with letters, no plaques, no numbers, no inscriptions on the pillars. Light: low candlelight from the lantern stands plus blue moonlight through the high windows, deep shadows between the pillars. Nothing else exists here: no people in the hall except the characters named in the shot, no guards in frame, no other rooms. <Image 1> is THIEF (cunning young street thief with masked scarf and tiny dagger). <Image 2> is the empty room only: copy the place, the props and the light from it, take no characters from it. Only this character is in the shot, he appears exactly once, no duplicate. <Audio 1> is the voice of THIEF. The character speaks exactly in sync with <Audio 1>, no other voice is heard. Line: \"السلطان واثق فيه… وأنا مش واثق.\" Voice: young male voice, quick and low, street-smart. Low shot, the thief's face half lit by the moon. Vertical 9:16, 8 seconds, one character. No on-screen text, no lettering, no signs."
+    },
+    {
+     "n": 6,
+     "location": "PALACE_NIGHT",
+     "speaker": "thief",
+     "speaker_name": "اللص",
+     "line_ar": "الخريطة على الطاولة… والحراس مشّوا.",
+     "characters": [
+      "thief"
+     ],
+     "ref_images": [
+      "data/stories/legends_adventure-1796409674/refs/thief.png",
+      "plate_palace_night.png"
+     ],
+     "voice": {
+      "name": "Puck",
+      "gender": "male",
+      "descriptor": "young male voice, quick and low, street-smart"
+     },
+     "scene_logic": "THIEF alone at the pedestal. He can see the parchment; the tall doors are behind him.",
+     "prompt": "THIEF creeps to the wooden pedestal where the parchment lies and reaches for it. LOCATION: THE PALACE HALL AT NIGHT, identical in every shot: the same long golden hall with tall carved pillars, the raised throne at the far end, deep red carpets, brass lantern stands, tall arched windows down one side, and tall carved doors at the near end. Everything is plain and unmarked: no writing, no banners with letters, no plaques, no numbers, no inscriptions on the pillars. Light: low candlelight from the lantern stands plus blue moonlight through the high windows, deep shadows between the pillars. Nothing else exists here: no people in the hall except the characters named in the shot, no guards in frame, no other rooms. <Image 1> is THIEF (cunning young street thief with masked scarf and tiny dagger). <Image 2> is the empty room only: copy the place, the props and the light from it, take no characters from it. Only this character is in the shot, he appears exactly once, no duplicate. Spoken Arabic line (THIEF), lip-sync: \"الخريطة على الطاولة… والحراس مشّوا.\" Voice: young male voice, quick and low, street-smart. Medium shot tracking his hand toward the scroll. Vertical 9:16, 8 seconds, one character. No on-screen text, no lettering, no signs.",
+     "prompt_with_audio": "THIEF creeps to the wooden pedestal where the parchment lies and reaches for it. LOCATION: THE PALACE HALL AT NIGHT, identical in every shot: the same long golden hall with tall carved pillars, the raised throne at the far end, deep red carpets, brass lantern stands, tall arched windows down one side, and tall carved doors at the near end. Everything is plain and unmarked: no writing, no banners with letters, no plaques, no numbers, no inscriptions on the pillars. Light: low candlelight from the lantern stands plus blue moonlight through the high windows, deep shadows between the pillars. Nothing else exists here: no people in the hall except the characters named in the shot, no guards in frame, no other rooms. <Image 1> is THIEF (cunning young street thief with masked scarf and tiny dagger). <Image 2> is the empty room only: copy the place, the props and the light from it, take no characters from it. Only this character is in the shot, he appears exactly once, no duplicate. <Audio 1> is the voice of THIEF. The character speaks exactly in sync with <Audio 1>, no other voice is heard. Line: \"الخريطة على الطاولة… والحراس مشّوا.\" Voice: young male voice, quick and low, street-smart. Medium shot tracking his hand toward the scroll. Vertical 9:16, 8 seconds, one character. No on-screen text, no lettering, no signs."
+    },
+    {
+     "n": 7,
+     "location": "PALACE_NIGHT",
+     "speaker": "thief",
+     "speaker_name": "اللص",
+     "line_ar": "الخريطة معايا… خلاص.",
+     "characters": [
+      "thief"
+     ],
+     "ref_images": [
+      "data/stories/legends_adventure-1796409674/refs/thief.png",
+      "plate_palace_night.png"
+     ],
+     "voice": {
+      "name": "Puck",
+      "gender": "male",
+      "descriptor": "young male voice, quick and low, street-smart"
+     },
+     "scene_logic": "THIEF alone, running for the doors. The throne is empty behind him.",
+     "prompt": "THIEF clutches the scroll to his chest and runs for the tall doors. LOCATION: THE PALACE HALL AT NIGHT, identical in every shot: the same long golden hall with tall carved pillars, the raised throne at the far end, deep red carpets, brass lantern stands, tall arched windows down one side, and tall carved doors at the near end. Everything is plain and unmarked: no writing, no banners with letters, no plaques, no numbers, no inscriptions on the pillars. Light: low candlelight from the lantern stands plus blue moonlight through the high windows, deep shadows between the pillars. Nothing else exists here: no people in the hall except the characters named in the shot, no guards in frame, no other rooms. <Image 1> is THIEF (cunning young street thief with masked scarf and tiny dagger). <Image 2> is the empty room only: copy the place, the props and the light from it, take no characters from it. Only this character is in the shot, he appears exactly once, no duplicate. Spoken Arabic line (THIEF), lip-sync: \"الخريطة معايا… خلاص.\" Voice: young male voice, quick and low, street-smart. Wide shot, his long shadow on the stone floor. Vertical 9:16, 8 seconds, one character. No on-screen text, no lettering, no signs.",
+     "prompt_with_audio": "THIEF clutches the scroll to his chest and runs for the tall doors. LOCATION: THE PALACE HALL AT NIGHT, identical in every shot: the same long golden hall with tall carved pillars, the raised throne at the far end, deep red carpets, brass lantern stands, tall arched windows down one side, and tall carved doors at the near end. Everything is plain and unmarked: no writing, no banners with letters, no plaques, no numbers, no inscriptions on the pillars. Light: low candlelight from the lantern stands plus blue moonlight through the high windows, deep shadows between the pillars. Nothing else exists here: no people in the hall except the characters named in the shot, no guards in frame, no other rooms. <Image 1> is THIEF (cunning young street thief with masked scarf and tiny dagger). <Image 2> is the empty room only: copy the place, the props and the light from it, take no characters from it. Only this character is in the shot, he appears exactly once, no duplicate. <Audio 1> is the voice of THIEF. The character speaks exactly in sync with <Audio 1>, no other voice is heard. Line: \"الخريطة معايا… خلاص.\" Voice: young male voice, quick and low, street-smart. Wide shot, his long shadow on the stone floor. Vertical 9:16, 8 seconds, one character. No on-screen text, no lettering, no signs."
+    },
+    {
+     "n": 8,
+     "location": "ALLEY_NIGHT",
+     "speaker": "thief",
+     "speaker_name": "اللص",
+     "line_ar": "إيه الرموز دي… بتنوّر؟",
+     "characters": [
+      "thief"
+     ],
+     "ref_images": [
+      "data/stories/legends_adventure-1796409674/refs/thief.png",
+      "plate_alley_night.png"
+     ],
+     "voice": {
+      "name": "Puck",
+      "gender": "male",
+      "descriptor": "young male voice, quick and low, street-smart"
+     },
+     "scene_logic": "THIEF alone in the alley. The lantern is above him; the palace wall is behind him.",
+     "prompt": "In the alley THIEF stops under a hanging lantern and opens the parchment; pale symbols glow along its edges. LOCATION: THE MARKET ALLEY AT NIGHT, identical in every shot: one narrow alley between mud-brick walls, wooden stalls with brass lamps, hanging clay pots, stacked crates, a string of small lanterns overhead, and the palace wall far behind. Everything is plain and unmarked: no signs, no lettering, no numbers, no writing on any surface. Light: warm lantern light from the stalls plus blue moonlight from above. Nothing else exists here: no crowd, no shoppers, no carts, no animals, no other people. <Image 1> is THIEF (cunning young street thief with masked scarf and tiny dagger). <Image 2> is the empty room only: copy the place, the props and the light from it, take no characters from it. Only this character is in the shot, he appears exactly once, no duplicate. Spoken Arabic line (THIEF), lip-sync: \"إيه الرموز دي… بتنوّر؟\" Voice: young male voice, quick and low, street-smart. Close on the map in his hands, then tilt up to his face. Vertical 9:16, 8 seconds, one character. No on-screen text, no lettering, no signs.",
+     "prompt_with_audio": "In the alley THIEF stops under a hanging lantern and opens the parchment; pale symbols glow along its edges. LOCATION: THE MARKET ALLEY AT NIGHT, identical in every shot: one narrow alley between mud-brick walls, wooden stalls with brass lamps, hanging clay pots, stacked crates, a string of small lanterns overhead, and the palace wall far behind. Everything is plain and unmarked: no signs, no lettering, no numbers, no writing on any surface. Light: warm lantern light from the stalls plus blue moonlight from above. Nothing else exists here: no crowd, no shoppers, no carts, no animals, no other people. <Image 1> is THIEF (cunning young street thief with masked scarf and tiny dagger). <Image 2> is the empty room only: copy the place, the props and the light from it, take no characters from it. Only this character is in the shot, he appears exactly once, no duplicate. <Audio 1> is the voice of THIEF. The character speaks exactly in sync with <Audio 1>, no other voice is heard. Line: \"إيه الرموز دي… بتنوّر؟\" Voice: young male voice, quick and low, street-smart. Close on the map in his hands, then tilt up to his face. Vertical 9:16, 8 seconds, one character. No on-screen text, no lettering, no signs."
+    },
+    {
+     "n": 9,
+     "location": "ALLEY_NIGHT",
+     "speaker": "thief",
+     "speaker_name": "اللص",
+     "line_ar": "دي مش خريطة كنز…",
+     "characters": [
+      "thief"
+     ],
+     "ref_images": [
+      "data/stories/legends_adventure-1796409674/refs/thief.png",
+      "plate_alley_night.png"
+     ],
+     "voice": {
+      "name": "Puck",
+      "gender": "male",
+      "descriptor": "young male voice, quick and low, street-smart"
+     },
+     "scene_logic": "THIEF alone, the map open in both hands.",
+     "prompt": "THIEF tilts the parchment and the glowing symbols spread further; his hands tremble. LOCATION: THE MARKET ALLEY AT NIGHT, identical in every shot: one narrow alley between mud-brick walls, wooden stalls with brass lamps, hanging clay pots, stacked crates, a string of small lanterns overhead, and the palace wall far behind. Everything is plain and unmarked: no signs, no lettering, no numbers, no writing on any surface. Light: warm lantern light from the stalls plus blue moonlight from above. Nothing else exists here: no crowd, no shoppers, no carts, no animals, no other people. <Image 1> is THIEF (cunning young street thief with masked scarf and tiny dagger). <Image 2> is the empty room only: copy the place, the props and the light from it, take no characters from it. Only this character is in the shot, he appears exactly once, no duplicate. Spoken Arabic line (THIEF), lip-sync: \"دي مش خريطة كنز…\" Voice: young male voice, quick and low, street-smart. Macro shot on the glowing ink. Vertical 9:16, 8 seconds, one character. No on-screen text, no lettering, no signs.",
+     "prompt_with_audio": "THIEF tilts the parchment and the glowing symbols spread further; his hands tremble. LOCATION: THE MARKET ALLEY AT NIGHT, identical in every shot: one narrow alley between mud-brick walls, wooden stalls with brass lamps, hanging clay pots, stacked crates, a string of small lanterns overhead, and the palace wall far behind. Everything is plain and unmarked: no signs, no lettering, no numbers, no writing on any surface. Light: warm lantern light from the stalls plus blue moonlight from above. Nothing else exists here: no crowd, no shoppers, no carts, no animals, no other people. <Image 1> is THIEF (cunning young street thief with masked scarf and tiny dagger). <Image 2> is the empty room only: copy the place, the props and the light from it, take no characters from it. Only this character is in the shot, he appears exactly once, no duplicate. <Audio 1> is the voice of THIEF. The character speaks exactly in sync with <Audio 1>, no other voice is heard. Line: \"دي مش خريطة كنز…\" Voice: young male voice, quick and low, street-smart. Macro shot on the glowing ink. Vertical 9:16, 8 seconds, one character. No on-screen text, no lettering, no signs."
+    },
+    {
+     "n": 10,
+     "location": "ALLEY_NIGHT",
+     "speaker": "thief",
+     "speaker_name": "اللص",
+     "line_ar": "هي دي فخ؟",
+     "characters": [
+      "thief"
+     ],
+     "ref_images": [
+      "data/stories/legends_adventure-1796409674/refs/thief.png",
+      "plate_alley_night.png"
+     ],
+     "voice": {
+      "name": "Puck",
+      "gender": "male",
+      "descriptor": "young male voice, quick and low, street-smart"
+     },
+     "scene_logic": "THIEF alone. He has seen the symbols; nobody else is in the alley.",
+     "prompt": "THIEF looks up from the map with wide eyes. LOCATION: THE MARKET ALLEY AT NIGHT, identical in every shot: one narrow alley between mud-brick walls, wooden stalls with brass lamps, hanging clay pots, stacked crates, a string of small lanterns overhead, and the palace wall far behind. Everything is plain and unmarked: no signs, no lettering, no numbers, no writing on any surface. Light: warm lantern light from the stalls plus blue moonlight from above. Nothing else exists here: no crowd, no shoppers, no carts, no animals, no other people. <Image 1> is THIEF (cunning young street thief with masked scarf and tiny dagger). <Image 2> is the empty room only: copy the place, the props and the light from it, take no characters from it. Only this character is in the shot, he appears exactly once, no duplicate. Spoken Arabic line (THIEF), lip-sync: \"هي دي فخ؟\" Voice: young male voice, quick and low, street-smart. Push in on his face, the map sharp in the foreground. Vertical 9:16, 8 seconds, one character. No on-screen text, no lettering, no signs.",
+     "prompt_with_audio": "THIEF looks up from the map with wide eyes. LOCATION: THE MARKET ALLEY AT NIGHT, identical in every shot: one narrow alley between mud-brick walls, wooden stalls with brass lamps, hanging clay pots, stacked crates, a string of small lanterns overhead, and the palace wall far behind. Everything is plain and unmarked: no signs, no lettering, no numbers, no writing on any surface. Light: warm lantern light from the stalls plus blue moonlight from above. Nothing else exists here: no crowd, no shoppers, no carts, no animals, no other people. <Image 1> is THIEF (cunning young street thief with masked scarf and tiny dagger). <Image 2> is the empty room only: copy the place, the props and the light from it, take no characters from it. Only this character is in the shot, he appears exactly once, no duplicate. <Audio 1> is the voice of THIEF. The character speaks exactly in sync with <Audio 1>, no other voice is heard. Line: \"هي دي فخ؟\" Voice: young male voice, quick and low, street-smart. Push in on his face, the map sharp in the foreground. Vertical 9:16, 8 seconds, one character. No on-screen text, no lettering, no signs."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title_ar": "السوق",
+   "scene_seconds": 8,
+   "runtime_seconds": 80,
+   "locations_used": [
+    "alley_night"
+   ],
+   "scene_logic_walk": [
+    {
+     "n": 1,
+     "location": "ALLEY_NIGHT",
+     "logic": "THIEF and MERCHANT at the stall. Both can see the map; the alley mouth is behind the merchant."
+    },
+    {
+     "n": 2,
+     "location": "ALLEY_NIGHT",
+     "logic": "Both at the stall. Both can see the map; nobody else is in the alley."
+    },
+    {
+     "n": 3,
+     "location": "ALLEY_NIGHT",
+     "logic": "MERCHANT stepping back, THIEF holding the map out. Both can see the map."
+    },
+    {
+     "n": 4,
+     "location": "ALLEY_NIGHT",
+     "logic": "Both facing each other at the stall. Both can see the map and the alley mouth."
+    },
+    {
+     "n": 5,
+     "location": "ALLEY_NIGHT",
+     "logic": "Both bent over the map. Both can see the ink mark."
+    },
+    {
+     "n": 6,
+     "location": "ALLEY_NIGHT",
+     "logic": "Both on their feet. Both can see the alley mouth; the palace wall is behind it."
+    },
+    {
+     "n": 7,
+     "location": "ALLEY_NIGHT",
+     "logic": "Both standing still. Both can hear the alley mouth; nobody is in frame there yet."
+    },
+    {
+     "n": 8,
+     "location": "ALLEY_NIGHT",
+     "logic": "Both in the middle of the alley. Both can see the spear tips at each end."
+    },
+    {
+     "n": 9,
+     "location": "ALLEY_NIGHT",
+     "logic": "Both backed against the crates. Both can see the spear tips closing in."
+    },
+    {
+     "n": 10,
+     "location": "ALLEY_NIGHT",
+     "logic": "Both in the centre of the alley, trapped. The way out at both ends is blocked."
+    }
+   ],
+   "scenes": [
+    {
+     "n": 1,
+     "location": "ALLEY_NIGHT",
+     "speaker": "narrator",
+     "speaker_name": "narrator",
+     "line_ar": "الرموز دي… نداء للموت.",
+     "characters": [
+      "thief",
+      "merchant"
+     ],
+     "ref_images": [
+      "data/stories/legends_adventure-1796409674/refs/thief.png",
+      "data/stories/legends_adventure-1796409674/refs/merchant.png",
+      "plate_alley_night.png"
+     ],
+     "voice": {
+      "name": "Iapetus",
+      "gender": "male",
+      "descriptor": "calm clear male voice, slow storytelling pace"
+     },
+     "scene_logic": "THIEF and MERCHANT at the stall. Both can see the map; the alley mouth is behind the merchant.",
+     "prompt": "MERCHANT leans in over THIEF's shoulder as red symbols pulse on the parchment; the thief's hands tremble. LOCATION: THE MARKET ALLEY AT NIGHT, identical in every shot: one narrow alley between mud-brick walls, wooden stalls with brass lamps, hanging clay pots, stacked crates, a string of small lanterns overhead, and the palace wall far behind. Everything is plain and unmarked: no signs, no lettering, no numbers, no writing on any surface. Light: warm lantern light from the stalls plus blue moonlight from above. Nothing else exists here: no crowd, no shoppers, no carts, no animals, no other people. <Image 1> is THIEF (cunning young street thief with masked scarf and tiny dagger). <Image 2> is MERCHANT (cheerful merchant with striped robe and bag of coins). <Image 3> is the empty room only: copy the place, the props and the light from it, take no characters from it. Only these two characters are in the shot, each appears exactly once, no duplicate. Narrator voice-over, nobody on screen speaks and no lips move: \"الرموز دي… نداء للموت.\" Voice: calm clear male voice, slow storytelling pace. Close two-shot on the hands and the map, the merchant's face above. Vertical 9:16, 8 seconds, two characters. No on-screen text, no lettering, no signs.",
+     "prompt_with_audio": "MERCHANT leans in over THIEF's shoulder as red symbols pulse on the parchment; the thief's hands tremble. LOCATION: THE MARKET ALLEY AT NIGHT, identical in every shot: one narrow alley between mud-brick walls, wooden stalls with brass lamps, hanging clay pots, stacked crates, a string of small lanterns overhead, and the palace wall far behind. Everything is plain and unmarked: no signs, no lettering, no numbers, no writing on any surface. Light: warm lantern light from the stalls plus blue moonlight from above. Nothing else exists here: no crowd, no shoppers, no carts, no animals, no other people. <Image 1> is THIEF (cunning young street thief with masked scarf and tiny dagger). <Image 2> is MERCHANT (cheerful merchant with striped robe and bag of coins). <Image 3> is the empty room only: copy the place, the props and the light from it, take no characters from it. Only these two characters are in the shot, each appears exactly once, no duplicate. <Audio 1> is a narrator voice-over. Nobody on screen speaks and no lips move. Narration: \"الرموز دي… نداء للموت.\" Voice: calm clear male voice, slow storytelling pace. Close two-shot on the hands and the map, the merchant's face above. Vertical 9:16, 8 seconds, two characters. No on-screen text, no lettering, no signs."
+    },
+    {
+     "n": 2,
+     "location": "ALLEY_NIGHT",
+     "speaker": "thief",
+     "speaker_name": "اللص",
+     "line_ar": "الرموز دي إيه؟ خدتها من القصر.",
+     "characters": [
+      "thief",
+      "merchant"
+     ],
+     "ref_images": [
+      "data/stories/legends_adventure-1796409674/refs/thief.png",
+      "data/stories/legends_adventure-1796409674/refs/merchant.png",
+      "plate_alley_night.png"
+     ],
+     "voice": {
+      "name": "Puck",
+      "gender": "male",
+      "descriptor": "young male voice, quick and low, street-smart"
+     },
+     "scene_logic": "Both at the stall. Both can see the map; nobody else is in the alley.",
+     "prompt": "THIEF holds the map open across the merchant's stall; MERCHANT's eyes go wide. LOCATION: THE MARKET ALLEY AT NIGHT, identical in every shot: one narrow alley between mud-brick walls, wooden stalls with brass lamps, hanging clay pots, stacked crates, a string of small lanterns overhead, and the palace wall far behind. Everything is plain and unmarked: no signs, no lettering, no numbers, no writing on any surface. Light: warm lantern light from the stalls plus blue moonlight from above. Nothing else exists here: no crowd, no shoppers, no carts, no animals, no other people. <Image 1> is THIEF (cunning young street thief with masked scarf and tiny dagger). <Image 2> is MERCHANT (cheerful merchant with striped robe and bag of coins). <Image 3> is the empty room only: copy the place, the props and the light from it, take no characters from it. Only these two characters are in the shot, each appears exactly once, no duplicate. Spoken Arabic line (THIEF), lip-sync: \"الرموز دي إيه؟ خدتها من القصر.\" Voice: young male voice, quick and low, street-smart. Medium two-shot over a stall of brass lamps. Vertical 9:16, 8 seconds, two characters. No on-screen text, no lettering, no signs.",
+     "prompt_with_audio": "THIEF holds the map open across the merchant's stall; MERCHANT's eyes go wide. LOCATION: THE MARKET ALLEY AT NIGHT, identical in every shot: one narrow alley between mud-brick walls, wooden stalls with brass lamps, hanging clay pots, stacked crates, a string of small lanterns overhead, and the palace wall far behind. Everything is plain and unmarked: no signs, no lettering, no numbers, no writing on any surface. Light: warm lantern light from the stalls plus blue moonlight from above. Nothing else exists here: no crowd, no shoppers, no carts, no animals, no other people. <Image 1> is THIEF (cunning young street thief with masked scarf and tiny dagger). <Image 2> is MERCHANT (cheerful merchant with striped robe and bag of coins). <Image 3> is the empty room only: copy the place, the props and the light from it, take no characters from it. Only these two characters are in the shot, each appears exactly once, no duplicate. <Audio 1> is the voice of THIEF. The character speaks exactly in sync with <Audio 1>, no other voice is heard. Line: \"الرموز دي إيه؟ خدتها من القصر.\" Voice: young male voice, quick and low, street-smart. Medium two-shot over a stall of brass lamps. Vertical 9:16, 8 seconds, two characters. No on-screen text, no lettering, no signs."
+    },
+    {
+     "n": 3,
+     "location": "ALLEY_NIGHT",
+     "speaker": "merchant",
+     "speaker_name": "التاجر",
+     "line_ar": "ابعدها عني! ده خط الوزير بإيده.",
+     "characters": [
+      "thief",
+      "merchant"
+     ],
+     "ref_images": [
+      "data/stories/legends_adventure-1796409674/refs/thief.png",
+      "data/stories/legends_adventure-1796409674/refs/merchant.png",
+      "plate_alley_night.png"
+     ],
+     "voice": {
+      "name": "Orus",
+      "gender": "male",
+      "descriptor": "male voice, mid, fast and nervous"
+     },
+     "scene_logic": "MERCHANT stepping back, THIEF holding the map out. Both can see the map.",
+     "prompt": "MERCHANT jerks backwards and knocks a brass lamp off the stall; THIEF holds the map between them. LOCATION: THE MARKET ALLEY AT NIGHT, identical in every shot: one narrow alley between mud-brick walls, wooden stalls with brass lamps, hanging clay pots, stacked crates, a string of small lanterns overhead, and the palace wall far behind. Everything is plain and unmarked: no signs, no lettering, no numbers, no writing on any surface. Light: warm lantern light from the stalls plus blue moonlight from above. Nothing else exists here: no crowd, no shoppers, no carts, no animals, no other people. <Image 1> is THIEF (cunning young street thief with masked scarf and tiny dagger). <Image 2> is MERCHANT (cheerful merchant with striped robe and bag of coins). <Image 3> is the empty room only: copy the place, the props and the light from it, take no characters from it. Only these two characters are in the shot, each appears exactly once, no duplicate. Spoken Arabic line (MERCHANT), lip-sync: \"ابعدها عني! ده خط الوزير بإيده.\" Voice: male voice, mid, fast and nervous. Medium shot, the merchant recoiling, the thief still. Vertical 9:16, 8 seconds, two characters. No on-screen text, no lettering, no signs.",
+     "prompt_with_audio": "MERCHANT jerks backwards and knocks a brass lamp off the stall; THIEF holds the map between them. LOCATION: THE MARKET ALLEY AT NIGHT, identical in every shot: one narrow alley between mud-brick walls, wooden stalls with brass lamps, hanging clay pots, stacked crates, a string of small lanterns overhead, and the palace wall far behind. Everything is plain and unmarked: no signs, no lettering, no numbers, no writing on any surface. Light: warm lantern light from the stalls plus blue moonlight from above. Nothing else exists here: no crowd, no shoppers, no carts, no animals, no other people. <Image 1> is THIEF (cunning young street thief with masked scarf and tiny dagger). <Image 2> is MERCHANT (cheerful merchant with striped robe and bag of coins). <Image 3> is the empty room only: copy the place, the props and the light from it, take no characters from it. Only these two characters are in the shot, each appears exactly once, no duplicate. <Audio 1> is the voice of MERCHANT. The character speaks exactly in sync with <Audio 1>, no other voice is heard. Line: \"ابعدها عني! ده خط الوزير بإيده.\" Voice: male voice, mid, fast and nervous. Medium shot, the merchant recoiling, the thief still. Vertical 9:16, 8 seconds, two characters. No on-screen text, no lettering, no signs."
+    },
+    {
+     "n": 4,
+     "location": "ALLEY_NIGHT",
+     "speaker": "thief",
+     "speaker_name": "اللص",
+     "line_ar": "يعني الخريطة خدعة؟ من الوزير؟",
+     "characters": [
+      "thief",
+      "merchant"
+     ],
+     "ref_images": [
+      "data/stories/legends_adventure-1796409674/refs/thief.png",
+      "data/stories/legends_adventure-1796409674/refs/merchant.png",
+      "plate_alley_night.png"
+     ],
+     "voice": {
+      "name": "Puck",
+      "gender": "male",
+      "descriptor": "young male voice, quick and low, street-smart"
+     },
+     "scene_logic": "Both facing each other at the stall. Both can see the map and the alley mouth.",
+     "prompt": "THIEF pulls the map back to his chest and glances over his shoulder; MERCHANT clutches his striped robe. LOCATION: THE MARKET ALLEY AT NIGHT, identical in every shot: one narrow alley between mud-brick walls, wooden stalls with brass lamps, hanging clay pots, stacked crates, a string of small lanterns overhead, and the palace wall far behind. Everything is plain and unmarked: no signs, no lettering, no numbers, no writing on any surface. Light: warm lantern light from the stalls plus blue moonlight from above. Nothing else exists here: no crowd, no shoppers, no carts, no animals, no other people. <Image 1> is THIEF (cunning young street thief with masked scarf and tiny dagger). <Image 2> is MERCHANT (cheerful merchant with striped robe and bag of coins). <Image 3> is the empty room only: copy the place, the props and the light from it, take no characters from it. Only these two characters are in the shot, each appears exactly once, no duplicate. Spoken Arabic line (THIEF), lip-sync: \"يعني الخريطة خدعة؟ من الوزير؟\" Voice: young male voice, quick and low, street-smart. Two-shot, lantern light between them. Vertical 9:16, 8 seconds, two characters. No on-screen text, no lettering, no signs.",
+     "prompt_with_audio": "THIEF pulls the map back to his chest and glances over his shoulder; MERCHANT clutches his striped robe. LOCATION: THE MARKET ALLEY AT NIGHT, identical in every shot: one narrow alley between mud-brick walls, wooden stalls with brass lamps, hanging clay pots, stacked crates, a string of small lanterns overhead, and the palace wall far behind. Everything is plain and unmarked: no signs, no lettering, no numbers, no writing on any surface. Light: warm lantern light from the stalls plus blue moonlight from above. Nothing else exists here: no crowd, no shoppers, no carts, no animals, no other people. <Image 1> is THIEF (cunning young street thief with masked scarf and tiny dagger). <Image 2> is MERCHANT (cheerful merchant with striped robe and bag of coins). <Image 3> is the empty room only: copy the place, the props and the light from it, take no characters from it. Only these two characters are in the shot, each appears exactly once, no duplicate. <Audio 1> is the voice of THIEF. The character speaks exactly in sync with <Audio 1>, no other voice is heard. Line: \"يعني الخريطة خدعة؟ من الوزير؟\" Voice: young male voice, quick and low, street-smart. Two-shot, lantern light between them. Vertical 9:16, 8 seconds, two characters. No on-screen text, no lettering, no signs."
+    },
+    {
+     "n": 5,
+     "location": "ALLEY_NIGHT",
+     "speaker": "merchant",
+     "speaker_name": "التاجر",
+     "line_ar": "ده توقيعه… هيبعت السلطان للرمال المتحركة.",
+     "characters": [
+      "thief",
+      "merchant"
+     ],
+     "ref_images": [
+      "data/stories/legends_adventure-1796409674/refs/thief.png",
+      "data/stories/legends_adventure-1796409674/refs/merchant.png",
+      "plate_alley_night.png"
+     ],
+     "voice": {
+      "name": "Orus",
+      "gender": "male",
+      "descriptor": "male voice, mid, fast and nervous"
+     },
+     "scene_logic": "Both bent over the map. Both can see the ink mark.",
+     "prompt": "MERCHANT stabs a finger at an ink mark on the map; THIEF's face hardens. LOCATION: THE MARKET ALLEY AT NIGHT, identical in every shot: one narrow alley between mud-brick walls, wooden stalls with brass lamps, hanging clay pots, stacked crates, a string of small lanterns overhead, and the palace wall far behind. Everything is plain and unmarked: no signs, no lettering, no numbers, no writing on any surface. Light: warm lantern light from the stalls plus blue moonlight from above. Nothing else exists here: no crowd, no shoppers, no carts, no animals, no other people. <Image 1> is THIEF (cunning young street thief with masked scarf and tiny dagger). <Image 2> is MERCHANT (cheerful merchant with striped robe and bag of coins). <Image 3> is the empty room only: copy the place, the props and the light from it, take no characters from it. Only these two characters are in the shot, each appears exactly once, no duplicate. Spoken Arabic line (MERCHANT), lip-sync: \"ده توقيعه… هيبعت السلطان للرمال المتحركة.\" Voice: male voice, mid, fast and nervous. Tight close-up on the finger and the ink. Vertical 9:16, 8 seconds, two characters. No on-screen text, no lettering, no signs.",
+     "prompt_with_audio": "MERCHANT stabs a finger at an ink mark on the map; THIEF's face hardens. LOCATION: THE MARKET ALLEY AT NIGHT, identical in every shot: one narrow alley between mud-brick walls, wooden stalls with brass lamps, hanging clay pots, stacked crates, a string of small lanterns overhead, and the palace wall far behind. Everything is plain and unmarked: no signs, no lettering, no numbers, no writing on any surface. Light: warm lantern light from the stalls plus blue moonlight from above. Nothing else exists here: no crowd, no shoppers, no carts, no animals, no other people. <Image 1> is THIEF (cunning young street thief with masked scarf and tiny dagger). <Image 2> is MERCHANT (cheerful merchant with striped robe and bag of coins). <Image 3> is the empty room only: copy the place, the props and the light from it, take no characters from it. Only these two characters are in the shot, each appears exactly once, no duplicate. <Audio 1> is the voice of MERCHANT. The character speaks exactly in sync with <Audio 1>, no other voice is heard. Line: \"ده توقيعه… هيبعت السلطان للرمال المتحركة.\" Voice: male voice, mid, fast and nervous. Tight close-up on the finger and the ink. Vertical 9:16, 8 seconds, two characters. No on-screen text, no lettering, no signs."
+    },
+    {
+     "n": 6,
+     "location": "ALLEY_NIGHT",
+     "speaker": "thief",
+     "speaker_name": "اللص",
+     "line_ar": "لازم نوصل القصر… قبل الرحلة.",
+     "characters": [
+      "thief",
+      "merchant"
+     ],
+     "ref_images": [
+      "data/stories/legends_adventure-1796409674/refs/thief.png",
+      "data/stories/legends_adventure-1796409674/refs/merchant.png",
+      "plate_alley_night.png"
+     ],
+     "voice": {
+      "name": "Puck",
+      "gender": "male",
+      "descriptor": "young male voice, quick and low, street-smart"
+     },
+     "scene_logic": "Both on their feet. Both can see the alley mouth; the palace wall is behind it.",
+     "prompt": "THIEF grips the dagger hilt under his scarf; MERCHANT nods and pulls a shawl over his head. LOCATION: THE MARKET ALLEY AT NIGHT, identical in every shot: one narrow alley between mud-brick walls, wooden stalls with brass lamps, hanging clay pots, stacked crates, a string of small lanterns overhead, and the palace wall far behind. Everything is plain and unmarked: no signs, no lettering, no numbers, no writing on any surface. Light: warm lantern light from the stalls plus blue moonlight from above. Nothing else exists here: no crowd, no shoppers, no carts, no animals, no other people. <Image 1> is THIEF (cunning young street thief with masked scarf and tiny dagger). <Image 2> is MERCHANT (cheerful merchant with striped robe and bag of coins). <Image 3> is the empty room only: copy the place, the props and the light from it, take no characters from it. Only these two characters are in the shot, each appears exactly once, no duplicate. Spoken Arabic line (THIEF), lip-sync: \"لازم نوصل القصر… قبل الرحلة.\" Voice: young male voice, quick and low, street-smart. Two-shot, both turning toward the alley mouth. Vertical 9:16, 8 seconds, two characters. No on-screen text, no lettering, no signs.",
+     "prompt_with_audio": "THIEF grips the dagger hilt under his scarf; MERCHANT nods and pulls a shawl over his head. LOCATION: THE MARKET ALLEY AT NIGHT, identical in every shot: one narrow alley between mud-brick walls, wooden stalls with brass lamps, hanging clay pots, stacked crates, a string of small lanterns overhead, and the palace wall far behind. Everything is plain and unmarked: no signs, no lettering, no numbers, no writing on any surface. Light: warm lantern light from the stalls plus blue moonlight from above. Nothing else exists here: no crowd, no shoppers, no carts, no animals, no other people. <Image 1> is THIEF (cunning young street thief with masked scarf and tiny dagger). <Image 2> is MERCHANT (cheerful merchant with striped robe and bag of coins). <Image 3> is the empty room only: copy the place, the props and the light from it, take no characters from it. Only these two characters are in the shot, each appears exactly once, no duplicate. <Audio 1> is the voice of THIEF. The character speaks exactly in sync with <Audio 1>, no other voice is heard. Line: \"لازم نوصل القصر… قبل الرحلة.\" Voice: young male voice, quick and low, street-smart. Two-shot, both turning toward the alley mouth. Vertical 9:16, 8 seconds, two characters. No on-screen text, no lettering, no signs."
+    },
+    {
+     "n": 7,
+     "location": "ALLEY_NIGHT",
+     "speaker": "merchant",
+     "speaker_name": "التاجر",
+     "line_ar": "استنى… دي خيول الحراس!",
+     "characters": [
+      "thief",
+      "merchant"
+     ],
+     "ref_images": [
+      "data/stories/legends_adventure-1796409674/refs/thief.png",
+      "data/stories/legends_adventure-1796409674/refs/merchant.png",
+      "plate_alley_night.png"
+     ],
+     "voice": {
+      "name": "Orus",
+      "gender": "male",
+      "descriptor": "male voice, mid, fast and nervous"
+     },
+     "scene_logic": "Both standing still. Both can hear the alley mouth; nobody is in frame there yet.",
+     "prompt": "MERCHANT grabs THIEF's arm and both freeze, heads turned toward the alley mouth. LOCATION: THE MARKET ALLEY AT NIGHT, identical in every shot: one narrow alley between mud-brick walls, wooden stalls with brass lamps, hanging clay pots, stacked crates, a string of small lanterns overhead, and the palace wall far behind. Everything is plain and unmarked: no signs, no lettering, no numbers, no writing on any surface. Light: warm lantern light from the stalls plus blue moonlight from above. Nothing else exists here: no crowd, no shoppers, no carts, no animals, no other people. <Image 1> is THIEF (cunning young street thief with masked scarf and tiny dagger). <Image 2> is MERCHANT (cheerful merchant with striped robe and bag of coins). <Image 3> is the empty room only: copy the place, the props and the light from it, take no characters from it. Only these two characters are in the shot, each appears exactly once, no duplicate. Spoken Arabic line (MERCHANT), lip-sync: \"استنى… دي خيول الحراس!\" Voice: male voice, mid, fast and nervous. Medium two-shot, dust drifting through the lantern light. Vertical 9:16, 8 seconds, two characters. No on-screen text, no lettering, no signs.",
+     "prompt_with_audio": "MERCHANT grabs THIEF's arm and both freeze, heads turned toward the alley mouth. LOCATION: THE MARKET ALLEY AT NIGHT, identical in every shot: one narrow alley between mud-brick walls, wooden stalls with brass lamps, hanging clay pots, stacked crates, a string of small lanterns overhead, and the palace wall far behind. Everything is plain and unmarked: no signs, no lettering, no numbers, no writing on any surface. Light: warm lantern light from the stalls plus blue moonlight from above. Nothing else exists here: no crowd, no shoppers, no carts, no animals, no other people. <Image 1> is THIEF (cunning young street thief with masked scarf and tiny dagger). <Image 2> is MERCHANT (cheerful merchant with striped robe and bag of coins). <Image 3> is the empty room only: copy the place, the props and the light from it, take no characters from it. Only these two characters are in the shot, each appears exactly once, no duplicate. <Audio 1> is the voice of MERCHANT. The character speaks exactly in sync with <Audio 1>, no other voice is heard. Line: \"استنى… دي خيول الحراس!\" Voice: male voice, mid, fast and nervous. Medium two-shot, dust drifting through the lantern light. Vertical 9:16, 8 seconds, two characters. No on-screen text, no lettering, no signs."
+    },
+    {
+     "n": 8,
+     "location": "ALLEY_NIGHT",
+     "speaker": "thief",
+     "speaker_name": "اللص",
+     "line_ar": "قفلوا السوق… من كل ناحية.",
+     "characters": [
+      "thief",
+      "merchant"
+     ],
+     "ref_images": [
+      "data/stories/legends_adventure-1796409674/refs/thief.png",
+      "data/stories/legends_adventure-1796409674/refs/merchant.png",
+      "plate_alley_night.png"
+     ],
+     "voice": {
+      "name": "Puck",
+      "gender": "male",
+      "descriptor": "young male voice, quick and low, street-smart"
+     },
+     "scene_logic": "Both in the middle of the alley. Both can see the spear tips at each end.",
+     "prompt": "THIEF pulls his scarf up and looks down the alley where tall hats and spear tips appear at both ends. LOCATION: THE MARKET ALLEY AT NIGHT, identical in every shot: one narrow alley between mud-brick walls, wooden stalls with brass lamps, hanging clay pots, stacked crates, a string of small lanterns overhead, and the palace wall far behind. Everything is plain and unmarked: no signs, no lettering, no numbers, no writing on any surface. Light: warm lantern light from the stalls plus blue moonlight from above. Nothing else exists here: no crowd, no shoppers, no carts, no animals, no other people. <Image 1> is THIEF (cunning young street thief with masked scarf and tiny dagger). <Image 2> is MERCHANT (cheerful merchant with striped robe and bag of coins). <Image 3> is the empty room only: copy the place, the props and the light from it, take no characters from it. Only these two characters are in the shot, each appears exactly once, no duplicate. Spoken Arabic line (THIEF), lip-sync: \"قفلوا السوق… من كل ناحية.\" Voice: young male voice, quick and low, street-smart. Wide shot down the alley, the two small in the middle. Vertical 9:16, 8 seconds, two characters. No on-screen text, no lettering, no signs.",
+     "prompt_with_audio": "THIEF pulls his scarf up and looks down the alley where tall hats and spear tips appear at both ends. LOCATION: THE MARKET ALLEY AT NIGHT, identical in every shot: one narrow alley between mud-brick walls, wooden stalls with brass lamps, hanging clay pots, stacked crates, a string of small lanterns overhead, and the palace wall far behind. Everything is plain and unmarked: no signs, no lettering, no numbers, no writing on any surface. Light: warm lantern light from the stalls plus blue moonlight from above. Nothing else exists here: no crowd, no shoppers, no carts, no animals, no other people. <Image 1> is THIEF (cunning young street thief with masked scarf and tiny dagger). <Image 2> is MERCHANT (cheerful merchant with striped robe and bag of coins). <Image 3> is the empty room only: copy the place, the props and the light from it, take no characters from it. Only these two characters are in the shot, each appears exactly once, no duplicate. <Audio 1> is the voice of THIEF. The character speaks exactly in sync with <Audio 1>, no other voice is heard. Line: \"قفلوا السوق… من كل ناحية.\" Voice: young male voice, quick and low, street-smart. Wide shot down the alley, the two small in the middle. Vertical 9:16, 8 seconds, two characters. No on-screen text, no lettering, no signs."
+    },
+    {
+     "n": 9,
+     "location": "ALLEY_NIGHT",
+     "speaker": "merchant",
+     "speaker_name": "التاجر",
+     "line_ar": "السيوف مسلولة… والخريطة معانا.",
+     "characters": [
+      "thief",
+      "merchant"
+     ],
+     "ref_images": [
+      "data/stories/legends_adventure-1796409674/refs/thief.png",
+      "data/stories/legends_adventure-1796409674/refs/merchant.png",
+      "plate_alley_night.png"
+     ],
+     "voice": {
+      "name": "Orus",
+      "gender": "male",
+      "descriptor": "male voice, mid, fast and nervous"
+     },
+     "scene_logic": "Both backed against the crates. Both can see the spear tips closing in.",
+     "prompt": "MERCHANT backs against the stacked crates, THIEF holding the map tight against his chest. LOCATION: THE MARKET ALLEY AT NIGHT, identical in every shot: one narrow alley between mud-brick walls, wooden stalls with brass lamps, hanging clay pots, stacked crates, a string of small lanterns overhead, and the palace wall far behind. Everything is plain and unmarked: no signs, no lettering, no numbers, no writing on any surface. Light: warm lantern light from the stalls plus blue moonlight from above. Nothing else exists here: no crowd, no shoppers, no carts, no animals, no other people. <Image 1> is THIEF (cunning young street thief with masked scarf and tiny dagger). <Image 2> is MERCHANT (cheerful merchant with striped robe and bag of coins). <Image 3> is the empty room only: copy the place, the props and the light from it, take no characters from it. Only these two characters are in the shot, each appears exactly once, no duplicate. Spoken Arabic line (MERCHANT), lip-sync: \"السيوف مسلولة… والخريطة معانا.\" Voice: male voice, mid, fast and nervous. Low angle two-shot, the crates behind them. Vertical 9:16, 8 seconds, two characters. No on-screen text, no lettering, no signs.",
+     "prompt_with_audio": "MERCHANT backs against the stacked crates, THIEF holding the map tight against his chest. LOCATION: THE MARKET ALLEY AT NIGHT, identical in every shot: one narrow alley between mud-brick walls, wooden stalls with brass lamps, hanging clay pots, stacked crates, a string of small lanterns overhead, and the palace wall far behind. Everything is plain and unmarked: no signs, no lettering, no numbers, no writing on any surface. Light: warm lantern light from the stalls plus blue moonlight from above. Nothing else exists here: no crowd, no shoppers, no carts, no animals, no other people. <Image 1> is THIEF (cunning young street thief with masked scarf and tiny dagger). <Image 2> is MERCHANT (cheerful merchant with striped robe and bag of coins). <Image 3> is the empty room only: copy the place, the props and the light from it, take no characters from it. Only these two characters are in the shot, each appears exactly once, no duplicate. <Audio 1> is the voice of MERCHANT. The character speaks exactly in sync with <Audio 1>, no other voice is heard. Line: \"السيوف مسلولة… والخريطة معانا.\" Voice: male voice, mid, fast and nervous. Low angle two-shot, the crates behind them. Vertical 9:16, 8 seconds, two characters. No on-screen text, no lettering, no signs."
+    },
+    {
+     "n": 10,
+     "location": "ALLEY_NIGHT",
+     "speaker": "thief",
+     "speaker_name": "اللص",
+     "line_ar": "نعمل إيه دلوقتي يا تاجر؟",
+     "characters": [
+      "thief",
+      "merchant"
+     ],
+     "ref_images": [
+      "data/stories/legends_adventure-1796409674/refs/thief.png",
+      "data/stories/legends_adventure-1796409674/refs/merchant.png",
+      "plate_alley_night.png"
+     ],
+     "voice": {
+      "name": "Puck",
+      "gender": "male",
+      "descriptor": "young male voice, quick and low, street-smart"
+     },
+     "scene_logic": "Both in the centre of the alley, trapped. The way out at both ends is blocked.",
+     "prompt": "THIEF and MERCHANT stand back to back as shadows close in from both ends of the alley. LOCATION: THE MARKET ALLEY AT NIGHT, identical in every shot: one narrow alley between mud-brick walls, wooden stalls with brass lamps, hanging clay pots, stacked crates, a string of small lanterns overhead, and the palace wall far behind. Everything is plain and unmarked: no signs, no lettering, no numbers, no writing on any surface. Light: warm lantern light from the stalls plus blue moonlight from above. Nothing else exists here: no crowd, no shoppers, no carts, no animals, no other people. <Image 1> is THIEF (cunning young street thief with masked scarf and tiny dagger). <Image 2> is MERCHANT (cheerful merchant with striped robe and bag of coins). <Image 3> is the empty room only: copy the place, the props and the light from it, take no characters from it. Only these two characters are in the shot, each appears exactly once, no duplicate. Spoken Arabic line (THIEF), lip-sync: \"نعمل إيه دلوقتي يا تاجر؟\" Voice: young male voice, quick and low, street-smart. Extreme wide shot pulling back. Vertical 9:16, 8 seconds, two characters. No on-screen text, no lettering, no signs.",
+     "prompt_with_audio": "THIEF and MERCHANT stand back to back as shadows close in from both ends of the alley. LOCATION: THE MARKET ALLEY AT NIGHT, identical in every shot: one narrow alley between mud-brick walls, wooden stalls with brass lamps, hanging clay pots, stacked crates, a string of small lanterns overhead, and the palace wall far behind. Everything is plain and unmarked: no signs, no lettering, no numbers, no writing on any surface. Light: warm lantern light from the stalls plus blue moonlight from above. Nothing else exists here: no crowd, no shoppers, no carts, no animals, no other people. <Image 1> is THIEF (cunning young street thief with masked scarf and tiny dagger). <Image 2> is MERCHANT (cheerful merchant with striped robe and bag of coins). <Image 3> is the empty room only: copy the place, the props and the light from it, take no characters from it. Only these two characters are in the shot, each appears exactly once, no duplicate. <Audio 1> is the voice of THIEF. The character speaks exactly in sync with <Audio 1>, no other voice is heard. Line: \"نعمل إيه دلوقتي يا تاجر؟\" Voice: young male voice, quick and low, street-smart. Extreme wide shot pulling back. Vertical 9:16, 8 seconds, two characters. No on-screen text, no lettering, no signs."
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title_ar": "القصر",
+   "scene_seconds": 8,
+   "runtime_seconds": 80,
+   "locations_used": [
+    "palace_day"
+   ],
+   "scene_logic_walk": [
+    {
+     "n": 1,
+     "location": "PALACE_DAY",
+     "logic": "THIEF and MERCHANT just inside the doors. Both can see the throne at the far end."
+    },
+    {
+     "n": 2,
+     "location": "PALACE_DAY",
+     "logic": "THIEF on the carpet, SULTAN on the throne. Both can see the map."
+    },
+    {
+     "n": 3,
+     "location": "PALACE_DAY",
+     "logic": "SULTAN on the step, THIEF below him. Both can see each other."
+    },
+    {
+     "n": 4,
+     "location": "PALACE_DAY",
+     "logic": "MERCHANT and SULTAN over the pedestal. Both can see the ink; the vizier is not in frame."
+    },
+    {
+     "n": 5,
+     "location": "PALACE_DAY",
+     "logic": "VIZIER in front of the throne, SULTAN behind him. Both can see the pedestal with the map."
+    },
+    {
+     "n": 6,
+     "location": "PALACE_DAY",
+     "logic": "SULTAN on the throne, VIZIER on the carpet. The spear tips come from off frame; no guards are fully visible."
+    },
+    {
+     "n": 7,
+     "location": "PALACE_DAY",
+     "logic": "THIEF before the throne, SULTAN above him. Both can see the map."
+    },
+    {
+     "n": 8,
+     "location": "PALACE_DAY",
+     "logic": "SULTAN and THIEF close together. Both can see the medal."
+    },
+    {
+     "n": 9,
+     "location": "PALACE_DAY",
+     "logic": "SULTAN on the throne steps, MERCHANT bowing below. Both can see each other."
+    },
+    {
+     "n": 10,
+     "location": "PALACE_DAY",
+     "logic": "MERCHANT and THIEF side by side on the carpet. Both can see the empty throne behind them."
+    }
+   ],
+   "scenes": [
+    {
+     "n": 1,
+     "location": "PALACE_DAY",
+     "speaker": "narrator",
+     "speaker_name": "narrator",
+     "line_ar": "دخلوا القصر… والوقت بيجري.",
+     "characters": [
+      "thief",
+      "merchant"
+     ],
+     "ref_images": [
+      "data/stories/legends_adventure-1796409674/refs/thief.png",
+      "data/stories/legends_adventure-1796409674/refs/merchant.png",
+      "plate_palace_day.png"
+     ],
+     "voice": {
+      "name": "Iapetus",
+      "gender": "male",
+      "descriptor": "calm clear male voice, slow storytelling pace"
+     },
+     "scene_logic": "THIEF and MERCHANT just inside the doors. Both can see the throne at the far end.",
+     "prompt": "THIEF and MERCHANT burst in through the tall carved doors and stop on the carpet, breathless, the map in the thief's fist. LOCATION: THE PALACE HALL IN DAYLIGHT, identical in every shot: one long golden hall with tall carved pillars, a raised throne at the far end, deep red carpets, brass lantern stands, tall arched windows down one side, and tall carved doors at the near end. Everything is plain and unmarked: no writing, no banners with letters, no plaques, no numbers, no inscriptions on the pillars. Light: bright warm morning sun through the arched windows, long light shafts on the carpet. Nothing else exists here: no people in the hall except the characters named in the shot, no tables except one wooden pedestal, no other rooms, no daylight outside the windows. <Image 1> is THIEF (cunning young street thief with masked scarf and tiny dagger). <Image 2> is MERCHANT (cheerful merchant with striped robe and bag of coins). <Image 3> is the empty room only: copy the place, the props and the light from it, take no characters from it. Only these two characters are in the shot, each appears exactly once, no duplicate. Narrator voice-over, nobody on screen speaks and no lips move: \"دخلوا القصر… والوقت بيجري.\" Voice: calm clear male voice, slow storytelling pace. Wide shot from the throne end, the two small in the doorway. Vertical 9:16, 8 seconds, two characters. No on-screen text, no lettering, no signs.",
+     "prompt_with_audio": "THIEF and MERCHANT burst in through the tall carved doors and stop on the carpet, breathless, the map in the thief's fist. LOCATION: THE PALACE HALL IN DAYLIGHT, identical in every shot: one long golden hall with tall carved pillars, a raised throne at the far end, deep red carpets, brass lantern stands, tall arched windows down one side, and tall carved doors at the near end. Everything is plain and unmarked: no writing, no banners with letters, no plaques, no numbers, no inscriptions on the pillars. Light: bright warm morning sun through the arched windows, long light shafts on the carpet. Nothing else exists here: no people in the hall except the characters named in the shot, no tables except one wooden pedestal, no other rooms, no daylight outside the windows. <Image 1> is THIEF (cunning young street thief with masked scarf and tiny dagger). <Image 2> is MERCHANT (cheerful merchant with striped robe and bag of coins). <Image 3> is the empty room only: copy the place, the props and the light from it, take no characters from it. Only these two characters are in the shot, each appears exactly once, no duplicate. <Audio 1> is a narrator voice-over. Nobody on screen speaks and no lips move. Narration: \"دخلوا القصر… والوقت بيجري.\" Voice: calm clear male voice, slow storytelling pace. Wide shot from the throne end, the two small in the doorway. Vertical 9:16, 8 seconds, two characters. No on-screen text, no lettering, no signs."
+    },
+    {
+     "n": 2,
+     "location": "PALACE_DAY",
+     "speaker": "thief",
+     "speaker_name": "اللص",
+     "line_ar": "مولاي… الخريطة مزوّرة.",
+     "characters": [
+      "thief",
+      "sultan"
+     ],
+     "ref_images": [
+      "data/stories/legends_adventure-1796409674/refs/thief.png",
+      "data/stories/legends_adventure-1796409674/refs/sultan.png",
+      "plate_palace_day.png"
+     ],
+     "voice": {
+      "name": "Puck",
+      "gender": "male",
+      "descriptor": "young male voice, quick and low, street-smart"
+     },
+     "scene_logic": "THIEF on the carpet, SULTAN on the throne. Both can see the map.",
+     "prompt": "THIEF holds the map up toward the SULTAN on the throne. LOCATION: THE PALACE HALL IN DAYLIGHT, identical in every shot: one long golden hall with tall carved pillars, a raised throne at the far end, deep red carpets, brass lantern stands, tall arched windows down one side, and tall carved doors at the near end. Everything is plain and unmarked: no writing, no banners with letters, no plaques, no numbers, no inscriptions on the pillars. Light: bright warm morning sun through the arched windows, long light shafts on the carpet. Nothing else exists here: no people in the hall except the characters named in the shot, no tables except one wooden pedestal, no other rooms, no daylight outside the windows. <Image 1> is THIEF (cunning young street thief with masked scarf and tiny dagger). <Image 2> is SULTAN (kind plump sultan with big white jeweled turban and curly beard). <Image 3> is the empty room only: copy the place, the props and the light from it, take no characters from it. Only these two characters are in the shot, each appears exactly once, no duplicate. Spoken Arabic line (THIEF), lip-sync: \"مولاي… الخريطة مزوّرة.\" Voice: young male voice, quick and low, street-smart. Medium shot from below the throne, the sultan high in frame. Vertical 9:16, 8 seconds, two characters. No on-screen text, no lettering, no signs.",
+     "prompt_with_audio": "THIEF holds the map up toward the SULTAN on the throne. LOCATION: THE PALACE HALL IN DAYLIGHT, identical in every shot: one long golden hall with tall carved pillars, a raised throne at the far end, deep red carpets, brass lantern stands, tall arched windows down one side, and tall carved doors at the near end. Everything is plain and unmarked: no writing, no banners with letters, no plaques, no numbers, no inscriptions on the pillars. Light: bright warm morning sun through the arched windows, long light shafts on the carpet. Nothing else exists here: no people in the hall except the characters named in the shot, no tables except one wooden pedestal, no other rooms, no daylight outside the windows. <Image 1> is THIEF (cunning young street thief with masked scarf and tiny dagger). <Image 2> is SULTAN (kind plump sultan with big white jeweled turban and curly beard). <Image 3> is the empty room only: copy the place, the props and the light from it, take no characters from it. Only these two characters are in the shot, each appears exactly once, no duplicate. <Audio 1> is the voice of THIEF. The character speaks exactly in sync with <Audio 1>, no other voice is heard. Line: \"مولاي… الخريطة مزوّرة.\" Voice: young male voice, quick and low, street-smart. Medium shot from below the throne, the sultan high in frame. Vertical 9:16, 8 seconds, two characters. No on-screen text, no lettering, no signs."
+    },
+    {
+     "n": 3,
+     "location": "PALACE_DAY",
+     "speaker": "sultan",
+     "speaker_name": "السلطان",
+     "line_ar": "مزوّرة؟ مين اللي جرّب يزوّرها؟",
+     "characters": [
+      "sultan",
+      "thief"
+     ],
+     "ref_images": [
+      "data/stories/legends_adventure-1796409674/refs/sultan.png",
+      "data/stories/legends_adventure-1796409674/refs/thief.png",
+      "plate_palace_day.png"
+     ],
+     "voice": {
+      "name": "Fenrir",
+      "gender": "male",
+      "descriptor": "warm older male voice, low, pleased with himself"
+     },
+     "scene_logic": "SULTAN on the step, THIEF below him. Both can see each other.",
+     "prompt": "SULTAN stands up from the throne and comes down one step. LOCATION: THE PALACE HALL IN DAYLIGHT, identical in every shot: one long golden hall with tall carved pillars, a raised throne at the far end, deep red carpets, brass lantern stands, tall arched windows down one side, and tall carved doors at the near end. Everything is plain and unmarked: no writing, no banners with letters, no plaques, no numbers, no inscriptions on the pillars. Light: bright warm morning sun through the arched windows, long light shafts on the carpet. Nothing else exists here: no people in the hall except the characters named in the shot, no tables except one wooden pedestal, no other rooms, no daylight outside the windows. <Image 1> is SULTAN (kind plump sultan with big white jeweled turban and curly beard). <Image 2> is THIEF (cunning young street thief with masked scarf and tiny dagger). <Image 3> is the empty room only: copy the place, the props and the light from it, take no characters from it. Only these two characters are in the shot, each appears exactly once, no duplicate. Spoken Arabic line (SULTAN), lip-sync: \"مزوّرة؟ مين اللي جرّب يزوّرها؟\" Voice: warm older male voice, low, pleased with himself. Medium shot from below the throne, the thief small at the bottom. Vertical 9:16, 8 seconds, two characters. No on-screen text, no lettering, no signs.",
+     "prompt_with_audio": "SULTAN stands up from the throne and comes down one step. LOCATION: THE PALACE HALL IN DAYLIGHT, identical in every shot: one long golden hall with tall carved pillars, a raised throne at the far end, deep red carpets, brass lantern stands, tall arched windows down one side, and tall carved doors at the near end. Everything is plain and unmarked: no writing, no banners with letters, no plaques, no numbers, no inscriptions on the pillars. Light: bright warm morning sun through the arched windows, long light shafts on the carpet. Nothing else exists here: no people in the hall except the characters named in the shot, no tables except one wooden pedestal, no other rooms, no daylight outside the windows. <Image 1> is SULTAN (kind plump sultan with big white jeweled turban and curly beard). <Image 2> is THIEF (cunning young street thief with masked scarf and tiny dagger). <Image 3> is the empty room only: copy the place, the props and the light from it, take no characters from it. Only these two characters are in the shot, each appears exactly once, no duplicate. <Audio 1> is the voice of SULTAN. The character speaks exactly in sync with <Audio 1>, no other voice is heard. Line: \"مزوّرة؟ مين اللي جرّب يزوّرها؟\" Voice: warm older male voice, low, pleased with himself. Medium shot from below the throne, the thief small at the bottom. Vertical 9:16, 8 seconds, two characters. No on-screen text, no lettering, no signs."
+    },
+    {
+     "n": 4,
+     "location": "PALACE_DAY",
+     "speaker": "merchant",
+     "speaker_name": "التاجر",
+     "line_ar": "الخط ده خط الوزير… بخط إيده.",
+     "characters": [
+      "merchant",
+      "sultan"
+     ],
+     "ref_images": [
+      "data/stories/legends_adventure-1796409674/refs/merchant.png",
+      "data/stories/legends_adventure-1796409674/refs/sultan.png",
+      "plate_palace_day.png"
+     ],
+     "voice": {
+      "name": "Orus",
+      "gender": "male",
+      "descriptor": "male voice, mid, fast and nervous"
+     },
+     "scene_logic": "MERCHANT and SULTAN over the pedestal. Both can see the ink; the vizier is not in frame.",
+     "prompt": "MERCHANT spreads the map on the pedestal and points at the ink; SULTAN leans over it. LOCATION: THE PALACE HALL IN DAYLIGHT, identical in every shot: one long golden hall with tall carved pillars, a raised throne at the far end, deep red carpets, brass lantern stands, tall arched windows down one side, and tall carved doors at the near end. Everything is plain and unmarked: no writing, no banners with letters, no plaques, no numbers, no inscriptions on the pillars. Light: bright warm morning sun through the arched windows, long light shafts on the carpet. Nothing else exists here: no people in the hall except the characters named in the shot, no tables except one wooden pedestal, no other rooms, no daylight outside the windows. <Image 1> is MERCHANT (cheerful merchant with striped robe and bag of coins). <Image 2> is SULTAN (kind plump sultan with big white jeweled turban and curly beard). <Image 3> is the empty room only: copy the place, the props and the light from it, take no characters from it. Only these two characters are in the shot, each appears exactly once, no duplicate. Spoken Arabic line (MERCHANT), lip-sync: \"الخط ده خط الوزير… بخط إيده.\" Voice: male voice, mid, fast and nervous. Close two-shot over the map. Vertical 9:16, 8 seconds, two characters. No on-screen text, no lettering, no signs.",
+     "prompt_with_audio": "MERCHANT spreads the map on the pedestal and points at the ink; SULTAN leans over it. LOCATION: THE PALACE HALL IN DAYLIGHT, identical in every shot: one long golden hall with tall carved pillars, a raised throne at the far end, deep red carpets, brass lantern stands, tall arched windows down one side, and tall carved doors at the near end. Everything is plain and unmarked: no writing, no banners with letters, no plaques, no numbers, no inscriptions on the pillars. Light: bright warm morning sun through the arched windows, long light shafts on the carpet. Nothing else exists here: no people in the hall except the characters named in the shot, no tables except one wooden pedestal, no other rooms, no daylight outside the windows. <Image 1> is MERCHANT (cheerful merchant with striped robe and bag of coins). <Image 2> is SULTAN (kind plump sultan with big white jeweled turban and curly beard). <Image 3> is the empty room only: copy the place, the props and the light from it, take no characters from it. Only these two characters are in the shot, each appears exactly once, no duplicate. <Audio 1> is the voice of MERCHANT. The character speaks exactly in sync with <Audio 1>, no other voice is heard. Line: \"الخط ده خط الوزير… بخط إيده.\" Voice: male voice, mid, fast and nervous. Close two-shot over the map. Vertical 9:16, 8 seconds, two characters. No on-screen text, no lettering, no signs."
+    },
+    {
+     "n": 5,
+     "location": "PALACE_DAY",
+     "speaker": "vizier",
+     "speaker_name": "الوزير",
+     "line_ar": "كلام فاضي… دول حرامية.",
+     "characters": [
+      "vizier",
+      "sultan"
+     ],
+     "ref_images": [
+      "data/stories/legends_adventure-1796409674/refs/vizier.png",
+      "data/stories/legends_adventure-1796409674/refs/sultan.png",
+      "plate_palace_day.png"
+     ],
+     "voice": {
+      "name": "Charon",
+      "gender": "male",
+      "descriptor": "deep silky male voice, slow and smooth"
+     },
+     "scene_logic": "VIZIER in front of the throne, SULTAN behind him. Both can see the pedestal with the map.",
+     "prompt": "VIZIER steps forward and points at the doorway, his teal hat shaking. LOCATION: THE PALACE HALL IN DAYLIGHT, identical in every shot: one long golden hall with tall carved pillars, a raised throne at the far end, deep red carpets, brass lantern stands, tall arched windows down one side, and tall carved doors at the near end. Everything is plain and unmarked: no writing, no banners with letters, no plaques, no numbers, no inscriptions on the pillars. Light: bright warm morning sun through the arched windows, long light shafts on the carpet. Nothing else exists here: no people in the hall except the characters named in the shot, no tables except one wooden pedestal, no other rooms, no daylight outside the windows. <Image 1> is VIZIER (scheming thin vizier with tall teal hat and pointed beard). <Image 2> is SULTAN (kind plump sultan with big white jeweled turban and curly beard). <Image 3> is the empty room only: copy the place, the props and the light from it, take no characters from it. Only these two characters are in the shot, each appears exactly once, no duplicate. Spoken Arabic line (VIZIER), lip-sync: \"كلام فاضي… دول حرامية.\" Voice: deep silky male voice, slow and smooth. Medium shot, the vizier between the camera and the throne. Vertical 9:16, 8 seconds, two characters. No on-screen text, no lettering, no signs.",
+     "prompt_with_audio": "VIZIER steps forward and points at the doorway, his teal hat shaking. LOCATION: THE PALACE HALL IN DAYLIGHT, identical in every shot: one long golden hall with tall carved pillars, a raised throne at the far end, deep red carpets, brass lantern stands, tall arched windows down one side, and tall carved doors at the near end. Everything is plain and unmarked: no writing, no banners with letters, no plaques, no numbers, no inscriptions on the pillars. Light: bright warm morning sun through the arched windows, long light shafts on the carpet. Nothing else exists here: no people in the hall except the characters named in the shot, no tables except one wooden pedestal, no other rooms, no daylight outside the windows. <Image 1> is VIZIER (scheming thin vizier with tall teal hat and pointed beard). <Image 2> is SULTAN (kind plump sultan with big white jeweled turban and curly beard). <Image 3> is the empty room only: copy the place, the props and the light from it, take no characters from it. Only these two characters are in the shot, each appears exactly once, no duplicate. <Audio 1> is the voice of VIZIER. The character speaks exactly in sync with <Audio 1>, no other voice is heard. Line: \"كلام فاضي… دول حرامية.\" Voice: deep silky male voice, slow and smooth. Medium shot, the vizier between the camera and the throne. Vertical 9:16, 8 seconds, two characters. No on-screen text, no lettering, no signs."
+    },
+    {
+     "n": 6,
+     "location": "PALACE_DAY",
+     "speaker": "sultan",
+     "speaker_name": "السلطان",
+     "line_ar": "حراس! خدوا الوزير.",
+     "characters": [
+      "sultan",
+      "vizier"
+     ],
+     "ref_images": [
+      "data/stories/legends_adventure-1796409674/refs/sultan.png",
+      "data/stories/legends_adventure-1796409674/refs/vizier.png",
+      "plate_palace_day.png"
+     ],
+     "voice": {
+      "name": "Fenrir",
+      "gender": "male",
+      "descriptor": "warm older male voice, low, pleased with himself"
+     },
+     "scene_logic": "SULTAN on the throne, VIZIER on the carpet. The spear tips come from off frame; no guards are fully visible.",
+     "prompt": "SULTAN points at the VIZIER; spear tips slide into frame from both sides. LOCATION: THE PALACE HALL IN DAYLIGHT, identical in every shot: one long golden hall with tall carved pillars, a raised throne at the far end, deep red carpets, brass lantern stands, tall arched windows down one side, and tall carved doors at the near end. Everything is plain and unmarked: no writing, no banners with letters, no plaques, no numbers, no inscriptions on the pillars. Light: bright warm morning sun through the arched windows, long light shafts on the carpet. Nothing else exists here: no people in the hall except the characters named in the shot, no tables except one wooden pedestal, no other rooms, no daylight outside the windows. <Image 1> is SULTAN (kind plump sultan with big white jeweled turban and curly beard). <Image 2> is VIZIER (scheming thin vizier with tall teal hat and pointed beard). <Image 3> is the empty room only: copy the place, the props and the light from it, take no characters from it. Only these two characters are in the shot, each appears exactly once, no duplicate. Spoken Arabic line (SULTAN), lip-sync: \"حراس! خدوا الوزير.\" Voice: warm older male voice, low, pleased with himself. Wide shot, the vizier small in the middle, spear tips entering frame. Vertical 9:16, 8 seconds, two characters. No on-screen text, no lettering, no signs.",
+     "prompt_with_audio": "SULTAN points at the VIZIER; spear tips slide into frame from both sides. LOCATION: THE PALACE HALL IN DAYLIGHT, identical in every shot: one long golden hall with tall carved pillars, a raised throne at the far end, deep red carpets, brass lantern stands, tall arched windows down one side, and tall carved doors at the near end. Everything is plain and unmarked: no writing, no banners with letters, no plaques, no numbers, no inscriptions on the pillars. Light: bright warm morning sun through the arched windows, long light shafts on the carpet. Nothing else exists here: no people in the hall except the characters named in the shot, no tables except one wooden pedestal, no other rooms, no daylight outside the windows. <Image 1> is SULTAN (kind plump sultan with big white jeweled turban and curly beard). <Image 2> is VIZIER (scheming thin vizier with tall teal hat and pointed beard). <Image 3> is the empty room only: copy the place, the props and the light from it, take no characters from it. Only these two characters are in the shot, each appears exactly once, no duplicate. <Audio 1> is the voice of SULTAN. The character speaks exactly in sync with <Audio 1>, no other voice is heard. Line: \"حراس! خدوا الوزير.\" Voice: warm older male voice, low, pleased with himself. Wide shot, the vizier small in the middle, spear tips entering frame. Vertical 9:16, 8 seconds, two characters. No on-screen text, no lettering, no signs."
+    },
+    {
+     "n": 7,
+     "location": "PALACE_DAY",
+     "speaker": "thief",
+     "speaker_name": "اللص",
+     "line_ar": "أنا خدت الخريطة… عشان أحميك.",
+     "characters": [
+      "thief",
+      "sultan"
+     ],
+     "ref_images": [
+      "data/stories/legends_adventure-1796409674/refs/thief.png",
+      "data/stories/legends_adventure-1796409674/refs/sultan.png",
+      "plate_palace_day.png"
+     ],
+     "voice": {
+      "name": "Puck",
+      "gender": "male",
+      "descriptor": "young male voice, quick and low, street-smart"
+     },
+     "scene_logic": "THIEF before the throne, SULTAN above him. Both can see the map.",
+     "prompt": "THIEF bows his head and holds the map out flat in both hands. LOCATION: THE PALACE HALL IN DAYLIGHT, identical in every shot: one long golden hall with tall carved pillars, a raised throne at the far end, deep red carpets, brass lantern stands, tall arched windows down one side, and tall carved doors at the near end. Everything is plain and unmarked: no writing, no banners with letters, no plaques, no numbers, no inscriptions on the pillars. Light: bright warm morning sun through the arched windows, long light shafts on the carpet. Nothing else exists here: no people in the hall except the characters named in the shot, no tables except one wooden pedestal, no other rooms, no daylight outside the windows. <Image 1> is THIEF (cunning young street thief with masked scarf and tiny dagger). <Image 2> is SULTAN (kind plump sultan with big white jeweled turban and curly beard). <Image 3> is the empty room only: copy the place, the props and the light from it, take no characters from it. Only these two characters are in the shot, each appears exactly once, no duplicate. Spoken Arabic line (THIEF), lip-sync: \"أنا خدت الخريطة… عشان أحميك.\" Voice: young male voice, quick and low, street-smart. Medium shot from the throne, the thief small. Vertical 9:16, 8 seconds, two characters. No on-screen text, no lettering, no signs.",
+     "prompt_with_audio": "THIEF bows his head and holds the map out flat in both hands. LOCATION: THE PALACE HALL IN DAYLIGHT, identical in every shot: one long golden hall with tall carved pillars, a raised throne at the far end, deep red carpets, brass lantern stands, tall arched windows down one side, and tall carved doors at the near end. Everything is plain and unmarked: no writing, no banners with letters, no plaques, no numbers, no inscriptions on the pillars. Light: bright warm morning sun through the arched windows, long light shafts on the carpet. Nothing else exists here: no people in the hall except the characters named in the shot, no tables except one wooden pedestal, no other rooms, no daylight outside the windows. <Image 1> is THIEF (cunning young street thief with masked scarf and tiny dagger). <Image 2> is SULTAN (kind plump sultan with big white jeweled turban and curly beard). <Image 3> is the empty room only: copy the place, the props and the light from it, take no characters from it. Only these two characters are in the shot, each appears exactly once, no duplicate. <Audio 1> is the voice of THIEF. The character speaks exactly in sync with <Audio 1>, no other voice is heard. Line: \"أنا خدت الخريطة… عشان أحميك.\" Voice: young male voice, quick and low, street-smart. Medium shot from the throne, the thief small. Vertical 9:16, 8 seconds, two characters. No on-screen text, no lettering, no signs."
+    },
+    {
+     "n": 8,
+     "location": "PALACE_DAY",
+     "speaker": "sultan",
+     "speaker_name": "السلطان",
+     "line_ar": "إنت أنقذتني… وخد مكافأتك.",
+     "characters": [
+      "sultan",
+      "thief"
+     ],
+     "ref_images": [
+      "data/stories/legends_adventure-1796409674/refs/sultan.png",
+      "data/stories/legends_adventure-1796409674/refs/thief.png",
+      "plate_palace_day.png"
+     ],
+     "voice": {
+      "name": "Fenrir",
+      "gender": "male",
+      "descriptor": "warm older male voice, low, pleased with himself"
+     },
+     "scene_logic": "SULTAN and THIEF close together. Both can see the medal.",
+     "prompt": "SULTAN places a gold medal in the THIEF's open palm. LOCATION: THE PALACE HALL IN DAYLIGHT, identical in every shot: one long golden hall with tall carved pillars, a raised throne at the far end, deep red carpets, brass lantern stands, tall arched windows down one side, and tall carved doors at the near end. Everything is plain and unmarked: no writing, no banners with letters, no plaques, no numbers, no inscriptions on the pillars. Light: bright warm morning sun through the arched windows, long light shafts on the carpet. Nothing else exists here: no people in the hall except the characters named in the shot, no tables except one wooden pedestal, no other rooms, no daylight outside the windows. <Image 1> is SULTAN (kind plump sultan with big white jeweled turban and curly beard). <Image 2> is THIEF (cunning young street thief with masked scarf and tiny dagger). <Image 3> is the empty room only: copy the place, the props and the light from it, take no characters from it. Only these two characters are in the shot, each appears exactly once, no duplicate. Spoken Arabic line (SULTAN), lip-sync: \"إنت أنقذتني… وخد مكافأتك.\" Voice: warm older male voice, low, pleased with himself. Close on the two hands, warm light. Vertical 9:16, 8 seconds, two characters. No on-screen text, no lettering, no signs.",
+     "prompt_with_audio": "SULTAN places a gold medal in the THIEF's open palm. LOCATION: THE PALACE HALL IN DAYLIGHT, identical in every shot: one long golden hall with tall carved pillars, a raised throne at the far end, deep red carpets, brass lantern stands, tall arched windows down one side, and tall carved doors at the near end. Everything is plain and unmarked: no writing, no banners with letters, no plaques, no numbers, no inscriptions on the pillars. Light: bright warm morning sun through the arched windows, long light shafts on the carpet. Nothing else exists here: no people in the hall except the characters named in the shot, no tables except one wooden pedestal, no other rooms, no daylight outside the windows. <Image 1> is SULTAN (kind plump sultan with big white jeweled turban and curly beard). <Image 2> is THIEF (cunning young street thief with masked scarf and tiny dagger). <Image 3> is the empty room only: copy the place, the props and the light from it, take no characters from it. Only these two characters are in the shot, each appears exactly once, no duplicate. <Audio 1> is the voice of SULTAN. The character speaks exactly in sync with <Audio 1>, no other voice is heard. Line: \"إنت أنقذتني… وخد مكافأتك.\" Voice: warm older male voice, low, pleased with himself. Close on the two hands, warm light. Vertical 9:16, 8 seconds, two characters. No on-screen text, no lettering, no signs."
+    },
+    {
+     "n": 9,
+     "location": "PALACE_DAY",
+     "speaker": "sultan",
+     "speaker_name": "السلطان",
+     "line_ar": "وإنت… تبقى وزيري الجديد.",
+     "characters": [
+      "sultan",
+      "merchant"
+     ],
+     "ref_images": [
+      "data/stories/legends_adventure-1796409674/refs/sultan.png",
+      "data/stories/legends_adventure-1796409674/refs/merchant.png",
+      "plate_palace_day.png"
+     ],
+     "voice": {
+      "name": "Fenrir",
+      "gender": "male",
+      "descriptor": "warm older male voice, low, pleased with himself"
+     },
+     "scene_logic": "SULTAN on the throne steps, MERCHANT bowing below. Both can see each other.",
+     "prompt": "SULTAN gestures to MERCHANT, who bows low with a hand on his chest. LOCATION: THE PALACE HALL IN DAYLIGHT, identical in every shot: one long golden hall with tall carved pillars, a raised throne at the far end, deep red carpets, brass lantern stands, tall arched windows down one side, and tall carved doors at the near end. Everything is plain and unmarked: no writing, no banners with letters, no plaques, no numbers, no inscriptions on the pillars. Light: bright warm morning sun through the arched windows, long light shafts on the carpet. Nothing else exists here: no people in the hall except the characters named in the shot, no tables except one wooden pedestal, no other rooms, no daylight outside the windows. <Image 1> is SULTAN (kind plump sultan with big white jeweled turban and curly beard). <Image 2> is MERCHANT (cheerful merchant with striped robe and bag of coins). <Image 3> is the empty room only: copy the place, the props and the light from it, take no characters from it. Only these two characters are in the shot, each appears exactly once, no duplicate. Spoken Arabic line (SULTAN), lip-sync: \"وإنت… تبقى وزيري الجديد.\" Voice: warm older male voice, low, pleased with himself. Medium two-shot, the throne behind them. Vertical 9:16, 8 seconds, two characters. No on-screen text, no lettering, no signs.",
+     "prompt_with_audio": "SULTAN gestures to MERCHANT, who bows low with a hand on his chest. LOCATION: THE PALACE HALL IN DAYLIGHT, identical in every shot: one long golden hall with tall carved pillars, a raised throne at the far end, deep red carpets, brass lantern stands, tall arched windows down one side, and tall carved doors at the near end. Everything is plain and unmarked: no writing, no banners with letters, no plaques, no numbers, no inscriptions on the pillars. Light: bright warm morning sun through the arched windows, long light shafts on the carpet. Nothing else exists here: no people in the hall except the characters named in the shot, no tables except one wooden pedestal, no other rooms, no daylight outside the windows. <Image 1> is SULTAN (kind plump sultan with big white jeweled turban and curly beard). <Image 2> is MERCHANT (cheerful merchant with striped robe and bag of coins). <Image 3> is the empty room only: copy the place, the props and the light from it, take no characters from it. Only these two characters are in the shot, each appears exactly once, no duplicate. <Audio 1> is the voice of SULTAN. The character speaks exactly in sync with <Audio 1>, no other voice is heard. Line: \"وإنت… تبقى وزيري الجديد.\" Voice: warm older male voice, low, pleased with himself. Medium two-shot, the throne behind them. Vertical 9:16, 8 seconds, two characters. No on-screen text, no lettering, no signs."
+    },
+    {
+     "n": 10,
+     "location": "PALACE_DAY",
+     "speaker": "merchant",
+     "speaker_name": "التاجر",
+     "line_ar": "شكرًا يا ولد… إنت بطل.",
+     "characters": [
+      "merchant",
+      "thief"
+     ],
+     "ref_images": [
+      "data/stories/legends_adventure-1796409674/refs/merchant.png",
+      "data/stories/legends_adventure-1796409674/refs/thief.png",
+      "plate_palace_day.png"
+     ],
+     "voice": {
+      "name": "Orus",
+      "gender": "male",
+      "descriptor": "male voice, mid, fast and nervous"
+     },
+     "scene_logic": "MERCHANT and THIEF side by side on the carpet. Both can see the empty throne behind them.",
+     "prompt": "MERCHANT puts a hand on THIEF's shoulder and smiles; both stand in the sun shafts on the carpet. LOCATION: THE PALACE HALL IN DAYLIGHT, identical in every shot: one long golden hall with tall carved pillars, a raised throne at the far end, deep red carpets, brass lantern stands, tall arched windows down one side, and tall carved doors at the near end. Everything is plain and unmarked: no writing, no banners with letters, no plaques, no numbers, no inscriptions on the pillars. Light: bright warm morning sun through the arched windows, long light shafts on the carpet. Nothing else exists here: no people in the hall except the characters named in the shot, no tables except one wooden pedestal, no other rooms, no daylight outside the windows. <Image 1> is MERCHANT (cheerful merchant with striped robe and bag of coins). <Image 2> is THIEF (cunning young street thief with masked scarf and tiny dagger). <Image 3> is the empty room only: copy the place, the props and the light from it, take no characters from it. Only these two characters are in the shot, each appears exactly once, no duplicate. Spoken Arabic line (MERCHANT), lip-sync: \"شكرًا يا ولد… إنت بطل.\" Voice: male voice, mid, fast and nervous. Wide shot pulling back across the hall. Vertical 9:16, 8 seconds, two characters. No on-screen text, no lettering, no signs.",
+     "prompt_with_audio": "MERCHANT puts a hand on THIEF's shoulder and smiles; both stand in the sun shafts on the carpet. LOCATION: THE PALACE HALL IN DAYLIGHT, identical in every shot: one long golden hall with tall carved pillars, a raised throne at the far end, deep red carpets, brass lantern stands, tall arched windows down one side, and tall carved doors at the near end. Everything is plain and unmarked: no writing, no banners with letters, no plaques, no numbers, no inscriptions on the pillars. Light: bright warm morning sun through the arched windows, long light shafts on the carpet. Nothing else exists here: no people in the hall except the characters named in the shot, no tables except one wooden pedestal, no other rooms, no daylight outside the windows. <Image 1> is MERCHANT (cheerful merchant with striped robe and bag of coins). <Image 2> is THIEF (cunning young street thief with masked scarf and tiny dagger). <Image 3> is the empty room only: copy the place, the props and the light from it, take no characters from it. Only these two characters are in the shot, each appears exactly once, no duplicate. <Audio 1> is the voice of MERCHANT. The character speaks exactly in sync with <Audio 1>, no other voice is heard. Line: \"شكرًا يا ولد… إنت بطل.\" Voice: male voice, mid, fast and nervous. Wide shot pulling back across the hall. Vertical 9:16, 8 seconds, two characters. No on-screen text, no lettering, no signs."
+    }
+   ]
+  }
+ ]
+}

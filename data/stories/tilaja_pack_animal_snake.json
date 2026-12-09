@@ -1,0 +1,654 @@
+{
+ "story": "الحية اللي محدش شافها",
+ "story_id": "animal_fables-1796755094",
+ "niche": "animal_fables",
+ "version": 1,
+ "style": "warm storybook 3D animation, vertical 9:16, expressive animals with clothes, soft golden daylight, painterly textures",
+ "what_changed": [
+  "Two locked settings per part, word for word identical every time that place and light appear: the boulder clearing in midday sun and the same clearing at night for part 2, the clearing at first light and in the morning for part 3. Every scene names its location.",
+  "Cast cut to one or two characters per scene; the four-animal circle scenes are now two-shots, and each scene lists exactly who is in frame with their reference image.",
+  "Every line rewritten to six words or fewer in Egyptian colloquial.",
+  "The dusk threat moved to night so it sits in the same lock as the hoopoe's watch, and the afternoon evidence beat moved to the same morning as the ambush.",
+  "Fixed voice per character, carried in every prompt; narrator lines are voice-over with no lip movement.",
+  "Character reference images do not exist yet for this story: the paths in ref_images are where the pipeline expects them."
+ ],
+ "setting_locks": {
+  "boulder_day": "LOCATION: THE BOULDER CLEARING, identical in every shot: a wide clearing of dry yellow grass around one huge cracked grey boulder at the edge of a thorn forest. At the base of the boulder a dark crevice opens, its mouth ringed with wet mud. A dry branch leans over the crevice and a grey papery wasp nest hangs from it, directly above the opening. Three steps away a bare acacia tree gives one patch of shade. A flat warm stone and a stone plate of figs sit beside the boulder. Light: hard white midday sun, short black shadows, dust in the air. Nothing else exists here: no buildings, no paths, no fences, no people, no other animals, no writing on any surface.",
+  "boulder_night": "LOCATION: THE BOULDER CLEARING AT NIGHT, identical in every shot: the same clearing of dry grass around the same huge cracked grey boulder at the edge of a thorn forest. At the base of the boulder the dark crevice opens, its mouth ringed with wet mud. The dry branch leans over the crevice and the grey papery wasp nest hangs from it, directly above the opening. Three steps away the bare acacia tree stands black. The flat stone and the stone plate of figs sit beside the boulder. Light: full moon from the left, blue night light, dry grass silver at the edges, the nest a pale shape above the crevice. Nothing else exists here: no lamps, no fires, no buildings, no paths, no people, no other animals, no writing on any surface.",
+  "boulder_dawn": "LOCATION: THE BOULDER CLEARING AT FIRST LIGHT, identical in every shot: the same clearing of dry grass around the same huge cracked grey boulder at the edge of a thorn forest. At the base of the boulder the dark crevice opens, its mouth ringed with wet mud. The dry branch leans over the crevice and the grey papery wasp nest hangs from it, directly above the opening. Three steps away the bare acacia tree stands in mist. The flat stone and the stone plate of figs sit beside the boulder. Light: cold first light, pale blue sky, long soft shadows, thin mist low in the grass. Nothing else exists here: no buildings, no paths, no people, no other animals, no writing on any surface.",
+  "boulder_morning": "LOCATION: THE BOULDER CLEARING IN THE MORNING, identical in every shot: the same clearing of dry grass around the same huge cracked grey boulder at the edge of a thorn forest. At the base of the boulder the dark crevice opens, its mouth ringed with wet mud. The dry branch leans over the crevice and the grey papery wasp nest hangs from it, directly above the opening. Three steps away the bare acacia tree gives a patch of shade. The flat stone and the stone plate of figs sit beside the boulder. Light: bright warm morning sun from the right, medium shadows, clear air. Nothing else exists here: no buildings, no paths, no people, no other animals, no writing on any surface."
+ },
+ "room_plates": {
+  "boulder_day": "plate_boulder_day.png",
+  "boulder_night": "plate_boulder_night.png",
+  "boulder_dawn": "plate_boulder_dawn.png",
+  "boulder_morning": "plate_boulder_morning.png"
+ },
+ "plate_prompts": {
+  "boulder_day": "LOCATION: THE BOULDER CLEARING, identical in every shot: a wide clearing of dry yellow grass around one huge cracked grey boulder at the edge of a thorn forest. At the base of the boulder a dark crevice opens, its mouth ringed with wet mud. A dry branch leans over the crevice and a grey papery wasp nest hangs from it, directly above the opening. Three steps away a bare acacia tree gives one patch of shade. A flat warm stone and a stone plate of figs sit beside the boulder. Light: hard white midday sun, short black shadows, dust in the air. Nothing else exists here: no buildings, no paths, no fences, no people, no other animals, no writing on any surface. Empty, no characters, no people, camera locked off at eye height. Vertical 9:16, 8 seconds, no characters. No on-screen text, no lettering, no signs.",
+  "boulder_night": "LOCATION: THE BOULDER CLEARING AT NIGHT, identical in every shot: the same clearing of dry grass around the same huge cracked grey boulder at the edge of a thorn forest. At the base of the boulder the dark crevice opens, its mouth ringed with wet mud. The dry branch leans over the crevice and the grey papery wasp nest hangs from it, directly above the opening. Three steps away the bare acacia tree stands black. The flat stone and the stone plate of figs sit beside the boulder. Light: full moon from the left, blue night light, dry grass silver at the edges, the nest a pale shape above the crevice. Nothing else exists here: no lamps, no fires, no buildings, no paths, no people, no other animals, no writing on any surface. Empty, no characters, no people, camera locked off at eye height. Vertical 9:16, 8 seconds, no characters. No on-screen text, no lettering, no signs.",
+  "boulder_dawn": "LOCATION: THE BOULDER CLEARING AT FIRST LIGHT, identical in every shot: the same clearing of dry grass around the same huge cracked grey boulder at the edge of a thorn forest. At the base of the boulder the dark crevice opens, its mouth ringed with wet mud. The dry branch leans over the crevice and the grey papery wasp nest hangs from it, directly above the opening. Three steps away the bare acacia tree stands in mist. The flat stone and the stone plate of figs sit beside the boulder. Light: cold first light, pale blue sky, long soft shadows, thin mist low in the grass. Nothing else exists here: no buildings, no paths, no people, no other animals, no writing on any surface. Empty, no characters, no people, camera locked off at eye height. Vertical 9:16, 8 seconds, no characters. No on-screen text, no lettering, no signs.",
+  "boulder_morning": "LOCATION: THE BOULDER CLEARING IN THE MORNING, identical in every shot: the same clearing of dry grass around the same huge cracked grey boulder at the edge of a thorn forest. At the base of the boulder the dark crevice opens, its mouth ringed with wet mud. The dry branch leans over the crevice and the grey papery wasp nest hangs from it, directly above the opening. Three steps away the bare acacia tree gives a patch of shade. The flat stone and the stone plate of figs sit beside the boulder. Light: bright warm morning sun from the right, medium shadows, clear air. Nothing else exists here: no buildings, no paths, no people, no other animals, no writing on any surface. Empty, no characters, no people, camera locked off at eye height. Vertical 9:16, 8 seconds, no characters. No on-screen text, no lettering, no signs."
+ },
+ "rules": {
+  "aspect": "vertical 9:16",
+  "scene_seconds": 8,
+  "cast_per_scene": "one or two characters only",
+  "no_text": "no legible lettering, no signs, no captions burned into the frame",
+  "dialogue": "one speaker per scene, the Arabic line is the lip-sync line unless the speaker is the narrator",
+  "style": "warm storybook 3D animation, vertical 9:16, expressive animals with clothes, soft golden daylight, painterly textures"
+ },
+ "tool_facts": {
+  "images": "up to 6, PNG/JPG/WebP, each one is a reference and NOT a first frame",
+  "audio": "optional MP3/WAV up to 5MB, only the first 15 seconds are used, referenced as <Audio 1>; videos with audio use the Quality queue",
+  "orientation": "Portrait",
+  "voice_control": "none. No voice, accent, gender or pitch setting in the video tool. Voice is either left to the model or supplied as an audio file."
+ },
+ "voice_map": [
+  {
+   "id": "farfour",
+   "name": "فرفور الفأر",
+   "gender": "male",
+   "role": "hero",
+   "voice": "Puck",
+   "look": "small brown field mouse with a tiny grey satchel",
+   "ref": "data/stories/animal_fables-1796755094/refs/farfour.png",
+   "descriptor": "young male voice, bright and quick, a little nervous",
+   "note": "male"
+  },
+  {
+   "id": "kashr",
+   "name": "كشر الضبع",
+   "gender": "male",
+   "role": "villain",
+   "voice": "Charon",
+   "look": "big spotted hyena with a scarred ear and a crooked grin",
+   "ref": "data/stories/animal_fables-1796755094/refs/kashr.png",
+   "descriptor": "deep slow male voice, smooth and threatening",
+   "note": "deep male"
+  },
+  {
+   "id": "reem",
+   "name": "ريم الغزالة",
+   "gender": "female",
+   "role": "ally",
+   "voice": "Kore",
+   "look": "slender gazelle with long thin horns and big dark eyes",
+   "ref": "data/stories/animal_fables-1796755094/refs/reem.png",
+   "descriptor": "adult female voice, mid-high, soft and quick",
+   "note": "female 1"
+  },
+  {
+   "id": "dodoq",
+   "name": "دقدق القنفذ",
+   "gender": "male",
+   "role": "ally",
+   "voice": "Algenib",
+   "look": "round hedgehog with pale-tipped spines and a squinting face",
+   "ref": "data/stories/animal_fables-1796755094/refs/dodoq.png",
+   "descriptor": "gravelly older male voice, blunt and slow",
+   "note": "gravelly male"
+  },
+  {
+   "id": "tag",
+   "name": "تاج الهدهد",
+   "gender": "male",
+   "role": "ally",
+   "voice": "Orus",
+   "look": "hoopoe bird with an orange body and a tall fanned crest",
+   "ref": "data/stories/animal_fables-1796755094/refs/tag.png",
+   "descriptor": "clear male voice, mid, alert",
+   "note": "male"
+  },
+  {
+   "id": "narrator",
+   "name": "narrator",
+   "gender": "male",
+   "voice": "Iapetus",
+   "descriptor": "calm clear male voice, slow storytelling pace",
+   "note": "voice-over only, never on screen"
+  }
+ ],
+ "parts": [
+  {
+   "n": 2,
+   "title_ar": "الأتاوة",
+   "scene_seconds": 8,
+   "runtime_seconds": 72,
+   "locations_used": [
+    "boulder_day",
+    "boulder_night"
+   ],
+   "scene_logic_walk": [
+    {
+     "n": 1,
+     "location": "BOULDER_DAY",
+     "logic": "KASHR alone in the clearing. The stone plate is empty. The crevice and the wasp nest are behind him; nobody else is in frame."
+    },
+    {
+     "n": 2,
+     "location": "BOULDER_DAY",
+     "logic": "KASHR on the stone, DODOQ facing him. Both can see the wasp nest above the crevice and neither looks at it."
+    },
+    {
+     "n": 3,
+     "location": "BOULDER_DAY",
+     "logic": "REEM and FARFOUR in the shade, the boulder behind them in the distance. Both can see the boulder and the plate."
+    },
+    {
+     "n": 4,
+     "location": "BOULDER_DAY",
+     "logic": "DODOQ and REEM in the shade. Both can see each other; the boulder is behind REEM."
+    },
+    {
+     "n": 5,
+     "location": "BOULDER_DAY",
+     "logic": "FARFOUR on the root, DODOQ below him. Both can see the crevice across the clearing."
+    },
+    {
+     "n": 6,
+     "location": "BOULDER_DAY",
+     "logic": "KASHR close to FARFOUR in the open. Both can see each other; the crevice is behind the hyena."
+    },
+    {
+     "n": 7,
+     "location": "BOULDER_NIGHT",
+     "logic": "TAG alone on the branch. He can see the crevice and the mud; the hyena is not in frame yet."
+    },
+    {
+     "n": 8,
+     "location": "BOULDER_NIGHT",
+     "logic": "TAG above, KASHR below. TAG can see the whole circle of the rock; KASHR cannot see the branch."
+    },
+    {
+     "n": 9,
+     "location": "BOULDER_NIGHT",
+     "logic": "KASHR and FARFOUR at the crevice mouth. Both can see the nest; only the mouse looks at it."
+    }
+   ],
+   "scenes": [
+    {
+     "n": 1,
+     "location": "BOULDER_DAY",
+     "speaker": "narrator",
+     "speaker_name": "narrator",
+     "line_ar": "الأكل قلّ، والأتاوة كبرت.",
+     "characters": [
+      "kashr"
+     ],
+     "ref_images": [
+      "data/stories/animal_fables-1796755094/refs/kashr.png",
+      "plate_boulder_day.png"
+     ],
+     "voice": {
+      "name": "Iapetus",
+      "gender": "male",
+      "descriptor": "calm clear male voice, slow storytelling pace"
+     },
+     "scene_logic": "KASHR alone in the clearing. The stone plate is empty. The crevice and the wasp nest are behind him; nobody else is in frame.",
+     "prompt": "KASHR's long shadow slides across the stone plate of figs, then he steps into the clearing and stops at the crevice, grinning. LOCATION: THE BOULDER CLEARING, identical in every shot: a wide clearing of dry yellow grass around one huge cracked grey boulder at the edge of a thorn forest. At the base of the boulder a dark crevice opens, its mouth ringed with wet mud. A dry branch leans over the crevice and a grey papery wasp nest hangs from it, directly above the opening. Three steps away a bare acacia tree gives one patch of shade. A flat warm stone and a stone plate of figs sit beside the boulder. Light: hard white midday sun, short black shadows, dust in the air. Nothing else exists here: no buildings, no paths, no fences, no people, no other animals, no writing on any surface. <Image 1> is KASHR (big spotted hyena with a scarred ear and a crooked grin). <Image 2> is the empty room only: copy the place, the props and the light from it, take no characters from it. Only this character is in the shot, he appears exactly once, no duplicate. Narrator voice-over, nobody on screen speaks and no lips move: \"الأكل قلّ، والأتاوة كبرت.\" Voice: calm clear male voice, slow storytelling pace. Medium shot from the stone plate, the hyena's shadow arriving before he does. Vertical 9:16, 8 seconds, one character. No on-screen text, no lettering, no signs.",
+     "prompt_with_audio": "KASHR's long shadow slides across the stone plate of figs, then he steps into the clearing and stops at the crevice, grinning. LOCATION: THE BOULDER CLEARING, identical in every shot: a wide clearing of dry yellow grass around one huge cracked grey boulder at the edge of a thorn forest. At the base of the boulder a dark crevice opens, its mouth ringed with wet mud. A dry branch leans over the crevice and a grey papery wasp nest hangs from it, directly above the opening. Three steps away a bare acacia tree gives one patch of shade. A flat warm stone and a stone plate of figs sit beside the boulder. Light: hard white midday sun, short black shadows, dust in the air. Nothing else exists here: no buildings, no paths, no fences, no people, no other animals, no writing on any surface. <Image 1> is KASHR (big spotted hyena with a scarred ear and a crooked grin). <Image 2> is the empty room only: copy the place, the props and the light from it, take no characters from it. Only this character is in the shot, he appears exactly once, no duplicate. <Audio 1> is a narrator voice-over. Nobody on screen speaks and no lips move. Narration: \"الأكل قلّ، والأتاوة كبرت.\" Voice: calm clear male voice, slow storytelling pace. Medium shot from the stone plate, the hyena's shadow arriving before he does. Vertical 9:16, 8 seconds, one character. No on-screen text, no lettering, no signs."
+    },
+    {
+     "n": 2,
+     "location": "BOULDER_DAY",
+     "speaker": "kashr",
+     "speaker_name": "كشر الضبع",
+     "line_ar": "الحية بقت جعانة، ضعف النصيب.",
+     "characters": [
+      "kashr",
+      "dodoq"
+     ],
+     "ref_images": [
+      "data/stories/animal_fables-1796755094/refs/kashr.png",
+      "data/stories/animal_fables-1796755094/refs/dodoq.png",
+      "plate_boulder_day.png"
+     ],
+     "voice": {
+      "name": "Charon",
+      "gender": "male",
+      "descriptor": "deep slow male voice, smooth and threatening"
+     },
+     "scene_logic": "KASHR on the stone, DODOQ facing him. Both can see the wasp nest above the crevice and neither looks at it.",
+     "prompt": "KASHR sprawls on the flat warm stone, flicks a fig skin off his paw and leans forward as he speaks; DODOQ stands a few steps off with his spines half up. LOCATION: THE BOULDER CLEARING, identical in every shot: a wide clearing of dry yellow grass around one huge cracked grey boulder at the edge of a thorn forest. At the base of the boulder a dark crevice opens, its mouth ringed with wet mud. A dry branch leans over the crevice and a grey papery wasp nest hangs from it, directly above the opening. Three steps away a bare acacia tree gives one patch of shade. A flat warm stone and a stone plate of figs sit beside the boulder. Light: hard white midday sun, short black shadows, dust in the air. Nothing else exists here: no buildings, no paths, no fences, no people, no other animals, no writing on any surface. <Image 1> is KASHR (big spotted hyena with a scarred ear and a crooked grin). <Image 2> is DODOQ (round hedgehog with pale-tipped spines and a squinting face). <Image 3> is the empty room only: copy the place, the props and the light from it, take no characters from it. Only these two characters are in the shot, each appears exactly once, no duplicate. Spoken Arabic line (KASHR), lip-sync: \"الحية بقت جعانة، ضعف النصيب.\" Voice: deep slow male voice, smooth and threatening. Medium shot from slightly above, the hyena filling the upper half of the frame, the hedgehog small at the bottom. Vertical 9:16, 8 seconds, two characters. No on-screen text, no lettering, no signs.",
+     "prompt_with_audio": "KASHR sprawls on the flat warm stone, flicks a fig skin off his paw and leans forward as he speaks; DODOQ stands a few steps off with his spines half up. LOCATION: THE BOULDER CLEARING, identical in every shot: a wide clearing of dry yellow grass around one huge cracked grey boulder at the edge of a thorn forest. At the base of the boulder a dark crevice opens, its mouth ringed with wet mud. A dry branch leans over the crevice and a grey papery wasp nest hangs from it, directly above the opening. Three steps away a bare acacia tree gives one patch of shade. A flat warm stone and a stone plate of figs sit beside the boulder. Light: hard white midday sun, short black shadows, dust in the air. Nothing else exists here: no buildings, no paths, no fences, no people, no other animals, no writing on any surface. <Image 1> is KASHR (big spotted hyena with a scarred ear and a crooked grin). <Image 2> is DODOQ (round hedgehog with pale-tipped spines and a squinting face). <Image 3> is the empty room only: copy the place, the props and the light from it, take no characters from it. Only these two characters are in the shot, each appears exactly once, no duplicate. <Audio 1> is the voice of KASHR. The character speaks exactly in sync with <Audio 1>, no other voice is heard. Line: \"الحية بقت جعانة، ضعف النصيب.\" Voice: deep slow male voice, smooth and threatening. Medium shot from slightly above, the hyena filling the upper half of the frame, the hedgehog small at the bottom. Vertical 9:16, 8 seconds, two characters. No on-screen text, no lettering, no signs."
+    },
+    {
+     "n": 3,
+     "location": "BOULDER_DAY",
+     "speaker": "reem",
+     "speaker_name": "ريم الغزالة",
+     "line_ar": "نديله اللي عايزه… بلاش الباب يتفتح.",
+     "characters": [
+      "reem",
+      "farfour"
+     ],
+     "ref_images": [
+      "data/stories/animal_fables-1796755094/refs/reem.png",
+      "data/stories/animal_fables-1796755094/refs/farfour.png",
+      "plate_boulder_day.png"
+     ],
+     "voice": {
+      "name": "Kore",
+      "gender": "female",
+      "descriptor": "adult female voice, mid-high, soft and quick"
+     },
+     "scene_logic": "REEM and FARFOUR in the shade, the boulder behind them in the distance. Both can see the boulder and the plate.",
+     "prompt": "In the acacia shade REEM glances back at the boulder twice, then steps toward FARFOUR as she speaks; he looks up at her. LOCATION: THE BOULDER CLEARING, identical in every shot: a wide clearing of dry yellow grass around one huge cracked grey boulder at the edge of a thorn forest. At the base of the boulder a dark crevice opens, its mouth ringed with wet mud. A dry branch leans over the crevice and a grey papery wasp nest hangs from it, directly above the opening. Three steps away a bare acacia tree gives one patch of shade. A flat warm stone and a stone plate of figs sit beside the boulder. Light: hard white midday sun, short black shadows, dust in the air. Nothing else exists here: no buildings, no paths, no fences, no people, no other animals, no writing on any surface. <Image 1> is REEM (slender gazelle with long thin horns and big dark eyes). <Image 2> is FARFOUR (small brown field mouse with a tiny grey satchel). <Image 3> is the empty room only: copy the place, the props and the light from it, take no characters from it. Only these two characters are in the shot, each appears exactly once, no duplicate. Spoken Arabic line (REEM), lip-sync: \"نديله اللي عايزه… بلاش الباب يتفتح.\" Voice: adult female voice, mid-high, soft and quick. Medium shot at eye level, the gazelle centred, the mouse half seen in front of her. Vertical 9:16, 8 seconds, two characters. No on-screen text, no lettering, no signs.",
+     "prompt_with_audio": "In the acacia shade REEM glances back at the boulder twice, then steps toward FARFOUR as she speaks; he looks up at her. LOCATION: THE BOULDER CLEARING, identical in every shot: a wide clearing of dry yellow grass around one huge cracked grey boulder at the edge of a thorn forest. At the base of the boulder a dark crevice opens, its mouth ringed with wet mud. A dry branch leans over the crevice and a grey papery wasp nest hangs from it, directly above the opening. Three steps away a bare acacia tree gives one patch of shade. A flat warm stone and a stone plate of figs sit beside the boulder. Light: hard white midday sun, short black shadows, dust in the air. Nothing else exists here: no buildings, no paths, no fences, no people, no other animals, no writing on any surface. <Image 1> is REEM (slender gazelle with long thin horns and big dark eyes). <Image 2> is FARFOUR (small brown field mouse with a tiny grey satchel). <Image 3> is the empty room only: copy the place, the props and the light from it, take no characters from it. Only these two characters are in the shot, each appears exactly once, no duplicate. <Audio 1> is the voice of REEM. The character speaks exactly in sync with <Audio 1>, no other voice is heard. Line: \"نديله اللي عايزه… بلاش الباب يتفتح.\" Voice: adult female voice, mid-high, soft and quick. Medium shot at eye level, the gazelle centred, the mouse half seen in front of her. Vertical 9:16, 8 seconds, two characters. No on-screen text, no lettering, no signs."
+    },
+    {
+     "n": 4,
+     "location": "BOULDER_DAY",
+     "speaker": "dodoq",
+     "speaker_name": "دقدق القنفذ",
+     "line_ar": "بندفع على كلام… عايزين دليل.",
+     "characters": [
+      "dodoq",
+      "reem"
+     ],
+     "ref_images": [
+      "data/stories/animal_fables-1796755094/refs/dodoq.png",
+      "data/stories/animal_fables-1796755094/refs/reem.png",
+      "plate_boulder_day.png"
+     ],
+     "voice": {
+      "name": "Algenib",
+      "gender": "male",
+      "descriptor": "gravelly older male voice, blunt and slow"
+     },
+     "scene_logic": "DODOQ and REEM in the shade. Both can see each other; the boulder is behind REEM.",
+     "prompt": "DODOQ plants himself in front of REEM and lifts his spines; she shifts her feet and looks away. LOCATION: THE BOULDER CLEARING, identical in every shot: a wide clearing of dry yellow grass around one huge cracked grey boulder at the edge of a thorn forest. At the base of the boulder a dark crevice opens, its mouth ringed with wet mud. A dry branch leans over the crevice and a grey papery wasp nest hangs from it, directly above the opening. Three steps away a bare acacia tree gives one patch of shade. A flat warm stone and a stone plate of figs sit beside the boulder. Light: hard white midday sun, short black shadows, dust in the air. Nothing else exists here: no buildings, no paths, no fences, no people, no other animals, no writing on any surface. <Image 1> is DODOQ (round hedgehog with pale-tipped spines and a squinting face). <Image 2> is REEM (slender gazelle with long thin horns and big dark eyes). <Image 3> is the empty room only: copy the place, the props and the light from it, take no characters from it. Only these two characters are in the shot, each appears exactly once, no duplicate. Spoken Arabic line (DODOQ), lip-sync: \"بندفع على كلام… عايزين دليل.\" Voice: gravelly older male voice, blunt and slow. Low shot at the hedgehog's height, the gazelle towering over him. Vertical 9:16, 8 seconds, two characters. No on-screen text, no lettering, no signs.",
+     "prompt_with_audio": "DODOQ plants himself in front of REEM and lifts his spines; she shifts her feet and looks away. LOCATION: THE BOULDER CLEARING, identical in every shot: a wide clearing of dry yellow grass around one huge cracked grey boulder at the edge of a thorn forest. At the base of the boulder a dark crevice opens, its mouth ringed with wet mud. A dry branch leans over the crevice and a grey papery wasp nest hangs from it, directly above the opening. Three steps away a bare acacia tree gives one patch of shade. A flat warm stone and a stone plate of figs sit beside the boulder. Light: hard white midday sun, short black shadows, dust in the air. Nothing else exists here: no buildings, no paths, no fences, no people, no other animals, no writing on any surface. <Image 1> is DODOQ (round hedgehog with pale-tipped spines and a squinting face). <Image 2> is REEM (slender gazelle with long thin horns and big dark eyes). <Image 3> is the empty room only: copy the place, the props and the light from it, take no characters from it. Only these two characters are in the shot, each appears exactly once, no duplicate. <Audio 1> is the voice of DODOQ. The character speaks exactly in sync with <Audio 1>, no other voice is heard. Line: \"بندفع على كلام… عايزين دليل.\" Voice: gravelly older male voice, blunt and slow. Low shot at the hedgehog's height, the gazelle towering over him. Vertical 9:16, 8 seconds, two characters. No on-screen text, no lettering, no signs."
+    },
+    {
+     "n": 5,
+     "location": "BOULDER_DAY",
+     "speaker": "farfour",
+     "speaker_name": "فرفور الفأر",
+     "line_ar": "بدخل الشقّ كل يوم… مفيش حية.",
+     "characters": [
+      "farfour",
+      "dodoq"
+     ],
+     "ref_images": [
+      "data/stories/animal_fables-1796755094/refs/farfour.png",
+      "data/stories/animal_fables-1796755094/refs/dodoq.png",
+      "plate_boulder_day.png"
+     ],
+     "voice": {
+      "name": "Puck",
+      "gender": "male",
+      "descriptor": "young male voice, bright and quick, a little nervous"
+     },
+     "scene_logic": "FARFOUR on the root, DODOQ below him. Both can see the crevice across the clearing.",
+     "prompt": "FARFOUR stands on a flat root so he can be seen, one paw up, his satchel slipping off his shoulder; DODOQ looks up at him. LOCATION: THE BOULDER CLEARING, identical in every shot: a wide clearing of dry yellow grass around one huge cracked grey boulder at the edge of a thorn forest. At the base of the boulder a dark crevice opens, its mouth ringed with wet mud. A dry branch leans over the crevice and a grey papery wasp nest hangs from it, directly above the opening. Three steps away a bare acacia tree gives one patch of shade. A flat warm stone and a stone plate of figs sit beside the boulder. Light: hard white midday sun, short black shadows, dust in the air. Nothing else exists here: no buildings, no paths, no fences, no people, no other animals, no writing on any surface. <Image 1> is FARFOUR (small brown field mouse with a tiny grey satchel). <Image 2> is DODOQ (round hedgehog with pale-tipped spines and a squinting face). <Image 3> is the empty room only: copy the place, the props and the light from it, take no characters from it. Only these two characters are in the shot, each appears exactly once, no duplicate. Spoken Arabic line (FARFOUR), lip-sync: \"بدخل الشقّ كل يوم… مفيش حية.\" Voice: young male voice, bright and quick, a little nervous. Medium shot at the mouse's height, the hedgehog soft in the foreground. Vertical 9:16, 8 seconds, two characters. No on-screen text, no lettering, no signs.",
+     "prompt_with_audio": "FARFOUR stands on a flat root so he can be seen, one paw up, his satchel slipping off his shoulder; DODOQ looks up at him. LOCATION: THE BOULDER CLEARING, identical in every shot: a wide clearing of dry yellow grass around one huge cracked grey boulder at the edge of a thorn forest. At the base of the boulder a dark crevice opens, its mouth ringed with wet mud. A dry branch leans over the crevice and a grey papery wasp nest hangs from it, directly above the opening. Three steps away a bare acacia tree gives one patch of shade. A flat warm stone and a stone plate of figs sit beside the boulder. Light: hard white midday sun, short black shadows, dust in the air. Nothing else exists here: no buildings, no paths, no fences, no people, no other animals, no writing on any surface. <Image 1> is FARFOUR (small brown field mouse with a tiny grey satchel). <Image 2> is DODOQ (round hedgehog with pale-tipped spines and a squinting face). <Image 3> is the empty room only: copy the place, the props and the light from it, take no characters from it. Only these two characters are in the shot, each appears exactly once, no duplicate. <Audio 1> is the voice of FARFOUR. The character speaks exactly in sync with <Audio 1>, no other voice is heard. Line: \"بدخل الشقّ كل يوم… مفيش حية.\" Voice: young male voice, bright and quick, a little nervous. Medium shot at the mouse's height, the hedgehog soft in the foreground. Vertical 9:16, 8 seconds, two characters. No on-screen text, no lettering, no signs."
+    },
+    {
+     "n": 6,
+     "location": "BOULDER_DAY",
+     "speaker": "kashr",
+     "speaker_name": "كشر الضبع",
+     "line_ar": "يعني مش مصدقين الكلام؟",
+     "characters": [
+      "kashr",
+      "farfour"
+     ],
+     "ref_images": [
+      "data/stories/animal_fables-1796755094/refs/kashr.png",
+      "data/stories/animal_fables-1796755094/refs/farfour.png",
+      "plate_boulder_day.png"
+     ],
+     "voice": {
+      "name": "Charon",
+      "gender": "male",
+      "descriptor": "deep slow male voice, smooth and threatening"
+     },
+     "scene_logic": "KASHR close to FARFOUR in the open. Both can see each other; the crevice is behind the hyena.",
+     "prompt": "KASHR steps in from the left and his shadow sweeps over FARFOUR, who does not step back. LOCATION: THE BOULDER CLEARING, identical in every shot: a wide clearing of dry yellow grass around one huge cracked grey boulder at the edge of a thorn forest. At the base of the boulder a dark crevice opens, its mouth ringed with wet mud. A dry branch leans over the crevice and a grey papery wasp nest hangs from it, directly above the opening. Three steps away a bare acacia tree gives one patch of shade. A flat warm stone and a stone plate of figs sit beside the boulder. Light: hard white midday sun, short black shadows, dust in the air. Nothing else exists here: no buildings, no paths, no fences, no people, no other animals, no writing on any surface. <Image 1> is KASHR (big spotted hyena with a scarred ear and a crooked grin). <Image 2> is FARFOUR (small brown field mouse with a tiny grey satchel). <Image 3> is the empty room only: copy the place, the props and the light from it, take no characters from it. Only these two characters are in the shot, each appears exactly once, no duplicate. Spoken Arabic line (KASHR), lip-sync: \"يعني مش مصدقين الكلام؟\" Voice: deep slow male voice, smooth and threatening. Low angle, the hyena's head filling the top of the frame, the mouse small at the bottom. Vertical 9:16, 8 seconds, two characters. No on-screen text, no lettering, no signs.",
+     "prompt_with_audio": "KASHR steps in from the left and his shadow sweeps over FARFOUR, who does not step back. LOCATION: THE BOULDER CLEARING, identical in every shot: a wide clearing of dry yellow grass around one huge cracked grey boulder at the edge of a thorn forest. At the base of the boulder a dark crevice opens, its mouth ringed with wet mud. A dry branch leans over the crevice and a grey papery wasp nest hangs from it, directly above the opening. Three steps away a bare acacia tree gives one patch of shade. A flat warm stone and a stone plate of figs sit beside the boulder. Light: hard white midday sun, short black shadows, dust in the air. Nothing else exists here: no buildings, no paths, no fences, no people, no other animals, no writing on any surface. <Image 1> is KASHR (big spotted hyena with a scarred ear and a crooked grin). <Image 2> is FARFOUR (small brown field mouse with a tiny grey satchel). <Image 3> is the empty room only: copy the place, the props and the light from it, take no characters from it. Only these two characters are in the shot, each appears exactly once, no duplicate. <Audio 1> is the voice of KASHR. The character speaks exactly in sync with <Audio 1>, no other voice is heard. Line: \"يعني مش مصدقين الكلام؟\" Voice: deep slow male voice, smooth and threatening. Low angle, the hyena's head filling the top of the frame, the mouse small at the bottom. Vertical 9:16, 8 seconds, two characters. No on-screen text, no lettering, no signs."
+    },
+    {
+     "n": 7,
+     "location": "BOULDER_NIGHT",
+     "speaker": "narrator",
+     "speaker_name": "narrator",
+     "line_ar": "بالليل، تاج الهدهد طلع يشوف بعينه.",
+     "characters": [
+      "tag"
+     ],
+     "ref_images": [
+      "data/stories/animal_fables-1796755094/refs/tag.png",
+      "plate_boulder_night.png"
+     ],
+     "voice": {
+      "name": "Iapetus",
+      "gender": "male",
+      "descriptor": "calm clear male voice, slow storytelling pace"
+     },
+     "scene_logic": "TAG alone on the branch. He can see the crevice and the mud; the hyena is not in frame yet.",
+     "prompt": "TAG lands on the dry branch above the crevice, folds his crest flat and tilts his head down toward the rock. LOCATION: THE BOULDER CLEARING AT NIGHT, identical in every shot: the same clearing of dry grass around the same huge cracked grey boulder at the edge of a thorn forest. At the base of the boulder the dark crevice opens, its mouth ringed with wet mud. The dry branch leans over the crevice and the grey papery wasp nest hangs from it, directly above the opening. Three steps away the bare acacia tree stands black. The flat stone and the stone plate of figs sit beside the boulder. Light: full moon from the left, blue night light, dry grass silver at the edges, the nest a pale shape above the crevice. Nothing else exists here: no lamps, no fires, no buildings, no paths, no people, no other animals, no writing on any surface. <Image 1> is TAG (hoopoe bird with an orange body and a tall fanned crest). <Image 2> is the empty room only: copy the place, the props and the light from it, take no characters from it. Only this character is in the shot, he appears exactly once, no duplicate. Narrator voice-over, nobody on screen speaks and no lips move: \"بالليل، تاج الهدهد طلع يشوف بعينه.\" Voice: calm clear male voice, slow storytelling pace. Wide shot from the branch looking down at the boulder under the moon. Vertical 9:16, 8 seconds, one character. No on-screen text, no lettering, no signs.",
+     "prompt_with_audio": "TAG lands on the dry branch above the crevice, folds his crest flat and tilts his head down toward the rock. LOCATION: THE BOULDER CLEARING AT NIGHT, identical in every shot: the same clearing of dry grass around the same huge cracked grey boulder at the edge of a thorn forest. At the base of the boulder the dark crevice opens, its mouth ringed with wet mud. The dry branch leans over the crevice and the grey papery wasp nest hangs from it, directly above the opening. Three steps away the bare acacia tree stands black. The flat stone and the stone plate of figs sit beside the boulder. Light: full moon from the left, blue night light, dry grass silver at the edges, the nest a pale shape above the crevice. Nothing else exists here: no lamps, no fires, no buildings, no paths, no people, no other animals, no writing on any surface. <Image 1> is TAG (hoopoe bird with an orange body and a tall fanned crest). <Image 2> is the empty room only: copy the place, the props and the light from it, take no characters from it. Only this character is in the shot, he appears exactly once, no duplicate. <Audio 1> is a narrator voice-over. Nobody on screen speaks and no lips move. Narration: \"بالليل، تاج الهدهد طلع يشوف بعينه.\" Voice: calm clear male voice, slow storytelling pace. Wide shot from the branch looking down at the boulder under the moon. Vertical 9:16, 8 seconds, one character. No on-screen text, no lettering, no signs."
+    },
+    {
+     "n": 8,
+     "location": "BOULDER_NIGHT",
+     "speaker": "tag",
+     "speaker_name": "تاج الهدهد",
+     "line_ar": "بيلفّ لوحده… ده بيحرس غنيمة.",
+     "characters": [
+      "tag",
+      "kashr"
+     ],
+     "ref_images": [
+      "data/stories/animal_fables-1796755094/refs/tag.png",
+      "data/stories/animal_fables-1796755094/refs/kashr.png",
+      "plate_boulder_night.png"
+     ],
+     "voice": {
+      "name": "Orus",
+      "gender": "male",
+      "descriptor": "clear male voice, mid, alert"
+     },
+     "scene_logic": "TAG above, KASHR below. TAG can see the whole circle of the rock; KASHR cannot see the branch.",
+     "prompt": "Below the branch KASHR circles the boulder alone, nose to the ground, sniffing the crevice mouth and pawing at the mud; TAG watches from above. LOCATION: THE BOULDER CLEARING AT NIGHT, identical in every shot: the same clearing of dry grass around the same huge cracked grey boulder at the edge of a thorn forest. At the base of the boulder the dark crevice opens, its mouth ringed with wet mud. The dry branch leans over the crevice and the grey papery wasp nest hangs from it, directly above the opening. Three steps away the bare acacia tree stands black. The flat stone and the stone plate of figs sit beside the boulder. Light: full moon from the left, blue night light, dry grass silver at the edges, the nest a pale shape above the crevice. Nothing else exists here: no lamps, no fires, no buildings, no paths, no people, no other animals, no writing on any surface. <Image 1> is TAG (hoopoe bird with an orange body and a tall fanned crest). <Image 2> is KASHR (big spotted hyena with a scarred ear and a crooked grin). <Image 3> is the empty room only: copy the place, the props and the light from it, take no characters from it. Only these two characters are in the shot, each appears exactly once, no duplicate. Spoken Arabic line (TAG), lip-sync: \"بيلفّ لوحده… ده بيحرس غنيمة.\" Voice: clear male voice, mid, alert. High shot past the hoopoe's shoulder, the hyena small below. Vertical 9:16, 8 seconds, two characters. No on-screen text, no lettering, no signs.",
+     "prompt_with_audio": "Below the branch KASHR circles the boulder alone, nose to the ground, sniffing the crevice mouth and pawing at the mud; TAG watches from above. LOCATION: THE BOULDER CLEARING AT NIGHT, identical in every shot: the same clearing of dry grass around the same huge cracked grey boulder at the edge of a thorn forest. At the base of the boulder the dark crevice opens, its mouth ringed with wet mud. The dry branch leans over the crevice and the grey papery wasp nest hangs from it, directly above the opening. Three steps away the bare acacia tree stands black. The flat stone and the stone plate of figs sit beside the boulder. Light: full moon from the left, blue night light, dry grass silver at the edges, the nest a pale shape above the crevice. Nothing else exists here: no lamps, no fires, no buildings, no paths, no people, no other animals, no writing on any surface. <Image 1> is TAG (hoopoe bird with an orange body and a tall fanned crest). <Image 2> is KASHR (big spotted hyena with a scarred ear and a crooked grin). <Image 3> is the empty room only: copy the place, the props and the light from it, take no characters from it. Only these two characters are in the shot, each appears exactly once, no duplicate. <Audio 1> is the voice of TAG. The character speaks exactly in sync with <Audio 1>, no other voice is heard. Line: \"بيلفّ لوحده… ده بيحرس غنيمة.\" Voice: clear male voice, mid, alert. High shot past the hoopoe's shoulder, the hyena small below. Vertical 9:16, 8 seconds, two characters. No on-screen text, no lettering, no signs."
+    },
+    {
+     "n": 9,
+     "location": "BOULDER_NIGHT",
+     "speaker": "kashr",
+     "speaker_name": "كشر الضبع",
+     "line_ar": "هسيب الباب مفتوح… الحية تطلع عليكم.",
+     "characters": [
+      "kashr",
+      "farfour"
+     ],
+     "ref_images": [
+      "data/stories/animal_fables-1796755094/refs/kashr.png",
+      "data/stories/animal_fables-1796755094/refs/farfour.png",
+      "plate_boulder_night.png"
+     ],
+     "voice": {
+      "name": "Charon",
+      "gender": "male",
+      "descriptor": "deep slow male voice, smooth and threatening"
+     },
+     "scene_logic": "KASHR and FARFOUR at the crevice mouth. Both can see the nest; only the mouse looks at it.",
+     "prompt": "KASHR turns from FARFOUR toward the crevice as he speaks, the wasp nest swaying above it, and the mouse's eyes flick up toward the nest. LOCATION: THE BOULDER CLEARING AT NIGHT, identical in every shot: the same clearing of dry grass around the same huge cracked grey boulder at the edge of a thorn forest. At the base of the boulder the dark crevice opens, its mouth ringed with wet mud. The dry branch leans over the crevice and the grey papery wasp nest hangs from it, directly above the opening. Three steps away the bare acacia tree stands black. The flat stone and the stone plate of figs sit beside the boulder. Light: full moon from the left, blue night light, dry grass silver at the edges, the nest a pale shape above the crevice. Nothing else exists here: no lamps, no fires, no buildings, no paths, no people, no other animals, no writing on any surface. <Image 1> is KASHR (big spotted hyena with a scarred ear and a crooked grin). <Image 2> is FARFOUR (small brown field mouse with a tiny grey satchel). <Image 3> is the empty room only: copy the place, the props and the light from it, take no characters from it. Only these two characters are in the shot, each appears exactly once, no duplicate. Spoken Arabic line (KASHR), lip-sync: \"هسيب الباب مفتوح… الحية تطلع عليكم.\" Voice: deep slow male voice, smooth and threatening. Medium shot, the hyena in the foreground facing the mouse, the crevice and nest behind him. Vertical 9:16, 8 seconds, two characters. No on-screen text, no lettering, no signs.",
+     "prompt_with_audio": "KASHR turns from FARFOUR toward the crevice as he speaks, the wasp nest swaying above it, and the mouse's eyes flick up toward the nest. LOCATION: THE BOULDER CLEARING AT NIGHT, identical in every shot: the same clearing of dry grass around the same huge cracked grey boulder at the edge of a thorn forest. At the base of the boulder the dark crevice opens, its mouth ringed with wet mud. The dry branch leans over the crevice and the grey papery wasp nest hangs from it, directly above the opening. Three steps away the bare acacia tree stands black. The flat stone and the stone plate of figs sit beside the boulder. Light: full moon from the left, blue night light, dry grass silver at the edges, the nest a pale shape above the crevice. Nothing else exists here: no lamps, no fires, no buildings, no paths, no people, no other animals, no writing on any surface. <Image 1> is KASHR (big spotted hyena with a scarred ear and a crooked grin). <Image 2> is FARFOUR (small brown field mouse with a tiny grey satchel). <Image 3> is the empty room only: copy the place, the props and the light from it, take no characters from it. Only these two characters are in the shot, each appears exactly once, no duplicate. <Audio 1> is the voice of KASHR. The character speaks exactly in sync with <Audio 1>, no other voice is heard. Line: \"هسيب الباب مفتوح… الحية تطلع عليكم.\" Voice: deep slow male voice, smooth and threatening. Medium shot, the hyena in the foreground facing the mouse, the crevice and nest behind him. Vertical 9:16, 8 seconds, two characters. No on-screen text, no lettering, no signs."
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title_ar": "الفخّ",
+   "scene_seconds": 8,
+   "runtime_seconds": 72,
+   "locations_used": [
+    "boulder_dawn",
+    "boulder_morning"
+   ],
+   "scene_logic_walk": [
+    {
+     "n": 1,
+     "location": "BOULDER_DAWN",
+     "logic": "FARFOUR and DODOQ at the base of the boulder. Both can see the nest above the crevice."
+    },
+    {
+     "n": 2,
+     "location": "BOULDER_DAWN",
+     "logic": "DODOQ and FARFOUR under the nest. Both can see the nest and the vine on the ground."
+    },
+    {
+     "n": 3,
+     "location": "BOULDER_DAWN",
+     "logic": "FARFOUR and DODOQ at the boulder. FARFOUR can reach the branch by climbing; DODOQ stays on the ground."
+    },
+    {
+     "n": 4,
+     "location": "BOULDER_DAWN",
+     "logic": "FARFOUR alone on the branch. He can see the nest beside him and the hyena nowhere in sight."
+    },
+    {
+     "n": 5,
+     "location": "BOULDER_MORNING",
+     "logic": "KASHR and REEM in the clearing. Both can see the empty plate; the vine runs from the nest down into the crevice behind the hyena."
+    },
+    {
+     "n": 6,
+     "location": "BOULDER_MORNING",
+     "logic": "FARFOUR inside the crevice mouth, KASHR outside above him. The hyena can see the nest shaking but not the mouse's paws."
+    },
+    {
+     "n": 7,
+     "location": "BOULDER_MORNING",
+     "logic": "KASHR alone at the crevice, both paws on the nest. The wasps are still inside."
+    },
+    {
+     "n": 8,
+     "location": "BOULDER_MORNING",
+     "logic": "KASHR alone, running for the thorn trees. The nest is torn open behind him; nothing else moves."
+    },
+    {
+     "n": 9,
+     "location": "BOULDER_MORNING",
+     "logic": "DODOQ and FARFOUR at the crevice. Both can see the prints and the untouched mud; the torn nest lies on the ground behind them."
+    }
+   ],
+   "scenes": [
+    {
+     "n": 1,
+     "location": "BOULDER_DAWN",
+     "speaker": "farfour",
+     "speaker_name": "فرفور الفأر",
+     "line_ar": "عندي فكرة، بس محتاج حد يساعدني.",
+     "characters": [
+      "farfour",
+      "dodoq"
+     ],
+     "ref_images": [
+      "data/stories/animal_fables-1796755094/refs/farfour.png",
+      "data/stories/animal_fables-1796755094/refs/dodoq.png",
+      "plate_boulder_dawn.png"
+     ],
+     "voice": {
+      "name": "Puck",
+      "gender": "male",
+      "descriptor": "young male voice, bright and quick, a little nervous"
+     },
+     "scene_logic": "FARFOUR and DODOQ at the base of the boulder. Both can see the nest above the crevice.",
+     "prompt": "FARFOUR drags a long dry vine across the grass, the tip coiled over his shoulder, and drops it at DODOQ's feet. LOCATION: THE BOULDER CLEARING AT FIRST LIGHT, identical in every shot: the same clearing of dry grass around the same huge cracked grey boulder at the edge of a thorn forest. At the base of the boulder the dark crevice opens, its mouth ringed with wet mud. The dry branch leans over the crevice and the grey papery wasp nest hangs from it, directly above the opening. Three steps away the bare acacia tree stands in mist. The flat stone and the stone plate of figs sit beside the boulder. Light: cold first light, pale blue sky, long soft shadows, thin mist low in the grass. Nothing else exists here: no buildings, no paths, no people, no other animals, no writing on any surface. <Image 1> is FARFOUR (small brown field mouse with a tiny grey satchel). <Image 2> is DODOQ (round hedgehog with pale-tipped spines and a squinting face). <Image 3> is the empty room only: copy the place, the props and the light from it, take no characters from it. Only these two characters are in the shot, each appears exactly once, no duplicate. Spoken Arabic line (FARFOUR), lip-sync: \"عندي فكرة، بس محتاج حد يساعدني.\" Voice: young male voice, bright and quick, a little nervous. Medium shot at the mouse's height, the crevice behind him. Vertical 9:16, 8 seconds, two characters. No on-screen text, no lettering, no signs.",
+     "prompt_with_audio": "FARFOUR drags a long dry vine across the grass, the tip coiled over his shoulder, and drops it at DODOQ's feet. LOCATION: THE BOULDER CLEARING AT FIRST LIGHT, identical in every shot: the same clearing of dry grass around the same huge cracked grey boulder at the edge of a thorn forest. At the base of the boulder the dark crevice opens, its mouth ringed with wet mud. The dry branch leans over the crevice and the grey papery wasp nest hangs from it, directly above the opening. Three steps away the bare acacia tree stands in mist. The flat stone and the stone plate of figs sit beside the boulder. Light: cold first light, pale blue sky, long soft shadows, thin mist low in the grass. Nothing else exists here: no buildings, no paths, no people, no other animals, no writing on any surface. <Image 1> is FARFOUR (small brown field mouse with a tiny grey satchel). <Image 2> is DODOQ (round hedgehog with pale-tipped spines and a squinting face). <Image 3> is the empty room only: copy the place, the props and the light from it, take no characters from it. Only these two characters are in the shot, each appears exactly once, no duplicate. <Audio 1> is the voice of FARFOUR. The character speaks exactly in sync with <Audio 1>, no other voice is heard. Line: \"عندي فكرة، بس محتاج حد يساعدني.\" Voice: young male voice, bright and quick, a little nervous. Medium shot at the mouse's height, the crevice behind him. Vertical 9:16, 8 seconds, two characters. No on-screen text, no lettering, no signs."
+    },
+    {
+     "n": 2,
+     "location": "BOULDER_DAWN",
+     "speaker": "dodoq",
+     "speaker_name": "دقدق القنفذ",
+     "line_ar": "متأكد الدبابير هتطلع عليه هو؟",
+     "characters": [
+      "dodoq",
+      "farfour"
+     ],
+     "ref_images": [
+      "data/stories/animal_fables-1796755094/refs/dodoq.png",
+      "data/stories/animal_fables-1796755094/refs/farfour.png",
+      "plate_boulder_dawn.png"
+     ],
+     "voice": {
+      "name": "Algenib",
+      "gender": "male",
+      "descriptor": "gravelly older male voice, blunt and slow"
+     },
+     "scene_logic": "DODOQ and FARFOUR under the nest. Both can see the nest and the vine on the ground.",
+     "prompt": "DODOQ points his snout up at the nest, then at FARFOUR, who looks up too and does not step back. LOCATION: THE BOULDER CLEARING AT FIRST LIGHT, identical in every shot: the same clearing of dry grass around the same huge cracked grey boulder at the edge of a thorn forest. At the base of the boulder the dark crevice opens, its mouth ringed with wet mud. The dry branch leans over the crevice and the grey papery wasp nest hangs from it, directly above the opening. Three steps away the bare acacia tree stands in mist. The flat stone and the stone plate of figs sit beside the boulder. Light: cold first light, pale blue sky, long soft shadows, thin mist low in the grass. Nothing else exists here: no buildings, no paths, no people, no other animals, no writing on any surface. <Image 1> is DODOQ (round hedgehog with pale-tipped spines and a squinting face). <Image 2> is FARFOUR (small brown field mouse with a tiny grey satchel). <Image 3> is the empty room only: copy the place, the props and the light from it, take no characters from it. Only these two characters are in the shot, each appears exactly once, no duplicate. Spoken Arabic line (DODOQ), lip-sync: \"متأكد الدبابير هتطلع عليه هو؟\" Voice: gravelly older male voice, blunt and slow. Low angle, the nest and the crevice in the upper half, the two animals small at the bottom. Vertical 9:16, 8 seconds, two characters. No on-screen text, no lettering, no signs.",
+     "prompt_with_audio": "DODOQ points his snout up at the nest, then at FARFOUR, who looks up too and does not step back. LOCATION: THE BOULDER CLEARING AT FIRST LIGHT, identical in every shot: the same clearing of dry grass around the same huge cracked grey boulder at the edge of a thorn forest. At the base of the boulder the dark crevice opens, its mouth ringed with wet mud. The dry branch leans over the crevice and the grey papery wasp nest hangs from it, directly above the opening. Three steps away the bare acacia tree stands in mist. The flat stone and the stone plate of figs sit beside the boulder. Light: cold first light, pale blue sky, long soft shadows, thin mist low in the grass. Nothing else exists here: no buildings, no paths, no people, no other animals, no writing on any surface. <Image 1> is DODOQ (round hedgehog with pale-tipped spines and a squinting face). <Image 2> is FARFOUR (small brown field mouse with a tiny grey satchel). <Image 3> is the empty room only: copy the place, the props and the light from it, take no characters from it. Only these two characters are in the shot, each appears exactly once, no duplicate. <Audio 1> is the voice of DODOQ. The character speaks exactly in sync with <Audio 1>, no other voice is heard. Line: \"متأكد الدبابير هتطلع عليه هو؟\" Voice: gravelly older male voice, blunt and slow. Low angle, the nest and the crevice in the upper half, the two animals small at the bottom. Vertical 9:16, 8 seconds, two characters. No on-screen text, no lettering, no signs."
+    },
+    {
+     "n": 3,
+     "location": "BOULDER_DAWN",
+     "speaker": "farfour",
+     "speaker_name": "فرفور الفأر",
+     "line_ar": "الدبابير بتطلع على اللي بيزعّجها.",
+     "characters": [
+      "farfour",
+      "dodoq"
+     ],
+     "ref_images": [
+      "data/stories/animal_fables-1796755094/refs/farfour.png",
+      "data/stories/animal_fables-1796755094/refs/dodoq.png",
+      "plate_boulder_dawn.png"
+     ],
+     "voice": {
+      "name": "Puck",
+      "gender": "male",
+      "descriptor": "young male voice, bright and quick, a little nervous"
+     },
+     "scene_logic": "FARFOUR and DODOQ at the boulder. FARFOUR can reach the branch by climbing; DODOQ stays on the ground.",
+     "prompt": "FARFOUR traces a line in the air from the crevice up to the nest, then picks up the vine with both paws. LOCATION: THE BOULDER CLEARING AT FIRST LIGHT, identical in every shot: the same clearing of dry grass around the same huge cracked grey boulder at the edge of a thorn forest. At the base of the boulder the dark crevice opens, its mouth ringed with wet mud. The dry branch leans over the crevice and the grey papery wasp nest hangs from it, directly above the opening. Three steps away the bare acacia tree stands in mist. The flat stone and the stone plate of figs sit beside the boulder. Light: cold first light, pale blue sky, long soft shadows, thin mist low in the grass. Nothing else exists here: no buildings, no paths, no people, no other animals, no writing on any surface. <Image 1> is FARFOUR (small brown field mouse with a tiny grey satchel). <Image 2> is DODOQ (round hedgehog with pale-tipped spines and a squinting face). <Image 3> is the empty room only: copy the place, the props and the light from it, take no characters from it. Only these two characters are in the shot, each appears exactly once, no duplicate. Spoken Arabic line (FARFOUR), lip-sync: \"الدبابير بتطلع على اللي بيزعّجها.\" Voice: young male voice, bright and quick, a little nervous. Medium shot, the mouse in the middle pointing up at the nest. Vertical 9:16, 8 seconds, two characters. No on-screen text, no lettering, no signs.",
+     "prompt_with_audio": "FARFOUR traces a line in the air from the crevice up to the nest, then picks up the vine with both paws. LOCATION: THE BOULDER CLEARING AT FIRST LIGHT, identical in every shot: the same clearing of dry grass around the same huge cracked grey boulder at the edge of a thorn forest. At the base of the boulder the dark crevice opens, its mouth ringed with wet mud. The dry branch leans over the crevice and the grey papery wasp nest hangs from it, directly above the opening. Three steps away the bare acacia tree stands in mist. The flat stone and the stone plate of figs sit beside the boulder. Light: cold first light, pale blue sky, long soft shadows, thin mist low in the grass. Nothing else exists here: no buildings, no paths, no people, no other animals, no writing on any surface. <Image 1> is FARFOUR (small brown field mouse with a tiny grey satchel). <Image 2> is DODOQ (round hedgehog with pale-tipped spines and a squinting face). <Image 3> is the empty room only: copy the place, the props and the light from it, take no characters from it. Only these two characters are in the shot, each appears exactly once, no duplicate. <Audio 1> is the voice of FARFOUR. The character speaks exactly in sync with <Audio 1>, no other voice is heard. Line: \"الدبابير بتطلع على اللي بيزعّجها.\" Voice: young male voice, bright and quick, a little nervous. Medium shot, the mouse in the middle pointing up at the nest. Vertical 9:16, 8 seconds, two characters. No on-screen text, no lettering, no signs."
+    },
+    {
+     "n": 4,
+     "location": "BOULDER_DAWN",
+     "speaker": "narrator",
+     "speaker_name": "narrator",
+     "line_ar": "ربط الخيط في العشّ بهدوء.",
+     "characters": [
+      "farfour"
+     ],
+     "ref_images": [
+      "data/stories/animal_fables-1796755094/refs/farfour.png",
+      "plate_boulder_dawn.png"
+     ],
+     "voice": {
+      "name": "Iapetus",
+      "gender": "male",
+      "descriptor": "calm clear male voice, slow storytelling pace"
+     },
+     "scene_logic": "FARFOUR alone on the branch. He can see the nest beside him and the hyena nowhere in sight.",
+     "prompt": "Close on the branch above the crevice: FARFOUR's paws loop the vine twice around it, slow and careful; one wasp turns its head and stays put. LOCATION: THE BOULDER CLEARING AT FIRST LIGHT, identical in every shot: the same clearing of dry grass around the same huge cracked grey boulder at the edge of a thorn forest. At the base of the boulder the dark crevice opens, its mouth ringed with wet mud. The dry branch leans over the crevice and the grey papery wasp nest hangs from it, directly above the opening. Three steps away the bare acacia tree stands in mist. The flat stone and the stone plate of figs sit beside the boulder. Light: cold first light, pale blue sky, long soft shadows, thin mist low in the grass. Nothing else exists here: no buildings, no paths, no people, no other animals, no writing on any surface. <Image 1> is FARFOUR (small brown field mouse with a tiny grey satchel). <Image 2> is the empty room only: copy the place, the props and the light from it, take no characters from it. Only this character is in the shot, he appears exactly once, no duplicate. Narrator voice-over, nobody on screen speaks and no lips move: \"ربط الخيط في العشّ بهدوء.\" Voice: calm clear male voice, slow storytelling pace. Tight shot with the nest filling the frame and the mouse small at its edge. Vertical 9:16, 8 seconds, one character. No on-screen text, no lettering, no signs.",
+     "prompt_with_audio": "Close on the branch above the crevice: FARFOUR's paws loop the vine twice around it, slow and careful; one wasp turns its head and stays put. LOCATION: THE BOULDER CLEARING AT FIRST LIGHT, identical in every shot: the same clearing of dry grass around the same huge cracked grey boulder at the edge of a thorn forest. At the base of the boulder the dark crevice opens, its mouth ringed with wet mud. The dry branch leans over the crevice and the grey papery wasp nest hangs from it, directly above the opening. Three steps away the bare acacia tree stands in mist. The flat stone and the stone plate of figs sit beside the boulder. Light: cold first light, pale blue sky, long soft shadows, thin mist low in the grass. Nothing else exists here: no buildings, no paths, no people, no other animals, no writing on any surface. <Image 1> is FARFOUR (small brown field mouse with a tiny grey satchel). <Image 2> is the empty room only: copy the place, the props and the light from it, take no characters from it. Only this character is in the shot, he appears exactly once, no duplicate. <Audio 1> is a narrator voice-over. Nobody on screen speaks and no lips move. Narration: \"ربط الخيط في العشّ بهدوء.\" Voice: calm clear male voice, slow storytelling pace. Tight shot with the nest filling the frame and the mouse small at its edge. Vertical 9:16, 8 seconds, one character. No on-screen text, no lettering, no signs."
+    },
+    {
+     "n": 5,
+     "location": "BOULDER_MORNING",
+     "speaker": "kashr",
+     "speaker_name": "كشر الضبع",
+     "line_ar": "فين نصيبي النهاردة؟",
+     "characters": [
+      "kashr",
+      "reem"
+     ],
+     "ref_images": [
+      "data/stories/animal_fables-1796755094/refs/kashr.png",
+      "data/stories/animal_fables-1796755094/refs/reem.png",
+      "plate_boulder_morning.png"
+     ],
+     "voice": {
+      "name": "Charon",
+      "gender": "male",
+      "descriptor": "deep slow male voice, smooth and threatening"
+     },
+     "scene_logic": "KASHR and REEM in the clearing. Both can see the empty plate; the vine runs from the nest down into the crevice behind the hyena.",
+     "prompt": "KASHR strides in from the right, sniffs the empty stone plate, looks up sharply and takes two heavy steps toward the crevice; REEM backs away. LOCATION: THE BOULDER CLEARING IN THE MORNING, identical in every shot: the same clearing of dry grass around the same huge cracked grey boulder at the edge of a thorn forest. At the base of the boulder the dark crevice opens, its mouth ringed with wet mud. The dry branch leans over the crevice and the grey papery wasp nest hangs from it, directly above the opening. Three steps away the bare acacia tree gives a patch of shade. The flat stone and the stone plate of figs sit beside the boulder. Light: bright warm morning sun from the right, medium shadows, clear air. Nothing else exists here: no buildings, no paths, no people, no other animals, no writing on any surface. <Image 1> is KASHR (big spotted hyena with a scarred ear and a crooked grin). <Image 2> is REEM (slender gazelle with long thin horns and big dark eyes). <Image 3> is the empty room only: copy the place, the props and the light from it, take no characters from it. Only these two characters are in the shot, each appears exactly once, no duplicate. Spoken Arabic line (KASHR), lip-sync: \"فين نصيبي النهاردة؟\" Voice: deep slow male voice, smooth and threatening. Medium shot, the hyena entering frame, the gazelle retreating at the edge. Vertical 9:16, 8 seconds, two characters. No on-screen text, no lettering, no signs.",
+     "prompt_with_audio": "KASHR strides in from the right, sniffs the empty stone plate, looks up sharply and takes two heavy steps toward the crevice; REEM backs away. LOCATION: THE BOULDER CLEARING IN THE MORNING, identical in every shot: the same clearing of dry grass around the same huge cracked grey boulder at the edge of a thorn forest. At the base of the boulder the dark crevice opens, its mouth ringed with wet mud. The dry branch leans over the crevice and the grey papery wasp nest hangs from it, directly above the opening. Three steps away the bare acacia tree gives a patch of shade. The flat stone and the stone plate of figs sit beside the boulder. Light: bright warm morning sun from the right, medium shadows, clear air. Nothing else exists here: no buildings, no paths, no people, no other animals, no writing on any surface. <Image 1> is KASHR (big spotted hyena with a scarred ear and a crooked grin). <Image 2> is REEM (slender gazelle with long thin horns and big dark eyes). <Image 3> is the empty room only: copy the place, the props and the light from it, take no characters from it. Only these two characters are in the shot, each appears exactly once, no duplicate. <Audio 1> is the voice of KASHR. The character speaks exactly in sync with <Audio 1>, no other voice is heard. Line: \"فين نصيبي النهاردة؟\" Voice: deep slow male voice, smooth and threatening. Medium shot, the hyena entering frame, the gazelle retreating at the edge. Vertical 9:16, 8 seconds, two characters. No on-screen text, no lettering, no signs."
+    },
+    {
+     "n": 6,
+     "location": "BOULDER_MORNING",
+     "speaker": "farfour",
+     "speaker_name": "فرفور الفأر",
+     "line_ar": "الحية طلعت! خدها يا كشر!",
+     "characters": [
+      "farfour",
+      "kashr"
+     ],
+     "ref_images": [
+      "data/stories/animal_fables-1796755094/refs/farfour.png",
+      "data/stories/animal_fables-1796755094/refs/kashr.png",
+      "plate_boulder_morning.png"
+     ],
+     "voice": {
+      "name": "Puck",
+      "gender": "male",
+      "descriptor": "young male voice, bright and quick, a little nervous"
+     },
+     "scene_logic": "FARFOUR inside the crevice mouth, KASHR outside above him. The hyena can see the nest shaking but not the mouse's paws.",
+     "prompt": "From the crevice mouth FARFOUR hauls on the vine; the nest lurches and drops a hand's width with a puff of dust, and KASHR's head snaps up. LOCATION: THE BOULDER CLEARING IN THE MORNING, identical in every shot: the same clearing of dry grass around the same huge cracked grey boulder at the edge of a thorn forest. At the base of the boulder the dark crevice opens, its mouth ringed with wet mud. The dry branch leans over the crevice and the grey papery wasp nest hangs from it, directly above the opening. Three steps away the bare acacia tree gives a patch of shade. The flat stone and the stone plate of figs sit beside the boulder. Light: bright warm morning sun from the right, medium shadows, clear air. Nothing else exists here: no buildings, no paths, no people, no other animals, no writing on any surface. <Image 1> is FARFOUR (small brown field mouse with a tiny grey satchel). <Image 2> is KASHR (big spotted hyena with a scarred ear and a crooked grin). <Image 3> is the empty room only: copy the place, the props and the light from it, take no characters from it. Only these two characters are in the shot, each appears exactly once, no duplicate. Spoken Arabic line (FARFOUR), lip-sync: \"الحية طلعت! خدها يا كشر!\" Voice: young male voice, bright and quick, a little nervous. Low angle from inside the crevice looking out, the mouse's paws on the vine in the foreground, the hyena beyond. Vertical 9:16, 8 seconds, two characters. No on-screen text, no lettering, no signs.",
+     "prompt_with_audio": "From the crevice mouth FARFOUR hauls on the vine; the nest lurches and drops a hand's width with a puff of dust, and KASHR's head snaps up. LOCATION: THE BOULDER CLEARING IN THE MORNING, identical in every shot: the same clearing of dry grass around the same huge cracked grey boulder at the edge of a thorn forest. At the base of the boulder the dark crevice opens, its mouth ringed with wet mud. The dry branch leans over the crevice and the grey papery wasp nest hangs from it, directly above the opening. Three steps away the bare acacia tree gives a patch of shade. The flat stone and the stone plate of figs sit beside the boulder. Light: bright warm morning sun from the right, medium shadows, clear air. Nothing else exists here: no buildings, no paths, no people, no other animals, no writing on any surface. <Image 1> is FARFOUR (small brown field mouse with a tiny grey satchel). <Image 2> is KASHR (big spotted hyena with a scarred ear and a crooked grin). <Image 3> is the empty room only: copy the place, the props and the light from it, take no characters from it. Only these two characters are in the shot, each appears exactly once, no duplicate. <Audio 1> is the voice of FARFOUR. The character speaks exactly in sync with <Audio 1>, no other voice is heard. Line: \"الحية طلعت! خدها يا كشر!\" Voice: young male voice, bright and quick, a little nervous. Low angle from inside the crevice looking out, the mouse's paws on the vine in the foreground, the hyena beyond. Vertical 9:16, 8 seconds, two characters. No on-screen text, no lettering, no signs."
+    },
+    {
+     "n": 7,
+     "location": "BOULDER_MORNING",
+     "speaker": "kashr",
+     "speaker_name": "كشر الضبع",
+     "line_ar": "سيبها عليّا!",
+     "characters": [
+      "kashr"
+     ],
+     "ref_images": [
+      "data/stories/animal_fables-1796755094/refs/kashr.png",
+      "plate_boulder_morning.png"
+     ],
+     "voice": {
+      "name": "Charon",
+      "gender": "male",
+      "descriptor": "deep slow male voice, smooth and threatening"
+     },
+     "scene_logic": "KASHR alone at the crevice, both paws on the nest. The wasps are still inside.",
+     "prompt": "KASHR rears up and clamps both front paws around the swaying nest to pull it down himself, grinning. LOCATION: THE BOULDER CLEARING IN THE MORNING, identical in every shot: the same clearing of dry grass around the same huge cracked grey boulder at the edge of a thorn forest. At the base of the boulder the dark crevice opens, its mouth ringed with wet mud. The dry branch leans over the crevice and the grey papery wasp nest hangs from it, directly above the opening. Three steps away the bare acacia tree gives a patch of shade. The flat stone and the stone plate of figs sit beside the boulder. Light: bright warm morning sun from the right, medium shadows, clear air. Nothing else exists here: no buildings, no paths, no people, no other animals, no writing on any surface. <Image 1> is KASHR (big spotted hyena with a scarred ear and a crooked grin). <Image 2> is the empty room only: copy the place, the props and the light from it, take no characters from it. Only this character is in the shot, he appears exactly once, no duplicate. Spoken Arabic line (KASHR), lip-sync: \"سيبها عليّا!\" Voice: deep slow male voice, smooth and threatening. Medium shot from the side, the nest above him. Vertical 9:16, 8 seconds, one character. No on-screen text, no lettering, no signs.",
+     "prompt_with_audio": "KASHR rears up and clamps both front paws around the swaying nest to pull it down himself, grinning. LOCATION: THE BOULDER CLEARING IN THE MORNING, identical in every shot: the same clearing of dry grass around the same huge cracked grey boulder at the edge of a thorn forest. At the base of the boulder the dark crevice opens, its mouth ringed with wet mud. The dry branch leans over the crevice and the grey papery wasp nest hangs from it, directly above the opening. Three steps away the bare acacia tree gives a patch of shade. The flat stone and the stone plate of figs sit beside the boulder. Light: bright warm morning sun from the right, medium shadows, clear air. Nothing else exists here: no buildings, no paths, no people, no other animals, no writing on any surface. <Image 1> is KASHR (big spotted hyena with a scarred ear and a crooked grin). <Image 2> is the empty room only: copy the place, the props and the light from it, take no characters from it. Only this character is in the shot, he appears exactly once, no duplicate. <Audio 1> is the voice of KASHR. The character speaks exactly in sync with <Audio 1>, no other voice is heard. Line: \"سيبها عليّا!\" Voice: deep slow male voice, smooth and threatening. Medium shot from the side, the nest above him. Vertical 9:16, 8 seconds, one character. No on-screen text, no lettering, no signs."
+    },
+    {
+     "n": 8,
+     "location": "BOULDER_MORNING",
+     "speaker": "narrator",
+     "speaker_name": "narrator",
+     "line_ar": "والدبابير طلعت عليه هو بس.",
+     "characters": [
+      "kashr"
+     ],
+     "ref_images": [
+      "data/stories/animal_fables-1796755094/refs/kashr.png",
+      "plate_boulder_morning.png"
+     ],
+     "voice": {
+      "name": "Iapetus",
+      "gender": "male",
+      "descriptor": "calm clear male voice, slow storytelling pace"
+     },
+     "scene_logic": "KASHR alone, running for the thorn trees. The nest is torn open behind him; nothing else moves.",
+     "prompt": "The swarm bursts out of the torn nest in KASHR's paws and chases him as he bolts for the trees, dust rising behind him. LOCATION: THE BOULDER CLEARING IN THE MORNING, identical in every shot: the same clearing of dry grass around the same huge cracked grey boulder at the edge of a thorn forest. At the base of the boulder the dark crevice opens, its mouth ringed with wet mud. The dry branch leans over the crevice and the grey papery wasp nest hangs from it, directly above the opening. Three steps away the bare acacia tree gives a patch of shade. The flat stone and the stone plate of figs sit beside the boulder. Light: bright warm morning sun from the right, medium shadows, clear air. Nothing else exists here: no buildings, no paths, no people, no other animals, no writing on any surface. <Image 1> is KASHR (big spotted hyena with a scarred ear and a crooked grin). <Image 2> is the empty room only: copy the place, the props and the light from it, take no characters from it. Only this character is in the shot, he appears exactly once, no duplicate. Narrator voice-over, nobody on screen speaks and no lips move: \"والدبابير طلعت عليه هو بس.\" Voice: calm clear male voice, slow storytelling pace. Wide shot, the swarm and the running hyena filling the frame. Vertical 9:16, 8 seconds, one character. No on-screen text, no lettering, no signs.",
+     "prompt_with_audio": "The swarm bursts out of the torn nest in KASHR's paws and chases him as he bolts for the trees, dust rising behind him. LOCATION: THE BOULDER CLEARING IN THE MORNING, identical in every shot: the same clearing of dry grass around the same huge cracked grey boulder at the edge of a thorn forest. At the base of the boulder the dark crevice opens, its mouth ringed with wet mud. The dry branch leans over the crevice and the grey papery wasp nest hangs from it, directly above the opening. Three steps away the bare acacia tree gives a patch of shade. The flat stone and the stone plate of figs sit beside the boulder. Light: bright warm morning sun from the right, medium shadows, clear air. Nothing else exists here: no buildings, no paths, no people, no other animals, no writing on any surface. <Image 1> is KASHR (big spotted hyena with a scarred ear and a crooked grin). <Image 2> is the empty room only: copy the place, the props and the light from it, take no characters from it. Only this character is in the shot, he appears exactly once, no duplicate. <Audio 1> is a narrator voice-over. Nobody on screen speaks and no lips move. Narration: \"والدبابير طلعت عليه هو بس.\" Voice: calm clear male voice, slow storytelling pace. Wide shot, the swarm and the running hyena filling the frame. Vertical 9:16, 8 seconds, one character. No on-screen text, no lettering, no signs."
+    },
+    {
+     "n": 9,
+     "location": "BOULDER_MORNING",
+     "speaker": "dodoq",
+     "speaker_name": "دقدق القنفذ",
+     "line_ar": "بصّوا الطين… كفوف ضبع كل ليلة.",
+     "characters": [
+      "dodoq",
+      "farfour"
+     ],
+     "ref_images": [
+      "data/stories/animal_fables-1796755094/refs/dodoq.png",
+      "data/stories/animal_fables-1796755094/refs/farfour.png",
+      "plate_boulder_morning.png"
+     ],
+     "voice": {
+      "name": "Algenib",
+      "gender": "male",
+      "descriptor": "gravelly older male voice, blunt and slow"
+     },
+     "scene_logic": "DODOQ and FARFOUR at the crevice. Both can see the prints and the untouched mud; the torn nest lies on the ground behind them.",
+     "prompt": "DODOQ's paw traces the line of hyena prints circling the crevice, then sweeps across the bare untouched mud beside them; FARFOUR stands next to him with his satchel. LOCATION: THE BOULDER CLEARING IN THE MORNING, identical in every shot: the same clearing of dry grass around the same huge cracked grey boulder at the edge of a thorn forest. At the base of the boulder the dark crevice opens, its mouth ringed with wet mud. The dry branch leans over the crevice and the grey papery wasp nest hangs from it, directly above the opening. Three steps away the bare acacia tree gives a patch of shade. The flat stone and the stone plate of figs sit beside the boulder. Light: bright warm morning sun from the right, medium shadows, clear air. Nothing else exists here: no buildings, no paths, no people, no other animals, no writing on any surface. <Image 1> is DODOQ (round hedgehog with pale-tipped spines and a squinting face). <Image 2> is FARFOUR (small brown field mouse with a tiny grey satchel). <Image 3> is the empty room only: copy the place, the props and the light from it, take no characters from it. Only these two characters are in the shot, each appears exactly once, no duplicate. Spoken Arabic line (DODOQ), lip-sync: \"بصّوا الطين… كفوف ضبع كل ليلة.\" Voice: gravelly older male voice, blunt and slow. High shot looking straight down at the mud, the two animals at the edge of frame. Vertical 9:16, 8 seconds, two characters. No on-screen text, no lettering, no signs.",
+     "prompt_with_audio": "DODOQ's paw traces the line of hyena prints circling the crevice, then sweeps across the bare untouched mud beside them; FARFOUR stands next to him with his satchel. LOCATION: THE BOULDER CLEARING IN THE MORNING, identical in every shot: the same clearing of dry grass around the same huge cracked grey boulder at the edge of a thorn forest. At the base of the boulder the dark crevice opens, its mouth ringed with wet mud. The dry branch leans over the crevice and the grey papery wasp nest hangs from it, directly above the opening. Three steps away the bare acacia tree gives a patch of shade. The flat stone and the stone plate of figs sit beside the boulder. Light: bright warm morning sun from the right, medium shadows, clear air. Nothing else exists here: no buildings, no paths, no people, no other animals, no writing on any surface. <Image 1> is DODOQ (round hedgehog with pale-tipped spines and a squinting face). <Image 2> is FARFOUR (small brown field mouse with a tiny grey satchel). <Image 3> is the empty room only: copy the place, the props and the light from it, take no characters from it. Only these two characters are in the shot, each appears exactly once, no duplicate. <Audio 1> is the voice of DODOQ. The character speaks exactly in sync with <Audio 1>, no other voice is heard. Line: \"بصّوا الطين… كفوف ضبع كل ليلة.\" Voice: gravelly older male voice, blunt and slow. High shot looking straight down at the mud, the two animals at the edge of frame. Vertical 9:16, 8 seconds, two characters. No on-screen text, no lettering, no signs."
+    }
+   ]
+  }
+ ]
+}

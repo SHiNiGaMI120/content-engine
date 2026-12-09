@@ -1,0 +1,420 @@
+{
+ "story": "الواحة المدفونة",
+ "story_id": "legends_adventure-1796831763",
+ "niche": "legends_adventure",
+ "version": 1,
+ "style": "3D animated Pixar-style cartoon humans, vertical 9:16, cinematic desert adventure, warm golden light, painterly film look",
+ "what_changed": [
+  "Three locked settings, word for word identical every time that place appears: the mud-brick room at night, the open desert, the buried city. Every scene names its location.",
+  "Every scene has one or two characters in frame, listed with their reference images. The guard in scene 11 is a voice behind the bronze door only, so the girl on screen does not move her lips.",
+  "Every line cut to six words or fewer in Egyptian colloquial.",
+  "The departure beat now happens in the same hard daylight as the pit, so the desert part uses one lock instead of two.",
+  "Fixed voice per character, carried in every prompt.",
+  "Character reference images do not exist yet for this story: the paths in ref_images are where the pipeline expects them."
+ ],
+ "setting_locks": {
+  "room": "LOCATION: THE MUD-BRICK ROOM IN THE VILLAGE, AT NIGHT, identical in every shot: one small room in a desert village, walls of mud brick, a low wooden bench against the back wall, a low oil lamp on the floor throwing warm light up the walls, one shuttered window open onto the dark street, and the open wooden door showing a single dead palm tree outside. Everything in the room is plain and unmarked: no signs, no lettering, no plaques, no labels, no numbers, no writing on any surface. Light: the warm oil lamp low on the floor plus cold blue night at the door. Nothing else exists here: no table, no shelves, no other people, no other rooms, no daylight.",
+  "desert": "LOCATION: THE OPEN DESERT, identical in every shot: flat cracked ground of hard yellow sand running to a low dune line, the last mud-brick houses of the village small far behind, and a loaded camel kneeling with a rope halter. Light: hard high sun, short black shadows, heat shimmer near the ground, dust in the air. Everything is plain and unmarked: no signs, no lettering, no plaques, no numbers. Nothing else exists here: no road, no car, no tents, no vegetation except one dead bush, no other people, no writing on any surface.",
+  "city": "LOCATION: THE BURIED CITY UNDER THE SAND, identical in every shot: a vast cavern with an underground river glowing turquoise, tall stone columns rising into darkness, wide stone steps, a dry fountain, rows of empty stone doorways, and at the far end one huge bronze door with a hand-shaped hollow at its centre. Everything is plain and unmarked: no hieroglyphs, no signs, no lettering, no plaques, no numbers. Light: turquoise glow from the water, plus a faint warm glow inside the door's hollow. Nothing else exists here: no daylight, no sky, no plants, no furniture, no other people, no writing on any surface."
+ },
+ "room_plates": {
+  "room": "plate_room.png",
+  "desert": "plate_desert.png",
+  "city": "plate_city.png"
+ },
+ "plate_prompts": {
+  "room": "LOCATION: THE MUD-BRICK ROOM IN THE VILLAGE, AT NIGHT, identical in every shot: one small room in a desert village, walls of mud brick, a low wooden bench against the back wall, a low oil lamp on the floor throwing warm light up the walls, one shuttered window open onto the dark street, and the open wooden door showing a single dead palm tree outside. Everything in the room is plain and unmarked: no signs, no lettering, no plaques, no labels, no numbers, no writing on any surface. Light: the warm oil lamp low on the floor plus cold blue night at the door. Nothing else exists here: no table, no shelves, no other people, no other rooms, no daylight. Empty, no characters, no people, camera locked off at eye height. Vertical 9:16, 8 seconds, no characters. No on-screen text, no lettering, no signs.",
+  "desert": "LOCATION: THE OPEN DESERT, identical in every shot: flat cracked ground of hard yellow sand running to a low dune line, the last mud-brick houses of the village small far behind, and a loaded camel kneeling with a rope halter. Light: hard high sun, short black shadows, heat shimmer near the ground, dust in the air. Everything is plain and unmarked: no signs, no lettering, no plaques, no numbers. Nothing else exists here: no road, no car, no tents, no vegetation except one dead bush, no other people, no writing on any surface. Empty, no characters, no people, camera locked off at eye height. Vertical 9:16, 8 seconds, no characters. No on-screen text, no lettering, no signs.",
+  "city": "LOCATION: THE BURIED CITY UNDER THE SAND, identical in every shot: a vast cavern with an underground river glowing turquoise, tall stone columns rising into darkness, wide stone steps, a dry fountain, rows of empty stone doorways, and at the far end one huge bronze door with a hand-shaped hollow at its centre. Everything is plain and unmarked: no hieroglyphs, no signs, no lettering, no plaques, no numbers. Light: turquoise glow from the water, plus a faint warm glow inside the door's hollow. Nothing else exists here: no daylight, no sky, no plants, no furniture, no other people, no writing on any surface. Empty, no characters, no people, camera locked off at eye height. Vertical 9:16, 8 seconds, no characters. No on-screen text, no lettering, no signs."
+ },
+ "rules": {
+  "aspect": "vertical 9:16",
+  "scene_seconds": 8,
+  "cast_per_scene": "one or two characters only",
+  "no_text": "no legible lettering, no signs, no captions burned into the frame",
+  "dialogue": "one speaker per scene, the Arabic line is the lip-sync line unless the speaker is the narrator",
+  "style": "3D animated Pixar-style cartoon humans, vertical 9:16, cinematic desert adventure, warm golden light, painterly film look"
+ },
+ "tool_facts": {
+  "images": "up to 6, PNG/JPG/WebP, each one is a reference and NOT a first frame",
+  "audio": "optional MP3/WAV up to 5MB, only the first 15 seconds are used, referenced as <Audio 1>; videos with audio use the Quality queue",
+  "orientation": "Portrait",
+  "voice_control": "none. No voice, accent, gender or pitch setting in the video tool. Voice is either left to the model or supplied as an audio file."
+ },
+ "voice_map": [
+  {
+   "id": "salma",
+   "name": "سلمى",
+   "gender": "female",
+   "role": "hero",
+   "voice": "Kore",
+   "look": "young Egyptian woman, dusty pale-blue galabeya, brown leather satchel, dark braid",
+   "ref": "data/stories/legends_adventure-1796831763/refs/salma.png",
+   "descriptor": "adult female voice, mid, warm and stubborn",
+   "note": "female 1"
+  },
+  {
+   "id": "marzouk",
+   "name": "مرزوق",
+   "gender": "male",
+   "role": "ally",
+   "voice": "Fenrir",
+   "look": "weathered desert guide of fifty, white head wrap, long dark cloak, coiled rope",
+   "ref": "data/stories/legends_adventure-1796831763/refs/marzouk.png",
+   "descriptor": "rough older male voice, low and dry",
+   "note": "male"
+  },
+  {
+   "id": "attia",
+   "name": "عمّ عطية",
+   "gender": "male",
+   "role": "ally",
+   "voice": "Charon",
+   "look": "very old thin man, long white beard, white galabeya, dark shawl",
+   "ref": "data/stories/legends_adventure-1796831763/refs/attia.png",
+   "descriptor": "deep slow male voice, old and quiet",
+   "note": "deep male, old"
+  },
+  {
+   "id": "hars",
+   "name": "الحارس",
+   "gender": "male",
+   "role": "villain",
+   "voice": "Algenib",
+   "look": "never on screen in part 1, only a voice behind the bronze door",
+   "ref": "data/stories/legends_adventure-1796831763/refs/hars.png",
+   "descriptor": "gravelly low male voice, slow, echoing",
+   "note": "voice only, off screen"
+  }
+ ],
+ "parts": [
+  {
+   "n": 1,
+   "title_ar": "الواحة المدفونة",
+   "scene_seconds": 8,
+   "runtime_seconds": 88,
+   "locations_used": [
+    "city",
+    "desert",
+    "room"
+   ],
+   "scene_logic_walk": [
+    {
+     "n": 1,
+     "location": "ROOM",
+     "logic": "SALMA alone in the room. The torn page is in her hands; the open door onto the dark street is behind her."
+    },
+    {
+     "n": 2,
+     "location": "ROOM",
+     "logic": "ATTIA at the door, SALMA on the bench. Both can see each other and the lamp between them."
+    },
+    {
+     "n": 3,
+     "location": "ROOM",
+     "logic": "Both stand over the lamp. Both can see the drawing of a palm and a well on the page."
+    },
+    {
+     "n": 4,
+     "location": "ROOM",
+     "logic": "Both on the bench. He can see her face; she can see his hands on his knees."
+    },
+    {
+     "n": 5,
+     "location": "ROOM",
+     "logic": "SALMA on her feet, ATTIA on the bench. Both can see the open door."
+    },
+    {
+     "n": 6,
+     "location": "DESERT",
+     "logic": "MARZOUK at the camel, SALMA beside him. Both can see the dune line ahead; the stone is not in sight yet."
+    },
+    {
+     "n": 7,
+     "location": "DESERT",
+     "logic": "SALMA alone at the pit's edge. The carved block is in front of her; the camel is behind her out of frame."
+    },
+    {
+     "n": 8,
+     "location": "DESERT",
+     "logic": "Both at the collapsing pit. He is sliding in; she is braced on the carved block."
+    },
+    {
+     "n": 9,
+     "location": "CITY",
+     "logic": "Both on the ledge. Both can see the river and the columns; the way back is a hole of falling sand above them."
+    },
+    {
+     "n": 10,
+     "location": "CITY",
+     "logic": "Both at the top of the wide steps. Both can see the bronze door at the far end of the city."
+    },
+    {
+     "n": 11,
+     "location": "CITY",
+     "logic": "SALMA alone at the door. The voice comes from behind it; MARZOUK is out of frame up the steps."
+    }
+   ],
+   "scenes": [
+    {
+     "n": 1,
+     "location": "ROOM",
+     "speaker": "salma",
+     "speaker_name": "سلمى",
+     "line_ar": "جدي مات… وهو بيتمتم باسم مكان.",
+     "characters": [
+      "salma"
+     ],
+     "ref_images": [
+      "data/stories/legends_adventure-1796831763/refs/salma.png",
+      "plate_room.png"
+     ],
+     "voice": {
+      "name": "Kore",
+      "gender": "female",
+      "descriptor": "adult female voice, mid, warm and stubborn"
+     },
+     "scene_logic": "SALMA alone in the room. The torn page is in her hands; the open door onto the dark street is behind her.",
+     "prompt": "SALMA sits on the low wooden bench with a torn page from an old notebook in both hands, the oil lamp at her feet; she looks up as she speaks. LOCATION: THE MUD-BRICK ROOM IN THE VILLAGE, AT NIGHT, identical in every shot: one small room in a desert village, walls of mud brick, a low wooden bench against the back wall, a low oil lamp on the floor throwing warm light up the walls, one shuttered window open onto the dark street, and the open wooden door showing a single dead palm tree outside. Everything in the room is plain and unmarked: no signs, no lettering, no plaques, no labels, no numbers, no writing on any surface. Light: the warm oil lamp low on the floor plus cold blue night at the door. Nothing else exists here: no table, no shelves, no other people, no other rooms, no daylight. <Image 1> is SALMA (young Egyptian woman, dusty pale-blue galabeya, brown leather satchel, dark braid). <Image 2> is the empty room only: copy the place, the props and the light from it, take no characters from it. Only this character is in the shot, he appears exactly once, no duplicate. Spoken Arabic line (SALMA), lip-sync: \"جدي مات… وهو بيتمتم باسم مكان.\" Voice: adult female voice, mid, warm and stubborn. Medium shot, warm lamp light from below on her face. Vertical 9:16, 8 seconds, one character. No on-screen text, no lettering, no signs.",
+     "prompt_with_audio": "SALMA sits on the low wooden bench with a torn page from an old notebook in both hands, the oil lamp at her feet; she looks up as she speaks. LOCATION: THE MUD-BRICK ROOM IN THE VILLAGE, AT NIGHT, identical in every shot: one small room in a desert village, walls of mud brick, a low wooden bench against the back wall, a low oil lamp on the floor throwing warm light up the walls, one shuttered window open onto the dark street, and the open wooden door showing a single dead palm tree outside. Everything in the room is plain and unmarked: no signs, no lettering, no plaques, no labels, no numbers, no writing on any surface. Light: the warm oil lamp low on the floor plus cold blue night at the door. Nothing else exists here: no table, no shelves, no other people, no other rooms, no daylight. <Image 1> is SALMA (young Egyptian woman, dusty pale-blue galabeya, brown leather satchel, dark braid). <Image 2> is the empty room only: copy the place, the props and the light from it, take no characters from it. Only this character is in the shot, he appears exactly once, no duplicate. <Audio 1> is the voice of SALMA. The character speaks exactly in sync with <Audio 1>, no other voice is heard. Line: \"جدي مات… وهو بيتمتم باسم مكان.\" Voice: adult female voice, mid, warm and stubborn. Medium shot, warm lamp light from below on her face. Vertical 9:16, 8 seconds, one character. No on-screen text, no lettering, no signs."
+    },
+    {
+     "n": 2,
+     "location": "ROOM",
+     "speaker": "attia",
+     "speaker_name": "عمّ عطية",
+     "line_ar": "اللي بيدوّر عليها… مابيرجعش.",
+     "characters": [
+      "attia",
+      "salma"
+     ],
+     "ref_images": [
+      "data/stories/legends_adventure-1796831763/refs/attia.png",
+      "data/stories/legends_adventure-1796831763/refs/salma.png",
+      "plate_room.png"
+     ],
+     "voice": {
+      "name": "Charon",
+      "gender": "male",
+      "descriptor": "deep slow male voice, old and quiet"
+     },
+     "scene_logic": "ATTIA at the door, SALMA on the bench. Both can see each other and the lamp between them.",
+     "prompt": "ATTIA stands in the open doorway, dark shawl over his white galabeya, one hand on the door frame; SALMA turns toward him from the bench. LOCATION: THE MUD-BRICK ROOM IN THE VILLAGE, AT NIGHT, identical in every shot: one small room in a desert village, walls of mud brick, a low wooden bench against the back wall, a low oil lamp on the floor throwing warm light up the walls, one shuttered window open onto the dark street, and the open wooden door showing a single dead palm tree outside. Everything in the room is plain and unmarked: no signs, no lettering, no plaques, no labels, no numbers, no writing on any surface. Light: the warm oil lamp low on the floor plus cold blue night at the door. Nothing else exists here: no table, no shelves, no other people, no other rooms, no daylight. <Image 1> is ATTIA (very old thin man, long white beard, white galabeya, dark shawl). <Image 2> is SALMA (young Egyptian woman, dusty pale-blue galabeya, brown leather satchel, dark braid). <Image 3> is the empty room only: copy the place, the props and the light from it, take no characters from it. Only these two characters are in the shot, each appears exactly once, no duplicate. Spoken Arabic line (ATTIA), lip-sync: \"اللي بيدوّر عليها… مابيرجعش.\" Voice: deep slow male voice, old and quiet. Medium shot from inside the room, the old man framed by the blue night behind him. Vertical 9:16, 8 seconds, two characters. No on-screen text, no lettering, no signs.",
+     "prompt_with_audio": "ATTIA stands in the open doorway, dark shawl over his white galabeya, one hand on the door frame; SALMA turns toward him from the bench. LOCATION: THE MUD-BRICK ROOM IN THE VILLAGE, AT NIGHT, identical in every shot: one small room in a desert village, walls of mud brick, a low wooden bench against the back wall, a low oil lamp on the floor throwing warm light up the walls, one shuttered window open onto the dark street, and the open wooden door showing a single dead palm tree outside. Everything in the room is plain and unmarked: no signs, no lettering, no plaques, no labels, no numbers, no writing on any surface. Light: the warm oil lamp low on the floor plus cold blue night at the door. Nothing else exists here: no table, no shelves, no other people, no other rooms, no daylight. <Image 1> is ATTIA (very old thin man, long white beard, white galabeya, dark shawl). <Image 2> is SALMA (young Egyptian woman, dusty pale-blue galabeya, brown leather satchel, dark braid). <Image 3> is the empty room only: copy the place, the props and the light from it, take no characters from it. Only these two characters are in the shot, each appears exactly once, no duplicate. <Audio 1> is the voice of ATTIA. The character speaks exactly in sync with <Audio 1>, no other voice is heard. Line: \"اللي بيدوّر عليها… مابيرجعش.\" Voice: deep slow male voice, old and quiet. Medium shot from inside the room, the old man framed by the blue night behind him. Vertical 9:16, 8 seconds, two characters. No on-screen text, no lettering, no signs."
+    },
+    {
+     "n": 3,
+     "location": "ROOM",
+     "speaker": "salma",
+     "speaker_name": "سلمى",
+     "line_ar": "في الورقة نخلة وبير… مفيش نخل.",
+     "characters": [
+      "salma",
+      "attia"
+     ],
+     "ref_images": [
+      "data/stories/legends_adventure-1796831763/refs/salma.png",
+      "data/stories/legends_adventure-1796831763/refs/attia.png",
+      "plate_room.png"
+     ],
+     "voice": {
+      "name": "Kore",
+      "gender": "female",
+      "descriptor": "adult female voice, mid, warm and stubborn"
+     },
+     "scene_logic": "Both stand over the lamp. Both can see the drawing of a palm and a well on the page.",
+     "prompt": "SALMA holds the torn page up into the lamp light so ATTIA can see the drawing on it; he steps in and looks down at the paper. LOCATION: THE MUD-BRICK ROOM IN THE VILLAGE, AT NIGHT, identical in every shot: one small room in a desert village, walls of mud brick, a low wooden bench against the back wall, a low oil lamp on the floor throwing warm light up the walls, one shuttered window open onto the dark street, and the open wooden door showing a single dead palm tree outside. Everything in the room is plain and unmarked: no signs, no lettering, no plaques, no labels, no numbers, no writing on any surface. Light: the warm oil lamp low on the floor plus cold blue night at the door. Nothing else exists here: no table, no shelves, no other people, no other rooms, no daylight. <Image 1> is SALMA (young Egyptian woman, dusty pale-blue galabeya, brown leather satchel, dark braid). <Image 2> is ATTIA (very old thin man, long white beard, white galabeya, dark shawl). <Image 3> is the empty room only: copy the place, the props and the light from it, take no characters from it. Only these two characters are in the shot, each appears exactly once, no duplicate. Spoken Arabic line (SALMA), lip-sync: \"في الورقة نخلة وبير… مفيش نخل.\" Voice: adult female voice, mid, warm and stubborn. Close two-shot over the page, the lamp between them. Vertical 9:16, 8 seconds, two characters. No on-screen text, no lettering, no signs.",
+     "prompt_with_audio": "SALMA holds the torn page up into the lamp light so ATTIA can see the drawing on it; he steps in and looks down at the paper. LOCATION: THE MUD-BRICK ROOM IN THE VILLAGE, AT NIGHT, identical in every shot: one small room in a desert village, walls of mud brick, a low wooden bench against the back wall, a low oil lamp on the floor throwing warm light up the walls, one shuttered window open onto the dark street, and the open wooden door showing a single dead palm tree outside. Everything in the room is plain and unmarked: no signs, no lettering, no plaques, no labels, no numbers, no writing on any surface. Light: the warm oil lamp low on the floor plus cold blue night at the door. Nothing else exists here: no table, no shelves, no other people, no other rooms, no daylight. <Image 1> is SALMA (young Egyptian woman, dusty pale-blue galabeya, brown leather satchel, dark braid). <Image 2> is ATTIA (very old thin man, long white beard, white galabeya, dark shawl). <Image 3> is the empty room only: copy the place, the props and the light from it, take no characters from it. Only these two characters are in the shot, each appears exactly once, no duplicate. <Audio 1> is the voice of SALMA. The character speaks exactly in sync with <Audio 1>, no other voice is heard. Line: \"في الورقة نخلة وبير… مفيش نخل.\" Voice: adult female voice, mid, warm and stubborn. Close two-shot over the page, the lamp between them. Vertical 9:16, 8 seconds, two characters. No on-screen text, no lettering, no signs."
+    },
+    {
+     "n": 4,
+     "location": "ROOM",
+     "speaker": "attia",
+     "speaker_name": "عمّ عطية",
+     "line_ar": "جدك رجع لوحده… والباقي كلهم لأ.",
+     "characters": [
+      "attia",
+      "salma"
+     ],
+     "ref_images": [
+      "data/stories/legends_adventure-1796831763/refs/attia.png",
+      "data/stories/legends_adventure-1796831763/refs/salma.png",
+      "plate_room.png"
+     ],
+     "voice": {
+      "name": "Charon",
+      "gender": "male",
+      "descriptor": "deep slow male voice, old and quiet"
+     },
+     "scene_logic": "Both on the bench. He can see her face; she can see his hands on his knees.",
+     "prompt": "ATTIA lowers himself onto the bench beside SALMA and stares at the floor as he speaks; she watches his face. LOCATION: THE MUD-BRICK ROOM IN THE VILLAGE, AT NIGHT, identical in every shot: one small room in a desert village, walls of mud brick, a low wooden bench against the back wall, a low oil lamp on the floor throwing warm light up the walls, one shuttered window open onto the dark street, and the open wooden door showing a single dead palm tree outside. Everything in the room is plain and unmarked: no signs, no lettering, no plaques, no labels, no numbers, no writing on any surface. Light: the warm oil lamp low on the floor plus cold blue night at the door. Nothing else exists here: no table, no shelves, no other people, no other rooms, no daylight. <Image 1> is ATTIA (very old thin man, long white beard, white galabeya, dark shawl). <Image 2> is SALMA (young Egyptian woman, dusty pale-blue galabeya, brown leather satchel, dark braid). <Image 3> is the empty room only: copy the place, the props and the light from it, take no characters from it. Only these two characters are in the shot, each appears exactly once, no duplicate. Spoken Arabic line (ATTIA), lip-sync: \"جدك رجع لوحده… والباقي كلهم لأ.\" Voice: deep slow male voice, old and quiet. Medium two-shot on the bench, the lamp low in frame. Vertical 9:16, 8 seconds, two characters. No on-screen text, no lettering, no signs.",
+     "prompt_with_audio": "ATTIA lowers himself onto the bench beside SALMA and stares at the floor as he speaks; she watches his face. LOCATION: THE MUD-BRICK ROOM IN THE VILLAGE, AT NIGHT, identical in every shot: one small room in a desert village, walls of mud brick, a low wooden bench against the back wall, a low oil lamp on the floor throwing warm light up the walls, one shuttered window open onto the dark street, and the open wooden door showing a single dead palm tree outside. Everything in the room is plain and unmarked: no signs, no lettering, no plaques, no labels, no numbers, no writing on any surface. Light: the warm oil lamp low on the floor plus cold blue night at the door. Nothing else exists here: no table, no shelves, no other people, no other rooms, no daylight. <Image 1> is ATTIA (very old thin man, long white beard, white galabeya, dark shawl). <Image 2> is SALMA (young Egyptian woman, dusty pale-blue galabeya, brown leather satchel, dark braid). <Image 3> is the empty room only: copy the place, the props and the light from it, take no characters from it. Only these two characters are in the shot, each appears exactly once, no duplicate. <Audio 1> is the voice of ATTIA. The character speaks exactly in sync with <Audio 1>, no other voice is heard. Line: \"جدك رجع لوحده… والباقي كلهم لأ.\" Voice: deep slow male voice, old and quiet. Medium two-shot on the bench, the lamp low in frame. Vertical 9:16, 8 seconds, two characters. No on-screen text, no lettering, no signs."
+    },
+    {
+     "n": 5,
+     "location": "ROOM",
+     "speaker": "salma",
+     "speaker_name": "سلمى",
+     "line_ar": "أنا مش هسكت زي جدّي.",
+     "characters": [
+      "salma",
+      "attia"
+     ],
+     "ref_images": [
+      "data/stories/legends_adventure-1796831763/refs/salma.png",
+      "data/stories/legends_adventure-1796831763/refs/attia.png",
+      "plate_room.png"
+     ],
+     "voice": {
+      "name": "Kore",
+      "gender": "female",
+      "descriptor": "adult female voice, mid, warm and stubborn"
+     },
+     "scene_logic": "SALMA on her feet, ATTIA on the bench. Both can see the open door.",
+     "prompt": "SALMA stands, tucks the torn page into her satchel and looks at the open door; ATTIA stays seated with his head down. LOCATION: THE MUD-BRICK ROOM IN THE VILLAGE, AT NIGHT, identical in every shot: one small room in a desert village, walls of mud brick, a low wooden bench against the back wall, a low oil lamp on the floor throwing warm light up the walls, one shuttered window open onto the dark street, and the open wooden door showing a single dead palm tree outside. Everything in the room is plain and unmarked: no signs, no lettering, no plaques, no labels, no numbers, no writing on any surface. Light: the warm oil lamp low on the floor plus cold blue night at the door. Nothing else exists here: no table, no shelves, no other people, no other rooms, no daylight. <Image 1> is SALMA (young Egyptian woman, dusty pale-blue galabeya, brown leather satchel, dark braid). <Image 2> is ATTIA (very old thin man, long white beard, white galabeya, dark shawl). <Image 3> is the empty room only: copy the place, the props and the light from it, take no characters from it. Only these two characters are in the shot, each appears exactly once, no duplicate. Spoken Arabic line (SALMA), lip-sync: \"أنا مش هسكت زي جدّي.\" Voice: adult female voice, mid, warm and stubborn. Medium shot from the door side, the dark street behind her. Vertical 9:16, 8 seconds, two characters. No on-screen text, no lettering, no signs.",
+     "prompt_with_audio": "SALMA stands, tucks the torn page into her satchel and looks at the open door; ATTIA stays seated with his head down. LOCATION: THE MUD-BRICK ROOM IN THE VILLAGE, AT NIGHT, identical in every shot: one small room in a desert village, walls of mud brick, a low wooden bench against the back wall, a low oil lamp on the floor throwing warm light up the walls, one shuttered window open onto the dark street, and the open wooden door showing a single dead palm tree outside. Everything in the room is plain and unmarked: no signs, no lettering, no plaques, no labels, no numbers, no writing on any surface. Light: the warm oil lamp low on the floor plus cold blue night at the door. Nothing else exists here: no table, no shelves, no other people, no other rooms, no daylight. <Image 1> is SALMA (young Egyptian woman, dusty pale-blue galabeya, brown leather satchel, dark braid). <Image 2> is ATTIA (very old thin man, long white beard, white galabeya, dark shawl). <Image 3> is the empty room only: copy the place, the props and the light from it, take no characters from it. Only these two characters are in the shot, each appears exactly once, no duplicate. <Audio 1> is the voice of SALMA. The character speaks exactly in sync with <Audio 1>, no other voice is heard. Line: \"أنا مش هسكت زي جدّي.\" Voice: adult female voice, mid, warm and stubborn. Medium shot from the door side, the dark street behind her. Vertical 9:16, 8 seconds, two characters. No on-screen text, no lettering, no signs."
+    },
+    {
+     "n": 6,
+     "location": "DESERT",
+     "speaker": "marzouk",
+     "speaker_name": "مرزوق",
+     "line_ar": "ماشي… بس لو لقينا حجر، بنرجع.",
+     "characters": [
+      "marzouk",
+      "salma"
+     ],
+     "ref_images": [
+      "data/stories/legends_adventure-1796831763/refs/marzouk.png",
+      "data/stories/legends_adventure-1796831763/refs/salma.png",
+      "plate_desert.png"
+     ],
+     "voice": {
+      "name": "Fenrir",
+      "gender": "male",
+      "descriptor": "rough older male voice, low and dry"
+     },
+     "scene_logic": "MARZOUK at the camel, SALMA beside him. Both can see the dune line ahead; the stone is not in sight yet.",
+     "prompt": "MARZOUK tightens the rope on the kneeling camel, then turns to SALMA and holds up one finger; she nods and takes the halter. LOCATION: THE OPEN DESERT, identical in every shot: flat cracked ground of hard yellow sand running to a low dune line, the last mud-brick houses of the village small far behind, and a loaded camel kneeling with a rope halter. Light: hard high sun, short black shadows, heat shimmer near the ground, dust in the air. Everything is plain and unmarked: no signs, no lettering, no plaques, no numbers. Nothing else exists here: no road, no car, no tents, no vegetation except one dead bush, no other people, no writing on any surface. <Image 1> is MARZOUK (weathered desert guide of fifty, white head wrap, long dark cloak, coiled rope). <Image 2> is SALMA (young Egyptian woman, dusty pale-blue galabeya, brown leather satchel, dark braid). <Image 3> is the empty room only: copy the place, the props and the light from it, take no characters from it. Only these two characters are in the shot, each appears exactly once, no duplicate. Spoken Arabic line (MARZOUK), lip-sync: \"ماشي… بس لو لقينا حجر، بنرجع.\" Voice: rough older male voice, low and dry. Medium two-shot at the camel's shoulder, the village small behind them. Vertical 9:16, 8 seconds, two characters. No on-screen text, no lettering, no signs.",
+     "prompt_with_audio": "MARZOUK tightens the rope on the kneeling camel, then turns to SALMA and holds up one finger; she nods and takes the halter. LOCATION: THE OPEN DESERT, identical in every shot: flat cracked ground of hard yellow sand running to a low dune line, the last mud-brick houses of the village small far behind, and a loaded camel kneeling with a rope halter. Light: hard high sun, short black shadows, heat shimmer near the ground, dust in the air. Everything is plain and unmarked: no signs, no lettering, no plaques, no numbers. Nothing else exists here: no road, no car, no tents, no vegetation except one dead bush, no other people, no writing on any surface. <Image 1> is MARZOUK (weathered desert guide of fifty, white head wrap, long dark cloak, coiled rope). <Image 2> is SALMA (young Egyptian woman, dusty pale-blue galabeya, brown leather satchel, dark braid). <Image 3> is the empty room only: copy the place, the props and the light from it, take no characters from it. Only these two characters are in the shot, each appears exactly once, no duplicate. <Audio 1> is the voice of MARZOUK. The character speaks exactly in sync with <Audio 1>, no other voice is heard. Line: \"ماشي… بس لو لقينا حجر، بنرجع.\" Voice: rough older male voice, low and dry. Medium two-shot at the camel's shoulder, the village small behind them. Vertical 9:16, 8 seconds, two characters. No on-screen text, no lettering, no signs."
+    },
+    {
+     "n": 7,
+     "location": "DESERT",
+     "speaker": "salma",
+     "speaker_name": "سلمى",
+     "line_ar": "بصّ! كفّ محفور… بيشاور على تحت.",
+     "characters": [
+      "salma"
+     ],
+     "ref_images": [
+      "data/stories/legends_adventure-1796831763/refs/salma.png",
+      "plate_desert.png"
+     ],
+     "voice": {
+      "name": "Kore",
+      "gender": "female",
+      "descriptor": "adult female voice, mid, warm and stubborn"
+     },
+     "scene_logic": "SALMA alone at the pit's edge. The carved block is in front of her; the camel is behind her out of frame.",
+     "prompt": "SALMA drops to her knees at the edge of a shallow pit they have dug and points at a half-buried grey stone block with a carved hand on it, the fingers pointing down. LOCATION: THE OPEN DESERT, identical in every shot: flat cracked ground of hard yellow sand running to a low dune line, the last mud-brick houses of the village small far behind, and a loaded camel kneeling with a rope halter. Light: hard high sun, short black shadows, heat shimmer near the ground, dust in the air. Everything is plain and unmarked: no signs, no lettering, no plaques, no numbers. Nothing else exists here: no road, no car, no tents, no vegetation except one dead bush, no other people, no writing on any surface. <Image 1> is SALMA (young Egyptian woman, dusty pale-blue galabeya, brown leather satchel, dark braid). <Image 2> is the empty room only: copy the place, the props and the light from it, take no characters from it. Only this character is in the shot, he appears exactly once, no duplicate. Spoken Arabic line (SALMA), lip-sync: \"بصّ! كفّ محفور… بيشاور على تحت.\" Voice: adult female voice, mid, warm and stubborn. High shot looking down into the pit, her hand beside the carving. Vertical 9:16, 8 seconds, one character. No on-screen text, no lettering, no signs.",
+     "prompt_with_audio": "SALMA drops to her knees at the edge of a shallow pit they have dug and points at a half-buried grey stone block with a carved hand on it, the fingers pointing down. LOCATION: THE OPEN DESERT, identical in every shot: flat cracked ground of hard yellow sand running to a low dune line, the last mud-brick houses of the village small far behind, and a loaded camel kneeling with a rope halter. Light: hard high sun, short black shadows, heat shimmer near the ground, dust in the air. Everything is plain and unmarked: no signs, no lettering, no plaques, no numbers. Nothing else exists here: no road, no car, no tents, no vegetation except one dead bush, no other people, no writing on any surface. <Image 1> is SALMA (young Egyptian woman, dusty pale-blue galabeya, brown leather satchel, dark braid). <Image 2> is the empty room only: copy the place, the props and the light from it, take no characters from it. Only this character is in the shot, he appears exactly once, no duplicate. <Audio 1> is the voice of SALMA. The character speaks exactly in sync with <Audio 1>, no other voice is heard. Line: \"بصّ! كفّ محفور… بيشاور على تحت.\" Voice: adult female voice, mid, warm and stubborn. High shot looking down into the pit, her hand beside the carving. Vertical 9:16, 8 seconds, one character. No on-screen text, no lettering, no signs."
+    },
+    {
+     "n": 8,
+     "location": "DESERT",
+     "speaker": "marzouk",
+     "speaker_name": "مرزوق",
+     "line_ar": "شدّي إيدي! متسيبنيش!",
+     "characters": [
+      "salma",
+      "marzouk"
+     ],
+     "ref_images": [
+      "data/stories/legends_adventure-1796831763/refs/salma.png",
+      "data/stories/legends_adventure-1796831763/refs/marzouk.png",
+      "plate_desert.png"
+     ],
+     "voice": {
+      "name": "Fenrir",
+      "gender": "male",
+      "descriptor": "rough older male voice, low and dry"
+     },
+     "scene_logic": "Both at the collapsing pit. He is sliding in; she is braced on the carved block.",
+     "prompt": "The sand collapses under MARZOUK's feet and he grabs SALMA's forearm; she throws her weight back and braces a foot against the stone block. LOCATION: THE OPEN DESERT, identical in every shot: flat cracked ground of hard yellow sand running to a low dune line, the last mud-brick houses of the village small far behind, and a loaded camel kneeling with a rope halter. Light: hard high sun, short black shadows, heat shimmer near the ground, dust in the air. Everything is plain and unmarked: no signs, no lettering, no plaques, no numbers. Nothing else exists here: no road, no car, no tents, no vegetation except one dead bush, no other people, no writing on any surface. <Image 1> is SALMA (young Egyptian woman, dusty pale-blue galabeya, brown leather satchel, dark braid). <Image 2> is MARZOUK (weathered desert guide of fifty, white head wrap, long dark cloak, coiled rope). <Image 3> is the empty room only: copy the place, the props and the light from it, take no characters from it. Only these two characters are in the shot, each appears exactly once, no duplicate. Spoken Arabic line (MARZOUK), lip-sync: \"شدّي إيدي! متسيبنيش!\" Voice: rough older male voice, low and dry. Handheld two-shot at the pit's edge, sand pouring past them. Vertical 9:16, 8 seconds, two characters. No on-screen text, no lettering, no signs.",
+     "prompt_with_audio": "The sand collapses under MARZOUK's feet and he grabs SALMA's forearm; she throws her weight back and braces a foot against the stone block. LOCATION: THE OPEN DESERT, identical in every shot: flat cracked ground of hard yellow sand running to a low dune line, the last mud-brick houses of the village small far behind, and a loaded camel kneeling with a rope halter. Light: hard high sun, short black shadows, heat shimmer near the ground, dust in the air. Everything is plain and unmarked: no signs, no lettering, no plaques, no numbers. Nothing else exists here: no road, no car, no tents, no vegetation except one dead bush, no other people, no writing on any surface. <Image 1> is SALMA (young Egyptian woman, dusty pale-blue galabeya, brown leather satchel, dark braid). <Image 2> is MARZOUK (weathered desert guide of fifty, white head wrap, long dark cloak, coiled rope). <Image 3> is the empty room only: copy the place, the props and the light from it, take no characters from it. Only these two characters are in the shot, each appears exactly once, no duplicate. <Audio 1> is the voice of MARZOUK. The character speaks exactly in sync with <Audio 1>, no other voice is heard. Line: \"شدّي إيدي! متسيبنيش!\" Voice: rough older male voice, low and dry. Handheld two-shot at the pit's edge, sand pouring past them. Vertical 9:16, 8 seconds, two characters. No on-screen text, no lettering, no signs."
+    },
+    {
+     "n": 9,
+     "location": "CITY",
+     "speaker": "salma",
+     "speaker_name": "سلمى",
+     "line_ar": "ميه؟! تحت الرمل؟! إزاي؟!",
+     "characters": [
+      "salma",
+      "marzouk"
+     ],
+     "ref_images": [
+      "data/stories/legends_adventure-1796831763/refs/salma.png",
+      "data/stories/legends_adventure-1796831763/refs/marzouk.png",
+      "plate_city.png"
+     ],
+     "voice": {
+      "name": "Kore",
+      "gender": "female",
+      "descriptor": "adult female voice, mid, warm and stubborn"
+     },
+     "scene_logic": "Both on the ledge. Both can see the river and the columns; the way back is a hole of falling sand above them.",
+     "prompt": "SALMA lands on her feet on a stone ledge beside a turquoise underground river and stares at the water; MARZOUK picks himself up behind her. LOCATION: THE BURIED CITY UNDER THE SAND, identical in every shot: a vast cavern with an underground river glowing turquoise, tall stone columns rising into darkness, wide stone steps, a dry fountain, rows of empty stone doorways, and at the far end one huge bronze door with a hand-shaped hollow at its centre. Everything is plain and unmarked: no hieroglyphs, no signs, no lettering, no plaques, no numbers. Light: turquoise glow from the water, plus a faint warm glow inside the door's hollow. Nothing else exists here: no daylight, no sky, no plants, no furniture, no other people, no writing on any surface. <Image 1> is SALMA (young Egyptian woman, dusty pale-blue galabeya, brown leather satchel, dark braid). <Image 2> is MARZOUK (weathered desert guide of fifty, white head wrap, long dark cloak, coiled rope). <Image 3> is the empty room only: copy the place, the props and the light from it, take no characters from it. Only these two characters are in the shot, each appears exactly once, no duplicate. Spoken Arabic line (SALMA), lip-sync: \"ميه؟! تحت الرمل؟! إزاي؟!\" Voice: adult female voice, mid, warm and stubborn. Wide shot from across the river, the stone columns rising out of frame. Vertical 9:16, 8 seconds, two characters. No on-screen text, no lettering, no signs.",
+     "prompt_with_audio": "SALMA lands on her feet on a stone ledge beside a turquoise underground river and stares at the water; MARZOUK picks himself up behind her. LOCATION: THE BURIED CITY UNDER THE SAND, identical in every shot: a vast cavern with an underground river glowing turquoise, tall stone columns rising into darkness, wide stone steps, a dry fountain, rows of empty stone doorways, and at the far end one huge bronze door with a hand-shaped hollow at its centre. Everything is plain and unmarked: no hieroglyphs, no signs, no lettering, no plaques, no numbers. Light: turquoise glow from the water, plus a faint warm glow inside the door's hollow. Nothing else exists here: no daylight, no sky, no plants, no furniture, no other people, no writing on any surface. <Image 1> is SALMA (young Egyptian woman, dusty pale-blue galabeya, brown leather satchel, dark braid). <Image 2> is MARZOUK (weathered desert guide of fifty, white head wrap, long dark cloak, coiled rope). <Image 3> is the empty room only: copy the place, the props and the light from it, take no characters from it. Only these two characters are in the shot, each appears exactly once, no duplicate. <Audio 1> is the voice of SALMA. The character speaks exactly in sync with <Audio 1>, no other voice is heard. Line: \"ميه؟! تحت الرمل؟! إزاي؟!\" Voice: adult female voice, mid, warm and stubborn. Wide shot from across the river, the stone columns rising out of frame. Vertical 9:16, 8 seconds, two characters. No on-screen text, no lettering, no signs."
+    },
+    {
+     "n": 10,
+     "location": "CITY",
+     "speaker": "marzouk",
+     "speaker_name": "مرزوق",
+     "line_ar": "دي مدينة كاملة… وفيه حاجة بتتنفس.",
+     "characters": [
+      "salma",
+      "marzouk"
+     ],
+     "ref_images": [
+      "data/stories/legends_adventure-1796831763/refs/salma.png",
+      "data/stories/legends_adventure-1796831763/refs/marzouk.png",
+      "plate_city.png"
+     ],
+     "voice": {
+      "name": "Fenrir",
+      "gender": "male",
+      "descriptor": "rough older male voice, low and dry"
+     },
+     "scene_logic": "Both at the top of the wide steps. Both can see the bronze door at the far end of the city.",
+     "prompt": "MARZOUK walks a few steps toward the rows of stone columns and stops, listening; SALMA comes up beside him. LOCATION: THE BURIED CITY UNDER THE SAND, identical in every shot: a vast cavern with an underground river glowing turquoise, tall stone columns rising into darkness, wide stone steps, a dry fountain, rows of empty stone doorways, and at the far end one huge bronze door with a hand-shaped hollow at its centre. Everything is plain and unmarked: no hieroglyphs, no signs, no lettering, no plaques, no numbers. Light: turquoise glow from the water, plus a faint warm glow inside the door's hollow. Nothing else exists here: no daylight, no sky, no plants, no furniture, no other people, no writing on any surface. <Image 1> is SALMA (young Egyptian woman, dusty pale-blue galabeya, brown leather satchel, dark braid). <Image 2> is MARZOUK (weathered desert guide of fifty, white head wrap, long dark cloak, coiled rope). <Image 3> is the empty room only: copy the place, the props and the light from it, take no characters from it. Only these two characters are in the shot, each appears exactly once, no duplicate. Spoken Arabic line (MARZOUK), lip-sync: \"دي مدينة كاملة… وفيه حاجة بتتنفس.\" Voice: rough older male voice, low and dry. Slow push in over their shoulders toward the bronze door far off. Vertical 9:16, 8 seconds, two characters. No on-screen text, no lettering, no signs.",
+     "prompt_with_audio": "MARZOUK walks a few steps toward the rows of stone columns and stops, listening; SALMA comes up beside him. LOCATION: THE BURIED CITY UNDER THE SAND, identical in every shot: a vast cavern with an underground river glowing turquoise, tall stone columns rising into darkness, wide stone steps, a dry fountain, rows of empty stone doorways, and at the far end one huge bronze door with a hand-shaped hollow at its centre. Everything is plain and unmarked: no hieroglyphs, no signs, no lettering, no plaques, no numbers. Light: turquoise glow from the water, plus a faint warm glow inside the door's hollow. Nothing else exists here: no daylight, no sky, no plants, no furniture, no other people, no writing on any surface. <Image 1> is SALMA (young Egyptian woman, dusty pale-blue galabeya, brown leather satchel, dark braid). <Image 2> is MARZOUK (weathered desert guide of fifty, white head wrap, long dark cloak, coiled rope). <Image 3> is the empty room only: copy the place, the props and the light from it, take no characters from it. Only these two characters are in the shot, each appears exactly once, no duplicate. <Audio 1> is the voice of MARZOUK. The character speaks exactly in sync with <Audio 1>, no other voice is heard. Line: \"دي مدينة كاملة… وفيه حاجة بتتنفس.\" Voice: rough older male voice, low and dry. Slow push in over their shoulders toward the bronze door far off. Vertical 9:16, 8 seconds, two characters. No on-screen text, no lettering, no signs."
+    },
+    {
+     "n": 11,
+     "location": "CITY",
+     "speaker": "hars",
+     "speaker_name": "الحارس",
+     "line_ar": "جدك وعدني… وإنتي اللي هتدفعي.",
+     "characters": [
+      "salma"
+     ],
+     "ref_images": [
+      "data/stories/legends_adventure-1796831763/refs/salma.png",
+      "plate_city.png"
+     ],
+     "voice": {
+      "name": "Algenib",
+      "gender": "male",
+      "descriptor": "gravelly low male voice, slow, echoing"
+     },
+     "scene_logic": "SALMA alone at the door. The voice comes from behind it; MARZOUK is out of frame up the steps.",
+     "prompt": "SALMA stands alone in front of the bronze door, the hand-shaped hollow glowing faintly; sand pours from the ceiling behind her and she turns her head to listen. LOCATION: THE BURIED CITY UNDER THE SAND, identical in every shot: a vast cavern with an underground river glowing turquoise, tall stone columns rising into darkness, wide stone steps, a dry fountain, rows of empty stone doorways, and at the far end one huge bronze door with a hand-shaped hollow at its centre. Everything is plain and unmarked: no hieroglyphs, no signs, no lettering, no plaques, no numbers. Light: turquoise glow from the water, plus a faint warm glow inside the door's hollow. Nothing else exists here: no daylight, no sky, no plants, no furniture, no other people, no writing on any surface. <Image 1> is SALMA (young Egyptian woman, dusty pale-blue galabeya, brown leather satchel, dark braid). <Image 2> is the empty room only: copy the place, the props and the light from it, take no characters from it. Only this character is in the shot, he appears exactly once, no duplicate. Voice from off screen, from behind the bronze door, spoken by HARS; the character on screen does not speak and her lips do not move. Line: \"جدك وعدني… وإنتي اللي هتدفعي.\" Voice: gravelly low male voice, slow, echoing. Medium shot, the bronze door filling the frame behind her. Vertical 9:16, 8 seconds, one character. No on-screen text, no lettering, no signs.",
+     "prompt_with_audio": "SALMA stands alone in front of the bronze door, the hand-shaped hollow glowing faintly; sand pours from the ceiling behind her and she turns her head to listen. LOCATION: THE BURIED CITY UNDER THE SAND, identical in every shot: a vast cavern with an underground river glowing turquoise, tall stone columns rising into darkness, wide stone steps, a dry fountain, rows of empty stone doorways, and at the far end one huge bronze door with a hand-shaped hollow at its centre. Everything is plain and unmarked: no hieroglyphs, no signs, no lettering, no plaques, no numbers. Light: turquoise glow from the water, plus a faint warm glow inside the door's hollow. Nothing else exists here: no daylight, no sky, no plants, no furniture, no other people, no writing on any surface. <Image 1> is SALMA (young Egyptian woman, dusty pale-blue galabeya, brown leather satchel, dark braid). <Image 2> is the empty room only: copy the place, the props and the light from it, take no characters from it. Only this character is in the shot, he appears exactly once, no duplicate. <Audio 1> is the voice of HARS from off screen, from behind the bronze door. The character on screen does not speak and her lips do not move. Line: \"جدك وعدني… وإنتي اللي هتدفعي.\" Voice: gravelly low male voice, slow, echoing. Medium shot, the bronze door filling the frame behind her. Vertical 9:16, 8 seconds, one character. No on-screen text, no lettering, no signs."
+    }
+   ]
+  }
+ ]
+}
