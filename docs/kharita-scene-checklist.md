@@ -14,7 +14,7 @@ One row per scene. This file is the single place the two render workers read sce
 
 5. Before submitting anything, check this row: if `status` is `kept`, `in flight`, or `ready` with a track, do not submit it again.
 
-Last written by the content agent on 2026-12-10 19:02 Cairo, from the corrected pack, the workers' reports of 17:34-17:57, and the 377 side's own rows for part 3 sent at 19:00. A cell marked `unconfirmed` is unknown, not empty.
+Last written by the content agent on 2026-12-10 19:05 Cairo, from the corrected pack, the workers' reports of 17:34-17:57, the 377 side's own rows for part 3 sent at 19:00, and the 345/346 side's own track, status and note cells for part 1 and part 2 sent at 19:01. A cell marked `unconfirmed` is unknown, not empty.
 
 | scene | part | n | speaker | owner account | ref version | prompt file | track | status | note |
 |---|---|---|---|---|---|---|---|---|---|
@@ -29,7 +29,7 @@ Last written by the content agent on 2026-12-10 19:02 Cairo, from the corrected 
 | 1-9 | 1 | 9 | thief | 345/346 | thief v1 original | `pack parts[0].scenes[8].prompt` | yes (260e9c94) | kept | keeper 11:08, delivered |
 | 1-10 | 1 | 10 | thief | 345/346 | thief v1 original | `pack parts[0].scenes[9].prompt` | yes (92d33bc3) | kept | keeper 11:08, delivered |
 | 2-1 | 2 | 1 | narrator | 345/346 | thief v1 original, merchant v2 semi-real | `pack parts[1].scenes[0].prompt` | yes (d842d043) | kept | take 1 rejected (chibi style); v2 with the v2 merchant kept 14:11 |
-| 2-2 | 2 | 2 | thief | 345/346 | thief v1 original, merchant v2 semi-real | `pack parts[1].scenes[1].prompt` | yes (7e81b1a9) | ready | only take so far was chibi and rejected; needs a redo with the v2 merchant |
+| 2-2 | 2 | 2 | thief | 345/346 | thief v1 original, merchant v2 semi-real | `pack parts[1].scenes[1].prompt` | yes (7e81b1a9) | blocked | only take so far was chibi and rejected; needs a redo with the v2 merchant |
 | 2-3 | 2 | 3 | merchant | 345/346 | thief v1 original, merchant v2 semi-real | `pack parts[1].scenes[2].prompt` | yes (63e00851) | kept | keeper 15:07: one reading, tail silent |
 | 2-4 | 2 | 4 | thief | 345/346 | thief v1 original, merchant v2 semi-real | `pack parts[1].scenes[3].prompt` | yes (a1224c29) | kept | take 1 rejected (character sheet at the open); take 2 kept 17:06 |
 | 2-5 | 2 | 5 | merchant | 345 | thief v1 original, merchant v2 semi-real | `pack parts[1].scenes[4].prompt` | yes (9b34e407) | kept | keeper 17:57, line read once, tail silent |
