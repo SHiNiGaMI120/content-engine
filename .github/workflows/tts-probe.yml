@@ -1,0 +1,37 @@
+name: tts-probe
+# One request to the Gemini TTS model using the repo secret, only to find out
+# whether that secret is a live key with free allowance left. Nothing is written.
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: one tts request
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: |
+          python3 - <<'PY'
+          import os, json, urllib.request, urllib.error
+          key = os.environ["GEMINI_API_KEY"]
+          body = json.dumps({
+              "contents":[{"parts":[{"text":"قل: تجربة"}]}],
+              "generationConfig":{"responseModalities":["AUDIO"],
+                 "speechConfig":{"voiceConfig":{"prebuiltVoiceConfig":{"voiceName":"Kore"}}}}}
+          ).encode()
+          req = urllib.request.Request(
+              "https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-preview-tts:generateContent",
+              data=body, headers={"x-goog-api-key": key, "Content-Type": "application/json"})
+          try:
+              r = urllib.request.urlopen(req, timeout=60)
+              txt = r.read().decode()
+              d = json.loads(txt)
+              b64 = d["candidates"][0]["content"]["parts"][0]["inlineData"]["data"]
+              print("PROBE STATUS", r.status, "AUDIO_B64_CHARS", len(b64))
+          except urllib.error.HTTPError as e:
+              print("PROBE STATUS", e.code)
+              print(e.read().decode()[:900])
+          PY
