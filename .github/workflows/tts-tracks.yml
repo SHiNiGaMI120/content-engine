@@ -1,0 +1,70 @@
+name: tts-tracks
+# Generates the named Arabic lines with the repo's Gemini key and uploads them as
+# an artifact. Lines come in as a dispatch input so nothing is committed.
+on:
+  workflow_dispatch:
+    inputs:
+      jobs:
+        description: 'JSON array of {out, voice, style, text}'
+        required: true
+permissions:
+  contents: read
+jobs:
+  tracks:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: install
+        run: sudo apt-get update && sudo apt-get install -y ffmpeg
+      - name: generate
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          JOBS: ${{ inputs.jobs }}
+        run: |
+          python3 - <<'PY'
+          import base64, json, os, subprocess, time, urllib.request, urllib.error
+          key = os.environ["GEMINI_API_KEY"]
+          jobs = json.loads(os.environ["JOBS"])
+          os.makedirs("out", exist_ok=True)
+          for j in jobs:
+              prompt = ("Read this Arabic line aloud in Egyptian Arabic (Cairo dialect), natural spoken "
+                        "colloquial, in the voice of " + j["style"] +
+                        ". Say only the line, do not add anything:\n\n" + j["text"])
+              body = json.dumps({
+                  "contents": [{"parts": [{"text": prompt}]}],
+                  "generationConfig": {"responseModalities": ["AUDIO"],
+                      "speechConfig": {"voiceConfig": {"prebuiltVoiceConfig": {"voiceName": j["voice"]}}}}}
+              ).encode()
+              req = urllib.request.Request(
+                  "https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-preview-tts:generateContent",
+                  data=body, headers={"x-goog-api-key": key, "Content-Type": "application/json"})
+              for attempt in range(3):
+                  try:
+                      r = urllib.request.urlopen(req, timeout=180)
+                      d = json.loads(r.read().decode())
+                      pcm = base64.b64decode(d["candidates"][0]["content"]["parts"][0]["inlineData"]["data"])
+                      break
+                  except urllib.error.HTTPError as e:
+                      print(j["out"], "HTTP", e.code, e.read().decode()[:200], flush=True)
+                      pcm = None
+                      time.sleep(20)
+                  except Exception as e:
+                      print(j["out"], "ERR", type(e).__name__, str(e)[:120], flush=True)
+                      pcm = None
+                      time.sleep(10)
+              if not pcm:
+                  print(j["out"], "FAILED", flush=True)
+                  continue
+              open("out/raw.pcm", "wb").write(pcm)
+              mp3 = "out/" + j["out"] + ".mp3"
+              subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "s16le", "-ar", "24000",
+                              "-ac", "1", "-i", "out/raw.pcm", "-b:a", "96k", mp3], check=True)
+              os.remove("out/raw.pcm")
+              print(j["out"], "OK", round(len(pcm) / 48000, 2), "s", flush=True)
+              time.sleep(8)
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: tracks
+          path: out/*.mp3
+          if-no-files-found: error
