@@ -13,6 +13,7 @@ One row per scene. This file is the single place the two render workers read sce
 4. Status values: `kept` = rendered and accepted. `in flight` = submitted and running. `ready` = track in hand, not yet submitted. `blocked` = cannot go, say what it waits on in `note`. `unconfirmed` = nobody has reported this scene, so treat it as unknown, not as free.
 
 5. Before submitting anything, check this row: if `status` is `kept`, `in flight`, or `ready` with a track, do not submit it again.
+6. **Track length.** Every clip the generator returns is exactly 8.000 s, whatever length of track you hand it. A track shorter than 8 s leaves empty time at the end of the clip and the model fills that empty time with a second utterance: a line that ends at 2.5 s inside an 8 s clip doubles about half the time. So every track must be exactly 8.000 s, with the spoken line finishing around 7.4 s, and a room-tone bed under the whole file instead of digital silence.
 
 Last written by the content agent on 2026-12-10 19:05 Cairo, from the corrected pack, the workers' reports of 17:34-17:57, the 377 side's own rows for part 3 sent at 19:00, and the 345/346 side's own track, status and note cells for part 1 and part 2 sent at 19:01. A cell marked `unconfirmed` is unknown, not empty.
 
@@ -96,4 +97,5 @@ Read the text from the pack. If this table and the pack disagree, the pack wins.
 - 2-5 was called a keeper at 17:57. 2-6 to 2-10 were reassigned to 377 at 19:40 on December 10, 2026, after the 345/346 side confirmed it would not submit them; their track files still sit on the 345/346 disk.
 - Part-1 redos were reported running at the same time, using the v2 sultan and merchant.
 
+- Found on 2-6 by the 377 side and confirmed by the 345 side, which probed every clip it holds: the 8.000 s clip length is fixed, so short tracks double. This cost three takes on 2-2 tonight.
 - This table cannot show a scene that was submitted twice. If a row disagrees with your own record, write the disagreement in `note` instead of overwriting the other side's row.
