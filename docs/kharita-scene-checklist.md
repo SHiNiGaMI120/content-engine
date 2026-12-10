@@ -33,11 +33,11 @@ Last written by the content agent on 2026-12-10 19:05 Cairo, from the corrected 
 | 2-3 | 2 | 3 | merchant | 345/346 | thief v1 original, merchant v2 semi-real | `pack parts[1].scenes[2].prompt` | yes (63e00851) | kept | keeper 15:07: one reading, tail silent |
 | 2-4 | 2 | 4 | thief | 345/346 | thief v1 original, merchant v2 semi-real | `pack parts[1].scenes[3].prompt` | yes (a1224c29) | kept | take 1 rejected (character sheet at the open); take 2 kept 17:06 |
 | 2-5 | 2 | 5 | merchant | 345 | thief v1 original, merchant v2 semi-real | `pack parts[1].scenes[4].prompt` | yes (9b34e407) | kept | keeper 17:57, line read once, tail silent |
-| 2-6 | 2 | 6 | thief | 377 | thief v1 original, merchant v2 semi-real | `pack parts[1].scenes[5].prompt` | yes (f4cb3843) | ready | track on the 345/346 disk, not reported as submitted |
-| 2-7 | 2 | 7 | merchant | 377 | thief v1 original, merchant v2 semi-real | `pack parts[1].scenes[6].prompt` | yes (0adf8137) | ready | track on the 345/346 disk, not reported as submitted |
-| 2-8 | 2 | 8 | thief | 377 | thief v1 original, merchant v2 semi-real | `pack parts[1].scenes[7].prompt` | yes (b35d5f70) | ready | track on the 345/346 disk, not reported as submitted |
-| 2-9 | 2 | 9 | merchant | 377 | thief v1 original, merchant v2 semi-real | `pack parts[1].scenes[8].prompt` | yes (436e8897) | ready | track on the 345/346 disk, not reported as submitted |
-| 2-10 | 2 | 10 | thief | 377 | thief v1 original, merchant v2 semi-real | `pack parts[1].scenes[9].prompt` | yes (818e1b34) | ready | track on the 345/346 disk, not reported as submitted |
+| 2-6 | 2 | 6 | thief | 377 | thief v1 original, merchant v2 semi-real | `pack parts[1].scenes[5].prompt` | yes (f4cb3843) | ready | track file on the 345/346 disk, scene now owned by 377 |
+| 2-7 | 2 | 7 | merchant | 377 | thief v1 original, merchant v2 semi-real | `pack parts[1].scenes[6].prompt` | yes (0adf8137) | ready | track file on the 345/346 disk, scene now owned by 377 |
+| 2-8 | 2 | 8 | thief | 377 | thief v1 original, merchant v2 semi-real | `pack parts[1].scenes[7].prompt` | yes (b35d5f70) | ready | track file on the 345/346 disk, scene now owned by 377 |
+| 2-9 | 2 | 9 | merchant | 377 | thief v1 original, merchant v2 semi-real | `pack parts[1].scenes[8].prompt` | yes (436e8897) | ready | track file on the 345/346 disk, scene now owned by 377 |
+| 2-10 | 2 | 10 | thief | 377 | thief v1 original, merchant v2 semi-real | `pack parts[1].scenes[9].prompt` | yes (818e1b34) | ready | track file on the 345/346 disk, scene now owned by 377 |
 | 3-1 | 3 | 1 | narrator | 377 | thief v1 original, merchant v2 semi-real | `pack parts[2].scenes[0].prompt; worker copy /downloads/workK/final/k3_s01.txt` | no | blocked | no track yet; audio-shaped prompt staged (k3_s01.txt) and spoken-text variant staged too; waits on the 3-2 spoken test |
 | 3-2 | 3 | 2 | thief | 377 | thief v1 original, sultan v2 semi-real | `pack parts[2].scenes[1].prompt; worker copy /downloads/workK/final/k3_s02.txt` | no (spoken text, no audio by design) | in flight | spoken-text test submitted 18:26 on 377 with the line as prompt text and no audio hand-off; verdict due about 19:30; if it reads clean the other nine follow tonight the same way |
 | 3-3 | 3 | 3 | sultan | 377 | sultan v2 semi-real, thief v1 original | `pack parts[2].scenes[2].prompt; worker copy /downloads/workK/final/k3_s03.txt` | no | blocked | no track yet; audio-shaped prompt staged (k3_s03.txt) and spoken-text variant staged too; waits on the 3-2 spoken test |
@@ -93,6 +93,7 @@ Read the text from the pack. If this table and the pack disagree, the pack wins.
 
 - Part 1 and part 2: the 345/346 side. They reported ten tracks on disk at 17:36 (1-1, 1-2, 1-3, 1-4, 2-2, 2-6, 2-7, 2-8, 2-9, 2-10) and said 345 was rendering 2-5 while 346 was rendering another scene.
 
-- 2-5 was called a keeper at 17:57. Part-1 redos were reported running at the same time, using the v2 sultan and merchant.
+- 2-5 was called a keeper at 17:57. 2-6 to 2-10 were reassigned to 377 at 19:40 on December 10, 2026, after the 345/346 side confirmed it would not submit them; their track files still sit on the 345/346 disk.
+- Part-1 redos were reported running at the same time, using the v2 sultan and merchant.
 
 - This table cannot show a scene that was submitted twice. If a row disagrees with your own record, write the disagreement in `note` instead of overwriting the other side's row.
