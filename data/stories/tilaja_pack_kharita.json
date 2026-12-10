@@ -171,7 +171,7 @@
       "vizier"
      ],
      "ref_images": [
-      "data/stories/legends_adventure-1796409674/refs/sultan.png",
+      "data/stories/legends_adventure-1796409674/refs/sultan_semireal.png",
       "data/stories/legends_adventure-1796409674/refs/vizier.png",
       "plate_palace_day.png"
      ],
@@ -195,7 +195,7 @@
       "vizier"
      ],
      "ref_images": [
-      "data/stories/legends_adventure-1796409674/refs/sultan.png",
+      "data/stories/legends_adventure-1796409674/refs/sultan_semireal.png",
       "data/stories/legends_adventure-1796409674/refs/vizier.png",
       "plate_palace_day.png"
      ],
@@ -219,7 +219,7 @@
       "vizier"
      ],
      "ref_images": [
-      "data/stories/legends_adventure-1796409674/refs/sultan.png",
+      "data/stories/legends_adventure-1796409674/refs/sultan_semireal.png",
       "data/stories/legends_adventure-1796409674/refs/vizier.png",
       "plate_palace_day.png"
      ],
@@ -244,7 +244,7 @@
      ],
      "ref_images": [
       "data/stories/legends_adventure-1796409674/refs/thief.png",
-      "data/stories/legends_adventure-1796409674/refs/sultan.png",
+      "data/stories/legends_adventure-1796409674/refs/sultan_semireal.png",
       "plate_palace_day.png"
      ],
      "voice": {
@@ -463,7 +463,7 @@
      ],
      "ref_images": [
       "data/stories/legends_adventure-1796409674/refs/thief.png",
-      "data/stories/legends_adventure-1796409674/refs/merchant.png",
+      "data/stories/legends_adventure-1796409674/refs/merchant_semireal.png",
       "plate_alley_night.png"
      ],
      "voice": {
@@ -487,7 +487,7 @@
      ],
      "ref_images": [
       "data/stories/legends_adventure-1796409674/refs/thief.png",
-      "data/stories/legends_adventure-1796409674/refs/merchant.png",
+      "data/stories/legends_adventure-1796409674/refs/merchant_semireal.png",
       "plate_alley_night.png"
      ],
      "voice": {
@@ -511,7 +511,7 @@
      ],
      "ref_images": [
       "data/stories/legends_adventure-1796409674/refs/thief.png",
-      "data/stories/legends_adventure-1796409674/refs/merchant.png",
+      "data/stories/legends_adventure-1796409674/refs/merchant_semireal.png",
       "plate_alley_night.png"
      ],
      "voice": {
@@ -535,7 +535,7 @@
      ],
      "ref_images": [
       "data/stories/legends_adventure-1796409674/refs/thief.png",
-      "data/stories/legends_adventure-1796409674/refs/merchant.png",
+      "data/stories/legends_adventure-1796409674/refs/merchant_semireal.png",
       "plate_alley_night.png"
      ],
      "voice": {
@@ -559,7 +559,7 @@
      ],
      "ref_images": [
       "data/stories/legends_adventure-1796409674/refs/thief.png",
-      "data/stories/legends_adventure-1796409674/refs/merchant.png",
+      "data/stories/legends_adventure-1796409674/refs/merchant_semireal.png",
       "plate_alley_night.png"
      ],
      "voice": {
@@ -583,7 +583,7 @@
      ],
      "ref_images": [
       "data/stories/legends_adventure-1796409674/refs/thief.png",
-      "data/stories/legends_adventure-1796409674/refs/merchant.png",
+      "data/stories/legends_adventure-1796409674/refs/merchant_semireal.png",
       "plate_alley_night.png"
      ],
      "voice": {
@@ -607,7 +607,7 @@
      ],
      "ref_images": [
       "data/stories/legends_adventure-1796409674/refs/thief.png",
-      "data/stories/legends_adventure-1796409674/refs/merchant.png",
+      "data/stories/legends_adventure-1796409674/refs/merchant_semireal.png",
       "plate_alley_night.png"
      ],
      "voice": {
@@ -631,7 +631,7 @@
      ],
      "ref_images": [
       "data/stories/legends_adventure-1796409674/refs/thief.png",
-      "data/stories/legends_adventure-1796409674/refs/merchant.png",
+      "data/stories/legends_adventure-1796409674/refs/merchant_semireal.png",
       "plate_alley_night.png"
      ],
      "voice": {
@@ -655,7 +655,7 @@
      ],
      "ref_images": [
       "data/stories/legends_adventure-1796409674/refs/thief.png",
-      "data/stories/legends_adventure-1796409674/refs/merchant.png",
+      "data/stories/legends_adventure-1796409674/refs/merchant_semireal.png",
       "plate_alley_night.png"
      ],
      "voice": {
@@ -679,7 +679,7 @@
      ],
      "ref_images": [
       "data/stories/legends_adventure-1796409674/refs/thief.png",
-      "data/stories/legends_adventure-1796409674/refs/merchant.png",
+      "data/stories/legends_adventure-1796409674/refs/merchant_semireal.png",
       "plate_alley_night.png"
      ],
      "voice": {
@@ -766,7 +766,7 @@
      ],
      "ref_images": [
       "data/stories/legends_adventure-1796409674/refs/thief.png",
-      "data/stories/legends_adventure-1796409674/refs/merchant.png",
+      "data/stories/legends_adventure-1796409674/refs/merchant_semireal.png",
       "plate_palace_day.png"
      ],
      "voice": {
@@ -790,7 +790,7 @@
      ],
      "ref_images": [
       "data/stories/legends_adventure-1796409674/refs/thief.png",
-      "data/stories/legends_adventure-1796409674/refs/sultan.png",
+      "data/stories/legends_adventure-1796409674/refs/sultan_semireal.png",
       "plate_palace_day.png"
      ],
      "voice": {
@@ -813,7 +813,7 @@
       "thief"
      ],
      "ref_images": [
-      "data/stories/legends_adventure-1796409674/refs/sultan.png",
+      "data/stories/legends_adventure-1796409674/refs/sultan_semireal.png",
       "data/stories/legends_adventure-1796409674/refs/thief.png",
       "plate_palace_day.png"
      ],
@@ -837,8 +837,8 @@
       "sultan"
      ],
      "ref_images": [
-      "data/stories/legends_adventure-1796409674/refs/merchant.png",
-      "data/stories/legends_adventure-1796409674/refs/sultan.png",
+      "data/stories/legends_adventure-1796409674/refs/merchant_semireal.png",
+      "data/stories/legends_adventure-1796409674/refs/sultan_semireal.png",
       "plate_palace_day.png"
      ],
      "voice": {
@@ -862,7 +862,7 @@
      ],
      "ref_images": [
       "data/stories/legends_adventure-1796409674/refs/vizier.png",
-      "data/stories/legends_adventure-1796409674/refs/sultan.png",
+      "data/stories/legends_adventure-1796409674/refs/sultan_semireal.png",
       "plate_palace_day.png"
      ],
      "voice": {
@@ -885,7 +885,7 @@
       "vizier"
      ],
      "ref_images": [
-      "data/stories/legends_adventure-1796409674/refs/sultan.png",
+      "data/stories/legends_adventure-1796409674/refs/sultan_semireal.png",
       "data/stories/legends_adventure-1796409674/refs/vizier.png",
       "plate_palace_day.png"
      ],
@@ -910,7 +910,7 @@
      ],
      "ref_images": [
       "data/stories/legends_adventure-1796409674/refs/thief.png",
-      "data/stories/legends_adventure-1796409674/refs/sultan.png",
+      "data/stories/legends_adventure-1796409674/refs/sultan_semireal.png",
       "plate_palace_day.png"
      ],
      "voice": {
@@ -933,7 +933,7 @@
       "thief"
      ],
      "ref_images": [
-      "data/stories/legends_adventure-1796409674/refs/sultan.png",
+      "data/stories/legends_adventure-1796409674/refs/sultan_semireal.png",
       "data/stories/legends_adventure-1796409674/refs/thief.png",
       "plate_palace_day.png"
      ],
@@ -957,8 +957,8 @@
       "merchant"
      ],
      "ref_images": [
-      "data/stories/legends_adventure-1796409674/refs/sultan.png",
-      "data/stories/legends_adventure-1796409674/refs/merchant.png",
+      "data/stories/legends_adventure-1796409674/refs/sultan_semireal.png",
+      "data/stories/legends_adventure-1796409674/refs/merchant_semireal.png",
       "plate_palace_day.png"
      ],
      "voice": {
@@ -981,7 +981,7 @@
       "thief"
      ],
      "ref_images": [
-      "data/stories/legends_adventure-1796409674/refs/merchant.png",
+      "data/stories/legends_adventure-1796409674/refs/merchant_semireal.png",
       "data/stories/legends_adventure-1796409674/refs/thief.png",
       "plate_palace_day.png"
      ],
