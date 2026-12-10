@@ -14,7 +14,7 @@ One row per scene. This file is the single place the two render workers read sce
 
 5. Before submitting anything, check this row: if `status` is `kept`, `in flight`, or `ready` with a track, do not submit it again.
 
-Last written by the content agent on 2026-12-10 18:58 Cairo, from the corrected pack plus the workers' own reports of 17:34-17:57. A cell marked `unconfirmed` is unknown, not empty.
+Last written by the content agent on 2026-12-10 19:02 Cairo, from the corrected pack, the workers' reports of 17:34-17:57, and the 377 side's own rows for part 3 sent at 19:00. A cell marked `unconfirmed` is unknown, not empty.
 
 | scene | part | n | speaker | owner account | ref version | prompt file | track | status | note |
 |---|---|---|---|---|---|---|---|---|---|
@@ -38,16 +38,16 @@ Last written by the content agent on 2026-12-10 18:58 Cairo, from the corrected 
 | 2-8 | 2 | 8 | thief | 345/346 | thief v1 original, merchant v2 semi-real | `pack parts[1].scenes[7].prompt` | yes (b35d5f70) | ready | track on the 345/346 disk, not reported as submitted |
 | 2-9 | 2 | 9 | merchant | 345/346 | thief v1 original, merchant v2 semi-real | `pack parts[1].scenes[8].prompt` | yes (436e8897) | ready | track on the 345/346 disk, not reported as submitted |
 | 2-10 | 2 | 10 | thief | 345/346 | thief v1 original, merchant v2 semi-real | `pack parts[1].scenes[9].prompt` | yes (818e1b34) | ready | track on the 345/346 disk, not reported as submitted |
-| 3-1 | 3 | 1 | narrator | 377 | thief v1 original, merchant v2 semi-real | `pack parts[2].scenes[0].prompt; worker copy /downloads/workK/final/k3_s01.txt` | no | blocked | no track yet; prompt staged on the 377 side |
-| 3-2 | 3 | 2 | thief | 377 | thief v1 original, sultan v2 semi-real | `pack parts[2].scenes[1].prompt; worker copy /downloads/workK/final/k3_s02.txt` | no | blocked | no track yet; prompt staged on the 377 side |
-| 3-3 | 3 | 3 | sultan | 377 | sultan v2 semi-real, thief v1 original | `pack parts[2].scenes[2].prompt; worker copy /downloads/workK/final/k3_s03.txt` | no | blocked | no track yet; prompt staged on the 377 side |
-| 3-4 | 3 | 4 | merchant | 377 | merchant v2 semi-real, sultan v2 semi-real | `pack parts[2].scenes[3].prompt; worker copy /downloads/workK/final/k3_s04.txt` | no | blocked | no track yet; prompt staged on the 377 side |
-| 3-5 | 3 | 5 | vizier | 377 | vizier v1 original, sultan v2 semi-real | `pack parts[2].scenes[4].prompt; worker copy /downloads/workK/final/k3_s05.txt` | no | blocked | no track yet; prompt staged on the 377 side |
-| 3-6 | 3 | 6 | sultan | 377 | sultan v2 semi-real, vizier v1 original | `pack parts[2].scenes[5].prompt; worker copy /downloads/workK/final/k3_s06.txt` | no | blocked | no track yet; prompt staged on the 377 side |
-| 3-7 | 3 | 7 | thief | 377 | thief v1 original, sultan v2 semi-real | `pack parts[2].scenes[6].prompt; worker copy /downloads/workK/final/k3_s07.txt` | no | blocked | no track yet; prompt staged on the 377 side |
-| 3-8 | 3 | 8 | sultan | 377 | sultan v2 semi-real, thief v1 original | `pack parts[2].scenes[7].prompt; worker copy /downloads/workK/final/k3_s08.txt` | no | blocked | no track yet; prompt staged on the 377 side |
-| 3-9 | 3 | 9 | sultan | 377 | sultan v2 semi-real, merchant v2 semi-real | `pack parts[2].scenes[8].prompt; worker copy /downloads/workK/final/k3_s09.txt` | no | blocked | no track yet; prompt staged on the 377 side |
-| 3-10 | 3 | 10 | merchant | 377 | merchant v2 semi-real, thief v1 original | `pack parts[2].scenes[9].prompt; worker copy /downloads/workK/final/k3_s10.txt` | no | blocked | no track yet; prompt staged on the 377 side |
+| 3-1 | 3 | 1 | narrator | 377 | thief v1 original, merchant v2 semi-real | `pack parts[2].scenes[0].prompt; worker copy /downloads/workK/final/k3_s01.txt` | no | blocked | no track yet; audio-shaped prompt staged (k3_s01.txt) and spoken-text variant staged too; waits on the 3-2 spoken test |
+| 3-2 | 3 | 2 | thief | 377 | thief v1 original, sultan v2 semi-real | `pack parts[2].scenes[1].prompt; worker copy /downloads/workK/final/k3_s02.txt` | no (spoken text, no audio by design) | in flight | spoken-text test submitted 18:26 on 377 with the line as prompt text and no audio hand-off; verdict due about 19:30; if it reads clean the other nine follow tonight the same way |
+| 3-3 | 3 | 3 | sultan | 377 | sultan v2 semi-real, thief v1 original | `pack parts[2].scenes[2].prompt; worker copy /downloads/workK/final/k3_s03.txt` | no | blocked | no track yet; audio-shaped prompt staged (k3_s03.txt) and spoken-text variant staged too; waits on the 3-2 spoken test |
+| 3-4 | 3 | 4 | merchant | 377 | merchant v2 semi-real, sultan v2 semi-real | `pack parts[2].scenes[3].prompt; worker copy /downloads/workK/final/k3_s04.txt` | no | blocked | no track yet; audio-shaped prompt staged (k3_s04.txt) and spoken-text variant staged too; waits on the 3-2 spoken test |
+| 3-5 | 3 | 5 | vizier | 377 | vizier v1 original, sultan v2 semi-real | `pack parts[2].scenes[4].prompt; worker copy /downloads/workK/final/k3_s05.txt` | no | blocked | no track yet; audio-shaped prompt staged (k3_s05.txt) and spoken-text variant staged too; waits on the 3-2 spoken test |
+| 3-6 | 3 | 6 | sultan | 377 | sultan v2 semi-real, vizier v1 original | `pack parts[2].scenes[5].prompt; worker copy /downloads/workK/final/k3_s06.txt` | no | blocked | no track yet; audio-shaped prompt staged (k3_s06.txt) and spoken-text variant staged too; waits on the 3-2 spoken test |
+| 3-7 | 3 | 7 | thief | 377 | thief v1 original, sultan v2 semi-real | `pack parts[2].scenes[6].prompt; worker copy /downloads/workK/final/k3_s07.txt` | no | blocked | no track yet; audio-shaped prompt staged (k3_s07.txt) and spoken-text variant staged too; waits on the 3-2 spoken test |
+| 3-8 | 3 | 8 | sultan | 377 | sultan v2 semi-real, thief v1 original | `pack parts[2].scenes[7].prompt; worker copy /downloads/workK/final/k3_s08.txt` | no | blocked | no track yet; audio-shaped prompt staged (k3_s08.txt) and spoken-text variant staged too; waits on the 3-2 spoken test |
+| 3-9 | 3 | 9 | sultan | 377 | sultan v2 semi-real, merchant v2 semi-real | `pack parts[2].scenes[8].prompt; worker copy /downloads/workK/final/k3_s09.txt` | no | blocked | no track yet; audio-shaped prompt staged (k3_s09.txt) and spoken-text variant staged too; waits on the 3-2 spoken test |
+| 3-10 | 3 | 10 | merchant | 377 | merchant v2 semi-real, thief v1 original | `pack parts[2].scenes[9].prompt; worker copy /downloads/workK/final/k3_s10.txt` | no | blocked | no track yet; audio-shaped prompt staged (k3_s10.txt) and spoken-text variant staged too; waits on the 3-2 spoken test |
 
 ## The line for each scene, as a cross-check only
 
@@ -88,7 +88,8 @@ Read the text from the pack. If this table and the pack disagree, the pack wins.
 
 ## What is already known about ownership and state
 
-- Part 3, all ten scenes: the 377 side. Their 17:34 report says all ten were unstarted and belonged to the other account; their 17:37 report says the ten prompts are staged as `k3_s01.txt` to `k3_s10.txt` and that nothing can go without tracks.
+- Part 3, all ten scenes: the 377 side. Part 3 is theirs, not the other side's; all ten were unstarted at 17:34 and nothing on the 345/346 side overlaps them.
+- Their staged prompts have moved on since that first report: they now carry the camera lock, no narration line inside the prompt text, and the semi-real sultan and merchant. They also hold a spoken-text variant of each of the ten.
 
 - Part 1 and part 2: the 345/346 side. They reported ten tracks on disk at 17:36 (1-1, 1-2, 1-3, 1-4, 2-2, 2-6, 2-7, 2-8, 2-9, 2-10) and said 345 was rendering 2-5 while 346 was rendering another scene.
 
