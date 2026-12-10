@@ -18,21 +18,21 @@ Last written by the content agent on 2026-12-10 19:02 Cairo, from the corrected 
 
 | scene | part | n | speaker | owner account | ref version | prompt file | track | status | note |
 |---|---|---|---|---|---|---|---|---|---|
-| 1-1 | 1 | 1 | narrator | 345/346 | sultan v2 semi-real, vizier v1 original | `pack parts[0].scenes[0].prompt` | yes (speech-20261209-231321-51cdeee0) | in flight | part-1 redo running with the v2 refs |
-| 1-2 | 1 | 2 | vizier | 345/346 | sultan v2 semi-real, vizier v1 original | `pack parts[0].scenes[1].prompt` | yes (816c9dee) | in flight | part-1 redo running with the v2 refs |
-| 1-3 | 1 | 3 | sultan | 345/346 | sultan v2 semi-real, vizier v1 original | `pack parts[0].scenes[2].prompt` | yes (f0954085) | in flight | part-1 redo running with the v2 refs |
-| 1-4 | 1 | 4 | thief | 345/346 | thief v1 original, sultan v2 semi-real | `pack parts[0].scenes[3].prompt` | yes (0082dbd7) | in flight | part-1 redo running with the v2 refs |
-| 1-5 | 1 | 5 | thief | 345/346 | thief v1 original | `pack parts[0].scenes[4].prompt` | no | unconfirmed | no report on this scene yet |
-| 1-6 | 1 | 6 | thief | 345/346 | thief v1 original | `pack parts[0].scenes[5].prompt` | no | unconfirmed | no report on this scene yet |
-| 1-7 | 1 | 7 | thief | 345/346 | thief v1 original | `pack parts[0].scenes[6].prompt` | no | unconfirmed | no report on this scene yet |
-| 1-8 | 1 | 8 | thief | 345/346 | thief v1 original | `pack parts[0].scenes[7].prompt` | no | unconfirmed | no report on this scene yet |
-| 1-9 | 1 | 9 | thief | 345/346 | thief v1 original | `pack parts[0].scenes[8].prompt` | no | unconfirmed | no report on this scene yet |
-| 1-10 | 1 | 10 | thief | 345/346 | thief v1 original | `pack parts[0].scenes[9].prompt` | no | unconfirmed | no report on this scene yet |
-| 2-1 | 2 | 1 | narrator | 345/346 | thief v1 original, merchant v2 semi-real | `pack parts[1].scenes[0].prompt` | no | unconfirmed | no report on this scene yet |
-| 2-2 | 2 | 2 | thief | 345/346 | thief v1 original, merchant v2 semi-real | `pack parts[1].scenes[1].prompt` | yes (7e81b1a9) | ready | track on the 345/346 disk, not reported as submitted |
-| 2-3 | 2 | 3 | merchant | 345/346 | thief v1 original, merchant v2 semi-real | `pack parts[1].scenes[2].prompt` | no | unconfirmed | no report on this scene yet |
-| 2-4 | 2 | 4 | thief | 345/346 | thief v1 original, merchant v2 semi-real | `pack parts[1].scenes[3].prompt` | no | unconfirmed | no report on this scene yet |
-| 2-5 | 2 | 5 | merchant | 345 | thief v1 original, merchant v2 semi-real | `pack parts[1].scenes[4].prompt` | no | kept | keeper verdict 17:57, line read once, tail silent |
+| 1-1 | 1 | 1 | narrator | 345/346 | sultan v2 semi-real, vizier v1 original | `pack parts[0].scenes[0].prompt` | yes (speech-20261209-231321-51cdeee0) | kept | keeper 18:55: one reading, tail silent, two characters once each, v2 sultan |
+| 1-2 | 1 | 2 | vizier | 345/346 | sultan v2 semi-real, vizier v1 original | `pack parts[0].scenes[1].prompt` | yes (816c9dee) | kept | keeper 18:55: one reading; ASR adds a syllable, source track clean, no repeat |
+| 1-3 | 1 | 3 | sultan | 345/346 | sultan v2 semi-real, vizier v1 original | `pack parts[0].scenes[2].prompt` | yes (f0954085) | in flight | submitted 18:56 on 345 |
+| 1-4 | 1 | 4 | thief | 345/346 | thief v1 original, sultan v2 semi-real | `pack parts[0].scenes[3].prompt` | yes (0082dbd7) | in flight | submitted 18:57 on 346 |
+| 1-5 | 1 | 5 | thief | 345/346 | thief v1 original | `pack parts[0].scenes[4].prompt` | yes (47c38fb8) | kept | keeper 09:06, delivered |
+| 1-6 | 1 | 6 | thief | 345/346 | thief v1 original | `pack parts[0].scenes[5].prompt` | yes (3a63a36d) | kept | keeper 09:06, delivered |
+| 1-7 | 1 | 7 | thief | 345/346 | thief v1 original | `pack parts[0].scenes[6].prompt` | yes (e6e84b6e) | kept | keeper 10:07, delivered |
+| 1-8 | 1 | 8 | thief | 345/346 | thief v1 original | `pack parts[0].scenes[7].prompt` | yes (kharita_1-8_thief-47a6629f) | kept | keeper 10:07, delivered |
+| 1-9 | 1 | 9 | thief | 345/346 | thief v1 original | `pack parts[0].scenes[8].prompt` | yes (260e9c94) | kept | keeper 11:08, delivered |
+| 1-10 | 1 | 10 | thief | 345/346 | thief v1 original | `pack parts[0].scenes[9].prompt` | yes (92d33bc3) | kept | keeper 11:08, delivered |
+| 2-1 | 2 | 1 | narrator | 345/346 | thief v1 original, merchant v2 semi-real | `pack parts[1].scenes[0].prompt` | yes (d842d043) | kept | take 1 rejected (chibi style); v2 with the v2 merchant kept 14:11 |
+| 2-2 | 2 | 2 | thief | 345/346 | thief v1 original, merchant v2 semi-real | `pack parts[1].scenes[1].prompt` | yes (7e81b1a9) | ready | only take so far was chibi and rejected; needs a redo with the v2 merchant |
+| 2-3 | 2 | 3 | merchant | 345/346 | thief v1 original, merchant v2 semi-real | `pack parts[1].scenes[2].prompt` | yes (63e00851) | kept | keeper 15:07: one reading, tail silent |
+| 2-4 | 2 | 4 | thief | 345/346 | thief v1 original, merchant v2 semi-real | `pack parts[1].scenes[3].prompt` | yes (a1224c29) | kept | take 1 rejected (character sheet at the open); take 2 kept 17:06 |
+| 2-5 | 2 | 5 | merchant | 345 | thief v1 original, merchant v2 semi-real | `pack parts[1].scenes[4].prompt` | yes (9b34e407) | kept | keeper 17:57, line read once, tail silent |
 | 2-6 | 2 | 6 | thief | 345/346 | thief v1 original, merchant v2 semi-real | `pack parts[1].scenes[5].prompt` | yes (f4cb3843) | ready | track on the 345/346 disk, not reported as submitted |
 | 2-7 | 2 | 7 | merchant | 345/346 | thief v1 original, merchant v2 semi-real | `pack parts[1].scenes[6].prompt` | yes (0adf8137) | ready | track on the 345/346 disk, not reported as submitted |
 | 2-8 | 2 | 8 | thief | 345/346 | thief v1 original, merchant v2 semi-real | `pack parts[1].scenes[7].prompt` | yes (b35d5f70) | ready | track on the 345/346 disk, not reported as submitted |
