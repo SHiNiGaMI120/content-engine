@@ -1,0 +1,45 @@
+name: yt-thumb
+run-name: yt-thumb ${{ inputs.video_id }}
+# Sets a custom thumbnail on one existing video from a file in the repo. Changes nothing else:
+# no title, no description, no visibility, no upload of a new video.
+on:
+  workflow_dispatch:
+    inputs:
+      video_id: {description: "YouTube video id", required: true}
+      path: {description: "image path in the repo", required: true}
+permissions:
+  contents: read
+jobs:
+  set:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: set thumbnail
+        env:
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          VID: ${{ inputs.video_id }}
+          IMG: ${{ inputs.path }}
+        run: |
+          python - <<'PY'
+          import os, json, requests
+          r = requests.post("https://oauth2.googleapis.com/token", data={
+              "client_id": os.environ["YT_CLIENT_ID"],
+              "client_secret": os.environ["YT_CLIENT_SECRET"],
+              "refresh_token": os.environ["YT_REFRESH_TOKEN"],
+              "grant_type": "refresh_token"}, timeout=30)
+          print("TOKEN HTTP", r.status_code)
+          if r.status_code != 200:
+              print(r.text[:400]); raise SystemExit(1)
+          tok = r.json()["access_token"]
+          path = os.environ["IMG"]
+          print("file", path, os.path.getsize(path), "bytes")
+          r = requests.post("https://www.googleapis.com/upload/youtube/v3/thumbnails/set",
+                            params={"videoId": os.environ["VID"]},
+                            headers={"Authorization": "Bearer " + tok, "Content-Type": "image/jpeg"},
+                            data=open(path, "rb"), timeout=120)
+          print("THUMB HTTP", r.status_code)
+          print(r.text[:800])
+          PY
