@@ -1,0 +1,49 @@
+name: yt-inspect
+run-name: yt-inspect ${{ inputs.video_id }}
+# Read-only: prints one video's real metadata (snippet, status, contentDetails, statistics, captions).
+# Changes nothing, uploads nothing, touches no visibility.
+on:
+  workflow_dispatch:
+    inputs:
+      video_id: {description: "YouTube video id", required: true}
+permissions:
+  contents: read
+jobs:
+  inspect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: inspect
+        env:
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          VID: ${{ inputs.video_id }}
+        run: |
+          python - <<'PY'
+          import os, json, requests
+          r = requests.post("https://oauth2.googleapis.com/token", data={
+              "client_id": os.environ["YT_CLIENT_ID"],
+              "client_secret": os.environ["YT_CLIENT_SECRET"],
+              "refresh_token": os.environ["YT_REFRESH_TOKEN"],
+              "grant_type": "refresh_token"}, timeout=30)
+          print("TOKEN HTTP", r.status_code)
+          if r.status_code != 200:
+              print(r.text[:400]); raise SystemExit(1)
+          tok = r.json()["access_token"]
+          h = {"Authorization": "Bearer " + tok}
+          vid = os.environ["VID"]
+          r = requests.get("https://www.googleapis.com/youtube/v3/videos", params={
+              "part": "snippet,status,contentDetails,statistics,topicDetails,localizations",
+              "id": vid}, headers=h, timeout=30)
+          print("VIDEOS HTTP", r.status_code)
+          print(json.dumps(r.json(), ensure_ascii=False, indent=1)[:14000])
+          r2 = requests.get("https://www.googleapis.com/youtube/v3/captions", params={
+              "part": "snippet", "videoId": vid}, headers=h, timeout=30)
+          print("CAPTIONS HTTP", r2.status_code)
+          print(json.dumps(r2.json(), ensure_ascii=False)[:3000])
+          r3 = requests.get("https://www.googleapis.com/youtube/v3/channels", params={
+              "part": "snippet,status,statistics", "mine": "true"}, headers=h, timeout=30)
+          print("CHANNEL HTTP", r3.status_code)
+          print(json.dumps(r3.json(), ensure_ascii=False)[:2000])
+          PY
